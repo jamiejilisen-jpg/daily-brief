@@ -9,8 +9,9 @@ Configuration (environment variables; in GitHub: Settings -> Secrets and variabl
     TTS_VOICE_B          presenter B
     ELEVENLABS_API_KEY   secret, for TTS_PROVIDER=elevenlabs
     ELEVENLABS_MODEL     optional, default eleven_multilingual_v2
-    GOOGLE_TTS_CREDENTIALS  secret: the full JSON of a Google Cloud service-account key,
-                         for TTS_PROVIDER=google
+    GOOGLE_TTS_API_KEY   secret: a Google Cloud API key restricted to the Text-to-Speech
+                         API, for TTS_PROVIDER=google
+    GOOGLE_TTS_CREDENTIALS  alternative secret: the full JSON of a service-account key
 
 Presenters alternate in feed order: topic intro, stories, next topic, ..., outro.
 A clip that fails is skipped; the app reads that item with the iPhone voice instead.
@@ -50,9 +51,15 @@ class ElevenLabs:
 
 
 class Google:
-    """Google Cloud Text-to-Speech (Chirp 3 HD voices), authenticated with a service account."""
+    """Google Cloud Text-to-Speech (Chirp 3 HD voices).
 
-    def __init__(self, credentials_json: str):
+    Authenticates with an API key (simplest; new Google accounts block service-account
+    key files by default) or with a service-account JSON key."""
+
+    def __init__(self, api_key: str = "", credentials_json: str = ""):
+        if api_key:
+            self.headers = {"x-goog-api-key": api_key}
+            return
         from google.auth.transport.requests import Request
         from google.oauth2 import service_account
 
@@ -61,7 +68,7 @@ class Google:
             info, scopes=["https://www.googleapis.com/auth/cloud-platform"]
         )
         creds.refresh(Request())
-        self.token = creds.token
+        self.headers = {"Authorization": f"Bearer {creds.token}"}
 
     def synthesize(self, text: str, voice: str) -> bytes:
         import base64
@@ -69,7 +76,7 @@ class Google:
         language = "-".join(voice.split("-")[:2])  # "en-US-Chirp3-HD-Kore" -> "en-US"
         resp = httpx.post(
             "https://texttospeech.googleapis.com/v1/text:synthesize",
-            headers={"Authorization": f"Bearer {self.token}"},
+            headers=self.headers,
             json={
                 "input": {"text": text},
                 "voice": {"languageCode": language, "name": voice},
@@ -94,10 +101,12 @@ def make_provider():
         model = os.environ.get("ELEVENLABS_MODEL", "").strip() or "eleven_multilingual_v2"
         return ElevenLabs(key, model), (voice_a, voice_b)
     if name == "google":
+        api_key = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
         creds = os.environ.get("GOOGLE_TTS_CREDENTIALS", "").strip()
-        if not creds:
-            raise SystemExit("Google needs GOOGLE_TTS_CREDENTIALS (service-account JSON).")
-        return Google(creds), (voice_a or GOOGLE_DEFAULT_VOICES[0], voice_b or GOOGLE_DEFAULT_VOICES[1])
+        if not api_key and not creds:
+            raise SystemExit("Google needs GOOGLE_TTS_API_KEY (or GOOGLE_TTS_CREDENTIALS, a service-account JSON).")
+        provider = Google(api_key=api_key, credentials_json=creds)
+        return provider, (voice_a or GOOGLE_DEFAULT_VOICES[0], voice_b or GOOGLE_DEFAULT_VOICES[1])
     raise SystemExit(f"Unknown TTS_PROVIDER {name!r}; use 'elevenlabs' or 'google'.")
 
 

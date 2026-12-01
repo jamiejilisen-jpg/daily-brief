@@ -66,7 +66,7 @@ Settings go in **Settings → Secrets and variables → Actions**. *Variables* t
 
 **Google Cloud, Chirp 3 HD** (very natural, about $0.35/day per language)
 - Variable `TTS_PROVIDER` = `google`
-- Secret `GOOGLE_TTS_CREDENTIALS` = the full JSON of a service-account key for a Google Cloud project with the Text-to-Speech API enabled
+- Secret `GOOGLE_TTS_API_KEY` = an API key from a Google Cloud project with the Text-to-Speech API enabled and billing on (console → APIs & Services → Credentials → Create credentials → API key, restricted to the Cloud Text-to-Speech API). Alternatively `GOOGLE_TTS_CREDENTIALS` with a service-account JSON key, if your account allows key files.
 - Optional variables `TTS_VOICE_A` / `TTS_VOICE_B` (default `en-US-Chirp3-HD-Kore` and `en-US-Chirp3-HD-Charon`)
 
 Remove the `TTS_PROVIDER` variable to switch back to the iPhone voice.

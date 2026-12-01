@@ -61,6 +61,7 @@ jobs:
           TTS_VOICE_B: ${{ vars.TTS_VOICE_B }}
           ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GOOGLE_TTS_CREDENTIALS: ${{ secrets.GOOGLE_TTS_CREDENTIALS }}
         run: |
           rm -rf ../site && cp -r ../docs ../site

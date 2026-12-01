@@ -78,3 +78,16 @@ def test_cli_without_provider_leaves_edition_untouched(tmp_path, monkeypatch):
     monkeypatch.setattr(sys, "argv", ["tts.py", "--site", str(tmp_path)])
     assert tts.main() == 0
     assert json.loads((tmp_path / "edition.json").read_text()) == edition()
+
+
+def test_google_with_api_key(monkeypatch):
+    for var in ("TTS_VOICE_A", "TTS_VOICE_B", "GOOGLE_TTS_CREDENTIALS"):
+        monkeypatch.delenv(var, raising=False)
+    monkeypatch.setenv("TTS_PROVIDER", "google")
+    monkeypatch.delenv("GOOGLE_TTS_API_KEY", raising=False)
+    with pytest.raises(SystemExit):
+        tts.make_provider()
+    monkeypatch.setenv("GOOGLE_TTS_API_KEY", "abc")
+    provider, voices = tts.make_provider()
+    assert provider.headers == {"x-goog-api-key": "abc"}
+    assert voices == tts.GOOGLE_DEFAULT_VOICES
