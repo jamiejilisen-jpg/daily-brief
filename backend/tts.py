@@ -15,14 +15,25 @@ Configuration (environment variables; in GitHub: Settings -> Secrets and variabl
 
 Presenters alternate in feed order: topic intro, stories, next topic, ..., outro.
 A clip that fails is skipped; the app reads that item with the iPhone voice instead.
+
+Google clips are recorded one sentence at a time. Generative voices drift on long
+inputs (odd pauses, repeated words); short inputs are far more reliable. Sentences are
+trimmed, joined with an even pause, and their exact start/end times are saved so the
+app's captions follow the voice. A sentence that comes out much longer than expected
+(a sign of a stutter or long pause) is recorded again, keeping the best take.
 """
 
 from __future__ import annotations
 
 import argparse
+import array
+import base64
+import io
 import json
 import os
 import sys
+import time
+import wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -32,21 +43,41 @@ OUTRO = "That's your Daily Brief for today. Check the sources on each story for 
 
 GOOGLE_DEFAULT_VOICES = ("en-US-Chirp3-HD-Kore", "en-US-Chirp3-HD-Charon")  # female, male
 
+SENTENCE_GAP_SECONDS = 0.32  # pause inserted between sentences
+SILENCE_THRESHOLD = 400  # 16-bit amplitude treated as silence when trimming
+WORDS_PER_SECOND = 2.6  # typical news-reading pace, for spotting bad takes
+MAX_TAKES = 3
+
+
+# ---------- Providers ----------
+
+def _post_with_retry(url: str, **kwargs) -> httpx.Response:
+    """POST, retrying rate limits and server errors with backoff."""
+    for attempt in range(4):
+        resp = httpx.post(url, timeout=120, **kwargs)
+        if resp.status_code == 429 or resp.status_code >= 500:
+            time.sleep(2 * (attempt + 1))
+            continue
+        resp.raise_for_status()
+        return resp
+    resp.raise_for_status()
+    return resp
+
 
 class ElevenLabs:
+    """Records each item in one request (MP3); captions fall back to an estimate."""
+
     def __init__(self, api_key: str, model: str):
         self.api_key = api_key
         self.model = model
 
     def synthesize(self, text: str, voice: str) -> bytes:
-        resp = httpx.post(
+        resp = _post_with_retry(
             f"https://api.elevenlabs.io/v1/text-to-speech/{voice}",
             params={"output_format": "mp3_44100_64"},
             headers={"xi-api-key": self.api_key, "Content-Type": "application/json"},
             json={"text": text, "model_id": self.model},
-            timeout=120,
         )
-        resp.raise_for_status()
         return resp.content
 
 
@@ -70,22 +101,19 @@ class Google:
         creds.refresh(Request())
         self.headers = {"Authorization": f"Bearer {creds.token}"}
 
-    def synthesize(self, text: str, voice: str) -> bytes:
-        import base64
-
+    def synthesize_pcm(self, text: str, voice: str) -> tuple[bytes, int]:
+        """Returns (16-bit mono PCM, sample rate) for one sentence."""
         language = "-".join(voice.split("-")[:2])  # "en-US-Chirp3-HD-Kore" -> "en-US"
-        resp = httpx.post(
+        resp = _post_with_retry(
             "https://texttospeech.googleapis.com/v1/text:synthesize",
             headers=self.headers,
             json={
                 "input": {"text": text},
                 "voice": {"languageCode": language, "name": voice},
-                "audioConfig": {"audioEncoding": "MP3"},
+                "audioConfig": {"audioEncoding": "LINEAR16"},
             },
-            timeout=120,
         )
-        resp.raise_for_status()
-        return base64.b64decode(resp.json()["audioContent"])
+        return read_wav(base64.b64decode(resp.json()["audioContent"]))
 
 
 def make_provider():
@@ -110,6 +138,115 @@ def make_provider():
     raise SystemExit(f"Unknown TTS_PROVIDER {name!r}; use 'elevenlabs' or 'google'.")
 
 
+# ---------- Audio helpers ----------
+
+def read_wav(data: bytes) -> tuple[bytes, int]:
+    with wave.open(io.BytesIO(data)) as w:
+        if w.getsampwidth() != 2 or w.getnchannels() != 1:
+            raise ValueError("expected 16-bit mono audio")
+        return w.readframes(w.getnframes()), w.getframerate()
+
+
+def trim_silence(pcm: bytes, sample_rate: int, keep_seconds: float = 0.04) -> bytes:
+    """Cut leading/trailing silence so the pauses between sentences are even."""
+    samples = array.array("h")
+    samples.frombytes(pcm)
+    if sys.byteorder == "big":
+        samples.byteswap()
+    start = next((i for i, s in enumerate(samples) if abs(s) > SILENCE_THRESHOLD), None)
+    if start is None:
+        return b""
+    end = next(i for i in range(len(samples) - 1, -1, -1) if abs(samples[i]) > SILENCE_THRESHOLD)
+    pad = int(keep_seconds * sample_rate)
+    return pcm[max(0, start - pad) * 2:min(len(samples), end + 1 + pad) * 2]
+
+
+def encode_mp3(pcm: bytes, sample_rate: int) -> bytes:
+    import lameenc
+
+    encoder = lameenc.Encoder()
+    encoder.set_bit_rate(64)
+    encoder.set_in_sample_rate(sample_rate)
+    encoder.set_channels(1)
+    encoder.set_quality(2)
+    return bytes(encoder.encode(pcm) + encoder.flush())
+
+
+# ---------- Text helpers ----------
+
+_CLOSERS = set("\"')”’")
+_OPENERS = set("\"“")
+
+
+def sentence_spans(text: str) -> list[tuple[int, int]]:
+    """Same rule as the app's caption splitter: split after . ! ? (plus closing quotes)
+    when the next word starts with a capital letter, digit or opening quote."""
+    spans, start, i, n = [], 0, 0, len(text)
+    while i < n:
+        nxt = i + 1
+        if text[i] in ".!?":
+            while nxt < n and text[nxt] in _CLOSERS:
+                nxt += 1
+            look = nxt
+            while look < n and text[look].isspace():
+                look += 1
+            if look > nxt and look < n and (text[look].isupper() or text[look].isdigit() or text[look] in _OPENERS):
+                spans.append((start, nxt))
+                start = nxt = look
+        i = nxt
+    if start < n:
+        spans.append((start, n))
+    return [(a, b) for a, b in spans if text[a:b].strip()]
+
+
+def utf16_offset(text: str, index: int) -> int:
+    """The app measures text in UTF-16 units (NSString), Python in code points."""
+    return len(text[:index].encode("utf-16-le")) // 2
+
+
+def render_by_sentence(provider, text: str, voice: str) -> tuple[bytes, list[dict], float]:
+    """Record sentence by sentence; returns (mp3, segments, duration in seconds)."""
+    pcm_parts: list[bytes] = []
+    segments: list[dict] = []
+    sample_rate = None
+    cursor = 0.0
+    for a, b in sentence_spans(text):
+        sentence = text[a:b].strip()
+        expected = len(sentence.split()) / WORDS_PER_SECOND
+        best = None
+        for _ in range(MAX_TAKES):
+            pcm, rate = provider.synthesize_pcm(sentence, voice)
+            pcm = trim_silence(pcm, rate)
+            seconds = len(pcm) / 2 / rate
+            if best is None or seconds < best[2]:
+                best = (pcm, rate, seconds)
+            # A take far longer than the words need usually holds a stutter or long pause.
+            if seconds <= expected * 1.5 + 0.8:
+                break
+        pcm, rate, seconds = best
+        if sample_rate is None:
+            sample_rate = rate
+        elif rate != sample_rate:
+            raise ValueError("sample rate changed between sentences")
+        if pcm_parts:
+            gap = b"\x00\x00" * int(SENTENCE_GAP_SECONDS * rate)
+            pcm_parts.append(gap)
+            cursor += len(gap) / 2 / rate
+        segments.append({
+            "start": round(cursor, 3),
+            "end": round(cursor + seconds, 3),
+            "text_start": utf16_offset(text, a),
+            "text_end": utf16_offset(text, b),
+        })
+        pcm_parts.append(pcm)
+        cursor += seconds
+    if sample_rate is None:
+        raise ValueError("no speakable text")
+    return encode_mp3(b"".join(pcm_parts), sample_rate), segments, round(cursor, 3)
+
+
+# ---------- Edition ----------
+
 def clips_in_feed_order(edition: dict) -> list[tuple[str, dict, str, str]]:
     """(clip id, object to attach audio to, field name, text) in the order the app plays them."""
     clips = []
@@ -132,13 +269,19 @@ def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> d
     def render(job):
         index, (clip_id, target, field, text) = job
         presenter = "A" if index % 2 == 0 else "B"
+        voice = voices[0] if presenter == "A" else voices[1]
+        clip: dict = {"presenter": presenter}
         try:
-            audio = provider.synthesize(text, voices[0] if presenter == "A" else voices[1])
+            if hasattr(provider, "synthesize_pcm"):
+                audio, segments, duration = render_by_sentence(provider, text, voice)
+                clip.update(segments=segments, duration=duration)
+            else:
+                audio = provider.synthesize(text, voice)
         except Exception as exc:
             return clip_id, None, f"{type(exc).__name__}: {exc}"[:200]
         rel = (folder / f"{clip_id}.mp3").as_posix()
         (site / rel).write_bytes(audio)
-        target[field] = {"url": rel, "presenter": presenter}
+        target[field] = {"url": rel, **clip}
         return clip_id, len(audio), None
 
     failed = {}

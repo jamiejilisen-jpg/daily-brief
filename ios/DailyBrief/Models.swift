@@ -17,8 +17,37 @@ struct Edition: Codable, Hashable {
 struct AudioClip: Codable, Hashable {
     let url: String
     let presenter: String?
+    /// When each sentence is spoken (absent for voice services recorded in one piece).
+    let segments: [AudioSegment]?
+    let duration: Double?
 
     var resolvedURL: URL? { AppConfig.resolve(url) }
+}
+
+/// One sentence in a recording: its time span and where it sits in the text (UTF-16 offsets).
+struct AudioSegment: Codable, Hashable {
+    let start: Double
+    let end: Double
+    let textStart: Int
+    let textEnd: Int
+}
+
+extension AudioClip {
+    /// The text position being spoken at `time`, using the sentence timings: within a
+    /// sentence, progress is spread over its characters; in the pause after a sentence,
+    /// the position stays on its last word.
+    func textPosition(at time: Double) -> Int? {
+        guard let segments, !segments.isEmpty else { return nil }
+        guard let index = segments.lastIndex(where: { $0.start <= time }) else {
+            return segments[0].textStart
+        }
+        let segment = segments[index]
+        guard time < segment.end, segment.end > segment.start else {
+            return max(segment.textStart, segment.textEnd - 2)
+        }
+        let progress = (time - segment.start) / (segment.end - segment.start)
+        return segment.textStart + Int(progress * Double(segment.textEnd - segment.textStart))
+    }
 }
 
 struct Topic: Codable, Hashable, Identifiable {

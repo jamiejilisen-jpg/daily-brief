@@ -132,7 +132,7 @@ struct FeedView: View {
     private func playCurrent() {
         guard let item = currentItem else { return }
         guard narrator.currentID != item.id else { return }
-        narrator.play(item.spokenText, id: item.id, audioURL: item.audio?.resolvedURL)
+        narrator.play(item.spokenText, id: item.id, audio: item.audio)
     }
 
     private func advance(after finishedID: String) {

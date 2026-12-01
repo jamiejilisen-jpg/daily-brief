@@ -31,6 +31,7 @@ final class Narrator {
     @ObservationIgnored private var endObserver: NSObjectProtocol?
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
     @ObservationIgnored private var wordStarts: [NSRange] = []
+    @ObservationIgnored private var clip: AudioClip?
 
     init() {
         synthesizer.delegate = delegate
@@ -41,14 +42,15 @@ final class Narrator {
         try? AVAudioSession.sharedInstance().setActive(true)
     }
 
-    func play(_ text: String, id: String, audioURL: URL?) {
+    func play(_ text: String, id: String, audio: AudioClip?) {
         stopEngines()
+        clip = audio
         currentID = id
         self.text = text
         spokenRange = nil
         isPaused = false
         restartOnResume = false
-        if let audioURL {
+        if let audioURL = audio?.resolvedURL {
             startRecording(audioURL)
         } else {
             startSpeech(from: 0)
@@ -130,12 +132,19 @@ final class Narrator {
         player.playImmediately(atRate: rate)
     }
 
-    /// Captions for recordings: estimate the spoken word from playback progress.
+    /// Captions for recordings: use the sentence timings when the edition has them,
+    /// otherwise estimate the spoken word from overall playback progress.
     private func updateCaption(at time: CMTime) {
-        guard let duration = player?.currentItem?.duration, duration.isNumeric, duration.seconds > 0,
-              !wordStarts.isEmpty else { return }
-        let progress = min(max(time.seconds / duration.seconds, 0), 1)
-        let target = Int(progress * Double((text as NSString).length))
+        guard !wordStarts.isEmpty, time.isNumeric else { return }
+        let target: Int
+        if let position = clip?.textPosition(at: time.seconds) {
+            target = position
+        } else {
+            guard let duration = player?.currentItem?.duration, duration.isNumeric, duration.seconds > 0
+            else { return }
+            let progress = min(max(time.seconds / duration.seconds, 0), 1)
+            target = Int(progress * Double((text as NSString).length))
+        }
         let word = wordStarts.last { $0.location <= target } ?? wordStarts[0]
         if spokenRange != word { spokenRange = word }
     }
