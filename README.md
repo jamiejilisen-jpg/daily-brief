@@ -48,7 +48,7 @@ brew install xcodegen
 ```bash
 cd ios && xcodegen && open DailyBrief.xcodeproj
 ```
-In `ios/DailyBrief/AppConfig.swift`, replace `YOUR-GITHUB-USERNAME` with your username. Select an iPhone simulator and press Run. To install on your own phone, choose your Apple ID team under **Signing & Capabilities**. Until the URL is set, the app shows the bundled sample edition.
+The edition URL is set in `ios/DailyBrief/AppConfig.swift`. Select an iPhone simulator and press Run. To install on your own phone, choose your Apple ID team under **Signing & Capabilities**. Until the URL is set, the app shows the bundled sample edition.
 
 ## Running the backend locally
 
