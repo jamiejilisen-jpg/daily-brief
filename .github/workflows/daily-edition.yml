@@ -3,7 +3,12 @@ name: Daily edition
 on:
   schedule:
     - cron: "17 10 * * *"   # every day at 10:17 UTC (about 5am US Eastern). Change to suit you.
-  workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+    inputs:
+      publish_only:
+        description: "Only re-record the voices and publish the latest edition (no new news, no Claude cost)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # to commit the new edition text
@@ -18,9 +23,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,12 +40,14 @@ jobs:
         run: python -m pytest -q tests
 
       - name: Generate edition
+        if: ${{ !inputs.publish_only }}
         working-directory: backend
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python generate.py --out ../docs
 
       - name: Commit edition text
+        if: ${{ !inputs.publish_only }}
         run: |
           git config user.name "daily-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -73,5 +77,13 @@ jobs:
         with:
           path: site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
