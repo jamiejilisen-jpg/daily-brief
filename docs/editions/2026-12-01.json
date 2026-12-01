@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T12:36:58+00:00",
+  "generated_at": "2026-12-01T16:03:22+00:00",
   "model": "claude-opus-5-5",
   "is_sample": false,
   "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
@@ -8,39 +8,45 @@
     {
       "id": "markets",
       "title": "Markets & Economy",
-      "overview": "Nvidia chief executive Jensen Huang prepares for closed-door questioning in Congress over how the company's advanced chips reached China, while US stocks start December after a losing November. Abroad, euro zone inflation eased, South Korea's chip exports surged, Britain braces for higher energy bills, and new US and Chinese measures add friction to cross-border business.",
-      "intro_narration": "Markets and the economy today: Nvidia's chief faces Congress, Wall Street turns the page on a losing November, euro zone inflation cools, South Korea's chip exports soar, and Britain prepares for higher energy bills.",
+      "overview": "Nvidia chief executive Jensen Huang faced closed-door questions from US lawmakers over how restricted chips reached China, while the 10-year Treasury yield topped 5% again as investors weighed further Federal Reserve tightening after the S&P 500's worst month since March. US job openings reached their highest level since May 2024, euro zone inflation eased from a three-year high, Ford said it will end car production in Germany, and Britain prepared households for higher January energy bills.",
+      "intro_narration": "This is your markets and economy briefing. Ahead: Nvidia's chief faces Congress, Treasury yields return to five percent, job openings climb, Ford ends German car production, and Europe weighs inflation and energy bills.",
       "stories": [
         {
           "id": "markets-1",
-          "headline": "Nvidia CEO Jensen Huang to brief Congress on how company chips reached China",
-          "summary": "Nvidia chief executive Jensen Huang, reinstated earlier this month after a brief ouster, is set to give US lawmakers a closed-door briefing this week on how advanced Nvidia chips ended up in China. A New York Times examination published December 1 says the company ignored warning signs as fears of chip smuggling to China rose. Nvidia announced on November 30 that it will hire a chief compliance officer and require overseas buyers to track the location of its technology. The BBC reports lawmakers will also raise national security questions over an alleged China spy.",
+          "headline": "Nvidia CEO Jensen Huang questioned by Congress over chips reaching China",
+          "summary": "Nvidia chief executive Jensen Huang answered questions from members of two congressional committees in a closed-door session on Capitol Hill on Tuesday about how advanced Nvidia chips ended up in China. According to MarketWatch, Huang told lawmakers the company did not believe its restricted chips would go to China and that the government did not warn him about a suspected Chinese spy; the BBC reported he said he did not believe he gave sensitive information to the alleged spy. Huang was ousted and reinstated earlier in November, and Nvidia has said it will hire a chief compliance officer and require overseas buyers to track the location of its chips. Separately, Semafor reported that the Trump administration is weighing whether to take a stake in Nvidia.",
           "key_facts": [
-            "Jensen Huang is due to brief US lawmakers behind closed doors this week.",
-            "Lawmakers are asking how advanced Nvidia chips ended up in China.",
-            "Nvidia says it will hire a chief compliance officer and require overseas buyers to track its chips' location.",
-            "Huang was ousted and then reinstated as chief executive earlier in November."
+            "Huang testified behind closed doors to members of two congressional committees on December 1.",
+            "Lawmakers are examining how advanced Nvidia chips ended up in China.",
+            "Nvidia will hire a chief compliance officer and require overseas chip buyers to track the location of its technology.",
+            "Semafor reported the Trump administration is weighing a stake in Nvidia.",
+            "Nvidia faces a December 4 deadline to file its quarterly 10-Q report."
           ],
           "perspectives": [
             {
-              "viewpoint": "The company's new compliance officer and tracking requirements tighten controls over where its chips go.",
-              "held_by": "Nvidia, as described in its announced measures"
+              "viewpoint": "Nvidia did not believe its restricted chips would reach China, was not warned by the government about a suspected spy, and is strengthening controls with a compliance chief and chip-tracking requirements.",
+              "held_by": "Jensen Huang and Nvidia"
             },
             {
-              "viewpoint": "Nvidia favored business as usual over US policies designed to limit China, and the new compliance chief reporting directly to Huang raises governance concerns.",
-              "held_by": "The New York Times examination; governance concerns reported by the New York Post"
+              "viewpoint": "Nvidia ignored warning signs as fears of Chinese chip smuggling rose and favored business as usual over US policies meant to limit China.",
+              "held_by": "The New York Times, based on its own examination"
+            },
+            {
+              "viewpoint": "Having the new compliance chief report directly to Huang and the board raises governance concerns, since the role is meant to police conduct linked to his ouster.",
+              "held_by": "Governance concerns reported by the New York Post"
             }
           ],
-          "framing_note": "The New York Times leads with its own investigation into ignored warning signs, while the New York Post focuses on the compliance chief's reporting line to Huang. The BBC highlights the alleged spy and the political sensitivity for President Trump, and the Wall Street Journal ties the briefing to stock-market sentiment and to Marco Rubio's role in the scandal.",
+          "framing_note": "The New York Times emphasized its investigation into warning signs Nvidia allegedly overlooked, while the New York Post focused on governance concerns and the possible government stake. MarketWatch and the WSJ highlighted investor angles such as the filing deadline and share moves, and the BBC centered on Huang's denial about the alleged spy.",
           "unknowns": [
-            "Details of the alleged China spy case have not been made public in the coverage.",
-            "Nvidia's response to the New York Times findings is not included in the supplied reports.",
-            "What lawmakers may do after the closed-door briefing is unclear."
+            "How the restricted chips reached China.",
+            "Whether the Trump administration will pursue a stake in Nvidia, which so far rests on a Semafor report.",
+            "Whether Nvidia will file its 10-Q by the December 4 deadline.",
+            "What conclusions lawmakers will draw from the closed-door testimony."
           ],
-          "why_it_matters": "Nvidia is one of the world's most valuable companies, and scrutiny of its chip sales could affect US export policy toward China and investor sentiment around artificial intelligence stocks.",
-          "narration": "Nvidia chief executive Jensen Huang, back in the job after a brief ouster, is due to brief members of Congress behind closed doors this week. Lawmakers want to know how advanced Nvidia chips reached China, and the BBC reports questions about an alleged spy. A New York Times examination says the company ignored warning signs about smuggling. Nvidia says it will hire a chief compliance officer and require overseas buyers to track where its chips go. The New York Post reports that this new officer will answer to Huang and the board, fueling governance concerns. The briefing could influence chip export policy.",
-          "key_figure": null,
-          "key_figure_label": null,
+          "why_it_matters": "The outcome could affect US export-control enforcement, the governance of one of the world's most valuable companies, and investors holding its shares.",
+          "narration": "Nvidia chief executive Jensen Huang answered questions from House lawmakers behind closed doors about how chips reached China. According to reports, Huang said the company did not believe its restricted chips would end up there, and that the government never warned him about a suspected Chinese spy. A New York Times examination argues Nvidia ignored warning signs. The company is adding a chief compliance officer and chip tracking, though critics note the officer reports to Huang. The Trump administration is also reported to be weighing a stake in the company, and investors await a filing due December fourth.",
+          "key_figure": "Dec 4",
+          "key_figure_label": "Nvidia 10-Q filing deadline",
           "location": "Washington",
           "image": {
             "url": "https://images.wsj.net/im-925351",
@@ -49,8 +55,8 @@
           },
           "coverage": {
             "left": 3,
-            "center": 7,
-            "right": 1
+            "center": 6,
+            "right": 2
           },
           "blindspot": null,
           "sources": [
@@ -58,41 +64,41 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stock Market Today: Stock Futures Advance as Markets Continue to Stabilize",
+              "title": "Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
               "published": "2026-12-01T08:46:18+00:00"
             },
             {
-              "name": "WSJ Markets",
+              "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "Companies With Wide Moats Are the Holy Grail of Investing",
-              "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
-              "published": "2026-11-30T11:29:00+00:00"
+              "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+              "url": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+              "published": "2026-12-01T15:42:00+00:00"
             },
             {
-              "name": "WSJ Markets",
+              "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "Chips Now Matter More Than Oil",
-              "url": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
-              "published": "2026-12-01T11:06:00+00:00"
+              "title": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
+              "url": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+              "published": "2026-12-01T15:10:00+00:00"
             },
             {
-              "name": "WSJ Markets",
+              "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
-              "url": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
-              "published": "2026-12-01T10:53:00+00:00"
+              "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+              "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+              "published": "2026-12-01T14:49:00+00:00"
             },
             {
-              "name": "WSJ Markets",
-              "lean": "center",
+              "name": "New York Post Business",
+              "lean": "lean_right",
               "region": "US",
-              "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
-              "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
-              "published": "2026-12-01T10:06:00+00:00"
+              "title": "Trump administration mulls buying stake in Nvidia as Jensen Huang testifies to Congress: report",
+              "url": "https://nypost.com/2026/12/01/business/white-house-considers-taking-stake-in-nvidia-report/",
+              "published": "2026-12-01T15:11:00+00:00"
             },
             {
               "name": "New York Post Business",
@@ -130,9 +136,9 @@
               "name": "BBC Business",
               "lean": "center",
               "region": "UK",
-              "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-              "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-01T12:13:15+00:00"
+              "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-01T15:52:12+00:00"
             },
             {
               "name": "BBC Business",
@@ -146,33 +152,34 @@
         },
         {
           "id": "markets-2",
-          "headline": "US stocks end November lower as investors weigh December outlook and AI spending risks",
-          "summary": "The S&P 500 posted its worst monthly performance since March in November, despite a rally in the final week, according to the New York Times, which described it as Wall Street's third straight monthly loss. Major indexes closed the month's last session higher on Monday, November 30, with the Dow Jones Industrial Average settling at 50,823.73, and stock futures pointed higher on Tuesday. The S&P 500 has fallen in each of the last two Decembers and has never fallen in the month three years in a row.",
+          "headline": "10-year Treasury yield tops 5% again after stocks end November lower",
+          "summary": "The 10-year US Treasury yield rose above 5% again on Tuesday as investors awaited labor data to gauge how much more tightening the Federal Reserve may add in coming months. The move followed a November in which the S&P 500 had its worst monthly performance since March and Wall Street lost ground for a third straight month, despite a rally in the final week; the Dow closed Monday at 50,823.73. On Tuesday the Nasdaq ticked higher at the open, led by chip and crypto-linked stocks, and European indexes also rose.",
           "key_facts": [
+            "The 10-year Treasury yield topped 5% on December 1.",
             "The S&P 500 had its worst month since March in November.",
-            "Indexes rose in the final session of November, with the Dow closing at 50,823.73.",
-            "US stock futures were higher on December 1.",
-            "The S&P 500 has declined in the past two Decembers; it has never fallen in December three years running."
+            "The Dow Jones Industrial Average settled at 50,823.73 on November 30.",
+            "Investors expect further interest-rate hikes from central banks."
           ],
           "perspectives": [
             {
-              "viewpoint": "Rebounds are a trap and the bull run has peaked, with overinvestment in artificial intelligence starting to show up in credit markets and the Fed likely to focus on inflation as stocks rally.",
-              "held_by": "BCA strategist Arthur Budaghyan; analysis in MarketWatch and the Wall Street Journal"
+              "viewpoint": "Markets are stabilizing after a late-November rebound, with chip and crypto-linked stocks leading gains.",
+              "held_by": "WSJ and Fox Business market coverage"
             },
             {
-              "viewpoint": "Markets are stabilizing after a rough month, it has been a surprisingly decent year for stocks, and December is historically a good month.",
-              "held_by": "Wall Street Journal market coverage; historical data cited by MarketWatch"
+              "viewpoint": "The AI trade is unraveling, and seemingly calm credit markets may be concealing underlying troubles, while further Fed tightening could spoil a decent year for stocks.",
+              "held_by": "New York Times coverage and WSJ market commentary"
             }
           ],
-          "framing_note": "The New York Times headline says the AI trade is unravelling and emphasizes three monthly losses, while Fox Business emphasizes the positive close to the month and the Wall Street Journal describes markets as stabilizing. MarketWatch focuses on December seasonality and strategist warnings.",
+          "framing_note": "The New York Times headline described the AI trade as unraveling, Fox Business stressed that November ended on a positive note, and the WSJ described markets as stabilizing while also running commentary on risks in credit markets and from the Fed.",
           "unknowns": [
-            "Whether concerns about AI-related borrowing will spread more widely in credit markets.",
-            "How the Federal Reserve will respond to inflation and market gains."
+            "How much additional tightening the Federal Reserve will add.",
+            "Whether the late-November rebound in stocks will hold.",
+            "A WSJ article from November 30 described bond buying pushing mortgage rates lower, so the path of mortgage rates as yields rise again is unclear."
           ],
-          "why_it_matters": "Stock and bond moves affect retirement savings and borrowing costs, and coverage notes falling mortgage rates have lifted home builder shares.",
-          "narration": "Wall Street closed out November with a loss. The S and P five hundred had its worst month since March, and the New York Times counts it as a third straight losing month. Stocks did rally in the final week, and the Dow ended Monday at about fifty thousand eight hundred twenty four. Futures pointed higher on Tuesday. History sends mixed signals: December is usually strong, but the index fell in each of the last two. Strategist Arthur Budaghyan of BCA warns heavy spending on artificial intelligence is straining credit markets. Others note the year has still been surprisingly decent for stocks.",
-          "key_figure": "50,823.73",
-          "key_figure_label": "Dow close, November 30",
+          "why_it_matters": "Treasury yields influence mortgage and other borrowing costs, and expectations of tighter Fed policy weigh on retirement and investment portfolios.",
+          "narration": "Ten-year Treasury yields topped five percent again on Tuesday, as investors waited for labor data to judge how much more the Federal Reserve might raise rates. The move followed a losing November for stocks. The S and P five hundred had its worst month since March, a third straight monthly loss, despite a late rally. On Tuesday the Nasdaq edged higher, led by chip and crypto shares, and European indexes rose. The Wall Street Journal describes markets as stabilizing, while The New York Times says the artificial intelligence trade is unraveling. Higher yields can raise borrowing costs for households.",
+          "key_figure": "5%",
+          "key_figure_label": "10-year Treasury yield",
           "location": "United States",
           "image": {
             "url": "https://images.wsj.net/im-30020090",
@@ -181,7 +188,7 @@
           },
           "coverage": {
             "left": 1,
-            "center": 9,
+            "center": 7,
             "right": 1
           },
           "blindspot": null,
@@ -206,14 +213,6 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "SpaceX and Tesla Get Closer to a Merger",
-              "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-              "published": "2026-11-30T21:28:00+00:00"
-            },
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
               "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
               "url": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
               "published": "2026-11-30T10:30:00+00:00"
@@ -222,41 +221,33 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Investors Seek Shelter in Housing Stocks",
-              "url": "https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main",
-              "published": "2026-12-01T11:25:00+00:00"
+              "title": "Treasury Yields Rise; 10-Year Touches 5% Again",
+              "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+              "published": "2026-12-01T14:09:00+00:00"
             },
             {
-              "name": "MarketWatch",
+              "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
-              "url": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
-              "published": "2026-12-01T12:15:00+00:00"
+              "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+              "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+              "published": "2026-12-01T12:56:00+00:00"
             },
             {
-              "name": "MarketWatch",
+              "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
-              "url": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
-              "published": "2026-12-01T11:39:00+00:00"
+              "title": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+              "published": "2026-12-01T14:52:00+00:00"
             },
             {
-              "name": "MarketWatch",
+              "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-              "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-              "published": "2026-12-01T10:50:00+00:00"
-            },
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-              "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-              "published": "2026-11-30T22:29:00+00:00"
+              "title": "European Stock Indexes Higher as Industrials, Banks Gain",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
+              "published": "2026-12-01T08:53:00+00:00"
             },
             {
               "name": "Fox Business",
@@ -278,26 +269,30 @@
         },
         {
           "id": "markets-3",
-          "headline": "Euro zone inflation eases from three-year high and comes in below expectations",
-          "summary": "Euro zone inflation eased from a three-year high, according to data released December 1, and came in lower than expected. CNBC reports that an interest rate hike still looms, as the region has been hit by an energy price shock tied to the Iran war and the Russia-Ukraine war. Euro zone government bond yields and the euro remained higher against the dollar, showing little reaction to the data, the Wall Street Journal reported.",
+          "headline": "US job openings rise to 7.74 million in October, highest since May 2024",
+          "summary": "US job openings rose by 214,000 in October from September to 7.74 million, the highest level since May 2024, according to data released on December 1. MarketWatch reported that companies are also adding new employees at the fastest pace in a few years, while describing the labor market as by no means great. The figures arrive as investors look to labor indicators to gauge the Federal Reserve's next moves.",
           "key_facts": [
-            "Euro zone inflation eased from a three-year high.",
-            "The reading was lower than expected.",
-            "Bond yields and the euro showed little reaction to the data.",
-            "Energy price pressure linked to the Iran war and the Russia-Ukraine war has driven inflation."
+            "Job openings rose to 7.74 million in October.",
+            "Openings increased by 214,000 from September.",
+            "It is the highest level since May 2024.",
+            "Hiring is at its fastest pace in a few years, according to MarketWatch."
           ],
           "perspectives": [],
-          "framing_note": "CNBC emphasizes that a rate hike is still expected despite easing inflation, while the Wall Street Journal focuses on the muted reaction in bond and currency markets. Coverage is otherwise consistent.",
+          "framing_note": "Coverage was consistent; CNBC focused on the headline openings figure, while MarketWatch added that hiring had picked up but cautioned the labor market is by no means great.",
           "unknowns": [
-            "Whether and when the region's central bank will raise interest rates.",
-            "The exact inflation figure is not given in the supplied reports."
+            "Whether the rise in openings will translate into sustained hiring.",
+            "How the Federal Reserve will weigh the data in its rate decisions."
           ],
-          "why_it_matters": "The path of euro zone inflation shapes borrowing costs and energy-driven living costs for households and businesses across the region.",
-          "narration": "Inflation in the euro zone has cooled from a three year high, and the latest reading came in below what forecasters expected. Even so, CNBC reports that an interest rate hike still looms. Europe has been hit hard by an energy price shock linked to the war involving Iran and the ongoing war between Russia and Ukraine. Financial markets barely reacted. The Wall Street Journal reports that government bond yields and the euro stayed higher after the release. For households and businesses, the next decision on interest rates will affect what they pay on loans and mortgages.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Euro zone",
-          "image": null,
+          "why_it_matters": "More openings can widen options for job seekers and may shape expectations for Federal Reserve interest-rate policy.",
+          "narration": "Job openings in the United States rose to seven point seven four million in October. That is up two hundred fourteen thousand from September, and the highest level since May of twenty twenty-four. MarketWatch reports that companies are also adding new workers at the fastest pace in a few years, though it describes the labor market as by no means great. The data arrives as investors try to judge how much further the Federal Reserve may tighten policy. More openings can mean more options for job seekers, and they can also feed expectations of higher interest rates.",
+          "key_figure": "7.74m",
+          "key_figure_label": "US job openings, October",
+          "location": "United States",
+          "image": {
+            "url": "https://images.mktw.net/im-38442999",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories"
+          },
           "coverage": {
             "left": 1,
             "center": 1,
@@ -306,13 +301,56 @@
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "WSJ Markets",
+              "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
-              "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-              "published": "2026-12-01T10:33:00+00:00"
+              "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+              "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+              "published": "2026-12-01T15:45:00+00:00"
             },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Job openings rose in October to highest level in more than two years",
+              "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+              "published": "2026-12-01T15:35:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Euro zone inflation eases from three-year high as rate-hike expectations persist",
+          "summary": "Inflation in the euro zone eased from a three-year high in data released on December 1, according to CNBC, which reported that a rate hike still looms. Europe has been hit by an energy price shock that CNBC links to the war involving Iran and the ongoing Russia-Ukraine war. Euro zone government bond yields rose on the day despite the lower inflation reading, as expectations for more rate hikes by central banks remained firm, the WSJ reported.",
+          "key_facts": [
+            "Euro zone inflation eased from a three-year high.",
+            "Europe has faced an energy price shock linked to conflicts involving Iran and Russia-Ukraine.",
+            "Euro zone government bond yields rose despite the lower inflation data.",
+            "Expectations for further central bank rate hikes remained firm."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC led with the easing of inflation while stressing a rate hike still looms; the WSJ framed it through bond markets, noting yields rose despite the softer data. Coverage was otherwise consistent.",
+          "unknowns": [
+            "The precise inflation rate was not given in the excerpts.",
+            "The timing and size of any further rate hike."
+          ],
+          "why_it_matters": "Further rate increases would raise borrowing costs for households and businesses across the euro zone while energy prices remain elevated.",
+          "narration": "Inflation in the euro zone eased in the latest reading, coming down from a three-year high. Europe has been hit by an energy price shock that CNBC ties to the war involving Iran and the continuing war between Russia and Ukraine. Despite the slowdown, CNBC reports that a rate hike still looms, and government bond yields across the euro zone rose on Tuesday as expectations for further increases by central banks stayed firm. The exact inflation figure was not given in the reports reviewed. Higher rates would raise borrowing costs for households and businesses across the currency bloc.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Eurozone",
+          "image": {
+            "url": "https://images.wsj.net/im-59413584",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
             {
               "name": "CNBC Economy",
               "lean": "lean_left",
@@ -320,28 +358,96 @@
               "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
               "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
               "published": "2026-12-01T11:23:18+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+              "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+              "published": "2026-12-01T12:56:00+00:00"
             }
           ]
         },
         {
-          "id": "markets-4",
-          "headline": "UK households urged to consider fixing energy prices before January price cap rise",
-          "summary": "Chancellor John Healey is set to advise households to consider fixing their energy prices ahead of a substantial increase in the UK energy price cap in January, the BBC reported on November 30, calling it a rare intervention. In Scotland, First Minister John Swinney said a £100 energy payment would go to some lower-income households in council tax bands E to H.",
+          "id": "markets-5",
+          "headline": "Ford to end vehicle production in Germany, affecting about 2,300 jobs",
+          "summary": "Ford said on December 1 it will end vehicle production at its Cologne Niehl plant in Germany, a move that will affect about 2,300 jobs and lead to charges of up to $2.2 billion. The plant produces two electric vehicles for Ford. The BBC reported that Ford cannot see a way to make the site profitable, and the New York Times noted the company has been selling fewer cars in Europe as Chinese brands expand with more affordable electric and hybrid models. Reports differ on the length of Ford's German production history, with the NYT citing almost a century and the BBC more than 100 years.",
           "key_facts": [
-            "The UK energy price cap is due to rise substantially in January.",
-            "Chancellor John Healey is to advise households to consider fixing energy prices.",
-            "Scotland will provide a £100 energy payment to some households in council tax bands E to H, according to John Swinney."
+            "Ford will end vehicle production at its Cologne Niehl plant.",
+            "About 2,300 jobs will be affected.",
+            "Ford expects charges of up to $2.2 billion.",
+            "The plant makes two electric vehicles for Ford."
           ],
           "perspectives": [],
-          "framing_note": "Only the BBC covered this story among the supplied outlets, framing it around household choices and government support.",
+          "framing_note": "CNBC focused on the financial charges and job numbers, the BBC on Ford's view that the site cannot be made profitable, and the New York Times on competition from cheaper Chinese electric and hybrid vehicles. The NYT and BBC give different figures for how long Ford has built cars in Germany.",
           "unknowns": [
-            "The size of the January price cap increase is not stated in the supplied reports.",
-            "Eligibility details for the Scottish payment are not fully set out in the excerpts."
+            "When production will end.",
+            "How the affected jobs will be handled.",
+            "Whether Ford's German production history spans almost a century or more than 100 years, as reports differ."
           ],
-          "why_it_matters": "Higher energy bills from January would add to household costs across Britain, and decisions on fixed tariffs could affect what families pay.",
-          "narration": "British households face higher energy bills from January, when the price cap is due to rise substantially. The BBC reports that Chancellor John Healey will advise people to consider fixing their energy prices before the increase, which the broadcaster called a rare intervention. In Scotland, First Minister John Swinney says some lower income households in the higher council tax bands, E to H, will receive a one hundred pound energy payment. Details on the size of the January rise were not given in the reports. For millions of families, the choice of tariff could change what they pay this winter.",
+          "why_it_matters": "The decision affects thousands of workers in Cologne and reflects competitive pressures on carmakers in Europe.",
+          "narration": "Ford plans to end vehicle production in Germany, at its Cologne Niehl plant. About two thousand three hundred jobs will be affected, and the company expects charges of up to two point two billion dollars. The BBC reports Ford could not see a way to make the site profitable, while The New York Times points to falling European sales as Chinese brands offer cheaper electric and hybrid cars. Reports differ on how long Ford has made cars in Germany, from almost a century to more than one hundred years. The decision reflects the challenges facing carmakers in Europe.",
+          "key_figure": "2,300",
+          "key_figure_label": "jobs affected",
+          "location": "Cologne",
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+              "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+              "published": "2026-12-01T15:07:46+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+              "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+              "published": "2026-12-01T14:28:44+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Ford to end car production in Germany after more than 100 years",
+              "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-01T13:54:09+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "UK households urged to consider fixing energy prices ahead of January price cap rise",
+          "summary": "Chancellor John Healey is set to advise households in Britain to consider fixing their energy prices ahead of a substantial increase in the energy price cap in January, in what the BBC described as a rare intervention. In Scotland, John Swinney said lower-income households in council tax bands E to H will receive a £100 energy payment. The BBC also published guidance on factors households may weigh before fixing a tariff as prices rise.",
+          "key_facts": [
+            "The energy price cap is set to rise substantially in January.",
+            "Chancellor John Healey will advise households to consider fixing energy prices.",
+            "Some lower-income Scottish households in council tax bands E to H will receive a £100 energy payment."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered this story among the supplied outlets, combining news of the government's advice with consumer guidance and the Scottish support payment.",
+          "unknowns": [
+            "The size of the January price cap increase was not given in the excerpts.",
+            "How many households will be eligible for the Scottish £100 payment."
+          ],
+          "why_it_matters": "Higher energy bills would put additional pressure on household budgets over the winter months.",
+          "narration": "British households face a substantial rise in the energy price cap in January, and the Chancellor, John Healey, is set to advise people to consider fixing their energy prices before then. The BBC describes this as a rare intervention. In Scotland, John Swinney says some lower-income households in council tax bands E to H will get a one hundred pound energy payment. The size of the January increase was not given in the reports reviewed. The BBC has also outlined factors households may weigh before fixing a tariff. Higher bills would add pressure on household budgets.",
           "key_figure": "£100",
-          "key_figure_label": "Scottish energy payment",
+          "key_figure_label": "Scottish energy support payment",
           "location": "United Kingdom",
           "image": {
             "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
@@ -380,143 +486,47 @@
               "published": "2026-11-30T16:04:08+00:00"
             }
           ]
-        },
-        {
-          "id": "markets-5",
-          "headline": "South Korea's exports more than double in November on 265% jump in chip shipments",
-          "summary": "South Korea's exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments, CNBC reported on December 1. The data was reported by a single outlet among those supplied.",
-          "key_facts": [
-            "South Korea's exports more than doubled from a year earlier in November.",
-            "Semiconductor shipments rose 265% year on year."
-          ],
-          "perspectives": [],
-          "framing_note": "Only CNBC reported the export data among the supplied outlets; a Wall Street Journal newsletter headline separately argued that chips now matter more than oil.",
-          "unknowns": [
-            "Which destination markets drove the increase is not detailed in the excerpt."
-          ],
-          "why_it_matters": "The surge signals strong demand for semiconductors, a key input for artificial intelligence and electronics, with effects on South Korea's economy and global supply chains.",
-          "narration": "South Korea's exports more than doubled in November compared with a year earlier. CNBC reports that the jump was driven by semiconductors, with chip shipments up two hundred sixty five percent. South Korea is a major supplier of memory chips used in computers and data centers. The figures arrive as investors in the United States debate whether spending on artificial intelligence has run ahead of itself, a concern that has weighed on stocks. A Wall Street Journal newsletter this week argued that chips now matter more than oil. For South Korea, chip demand remains a powerful driver of growth.",
-          "key_figure": "+265%",
-          "key_figure_label": "chip shipments, year on year",
-          "location": "South Korea",
-          "image": {
-            "url": "https://images.wsj.net/im-84466651",
-            "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "CNBC Economy",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "South Korea exports more than double in November as chip shipments surge 265%",
-              "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-              "published": "2026-12-01T08:27:32+00:00"
-            },
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Chips Now Matter More Than Oil",
-              "url": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
-              "published": "2026-12-01T11:06:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-6",
-          "headline": "US issues warning on China business risks as Beijing tightens outbound investment rules",
-          "summary": "The United States issued a rare warning over the risks of doing business in China, the BBC reported on December 1, noting it comes as President Donald Trump has touted strong ties with Chinese leader Xi Jinping. Separately, CNBC reported that China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of capital, technology and talent leaving the country, as Chinese firms grow more cautious about going abroad.",
-          "key_facts": [
-            "The US issued a warning about the risks of doing business in China.",
-            "The BBC described the warning as rare.",
-            "China has begun enforcing tougher rules on outbound investment.",
-            "The Chinese rules expand oversight of capital, technology and talent leaving the country."
-          ],
-          "perspectives": [],
-          "framing_note": "The BBC frames the US warning against President Trump's stated closeness with Xi Jinping, while CNBC focuses on Beijing's new controls and corporate caution; each development was reported by one outlet.",
-          "unknowns": [
-            "The specific risks cited in the US warning are not detailed in the excerpt.",
-            "How strictly China will enforce the new outbound investment rules.",
-            "Beijing's stated reasons for the new rules are not given in the supplied reports."
-          ],
-          "why_it_matters": "Measures on both sides could affect investment flows, supply chains and the costs of companies operating between the world's two largest economies.",
-          "narration": "The United States has issued what the BBC calls a rare warning about the risks of doing business in China. The move comes even as President Donald Trump has spoken of strong ties with Chinese leader Xi Jinping. The specific risks named in the warning were not detailed in the report. Separately, CNBC reports that China has begun enforcing tougher rules on outbound investment, giving Beijing wider oversight of money, technology and skilled workers leaving the country. Chinese firms are said to be more cautious about expanding abroad. Both steps could reshape trade and investment between the two economies.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "China",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
-            "credit": "BBC Business",
-            "article_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "US issues rare warning over risks of doing business in China",
-              "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-01T01:55:03+00:00"
-            },
-            {
-              "name": "CNBC Economy",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-              "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-              "published": "2026-12-01T05:07:54+00:00"
-            }
-          ]
         }
       ]
     },
     {
       "id": "world",
       "title": "Geopolitics & World",
-      "overview": "Tensions in the Strait of Hormuz rose as US forces destroyed an Iranian sea drone and a senior Iranian official said Tehran was preparing to break the US blockade, while North Korea's Kim Jong Un held talks with Xi Jinping in Beijing on his first state visit to China. Spain's conservatives won snap elections with the far-right Vox expected to share power, a UN report accused Israel of possible war crimes in Lebanon, Israel approved a pilot international force for Gaza, and Estonia closed its border crossings with Russia as NATO's chief warned Moscow.",
-      "intro_narration": "Here is today's world briefing: rising tension in the Strait of Hormuz, Kim Jong Un in Beijing, Spain's election result, a UN report on Lebanon, Gaza's stabilisation force, and Estonia's border closure.",
+      "overview": "Iran's standoff with the United States in the Strait of Hormuz intensified, while Israel faced a possible change of government, a UN report alleging war crimes in Lebanon and a first step toward foreign peacekeepers in Gaza. Kim Jong Un began a state visit to Beijing, and Russia carried out another large missile attack on Ukraine.",
+      "intro_narration": "Here is the world briefing. Iran raises the stakes in the Strait of Hormuz, Kim Jong Un is welcomed in Beijing, Israel's opposition moves to replace Netanyahu, and Russia strikes Ukraine again.",
       "stories": [
         {
           "id": "world-1",
-          "headline": "US destroys Iranian sea drone in Strait of Hormuz as Tehran says it is preparing to break blockade",
-          "summary": "US Central Command said late Sunday that a US military aircraft destroyed a Revolutionary Guard sea drone that was attempting to lay mines in the Strait of Hormuz, before any mines were laid. Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN that Iran is preparing to break the US military blockade of the strait and warned that retaliation would affect every American financially. The Wall Street Journal reported that Iran has broadened its targets beyond tankers and cargo ships to the tugboats that help keep the strait operating, and Fox News reported Iran unveiled three new military drones in Mashhad.",
+          "headline": "Iran threatens to break US blockade in Strait of Hormuz as US destroys mine-laying drone",
+          "summary": "US Central Command said late Sunday that a US military aircraft destroyed an Iranian Revolutionary Guard sea drone that was attempting to lay mines in the Strait of Hormuz. Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN that Iran is preparing to break the US military blockade and warned that retaliation would affect every American financially. The Wall Street Journal reports Iran has begun targeting tugboats that help keep the strait open, while Qatar's foreign ministry said it is working to revive US-Iran talks.",
           "key_facts": [
-            "US Central Command said a US aircraft destroyed a Revolutionary Guard sea drone attempting to lay mines in the Strait of Hormuz.",
-            "Central Command said the drone was hit with a precision munition before any mines were laid.",
-            "Iranian security official Mohsen Rezaei told CNN Iran is prepared to break the US blockade.",
-            "The US is maintaining a military blockade in the strait as part of an ongoing conflict with Iran."
+            "US Central Command says a US aircraft destroyed a Revolutionary Guard sea drone before it could lay mines in the strait.",
+            "Iranian official Mohsen Rezaei said Iran has prepared to break the US blockade.",
+            "Iran's attacks have broadened from tankers and cargo ships to tugboats, according to the Wall Street Journal.",
+            "Qatar says it is trying to revive talks between the US and Iran."
           ],
           "perspectives": [
             {
-              "viewpoint": "The strike prevented mines from being laid and kept shipping routes clear; the blockade is part of a strategy of economic pressure on Iran.",
-              "held_by": "US Central Command and the Trump administration, as reported by The Hill and Fox News"
+              "viewpoint": "Iran is prepared to break what it calls a US blockade, and retaliation would carry financial costs for Americans.",
+              "held_by": "Mohsen Rezaei, head of Iran's Supreme National Security Council"
             },
             {
-              "viewpoint": "Iran is entitled to resist the blockade, is prepared to break it, and its retaliation would carry financial costs for every American.",
-              "held_by": "Mohsen Rezaei, head of Iran's Supreme National Security Council"
+              "viewpoint": "US forces are acting to stop Iranian attempts to mine the strait, as part of a strategy of economic pressure on Tehran.",
+              "held_by": "US Central Command and the Trump administration, as reported by The Hill"
+            },
+            {
+              "viewpoint": "Diplomacy between Washington and Tehran should be restarted.",
+              "held_by": "Qatar's Ministry of Foreign Affairs"
             }
           ],
-          "framing_note": "The Hill frames events as Iran 'forcing an escalation' and testing Trump's patience, while Fox News and The Hill both lead with Central Command's account of the drone strike; the Wall Street Journal focuses on Iran's attacks on tugboats. Fox News describes the vessel as 'Iranian', while The Hill specifies the Revolutionary Guard.",
+          "framing_note": "The Hill frames events as Iran seeking escalation and 'testing Trump's strategic patience', and the WSJ focuses on Iran widening its targets; Al Jazeera highlights Qatar's mediation, DW focuses on food inflation inside Iran, and Fox News reports on newly unveiled Iranian drones.",
           "unknowns": [
-            "Whether Iran has taken concrete steps to break the blockade beyond Rezaei's statement.",
-            "The extent of damage from reported Iranian attacks on tugboats.",
-            "Independent confirmation of Central Command's account of the drone incident."
+            "Whether Iran will attempt to break the blockade or attack US-linked data centers as threatened.",
+            "Whether Qatar's effort will lead to renewed US-Iran talks.",
+            "The full extent of damage from attacks on tugboats."
           ],
-          "why_it_matters": "Disruption in the Strait of Hormuz affects Gulf energy supply chains, with potential effects on fuel prices and shipping costs worldwide.",
-          "narration": "Tension is rising again in the Strait of Hormuz. The US military's Central Command says an American aircraft destroyed a Revolutionary Guard sea drone that was trying to lay mines, before any mines were laid. Iran's top security official, Mohsen Rezaei, told CNN that Tehran is preparing to break the US blockade, and warned retaliation would hit every American financially. The Wall Street Journal reports Iran is now also targeting the tugboats that help keep the waterway open. The Hill describes the Trump administration's approach as squeezing Iran's economy. Gulf energy supplies and global shipping are at stake.",
+          "why_it_matters": "Disruption in the strait affects tankers and cargo shipping, with potential effects on energy and shipping costs, while Iranians face rising food prices under economic pressure.",
+          "narration": "Tensions are rising again in the Strait of Hormuz. The United States military says one of its aircraft destroyed a Revolutionary Guard sea drone that was trying to lay mines there. The Wall Street Journal reports Iran has begun targeting the tugboats that help keep shipping moving. Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN his country is ready to break the American blockade, warning retaliation would hit Americans financially. Qatar says it is working to revive talks between the two sides. Any disruption to tankers and cargo ships there can ripple into energy markets.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Strait of Hormuz",
@@ -526,11 +536,11 @@
             "article_url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews"
           },
           "coverage": {
-            "left": 0,
-            "center": 4,
-            "right": 2
+            "left": 1,
+            "center": 6,
+            "right": 1
           },
-          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
             {
               "name": "WSJ World",
@@ -565,61 +575,77 @@
               "published": "2026-11-30T16:15:00+00:00"
             },
             {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Qatar says it’s trying to revive US-Iran talks",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+              "published": "2026-12-01T15:27:17+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Iran’s Currency Hits the Skids",
+              "url": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_worldnews",
+              "published": "2026-12-01T00:25:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Is Iran's out-of-control inflation leading to a nutrition crisis ?",
+              "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-01T14:58:00+00:00"
+            },
+            {
               "name": "Fox News World",
               "lean": "right",
               "region": "US",
               "title": "Iran unveils new ‘troop killer’ drones, including US weapon look-alike, expert warns",
               "url": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
               "published": "2026-11-30T22:56:20+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
-              "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
-              "published": "2026-11-30T07:50:08+00:00"
             }
           ]
         },
         {
           "id": "world-2",
-          "headline": "Kim Jong Un holds talks with Xi Jinping on first state visit to China",
-          "summary": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday aboard his armoured train for his first state visit to China, and Chinese state media said he held talks with President Xi Jinping. The BBC reports it is the pair's second meeting this year, after Xi visited Pyongyang in June. Analysts cited by several outlets see China as a possible intermediary between North Korea and the United States, while NPR notes questions about the relationship as Kim has shifted his focus toward Russia.",
+          "headline": "Xi Jinping hosts Kim Jong Un in Beijing for state visit",
+          "summary": "North Korean leader Kim Jong Un arrived in Beijing by train on Tuesday for a state visit, the first by a North Korean leader since Kim Il-sung in September 1982. Chinese President Xi Jinping gave him a ceremonial welcome, pledged 'firm support' and said the two countries should rely on the 'certainty' of their relationship to counter global turbulence and boost economic ties. It is the pair's second meeting this year, after Xi visited Pyongyang in June.",
           "key_facts": [
-            "Kim arrived in Beijing on Tuesday by train for his first state visit to China.",
-            "Chinese state media said Kim and Xi held talks.",
-            "Xi visited Pyongyang in June, according to the BBC.",
-            "China has long been North Korea's main diplomatic backer and economic partner."
+            "Kim arrived in Beijing by train on Tuesday.",
+            "It is the first state visit to China by a North Korean leader since 1982.",
+            "Xi pledged support and closer economic and trade ties.",
+            "Xi visited Pyongyang in June, making this their second meeting of the year."
           ],
           "perspectives": [
             {
-              "viewpoint": "The visit could help North Korea renew diplomacy with the United States, with Beijing gaining leverage as a conduit to President Trump.",
-              "held_by": "Analysts cited by Al Jazeera, France 24 and The New York Times"
+              "viewpoint": "China-North Korea ties offer certainty amid global turbulence and should be strengthened through high-level exchanges and trade.",
+              "held_by": "Chinese President Xi Jinping"
             },
             {
-              "viewpoint": "The visit signals Kim's growing clout at a time when he is being courted by both the United States and Russia.",
-              "held_by": "The Wall Street Journal's analysis"
+              "viewpoint": "Kim arrives with greater leverage because he is being courted by the US and Russia, while his core aim remains recognition as a nuclear power.",
+              "held_by": "Analysis in the Wall Street Journal, New York Times and South China Morning Post"
             }
           ],
-          "framing_note": "Coverage is broadly consistent on the facts; The New York Times, New York Post and South China Morning Post give attention to Kim's train travel and pageantry, NPR emphasizes Kim's tilt toward Russia, and the Wall Street Journal refers to Kim as a 'dictator'.",
+          "framing_note": "France 24, the South China Morning Post and the New York Post emphasize pageantry and protocol; the WSJ stresses Kim's leverage and calls him a dictator, the NYT asks what Kim gained, NPR notes past strains as Kim turned toward Russia, and the SCMP frames the trip as snubbing Trump.",
           "unknowns": [
-            "What specific agreements, if any, came out of the talks.",
-            "Whether the visit will lead to a meeting between Kim and President Trump."
+            "What specific agreements, if any, result from the talks.",
+            "How the visit affects North Korea's ties with Russia and the US."
           ],
-          "why_it_matters": "Closer China–North Korea ties and any Chinese mediation could shape US diplomacy, sanctions policy and security on the Korean peninsula.",
-          "narration": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday aboard his armoured train, for his first ever state visit to China. Chinese state media said he held talks with President Xi Jinping. The BBC says it is their second meeting this year, after Xi travelled to Pyongyang in June. China is North Korea's main backer, though Kim has turned toward Russia in recent years. Analysts quoted by several outlets say Beijing could act as a go-between with Washington. The Wall Street Journal says the trip shows Kim's growing clout as both America and Russia court him.",
-          "key_figure": "13",
-          "key_figure_label": "Kim's trips abroad since 2011",
+          "why_it_matters": "Closer China-North Korea ties could affect sanctions enforcement, nuclear diplomacy and security across East Asia.",
+          "narration": "Kim Jong Un has arrived in Beijing by train for a state visit, the first by a North Korean leader since his grandfather Kim Il-sung in nineteen eighty-two. Chinese President Xi Jinping gave him a lavish welcome and pledged firm support. Xi said the two neighbours should rely on the certainty of their ties to counter global turbulence and boost trade. It is their second meeting this year. The Wall Street Journal and New York Times argue Kim arrives with more leverage, courted by Washington and Moscow, while still seeking acceptance as a nuclear power. The talks could shape security across East Asia.",
+          "key_figure": "1982",
+          "key_figure_label": "last North Korean state visit",
           "location": "Beijing",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa53/live/1919c120-ed79-11f1-99a1-253766e7ad8b.jpg",
+            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
             "credit": "BBC World",
             "article_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
           },
           "coverage": {
-            "left": 5,
-            "center": 6,
+            "left": 4,
+            "center": 7,
             "right": 1
           },
           "blindspot": null,
@@ -628,17 +654,17 @@
               "name": "BBC World",
               "lean": "center",
               "region": "UK",
-              "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+              "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
               "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-01T10:46:38+00:00"
+              "published": "2026-12-01T12:57:05+00:00"
             },
             {
-              "name": "BBC World",
+              "name": "WSJ World",
               "lean": "center",
-              "region": "UK",
-              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-              "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-11-30T09:12:54+00:00"
+              "region": "US",
+              "title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+              "url": "https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews",
+              "published": "2026-12-01T14:06:00+00:00"
             },
             {
               "name": "WSJ World",
@@ -649,36 +675,28 @@
               "published": "2026-11-30T23:12:00+00:00"
             },
             {
-              "name": "DW World",
-              "lean": "center",
-              "region": "EU",
-              "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-              "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-11-30T09:54:00+00:00"
-            },
-            {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
-              "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
-              "published": "2026-12-01T10:54:44+00:00"
+              "title": "Red carpet rolled out for North Korea's Kim on first China state visit",
+              "url": "https://www.france24.com/en/video/20261201-red-carpet-rolled-out-for-north-korea-s-kim-on-first-china-state-visit",
+              "published": "2026-12-01T14:10:21+00:00"
             },
             {
               "name": "NPR World",
               "lean": "lean_left",
               "region": "US",
-              "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+              "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
               "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
               "published": "2026-12-01T01:47:24+00:00"
             },
             {
-              "name": "NPR World",
+              "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
-              "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-              "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-              "published": "2026-11-30T08:40:34+00:00"
+              "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+              "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+              "published": "2026-12-01T15:06:25+00:00"
             },
             {
               "name": "NYT World",
@@ -689,20 +707,12 @@
               "published": "2026-12-01T06:04:05+00:00"
             },
             {
-              "name": "NYT World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Why Is Kim Jong-un in China, and What’s in It for Xi Jinping?",
-              "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-              "published": "2026-12-01T11:15:04+00:00"
-            },
-            {
               "name": "Al Jazeera",
               "lean": "lean_left",
               "region": "Middle East",
-              "title": "Why is North Korea’s Kim Jong Un visiting China now?",
-              "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-              "published": "2026-12-01T11:17:08+00:00"
+              "title": "Kim Jong Un arrives in China for state visit",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
+              "published": "2026-12-01T12:54:20+00:00"
             },
             {
               "name": "New York Post World",
@@ -716,145 +726,154 @@
               "name": "South China Morning Post",
               "lean": "center",
               "region": "Asia",
-              "title": "Why hasn’t North Korean leader Kim Jong-un flown abroad in 8 years?",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3376411/why-hasnt-north-korean-leader-kim-jong-un-flown-abroad-8-years",
-              "published": "2026-12-01T12:00:11+00:00"
+              "title": "Snubbing Trump, courting Xi: how Kim Jong-un’s Beijing visit is shaped by Asian security",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security",
+              "published": "2026-12-01T15:00:10+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "North Korea’s Kim Jong-un receives grand welcome for first state visit to China",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
+              "published": "2026-12-01T12:51:44+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Xi Jinping tells Kim Jong-un China-North Korea ties can help counter global uncertainty",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376464/xi-jinping-tells-kim-jong-un-china-north-korean-ties-can-help-counter-global-uncertainty",
+              "published": "2026-12-01T12:38:02+00:00"
             }
           ]
         },
         {
           "id": "world-3",
-          "headline": "Spain's People's Party wins snap election, with Vox expected to join government",
-          "summary": "Spain's conservative People's Party, led by Alberto Núñez Feijóo, won snap elections, and Socialist Prime Minister Pedro Sánchez conceded and called Feijóo to congratulate him. The Wall Street Journal reports the People's Party is expected to govern with Vox, which the BBC says would give the far right a share of power for the first time in more than half a century. President Trump praised the result, and DW reported that old videos of far-right supporters were falsely circulated as election celebrations.",
+          "headline": "Eisenkot reaches coalition deals in bid to replace Netanyahu as Iran strikes debated",
+          "summary": "Israeli opposition leader Gadi Eisenkot said on Tuesday he had reached coalition agreements with partners including Naftali Bennett and Yair Lapid in an effort to form a government without Prime Minister Benjamin Netanyahu. Al Jazeera reports he has until December 6 to secure a parliamentary majority. The New York Times says a vote and transfer of power could come within days, while France 24 reports he still lacks the votes to win a confidence vote. Separately, President Trump told Axios that Israel should form a stable government before any new strikes on Iran.",
           "key_facts": [
-            "The People's Party led by Alberto Núñez Feijóo won the snap election.",
-            "Pedro Sánchez conceded shortly after polls closed.",
-            "The People's Party is expected to form a government with Vox.",
-            "President Trump praised the outcome."
+            "Eisenkot says he has coalition deals with Bennett and Lapid.",
+            "He has until December 6 to secure a majority, according to Al Jazeera.",
+            "Trump told Axios Israel should have a stable government with a clear mandate before new strikes on Iran.",
+            "Fox News, citing officials, reports Netanyahu shelved strikes on Iran after failing to secure US backing."
           ],
           "perspectives": [
             {
-              "viewpoint": "The result reflects voter concern over immigration and a deep housing crisis and could spark a broader right-wing shift in Europe.",
-              "held_by": "Analysts cited by Fox News"
+              "viewpoint": "Eisenkot is nearly ready to form a new government with partners opposed to Netanyahu.",
+              "held_by": "Gadi Eisenkot"
             },
             {
-              "viewpoint": "Sánchez's defeat is a welcome outcome.",
+              "viewpoint": "Netanyahu lacks a mandate to launch new strikes on Iran.",
+              "held_by": "Netanyahu's political opponents, as reported by The Hill"
+            },
+            {
+              "viewpoint": "Israel should form a stable government before any new strikes on Iran.",
               "held_by": "President Donald Trump"
-            },
-            {
-              "viewpoint": "Disillusioned young voters drove Vox's rise, and how much power it will wield in government remains to be decided.",
-              "held_by": "Reporting in the Wall Street Journal and The New York Times"
             }
           ],
-          "framing_note": "BBC, NYT and DW describe Vox as 'far-right', the Wall Street Journal uses 'hard-right' and 'nationalist', and Fox News uses 'right-wing' and frames the result as setting up Europe's 2027 contests. Fox News says conservatives gained a parliamentary majority, while the Wall Street Journal says the People's Party is expected to need Vox to govern.",
+          "framing_note": "The NYT and Al Jazeera present Eisenkot as close to forming a government, while France 24 stresses he still lacks votes; the NY Post highlights a possible alliance with Arab parties and an ultra-Orthodox group, and Fox News and the NYT link the contest to whether Israel strikes Iran.",
           "unknowns": [
-            "The terms of any People's Party–Vox coalition and which posts Vox would hold.",
-            "Whether the right-wing parties together hold a stable parliamentary majority, as accounts differ in emphasis."
+            "Whether Eisenkot can secure enough votes to win a confidence vote.",
+            "Which parties would make up a final coalition.",
+            "Whether Israel will carry out new strikes on Iran."
           ],
-          "why_it_matters": "A change of government in Spain could shift national policy on immigration and housing and influence the balance of power within the European Union.",
-          "narration": "Spain's conservative People's Party, led by Alberto Núñez Feijóo, has won snap elections. Socialist Prime Minister Pedro Sánchez conceded on election night and called Feijóo to congratulate him. The People's Party is expected to govern with Vox, a nationalist party that outlets variously describe as far right or hard right. The BBC says that would give the far right a share of power for the first time in more than half a century. Analysts cited by Fox News point to immigration and housing worries. President Trump welcomed the result. The outcome could reshape Spanish and European politics.",
-          "key_figure": "50+ years",
-          "key_figure_label": "since far right shared power",
-          "location": "Spain",
+          "why_it_matters": "A change in Israel's leadership could affect decisions on Iran and the wider regional conflict.",
+          "narration": "Israel's opposition leader Gadi Eisenkot says he has reached coalition deals with Naftali Bennett and Yair Lapid as he tries to replace Prime Minister Benjamin Netanyahu. He has until December sixth to secure a majority. The New York Times says a vote could come within days, while France twenty-four reports he still lacks the votes to win a confidence vote. The timing matters for Iran. President Trump told Axios that Israel should form a stable government before any new strikes. Fox News reports Netanyahu shelved planned strikes after failing to win American backing.",
+          "key_figure": "Dec 6",
+          "key_figure_label": "coalition deadline",
+          "location": "Israel",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
+            "url": "https://s.france24.com/media/display/15320552-ed8f-11f1-a203-1991d4929b54/w:1024/p:16x9/EN-20261201-133117-133537-CS.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/video/20261201-israel-s-eisenkot-agrees-coalition-deal-in-key-step-to-ousting-netanyahu"
           },
           "coverage": {
-            "left": 2,
-            "center": 5,
+            "left": 4,
+            "center": 2,
             "right": 2
           },
           "blindspot": null,
           "sources": [
             {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Who are Spain's People's Party and what do they stand for?",
-              "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-11-30T17:08:12+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "How Spain’s Far-Right Vox Captured Young Voters",
-              "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
-              "published": "2026-12-01T01:02:00+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
-              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
-              "published": "2026-11-30T11:28:00+00:00"
-            },
-            {
-              "name": "The Hill International",
-              "lean": "center",
-              "region": "US",
-              "title": "Trump cheers Pedro Sánchez's loss in Spain national election",
-              "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/",
-              "published": "2026-11-30T12:50:29+00:00"
-            },
-            {
-              "name": "DW World",
+              "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "Fact check: Old far-right videos falsely linked to Spain vote",
-              "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-11-30T18:24:00+00:00"
-            },
-            {
-              "name": "NPR World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-              "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-              "published": "2026-11-30T12:20:11+00:00"
+              "title": "Israel's Eisenkot agrees coalition deal in key step to ousting Netanyahu",
+              "url": "https://www.france24.com/en/video/20261201-israel-s-eisenkot-agrees-coalition-deal-in-key-step-to-ousting-netanyahu",
+              "published": "2026-12-01T14:07:39+00:00"
             },
             {
               "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
-              "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-              "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-              "published": "2026-12-01T08:28:58+00:00"
+              "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+              "published": "2026-12-01T14:51:50+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
+              "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
+              "published": "2026-12-01T14:24:05+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+              "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
+              "published": "2026-12-01T12:25:28+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel’s next government could include unlikely party alliances — but no Netanyahu",
+              "url": "https://nypost.com/2026/11/30/world-news/whats-next-for-israel-after-opposition-leader-rejects-unity-government/",
+              "published": "2026-11-30T23:52:09+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+              "published": "2026-12-01T12:53:27+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says Israel should form government before new strikes on Iran: Axios",
+              "url": "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/",
+              "published": "2026-11-30T14:44:55+00:00"
             },
             {
               "name": "Fox News World",
               "lean": "right",
               "region": "US",
-              "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
-              "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
-              "published": "2026-11-30T17:27:52+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
-              "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
-              "published": "2026-11-30T13:20:16+00:00"
+              "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
+              "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
+              "published": "2026-12-01T12:32:52+00:00"
             }
           ]
         },
         {
           "id": "world-4",
           "headline": "UN human rights office says Israel may have committed war crimes in Lebanon",
-          "summary": "The UN human rights office published a report on Tuesday saying it found reasonable grounds to believe Israel committed war crimes in Lebanon and that its conduct may have amounted to crimes against humanity. The report covers the conflict in Lebanon since March and, according to Al Jazeera, details intentional killings, enforced disappearances and the razing of whole villages. Israel's Foreign Ministry called the report false and biased.",
+          "summary": "The UN human rights office published a report on Tuesday saying it has 'reasonable grounds to believe' Israel committed war crimes in Lebanon since March and that its conduct may have amounted to crimes against humanity. The report also cites 'indiscriminate and targeted attacks' by Hezbollah in northern Israel. Israel's Foreign Ministry called the report false and biased.",
           "key_facts": [
-            "The UN human rights office released the report on Tuesday.",
-            "It cites 'reasonable grounds to believe' Israel committed war crimes in Lebanon.",
-            "It says Israel's conduct may have amounted to crimes against humanity.",
+            "The report was issued by the UN human rights office in Geneva.",
+            "It covers the conflict in Lebanon since March.",
+            "It also cites attacks by Hezbollah in northern Israel.",
             "Israel's Foreign Ministry rejected the report as false and biased."
           ],
           "perspectives": [
             {
-              "viewpoint": "Evidence gives reasonable grounds to believe Israel committed war crimes and possibly crimes against humanity, including killings and destruction of villages.",
+              "viewpoint": "There are reasonable grounds to believe Israel committed war crimes and possibly crimes against humanity, and Hezbollah also carried out unlawful attacks.",
               "held_by": "UN human rights office"
             },
             {
@@ -862,28 +881,36 @@
               "held_by": "Israel's Foreign Ministry"
             }
           ],
-          "framing_note": "Headlines differ in certainty: DW says Israel 'might have' committed war crimes, Al Jazeera says the UN 'says Israel committed' them, and France 24 says the UN 'slams likely' crimes against humanity; DW is the only outlet in this set to include Israel's response in its excerpt. No right-leaning outlet in the set covered the report.",
+          "framing_note": "Headline wording varies: France 24 says the UN 'slams' Israel and the NYT says Israel 'likely' committed war crimes, while DW and AP-sourced reports in The Hill and NPR say Israel 'may have'; the NYT and AP note the Hezbollah findings. The story was covered by center and left-leaning outlets in this set, not right-leaning ones.",
           "unknowns": [
-            "Whether the findings will lead to any formal legal proceedings.",
-            "Detailed Israeli rebuttal of specific findings."
+            "Whether the findings will lead to any legal proceedings.",
+            "Specific incidents and casualty figures in the report, which the excerpts do not detail."
           ],
-          "why_it_matters": "The findings may add to diplomatic and legal pressure on Israel and inform international debate over the conduct of the war in Lebanon.",
-          "narration": "The United Nations human rights office has published a report on Israel's conduct in Lebanon this year. It says there are reasonable grounds to believe Israel committed war crimes, and that some conduct may amount to crimes against humanity. According to Al Jazeera, the report lists intentional killings, enforced disappearances and the razing of whole villages. Israel's Foreign Ministry rejected the findings, calling the report false and biased. The report covers fighting since March. The findings could add to diplomatic and legal pressure, and shape the debate over accountability for the conflict.",
+          "why_it_matters": "The findings may be cited in future accountability efforts and diplomatic debates over the Israel-Hezbollah conflict.",
+          "narration": "The United Nations human rights office says it has reasonable grounds to believe Israel committed war crimes in Lebanon since March. It says Israel's conduct may also amount to crimes against humanity. The report, released on Tuesday, also cites indiscriminate and targeted attacks by Hezbollah on northern Israel, suggesting both sides may have acted unlawfully. Israel's Foreign Ministry rejected the report as false and biased. The findings may be cited in future efforts to pursue accountability, and in diplomatic debates over a conflict that has left many Lebanese exhausted after another year of fighting.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Lebanon",
           "image": {
-            "url": "https://s.france24.com/media/display/4b753d96-ed80-11f1-9b60-f9cf020caef6/w:1024/p:16x9/minilebanon-1.jpg",
-            "credit": "France 24",
-            "article_url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon"
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b0ed5d6843dc1.18069425.jpeg?w=900",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/un-israel-lebanon-crimes-against-humanity-possible/"
           },
           "coverage": {
             "left": 2,
-            "center": 2,
+            "center": 3,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+              "url": "https://thehill.com/policy/international/un-israel-lebanon-crimes-against-humanity-possible/",
+              "published": "2026-12-01T14:11:38+00:00"
+            },
             {
               "name": "DW World",
               "lean": "center",
@@ -904,70 +931,113 @@
               "name": "NPR World",
               "lean": "lean_left",
               "region": "US",
-              "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+              "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
               "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
               "published": "2026-12-01T10:38:36+00:00"
             },
             {
-              "name": "Al Jazeera",
+              "name": "NYT World",
               "lean": "lean_left",
-              "region": "Middle East",
-              "title": "UN investigation says Israel committed war crimes in Lebanon",
-              "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-              "published": "2026-12-01T09:17:30+00:00"
+              "region": "US",
+              "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+              "published": "2026-12-01T14:33:04+00:00"
             }
           ]
         },
         {
           "id": "world-5",
-          "headline": "Israel approves pilot deployment of International Stabilization Force in Gaza",
-          "summary": "Israel's cabinet decided on Sunday to allow an initial pilot of the International Stabilization Force to enter Gaza, with what the foreign ministry called one defined mission: disarming Hamas. The force is part of President Trump's peace plan, and the Wall Street Journal reports the move clears one hurdle although progress on the plan has been halting. Christian Saunders, head of the UN agency for Palestinian refugees, told the BBC the pilot could work if done properly.",
+          "headline": "Russian missile and drone attack kills five in Ukraine and damages major bridge",
+          "summary": "Russia carried out a missile and drone attack on Kyiv and other Ukrainian cities, killing five people and wounding more than 20, according to Ukrainian authorities. The Wall Street Journal reports Moscow launched 40 missiles and damaged a major bridge, describing the strikes as part of a campaign against Ukraine's infrastructure and economy. NPR reports that Ukrainians, unable to fly since the war began, rely on a railway system that Russia has targeted.",
           "key_facts": [
-            "Israel's cabinet approved an initial pilot of the International Stabilization Force on Sunday.",
-            "Israel's foreign ministry said the force's mission is disarming Hamas.",
-            "The force is part of President Trump's peace plan for Gaza."
+            "Five people were killed, according to Ukrainian authorities cited by the NY Post and the WSJ.",
+            "More than 20 people were wounded.",
+            "The WSJ reports 40 missiles were launched and a major bridge was damaged.",
+            "Kyiv was among the cities targeted."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "The pilot should proceed with a single defined mission of disarming Hamas.",
-              "held_by": "Israel's government"
-            },
-            {
-              "viewpoint": "The pilot could work if done properly, and a new Israeli government would be an opportunity for a reset.",
-              "held_by": "UNRWA chief Christian Saunders"
-            }
-          ],
-          "framing_note": "The Wall Street Journal calls it 'Trump's International Force' and stresses slow progress on the peace plan, The Hill leads with Israel's own description of the mission, and the BBC frames it through the UN agency's view. Coverage in this set is from center outlets only.",
+          "perspectives": [],
+          "framing_note": "The WSJ emphasizes the scale of the barrage and its aim at infrastructure, the NY Post focuses on casualties, and NPR on how civilians adapt to rail attacks; the NY Post headline gives six dead while its text and the WSJ say five. Russia's account is not included in the excerpts.",
           "unknowns": [
-            "Which countries will contribute troops and when they will deploy.",
-            "How Hamas will respond to a force tasked with disarming it.",
-            "Whether the pilot will expand into a full deployment."
+            "The final death toll, with one headline reporting six dead and reports saying five.",
+            "The full count of drones and other weapons used.",
+            "The extent of damage to the bridge and its effect on transport."
           ],
-          "why_it_matters": "The force's deployment could affect security, reconstruction and aid delivery in Gaza and the durability of the peace plan.",
-          "narration": "Israel's cabinet has approved an initial pilot of the International Stabilization Force in Gaza, part of President Trump's peace plan. Israel's foreign ministry said the force will have one defined mission: disarming Hamas. The Wall Street Journal says the decision clears one hurdle, but progress on the wider plan has been halting. Christian Saunders, who heads the UN agency for Palestinian refugees, told the BBC the pilot could work if done properly. It is not yet clear which countries will send troops, or when. The force's role could shape security and aid in Gaza.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Gaza",
+          "why_it_matters": "Damage to bridges and railways can disrupt civilian travel, supply routes and Ukraine's economy.",
+          "narration": "Russia has launched another large attack on Ukraine. Ukrainian authorities say five people were killed and more than twenty wounded in Kyiv and other cities. One New York Post headline put the toll at six, though its report says five. The Wall Street Journal counts forty missiles in the barrage and says a major bridge was damaged, describing the strikes as part of a campaign against Ukraine's infrastructure and economy. Ukrainians cannot fly during the war, so many rely on trains that have also come under attack. Damage to transport can disrupt daily life and trade.",
+          "key_figure": "40",
+          "key_figure_label": "missiles launched",
+          "location": "Ukraine",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+            "url": "https://images.wsj.net/im-03174048",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4?mod=rss_worldnews"
           },
           "coverage": {
-            "left": 0,
-            "center": 3,
-            "right": 0
+            "left": 1,
+            "center": 1,
+            "right": 1
           },
           "blindspot": null,
           "sources": [
             {
-              "name": "BBC World",
+              "name": "WSJ World",
               "lean": "center",
-              "region": "UK",
-              "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-              "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-11-30T18:41:40+00:00"
+              "region": "US",
+              "title": "Russian Strikes in Ukraine Kill Five, Damage Major Bridge",
+              "url": "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4?mod=rss_worldnews",
+              "published": "2026-12-01T14:49:00+00:00"
             },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russian drone and missile attack on Kyiv, other parts of Ukraine kills 6, wounds over 20",
+              "url": "https://nypost.com/2026/12/01/world-news/russian-attack-on-kyiv-other-parts-of-ukraine-kills-6-wounds-over-20/",
+              "published": "2026-12-01T12:49:11+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ukrainians adapt to Russian attacks on railway system",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+              "published": "2026-12-01T09:45:02+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Israel approves initial pilot of international stabilization force in Gaza",
+          "summary": "Israel's cabinet decided on Sunday to allow an initial pilot of the International Stabilization Force to enter Gaza, the foreign ministry said, with one defined mission: disarming Hamas. The force is part of President Trump's peace plan for Gaza. The Wall Street Journal says the move clears one hurdle but that progress on the plan has been halting.",
+          "key_facts": [
+            "Israel's cabinet approved an 'initial pilot' of the International Stabilization Force on Sunday.",
+            "Israel's foreign ministry said the force's mission is disarming Hamas.",
+            "The force is part of President Trump's Gaza peace plan."
+          ],
+          "perspectives": [],
+          "framing_note": "The WSJ and The Hill report the decision and stress the limited, pilot nature of the step, while Al Jazeera focuses on reactions from Palestinians in Gaza; right-leaning outlets in this set did not cover it.",
+          "unknowns": [
+            "The size, composition and timing of the pilot deployment.",
+            "How Hamas and Palestinians in Gaza view the force, which the excerpts do not detail.",
+            "Whether the pilot will lead to a full deployment."
+          ],
+          "why_it_matters": "The force could affect who maintains security in Gaza and whether the wider peace plan moves forward.",
+          "narration": "Israel's cabinet has approved an initial pilot of the International Stabilization Force in Gaza, part of President Trump's peace plan. Israel's Foreign Ministry said the force would enter with one defined mission, disarming Hamas. The Wall Street Journal says the decision clears one hurdle, but that progress on the wider plan has been halting. The size of the pilot, which countries will take part, and when troops will arrive have not been made public. Al Jazeera has been gathering views from Palestinians in Gaza. The deployment could shape who keeps order in the territory.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Gaza",
+          "image": {
+            "url": "https://images.wsj.net/im-56532132",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
             {
               "name": "WSJ World",
               "lean": "center",
@@ -983,95 +1053,14 @@
               "title": "Israel greenlights 'initial pilot' of foreign peacekeepers in Gaza",
               "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
               "published": "2026-11-30T21:08:55+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-6",
-          "headline": "Estonia closes Russia border crossings as NATO chief warns Moscow",
-          "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months, citing national security concerns and what it describes as Russian sabotage attempts. On Tuesday in Brussels, NATO Secretary General Mark Rutte warned Russia against continuing a 'campaign of hostile action', saying the 32 allies are not a threat to Moscow but are 'more powerful than you'. NATO foreign ministers are due to meet in Brussels on Wednesday.",
-          "key_facts": [
-            "Estonia closed its road and pedestrian crossings with Russia for at least six months.",
-            "Estonia cited national security and alleged Russian sabotage.",
-            "Mark Rutte warned Russia against a 'campaign of hostile action' on Tuesday.",
-            "NATO foreign ministers are scheduled to meet in Brussels on Wednesday."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "The closure is a protective measure and an asymmetric response to Moscow's sabotage attempts.",
-              "held_by": "Estonian government, as quoted by Al Jazeera"
-            },
-            {
-              "viewpoint": "NATO is not a threat to Russia but is stronger and united, and Russia's hostile actions must stop.",
-              "held_by": "NATO Secretary General Mark Rutte"
-            },
-            {
-              "viewpoint": "The closure creates hardship for families with ties on both sides of the border.",
-              "held_by": "Affected families, as reported by the BBC"
-            }
-          ],
-          "framing_note": "Fox News highlights warnings that other European countries could follow Estonia, the BBC focuses on the effect on families, and France 24 notes Rutte did not clearly define NATO's 'red line'. Russia's response is not reported in the excerpts.",
-          "unknowns": [
-            "Russia's response to the closure and to Rutte's warning.",
-            "Details of the sabotage attempts Estonia cites.",
-            "Whether other countries will close their borders with Russia."
-          ],
-          "why_it_matters": "The closure restricts travel and contact across a NATO frontier and could signal further tightening of Europe's eastern borders.",
-          "narration": "Estonia has closed its road and pedestrian border crossings with Russia for at least six months, citing national security. Estonian officials call it a protective measure after what they describe as Russian sabotage attempts. The BBC reports families on both sides face difficult choices. On Tuesday, NATO Secretary General Mark Rutte warned Moscow against what he called a campaign of hostile action. He said the thirty-two allies are not a threat to Russia, but are more powerful. Pressed by reporters, he did not define a red line. Russia's response was not reported. NATO foreign ministers meet Wednesday.",
-          "key_figure": "6 months",
-          "key_figure_label": "minimum border closure",
-          "location": "Estonia–Russia border",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a16/live/e1db8890-ed7a-11f1-99a1-253766e7ad8b.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 3,
-            "right": 1
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Estonia's border shutdown with Russia poses dilemma for families",
-              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-11-30T22:03:24+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Rutte warns Russia, but where is NATO's 'red line'?",
-              "url": "https://www.france24.com/en/video/20261201-rutte-warns-russia-but-where-is-nato-s-red-line",
-              "published": "2026-12-01T12:07:48+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "REPLAY: 'We are more powerful than you' NATO's Rutte tells Russia at press conference",
-              "url": "https://www.france24.com/en/video/20261201-replay-we-are-more-powerful-than-you-nato-s-rutte-tells-russia-at-press-conference",
-              "published": "2026-12-01T12:07:15+00:00"
             },
             {
               "name": "Al Jazeera",
               "lean": "lean_left",
               "region": "Middle East",
-              "title": "Why is Estonia closing all border crossings with Russia?",
-              "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-              "published": "2026-12-01T10:03:04+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
-              "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
-              "published": "2026-11-30T21:51:32+00:00"
+              "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+              "published": "2026-12-01T13:42:27+00:00"
             }
           ]
         }
@@ -1080,69 +1069,90 @@
     {
       "id": "tech",
       "title": "Tech & Science",
-      "overview": "Nvidia chief executive Jensen Huang begins a week of closed-door congressional questioning over his ties to a suspected Chinese spy and his company's handling of chip export controls, while Anthropic disclosed a theoretical weakness in advanced encryption and announced limits on its own AI training. Officials in the UK and Canada said recent cyber attacks on public services may have used AI, China's new export rules may restrict US access to robotics hardware, and SpaceX rejected a report that Iran used Starlink in attacks on the US.",
-      "intro_narration": "Tech and science today: Nvidia's chief faces Congress, Anthropic flags an encryption weakness and slows its own training, AI is suspected in government cyber attacks, plus China robotics rules and a SpaceX denial.",
+      "overview": "Nvidia chief executive Jensen Huang began a week of closed-door congressional appearances over his relationship with a woman US officials believe was spying for China, while Anthropic announced both a self-imposed waiting period on self-improving AI and a theoretical attack on advanced encryption. Separately, government systems in the UK and Canada were disrupted by cyber incidents described as AI-linked, a router incompatibility was blamed for November's US flight ground stop, and Earth spent a week above two degrees Celsius of warming for the first time.",
+      "intro_narration": "In tech and science: Nvidia's Jensen Huang faces Congress, Anthropic slows self-improving AI and flags an encryption weakness, AI-linked cyberattacks hit governments, a router fault behind a flight stoppage, and a warming milestone.",
       "stories": [
         {
           "id": "tech-1",
-          "headline": "Nvidia CEO Jensen Huang to face three congressional committees over spy ties and chip export controls",
-          "summary": "Nvidia chief executive Jensen Huang is due to appear before three congressional committees this week, after briefly stepping down following an extramarital affair with an alleged Chinese spy and returning after President Trump intervened. A closed-door briefing on Tuesday will include the top Republican and Democrat on the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party; House Intelligence Committee leaders will no longer attend. On Monday, Nvidia said it was tightening its national security and export control compliance programs. Lawmakers are expected to ask whether the affair posed a security risk and how the company handled chip restrictions.",
+          "headline": "Nvidia CEO Jensen Huang testifies to House lawmakers over relationship with suspected Chinese spy",
+          "summary": "Nvidia chief executive Jensen Huang appeared before House lawmakers behind closed doors on Tuesday, December 1, the first of appearances before three congressional committees this week. Huang has admitted an extramarital affair with a woman US officials believe was spying for China. His return to lead the company just over a week earlier, after a push from President Trump, drew criticism from both parties. In his opening statement, Huang said he made serious mistakes but did not believe the woman was a spy or that he gave her sensitive information.",
           "key_facts": [
-            "Huang briefly stepped down and was reinstated after an intervention by President Trump.",
-            "He is scheduled to appear before three congressional committees this week.",
-            "House Intelligence Committee leaders will no longer attend Tuesday's closed-door briefing.",
-            "Nvidia announced tighter export control and national security compliance programs on Monday."
+            "Huang is appearing before three congressional committees this week, starting with a closed-door House session on Tuesday.",
+            "Huang has admitted an extramarital affair with a woman US officials believe was spying for China.",
+            "In his opening statement Huang said 'I made serious mistakes' but said he did not believe she was a spy or a Chinese asset.",
+            "Nvidia announced on Monday it is tightening its national security and export control compliance programs.",
+            "House Intelligence Committee leaders withdrew from the briefing; top members of the Foreign Affairs Committee and the Select Committee on the Chinese Communist Party will question Huang."
           ],
           "perspectives": [
             {
-              "viewpoint": "Trump's intervention to reinstate Huang posed a national security risk.",
-              "held_by": "Rep. Michael McCaul (R-Texas)"
+              "viewpoint": "The closed-door format shows Republicans are obstructing the investigation and protecting Huang, a close ally of the president.",
+              "held_by": "House Minority Leader Hakeem Jeffries, Democrat"
             },
             {
-              "viewpoint": "Huang's return is acceptable as long as he did not give China information or technology that harms US companies.",
-              "held_by": "Rep. James Comer (R-Ky.)"
+              "viewpoint": "The Trump administration is not being transparent about the scandal.",
+              "held_by": "Rep. Brian Fitzpatrick, Republican"
             },
             {
-              "viewpoint": "Questioning Huang behind closed doors amounts to Republicans trying to bury the truth and protect him.",
-              "held_by": "House Minority Leader Hakeem Jeffries (D-N.Y.)"
+              "viewpoint": "Huang's reinstatement is acceptable as long as he did not give China information or technology that would harm US companies or national security.",
+              "held_by": "Rep. James Comer, Republican"
             },
             {
-              "viewpoint": "Lawmakers should press Huang on suspected smuggling of Nvidia AI chips and export control compliance.",
+              "viewpoint": "Lawmakers should press Huang on Nvidia's knowledge of suspected smuggling of its AI chips and its compliance with export controls.",
               "held_by": "Americans for Responsible Innovation, an AI safety advocacy group"
             },
             {
-              "viewpoint": "Huang's return is welcome because he is an influential defender of open-source AI.",
-              "held_by": "Members of the open-source AI community, per The Hill"
-            },
-            {
-              "viewpoint": "The new compliance changes strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
-              "held_by": "Nvidia"
+              "viewpoint": "Huang made serious personal mistakes but did not knowingly share sensitive information, and the company is strengthening oversight of how its technology is sold and accessed.",
+              "held_by": "Jensen Huang and Nvidia"
             }
           ],
-          "framing_note": "The Hill carried most of the coverage, presenting views from both parties, an advocacy group and open-source supporters, and used terms such as 'national security scandal'. Ars Technica framed the hearings around lawmakers who suspect Huang 'sold out US for Nvidia's gain' and pressure to release a Trump transcript; no right-leaning outlet in this set covered the story.",
+          "framing_note": "The Hill covered the story most extensively, including the procedural dispute and statements from both parties; Ars Technica's headline emphasized lawmakers' suspicion that Huang 'sold out' the US and pressure to release a Trump transcript, while The Verge and the New York Times led with Huang's own statement that he did not believe she was a spy. No right-leaning outlet in this set covered the hearings.",
           "unknowns": [
-            "Whether Huang shared any information or technology with the alleged spy.",
-            "What Nvidia knew about suspected diversions or smuggling of its chips.",
-            "The contents of a Trump-related transcript that Nvidia has been pressured to release.",
-            "Why House Intelligence Committee leaders withdrew from the briefing."
+            "Whether any sensitive information or technology was shared.",
+            "What was said in closed-door questioning.",
+            "The contents of the Trump transcript Nvidia has been pressured to release.",
+            "What Nvidia knew about suspected smuggling of its chips."
           ],
-          "why_it_matters": "The questioning could influence how US export controls on advanced AI chips are enforced and how Congress oversees the world's most prominent AI chipmaker.",
-          "narration": "Nvidia chief executive Jensen Huang faces lawmakers this week, appearing before three congressional committees. Huang briefly stepped down after an extramarital affair with an alleged Chinese spy, then returned after President Trump intervened. On Monday, Nvidia said it was tightening its export control and national security compliance programs. Republican Michael McCaul called the reinstatement a national security risk, while Republican James Comer said he had no problem with it if Huang shared nothing harmful with China. Democratic leader Hakeem Jeffries accused Republicans of trying to bury the truth by questioning him behind closed doors. The hearings could shape how advanced chips are sold abroad.",
+          "why_it_matters": "The inquiry could affect how US export controls on advanced AI chips are enforced and how the world's leading AI chipmaker is overseen.",
+          "narration": "Nvidia chief executive Jensen Huang faced House lawmakers behind closed doors on Tuesday, the first of three committee appearances this week. Huang has admitted an affair with a woman United States officials believe was spying for China. In his opening statement, he said he made serious mistakes, but did not believe she was a spy or that he shared sensitive information. Democratic leader Hakeem Jeffries accuses Republicans of trying to bury the truth. Republican James Comer says Huang's return is fine if he gave China nothing harmful. The answers could influence how advanced chips are controlled.",
           "key_figure": "3",
-          "key_figure_label": "congressional committees",
+          "key_figure_label": "congressional committees this week",
           "location": "Washington",
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2023/12/6572f1058b4259.58072359-e1796074071330.jpeg?w=900",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335540125917-e1796138430189.jpg?w=900",
             "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6249617-nvidia-ceo-congress-briefing-questions/"
+            "article_url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
           },
           "coverage": {
-            "left": 1,
-            "center": 8,
+            "left": 3,
+            "center": 9,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Schumer, Van Hollen face off; Huang testifies on alleged spy scandal",
+              "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+              "published": "2026-12-01T15:20:36+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Read: Jensen Huang's opening statement to Congress",
+              "url": "https://thehill.com/homenews/house/6250733-nvidia-ceo-jensen-huang-opening-statement-read-here/",
+              "published": "2026-12-01T14:48:46+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House Republican: Trump administration 'not being transparent' about scandal involving Huang",
+              "url": "https://thehill.com/homenews/house/6250433-brian-fitzpatrick-jensen-huang-trump-administration-transparency/",
+              "published": "2026-12-01T14:23:00+00:00"
+            },
             {
               "name": "The Hill Technology",
               "lean": "center",
@@ -1192,48 +1202,116 @@
               "published": "2026-11-30T16:13:39+00:00"
             },
             {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "House Republican: Trump's Huang intervention a 'national security risk'",
-              "url": "https://thehill.com/homenews/house/6248055-michael-mccaul-donald-trump-jensen-huang-nvidia-comeback-national-security/",
-              "published": "2026-11-30T14:46:35+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Why the open-source AI community is celebrating Jensen Huang’s Nvidia comeback",
-              "url": "https://thehill.com/policy/technology/6243648-huang-return-ai-open-source-advocacy/",
-              "published": "2026-11-30T11:00:00+00:00"
-            },
-            {
               "name": "Ars Technica",
               "lean": "lean_left",
               "region": "US",
               "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
               "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
               "published": "2026-11-30T18:28:09+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+              "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+              "published": "2026-12-01T15:21:28+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill",
+              "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+              "published": "2026-12-01T15:49:08+00:00"
             }
           ]
         },
         {
           "id": "tech-2",
-          "headline": "Anthropic discloses theoretical method to break advanced encryption",
-          "summary": "AI company Anthropic has found a theoretical way to crack advanced encryption, according to NPR. The New York Post reported that the potential vulnerability concerns post-quantum encryption and that the announcement followed days of rumors. Experts cited by NPR said the attack poses no immediate risk to the public but reveals a potential vulnerability that some worry could eventually be exploited.",
+          "headline": "Anthropic adopts 14-day waiting period on AI models used to improve future AI",
+          "summary": "AI company Anthropic said on Monday, November 30, it will adopt a 14-day waiting period before deploying any new frontier model to improve the capabilities of future AI models, and is delaying some model training to address safety concerns. Chief executive Dario Amodei described the measure as a 'speed limit' on AI improving itself. Amodei also outlined five principles for AI legislation, focused primarily on blocking recursive self-improvement, in which AI models develop without human input, as Congress considers regulating the technology.",
           "key_facts": [
-            "Anthropic identified a theoretical attack on advanced encryption.",
-            "The potential vulnerability relates to post-quantum encryption, per the New York Post.",
-            "Experts say there is no immediate risk to the public."
+            "Anthropic will wait 14 days before deploying new frontier models to improve future AI models.",
+            "The company is delaying some model training to address safety and self-improvement concerns.",
+            "Dario Amodei outlined five principles for AI legislation.",
+            "The principles focus primarily on blocking recursive self-improvement."
           ],
           "perspectives": [],
-          "framing_note": "NPR led with experts' view that there is no immediate public risk, while the New York Post emphasized the 'panicked rumors' that preceded the announcement and framed it around the future of internet security.",
+          "framing_note": "Coverage was consistent across the spectrum: Ars Technica and the New York Post both highlighted the 'speed limit' framing and the waiting period, while The Hill focused on Amodei's legislative principles and the congressional push on AI regulation.",
           "unknowns": [
-            "Whether the attack could become practical and on what timeline.",
-            "Which specific encryption schemes are affected."
+            "How lawmakers or other AI developers will respond to the proposals.",
+            "How long the training delay will last."
           ],
-          "why_it_matters": "Encryption protects everyday online activity, so even a theoretical weakness may prompt security researchers and standards bodies to reassess protections.",
-          "narration": "Artificial intelligence company Anthropic says it has found a theoretical way to crack advanced encryption. According to the New York Post, the weakness concerns post-quantum encryption, and the announcement came after days of rumors. Experts cited by NPR say the attack poses no immediate risk to the public. They add that it does reveal a potential vulnerability, and some worry it could eventually be exploited. Neither report says the method has been used in practice. Because encryption underpins everyday online security, the finding may draw close scrutiny from security researchers and companies that rely on these protections.",
+          "why_it_matters": "A leading AI developer setting limits on itself and proposing rules could influence the shape of US AI legislation and the pace at which new AI systems are released.",
+          "narration": "Anthropic says it will wait fourteen days before deploying any new frontier model that would be used to make future artificial intelligence more capable. Chief executive Dario Amodei calls it a speed limit on artificial intelligence improving itself. The company is also delaying some model training to address safety concerns. Amodei set out five principles for legislation, focused mainly on blocking what is called recursive self-improvement, where systems develop without human input. The proposals arrive as Congress debates how to regulate the technology, and they could shape the rules other developers are asked to follow.",
+          "key_figure": "14 days",
+          "key_figure_label": "deployment waiting period",
+          "location": "United States",
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26035615816169-e1780163314748.jpg?w=900",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Anthropic CEO outlines 5 principles for AI legislation",
+              "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
+              "published": "2026-11-30T19:59:31+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+              "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+              "published": "2026-11-30T17:22:08+00:00"
+            },
+            {
+              "name": "New York Post Tech",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
+              "url": "https://nypost.com/2026/11/30/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
+              "published": "2026-11-30T17:54:09+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Anthropic reports theoretical method to break advanced encryption",
+          "summary": "AI company Anthropic has found a theoretical way to crack advanced encryption, according to NPR, which reported on Monday, November 30. The New York Post described the finding as a potential vulnerability in post-quantum encryption and said the announcement followed days of rumors. Experts cited by NPR said the attack poses no immediate risk to the public.",
+          "key_facts": [
+            "Anthropic identified a theoretical attack on advanced encryption.",
+            "The New York Post said the vulnerability concerns post-quantum encryption.",
+            "Experts cited by NPR say there is no immediate risk to the public."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The attack is theoretical and poses no immediate risk to the public.",
+              "held_by": "Experts cited by NPR"
+            },
+            {
+              "viewpoint": "The finding reveals a potential vulnerability that could eventually be exploited.",
+              "held_by": "Some observers cited by NPR"
+            }
+          ],
+          "framing_note": "NPR emphasized experts' reassurance that there is no immediate risk, while the New York Post emphasized the 'panicked rumors' that preceded the announcement and its implications for internet security.",
+          "unknowns": [
+            "Whether the method could become practical.",
+            "Which encryption systems would be affected and how they might be fixed."
+          ],
+          "why_it_matters": "Encryption protects online banking, communications and data, so any weakness in next-generation standards could affect how governments and companies plan their security upgrades.",
+          "narration": "The artificial intelligence company Anthropic says it has found a theoretical way to break an advanced form of encryption. The New York Post describes it as a potential weakness in post-quantum encryption, and says the announcement followed days of rumors about internet security. Experts quoted by NPR say the attack poses no immediate risk to the public. But they note it reveals a potential vulnerability that some worry could eventually be exploited. Encryption underpins online banking, messaging and data storage, so how security standards respond to the finding may matter well beyond the research community.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Global",
@@ -1268,25 +1346,25 @@
           ]
         },
         {
-          "id": "tech-3",
-          "headline": "UK and Canadian officials say cyber attacks on public services may have used AI",
-          "summary": "In the UK, online pensions and benefits systems at the Department for Work and Pensions remained offline following a cyber attack that began on Thursday, and Burnham said it was likely carried out using AI. Separately, Ottawa said unauthorised activity was detected last week on one of its web-based systems and that it suspects the attack was AI-enabled, prompting fresh precautions. The two incidents were reported as separate events.",
+          "id": "tech-4",
+          "headline": "UK pensions and benefits systems offline after cyberattack; Canada warns of website outages",
+          "summary": "Online pensions and benefits systems at the UK's Department for Work and Pensions remained offline on Monday, November 30, following a cyberattack that began the previous Thursday; Burnham said the attack was likely carried out using AI. In a separate incident, Canada's government said unauthorised activity was detected on one of its web-based systems last week and warned on December 1 that some public websites may go offline as it takes precautions against AI cyber threats.",
           "key_facts": [
-            "DWP online pensions and benefits systems were still offline after an attack that began Thursday.",
+            "DWP online pensions and benefits systems were still offline after an attack that began on Thursday.",
             "Burnham said the DWP attack was likely carried out using AI.",
             "Canada detected unauthorised activity on one of its web-based systems last week.",
-            "Canadian officials suspect the attack was AI-enabled."
+            "Ottawa warned some public websites may go offline as a precaution."
           ],
           "perspectives": [],
-          "framing_note": "Both incidents were covered only by the BBC in this set, which attributed the AI claims to officials rather than stating them as established.",
+          "framing_note": "Both incidents were reported only by the BBC in this set; no US outlet or outlet from other parts of the spectrum covered them.",
           "unknowns": [
-            "Whether AI was in fact used in either attack.",
-            "Who was responsible for the attacks.",
-            "When the UK pensions and benefits systems will be restored.",
+            "Who carried out the attacks.",
+            "Whether AI was in fact used, which has not been independently confirmed.",
+            "When the DWP systems will be restored.",
             "Whether any personal data was accessed."
           ],
-          "why_it_matters": "People who rely on online access to pensions and benefits face disruption, and officials' suspicion of AI involvement may shape how governments defend public systems.",
-          "narration": "Officials in Britain and Canada say recent cyber attacks on public services may have involved artificial intelligence. In the United Kingdom, online pension and benefits systems at the Department for Work and Pensions are still offline after an attack that began on Thursday. Burnham said the attack was likely carried out using artificial intelligence. In Canada, Ottawa says unauthorised activity was detected last week on one of its web-based systems, and it suspects that attack was also enabled by artificial intelligence. Fresh precautions have been taken. Neither claim has been independently confirmed. People relying on online benefits access face continuing disruption.",
+          "why_it_matters": "People relying on UK pensions and benefits may face disruption to online services, and the incidents add to government concern over AI-assisted attacks on public systems.",
+          "narration": "Online pensions and benefits systems at Britain's Department for Work and Pensions were still offline on Monday, after a cyberattack that began last Thursday. Burnham said the attack was likely carried out using artificial intelligence, though that has not been independently confirmed. In a separate case, Canada's government says unauthorised activity was found on one of its web-based systems last week. Ottawa warns some public websites may go offline as it takes new precautions. It is not yet known who was behind either incident. People who depend on these services could face delays.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "UK and Canada",
@@ -1306,9 +1384,9 @@
               "name": "BBC Technology",
               "lean": "center",
               "region": "UK",
-              "title": "Canada suspects cyber-attack on public services was AI-enabled",
+              "title": "Canada warns some public websites may go offline after AI cyber threats",
               "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-01T12:18:15+00:00"
+              "published": "2026-12-01T12:44:26+00:00"
             },
             {
               "name": "BBC Technology",
@@ -1321,80 +1399,79 @@
           ]
         },
         {
-          "id": "tech-4",
-          "headline": "Anthropic delays model training and sets out five principles for AI legislation",
-          "summary": "Anthropic said it is delaying AI model training to address safety concerns, including AI 'self-improvement', and introduced a 14-day waiting period meant to act as a 'speed limit' on such self-improvement. Separately, chief executive Dario Amodei outlined five principles for AI legislation amid a push in Congress to regulate the technology. His principles focus primarily on blocking recursive self-improvement, in which AI models develop without human input.",
+          "id": "tech-5",
+          "headline": "L3Harris blames router incompatibility for FAA's November nationwide ground stop",
+          "summary": "L3Harris Technologies, the contractor blamed for the Federal Aviation Administration's nationwide ground stop in November, said an investigation found an incompatibility between two types of network routers, compounded after a recent copper-to-fiber upgrade of a telecom circuit. The ground stop lasted more than four hours. FAA chief Bryan Bedford was due to testify before the House aviation subcommittee on Tuesday, December 1, as the Trump administration faces pressure to modernize air traffic control.",
           "key_facts": [
-            "Anthropic is delaying model training over safety and self-improvement concerns.",
-            "The company introduced a 14-day waiting period on AI self-improvement.",
-            "Dario Amodei outlined five principles for AI legislation.",
-            "The principles focus mainly on blocking recursive self-improvement."
+            "The November nationwide ground stop lasted more than four hours.",
+            "L3Harris attributed it to an incompatibility between two types of network routers.",
+            "The problem was compounded after a copper-to-fiber upgrade of a telecom circuit.",
+            "FAA chief Bryan Bedford testified before the House Transportation and Infrastructure Subcommittee on Aviation."
           ],
           "perspectives": [],
-          "framing_note": "Ars Technica focused on the company's internal training delay and waiting period, while The Hill framed Amodei's principles in the context of congressional regulation efforts; neither excerpt included responses from lawmakers or rival firms.",
+          "framing_note": "Only The Hill, a center outlet, covered the ground stop explanation and hearing in this set.",
           "unknowns": [
-            "How the 14-day waiting period will be applied in practice.",
-            "How lawmakers or other AI companies will respond to the proposed principles."
+            "Whether lawmakers or the FAA accept L3Harris's explanation.",
+            "What changes will be made to prevent a repeat."
           ],
-          "why_it_matters": "A leading AI developer's self-imposed limits and legislative proposals could influence how Congress writes rules for the AI industry.",
-          "narration": "Anthropic says it is delaying the training of its artificial intelligence models to address safety concerns, including what it calls self-improvement. The company has introduced a fourteen-day waiting period, described as a speed limit on systems improving themselves. Separately, chief executive Dario Amodei set out five principles for artificial intelligence legislation as Congress weighs regulation. His proposals focus mainly on blocking recursive self-improvement, where models develop without human input. The reports do not include responses from lawmakers or other companies. The moves could inform how Congress approaches rules for an industry that is growing quickly.",
-          "key_figure": "14 days",
-          "key_figure_label": "self-improvement waiting period",
+          "why_it_matters": "The cause of the outage bears directly on the reliability of US air travel and on how the government approaches upgrading air traffic control systems.",
+          "narration": "The contractor blamed for last month's nationwide flight ground stop has given its explanation. L3Harris Technologies says an investigation found an incompatibility between two different types of network routers. It says the problem got worse after a telecom line was upgraded from copper to fiber. The ground stop lasted more than four hours and disrupted travel across the country. On Tuesday, Federal Aviation Administration chief Bryan Bedford was due to testify before a House aviation panel. The Trump administration faces mounting pressure to modernize air traffic control, which affects every passenger.",
+          "key_figure": "4+ hours",
+          "key_figure_label": "length of ground stop",
           "location": "United States",
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26035615816169-e1780163314748.jpg?w=900",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25350644494933-e1796132262202.jpg?w=900",
             "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/"
+            "article_url": "https://thehill.com/policy/technology/6250468-watch-live-faa-chief-bryan-bedford-house-hearing-ground-stop-air-traffic-control-modernization/"
           },
           "coverage": {
-            "left": 1,
-            "center": 1,
+            "left": 0,
+            "center": 2,
             "right": 0
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
             {
               "name": "The Hill Technology",
               "lean": "center",
               "region": "US",
-              "title": "Anthropic CEO outlines 5 principles for AI legislation",
-              "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
-              "published": "2026-11-30T19:59:31+00:00"
+              "title": "Watch live: FAA chief testifies before House on ground stop, modernization push",
+              "url": "https://thehill.com/policy/technology/6250468-watch-live-faa-chief-bryan-bedford-house-hearing-ground-stop-air-traffic-control-modernization/",
+              "published": "2026-12-01T14:08:18+00:00"
             },
             {
-              "name": "Ars Technica",
-              "lean": "lean_left",
+              "name": "The Hill Technology",
+              "lean": "center",
               "region": "US",
-              "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-              "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-              "published": "2026-11-30T17:22:08+00:00"
+              "title": "L3Harris attributes FAA ground stop to 'incompatibility' of network routers",
+              "url": "https://thehill.com/policy/transportation/6250490-l3harris-faa-ground-stop-router-incompatibility/",
+              "published": "2026-12-01T14:05:20+00:00"
             }
           ]
         },
         {
-          "id": "tech-5",
-          "headline": "China's new export rules may restrict US access to robotics hardware",
-          "summary": "New export rules in China may block US companies' access to robotics hardware, Ars Technica reported. The report noted that US companies such as Tesla still depend heavily on China's robotics supply chain.",
+          "id": "tech-6",
+          "headline": "Earth spends a full week above 2°C of warming for the first time",
+          "summary": "Earth spent a full week above two degrees Celsius of warming for the first time, Ars Technica reported on December 1, 2026. The outlet described it as a new temperature milestone for a warming planet. The excerpt available does not specify the dataset or baseline period used.",
           "key_facts": [
-            "China has introduced new export rules affecting robotics hardware.",
-            "US companies including Tesla depend heavily on China's robotics supply chain."
+            "Global warming exceeded two degrees Celsius for a full week.",
+            "It is the first time a full week has been recorded above that level."
           ],
           "perspectives": [],
-          "framing_note": "Only Ars Technica covered this development in this set of articles, focusing on the dependence of US firms such as Tesla.",
+          "framing_note": "Only Ars Technica, a lean-left outlet, reported this milestone in this set, describing it as 'troubling'.",
           "unknowns": [
-            "Which components the rules cover.",
-            "When the rules take effect and how strictly they will be enforced.",
-            "How affected US companies will respond."
+            "The dataset and baseline used for the measurement.",
+            "Whether such periods will become more frequent."
           ],
-          "why_it_matters": "Restrictions on robotics components could raise costs or cause delays for US manufacturers that rely on Chinese suppliers.",
-          "narration": "China has introduced new export rules that may block American companies from getting robotics hardware, according to the technology site Ars Technica. The report says US firms, including Tesla, still depend heavily on China's robotics supply chain. The available reporting does not say which components are covered, when restrictions would take effect, or how many companies would be affected. Only one outlet in today's sources covered the story. If access is limited, American makers of robots and automated factory equipment could face higher costs or delays while they look for other suppliers.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "China",
+          "why_it_matters": "Two degrees Celsius is a widely referenced climate threshold, so readings above it are likely to feature in debates over climate policy.",
+          "narration": "For the first time, Earth has spent a full week above two degrees Celsius of warming, according to Ars Technica. The outlet describes it as a troubling new temperature milestone for a warming planet. The report summary available does not say which data source was used, or which earlier period the warming is measured against. It is also not yet clear whether weeks like this will become more common. Two degrees is a threshold often cited in climate discussions, so the reading is likely to feature in debates over how governments respond to rising temperatures.",
+          "key_figure": "2°C",
+          "key_figure_label": "warming for one week",
+          "location": "Global",
           "image": {
-            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
             "credit": "Ars Technica",
-            "article_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+            "article_url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
           },
           "coverage": {
             "left": 1,
@@ -1407,60 +1484,9 @@
               "name": "Ars Technica",
               "lean": "lean_left",
               "region": "US",
-              "title": "China’s new export rules may block US access to robotics hardware",
-              "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-              "published": "2026-11-30T22:07:30+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-6",
-          "headline": "SpaceX denies report that Iran used Starlink in attacks against the US",
-          "summary": "SpaceX denied a Washington Post report published Sunday claiming that Iran used Starlink in attacks against the United States, calling it 'grossly inaccurate', according to the New York Post. SpaceX founder Elon Musk wrote on X that the Washington Post 'should get a fiction award' and labelled the report 'fake news'.",
-          "key_facts": [
-            "The Washington Post published a report on Sunday saying Iran used Starlink in attacks against the US.",
-            "SpaceX called the report 'grossly inaccurate'.",
-            "Elon Musk labelled the report 'fake news' on X."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Iran used Starlink in attacks against the United States.",
-              "held_by": "The Washington Post, as described by the New York Post"
-            },
-            {
-              "viewpoint": "The report is grossly inaccurate and amounts to fiction.",
-              "held_by": "SpaceX and Elon Musk"
-            }
-          ],
-          "framing_note": "Only the New York Post covered the dispute in this set, leading with SpaceX's denial and Musk's comments; the Washington Post's original reporting was not among the supplied articles.",
-          "unknowns": [
-            "What evidence the Washington Post report cited.",
-            "Whether US officials have commented on the claim."
-          ],
-          "why_it_matters": "The dispute bears on whether commercial satellite networks can be used by adversaries and how such services are controlled.",
-          "narration": "SpaceX has rejected a Washington Post report saying Iran used Starlink, the company's satellite internet service, in attacks against the United States. The company called the Sunday report grossly inaccurate. Founder Elon Musk wrote on X that the Post should get a fiction award, and labelled the story fake news. The dispute was reported by the New York Post, and the available coverage does not detail the evidence behind the original report. No government response has been reported. The question matters because it touches on whether commercial satellite networks can be used by adversaries, and how they are controlled.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Iran",
-          "image": {
-            "url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2Felon-musk-photographed-space-x-148114005_bf6ef1.jpg?w%3D1024",
-            "credit": "New York Post Tech",
-            "article_url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 0,
-            "right": 1
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "New York Post Tech",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US",
-              "url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/",
-              "published": "2026-11-30T15:16:57+00:00"
+              "title": "Earth just spent a full week above 2° C of warming for the first time",
+              "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+              "published": "2026-12-01T14:15:12+00:00"
             }
           ]
         }
@@ -1468,7 +1494,7 @@
     }
   ],
   "diagnostics": {
-    "articles_considered": 281,
+    "articles_considered": 297,
     "failed_sources": {
       "The Independent Business": "HTTPStatusError: Client error '429 ' for url 'https://www.independent.co.uk/news/business/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "The Independent World": "HTTPStatusError: Client error '429 ' for url 'https://www.independent.co.uk/news/world/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
