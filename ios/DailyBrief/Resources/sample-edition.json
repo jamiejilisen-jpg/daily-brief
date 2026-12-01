@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T10:20:00+00:00",
+  "model": "sample",
+  "is_sample": true,
+  "methodology": "This is SAMPLE content with fictional stories and placeholder sources, shown until the first real edition is generated. Real editions are built from RSS feeds of outlets across the political spectrum; an AI model groups articles about the same event, keeps only reported facts, attributes contested claims, and describes how outlets framed each story.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "overview": "Sample overview: a central bank held rates steady while stock indexes moved little. Energy prices rose on supply concerns.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Sample: Central bank keeps interest rate unchanged",
+          "summary": "In this fictional example, the central bank left its benchmark rate at 4.25% after a two-day meeting. Its statement said inflation had eased but remained above its 2% target.",
+          "key_facts": [
+            "The benchmark rate stayed at 4.25%.",
+            "The decision was 9 votes to 3.",
+            "Inflation was reported at 2.8% last month."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Holding rates protects progress on inflation.",
+              "held_by": "The bank's majority and some economists"
+            },
+            {
+              "viewpoint": "Rates should come down sooner to support hiring.",
+              "held_by": "The three dissenting members and some business groups"
+            }
+          ],
+          "framing_note": "Business-focused outlets led with the market reaction; others emphasized the dissenting votes and the effect on mortgage rates.",
+          "unknowns": [
+            "Whether a cut will come at the next meeting."
+          ],
+          "why_it_matters": "Borrowing costs for mortgages and loans are likely to stay near current levels for now.",
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Example Center Outlet",
+              "lean": "center",
+              "region": "US",
+              "title": "Rates on hold as bank weighs inflation",
+              "url": "https://example.com/sample/1",
+              "published": "2026-12-01T07:00:00+00:00"
+            },
+            {
+              "name": "Example Left-Leaning Outlet",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Divided bank holds rates; dissenters push for cut",
+              "url": "https://example.com/sample/2",
+              "published": "2026-12-01T07:00:00+00:00"
+            },
+            {
+              "name": "Example Right-Leaning Outlet",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bank stands pat; stocks flat",
+              "url": "https://example.com/sample/3",
+              "published": "2026-12-01T07:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Sample: Oil prices rise after supply outage",
+          "summary": "In this fictional example, crude oil rose about 3% after an outage at a major export terminal. The operator said repairs would take about a week.",
+          "key_facts": [
+            "Crude rose about 3% on the day.",
+            "The operator estimated a one-week repair."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage was consistent across outlets; international outlets gave more detail on the terminal itself.",
+          "unknowns": [
+            "How long the outage will actually last."
+          ],
+          "why_it_matters": "Fuel prices can respond to sustained crude moves within a few weeks.",
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Example International Outlet",
+              "lean": "center",
+              "region": "EU",
+              "title": "Terminal outage lifts crude",
+              "url": "https://example.com/sample/4",
+              "published": "2026-12-01T07:00:00+00:00"
+            },
+            {
+              "name": "Example Right-Leaning Outlet",
+              "lean": "right",
+              "region": "US",
+              "title": "Oil jumps on export disruption",
+              "url": "https://example.com/sample/5",
+              "published": "2026-12-01T07:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "overview": "Sample overview: two neighboring countries resumed border talks, and a regional bloc agreed on a new trade framework.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Sample: Neighboring countries resume border talks",
+          "summary": "In this fictional example, delegations from two countries met for the first time in eight months to discuss a disputed border area. Both foreign ministries described the meeting as \"constructive.\"",
+          "key_facts": [
+            "Talks resumed after an eight-month pause.",
+            "Both ministries used the word \"constructive\".",
+            "No agreement was announced."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Country A says the talks must start from the existing ceasefire line.",
+              "held_by": "Country A's government"
+            },
+            {
+              "viewpoint": "Country B says historical maps should be the basis.",
+              "held_by": "Country B's government"
+            }
+          ],
+          "framing_note": "Outlets in each country gave more space to their own government's position; international outlets quoted both evenly.",
+          "unknowns": [
+            "The date of the next round.",
+            "Whether observers will be allowed in the area."
+          ],
+          "why_it_matters": "A settlement could reopen a trade route used by both economies.",
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Example International Outlet",
+              "lean": "center",
+              "region": "EU",
+              "title": "Border talks resume after long pause",
+              "url": "https://example.com/sample/6",
+              "published": "2026-12-01T07:00:00+00:00"
+            },
+            {
+              "name": "Example Left Outlet",
+              "lean": "left",
+              "region": "UK",
+              "title": "Cautious hope as border talks restart",
+              "url": "https://example.com/sample/7",
+              "published": "2026-12-01T07:00:00+00:00"
+            },
+            {
+              "name": "Example Right Outlet",
+              "lean": "right",
+              "region": "US",
+              "title": "Rivals return to the table",
+              "url": "https://example.com/sample/8",
+              "published": "2026-12-01T07:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "overview": "Sample overview: researchers reported a more efficient battery chemistry, and a regulator opened a review of an app-store policy.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Sample: Study reports longer-lasting battery chemistry",
+          "summary": "In this fictional example, a university team reported a battery design that kept 90% of its capacity after 2,000 charge cycles in lab tests. The results were published in a peer-reviewed journal.",
+          "key_facts": [
+            "90% capacity retained after 2,000 cycles in the lab.",
+            "The study was peer-reviewed."
+          ],
+          "perspectives": [],
+          "framing_note": "Science outlets stressed that the result is lab-scale; general news outlets focused on possible uses in electric cars.",
+          "unknowns": [
+            "Whether the design can be manufactured at scale.",
+            "Cost compared with current batteries."
+          ],
+          "why_it_matters": "If it scales, devices and vehicles could need battery replacements less often.",
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Example Science Outlet",
+              "lean": "center",
+              "region": "US",
+              "title": "New chemistry keeps batteries healthier for longer",
+              "url": "https://example.com/sample/9",
+              "published": "2026-12-01T07:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 0,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}

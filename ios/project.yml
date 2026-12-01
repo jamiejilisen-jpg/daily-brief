@@ -1,0 +1,22 @@
+# Generate the Xcode project on your Mac with:  brew install xcodegen && xcodegen
+name: DailyBrief
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  DailyBrief:
+    type: application
+    platform: iOS
+    sources: [DailyBrief]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.dailybrief   # change "com.example" to something unique to you
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Daily Brief
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"

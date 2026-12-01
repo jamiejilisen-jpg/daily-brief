@@ -1,0 +1,78 @@
+# Daily Brief
+
+An iPhone app with an AI-written daily news briefing on **Markets & Economy**, **Geopolitics & World** and **Tech & Science**, built to be as neutral as possible.
+
+## How it stays neutral
+
+1. **Balanced inputs.** Each topic draws on RSS feeds from left, center and right-leaning outlets plus international ones (BBC, DW, France 24, Al Jazeera, SCMP…). See `backend/sources.py`.
+2. **Cross-checking.** Claude groups articles about the same event, so it writes from several outlets' reporting instead of one.
+3. **Strict writing rules** (`SYSTEM_PROMPT` in `backend/generate.py`): only facts the articles report, contested claims attributed, no loaded language, competing views stated in their supporters' own terms with equal space, and conflicts between outlets reported rather than resolved.
+4. **Transparency in the app.** Every story shows its sources with lean labels, a left/center/right coverage bar, a note on how outlets framed it, and a **blindspot** flag when only one side of the spectrum covered it.
+
+## Layout
+
+```
+backend/            Python job that builds the edition
+  sources.py        feeds + approximate lean labels (edit freely)
+  fetch.py          downloads and cleans RSS
+  generate.py       Claude call per topic → docs/edition.json
+  tests/            offline tests (no network or key needed)
+docs/               published editions (served by GitHub Pages)
+  edition.json      today's edition (currently SAMPLE data)
+  editions/         last 30 days
+ios/                SwiftUI app (iOS 17+)
+  project.yml       XcodeGen spec
+  DailyBrief/       app source
+.github/workflows/daily-edition.yml   runs the job every morning
+```
+
+## Setup
+
+### 1. Put the project on GitHub
+Create a **public** repo (the app reads the edition without logging in), named `daily-brief`, and push this folder to it.
+
+### 2. Add your Anthropic API key
+Get a key at console.anthropic.com. In the repo, open **Settings → Secrets and variables → Actions → New repository secret**, name it `ANTHROPIC_API_KEY` and paste the key there. Never commit it to the code.
+
+### 3. Turn on GitHub Pages
+In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`. Your edition will be at
+`https://<your-username>.github.io/daily-brief/edition.json`.
+
+### 4. Generate the first edition
+In the **Actions** tab, open **Daily edition** and click **Run workflow**. After that it runs every day at 10:17 UTC (edit the `cron` line to change the time).
+
+### 5. Run the iPhone app (needs a Mac with Xcode 15 or later)
+```bash
+brew install xcodegen
+```
+```bash
+cd ios && xcodegen && open DailyBrief.xcodeproj
+```
+In `ios/DailyBrief/AppConfig.swift`, replace `YOUR-GITHUB-USERNAME` with your username. Select an iPhone simulator and press Run. To install on your own phone, choose your Apple ID team under **Signing & Capabilities**. Until the URL is set, the app shows the bundled sample edition.
+
+## Running the backend locally
+
+```bash
+cd backend && pip install -r requirements.txt
+```
+```bash
+python generate.py --dry-run        # fetch feeds only: checks which feeds work, no AI cost
+```
+```bash
+ANTHROPIC_API_KEY=... python generate.py --out ../docs
+```
+```bash
+python -m pytest -q tests
+```
+
+Settings via environment variables: `DAILY_BRIEF_MODEL` (default `claude-opus-5-5`), `DAILY_BRIEF_STORIES` (stories per topic, default 6).
+
+## Cost
+
+One Claude call per topic per day: roughly 15–25k input tokens and a few thousand output tokens each. With Claude Opus 5.5 that is typically **$0.30–$1 per day**. Setting `DAILY_BRIEF_MODEL=claude-sonnet-5-5` roughly halves that.
+
+## Ideas for next steps
+- Market snapshot (index levels, yields, oil) from a price data feed
+- Morning push notification when the edition is ready
+- Browse past editions (already saved under `docs/editions/`)
+- More topics (national politics, health, climate) by adding feeds to `sources.py`
