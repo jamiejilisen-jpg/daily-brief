@@ -20,6 +20,7 @@ from pathlib import Path
 import anthropic
 from pydantic import BaseModel
 
+import images
 from fetch import Article, fetch_all
 from sources import SOURCES, TOPICS, lean_bucket
 
@@ -49,6 +50,7 @@ class StoryDraft(BaseModel):
     key_figure: str  # e.g. "4.25%" or "" if none
     key_figure_label: str  # e.g. "benchmark interest rate"
     location: str  # main place, e.g. "Strait of Hormuz", or ""
+    photo_query: str  # stock-photo search phrase, e.g. "oil tanker at sea"
     article_ids: list[str]
 
 
@@ -77,6 +79,7 @@ Your job:
    - key_figure: the single most informative number in the story, as it should appear on screen (for example "4.25%", "$3.1bn", "-2.4%"). Empty string if no number is central.
    - key_figure_label: 2-5 words explaining key_figure (for example "benchmark interest rate"). Empty string if key_figure is empty.
    - location: the main place the story is about, as short as possible (for example "Strait of Hormuz", "Madrid", "Global"). Empty string if not about a place.
+   - photo_query: a 2-5 word search phrase for a generic stock photo that illustrates the subject, used only when no news photo exists. Describe a scene or object, never a named person, a specific event, or anything that could pass for a photo of this news (for example "oil tanker at sea", "stock exchange trading screen", "Beijing skyline", "computer chip close up").
    - article_ids: every article id you drew on for this story.
 4. overview: two sentences summarizing the day in this topic.
 5. intro_narration: one or two spoken sentences (under 35 words) introducing this topic's briefing, naming the main stories ahead, written for the ear.
@@ -145,17 +148,42 @@ def coverage_and_blindspot(sources: list[dict]) -> tuple[dict, str | None]:
     return coverage, None
 
 
-def pick_image(cited: list[Article]) -> dict | None:
+def pick_image(cited: list[Article], preview=None) -> dict | None:
     """Photo for the story card. Prefer a center-rated outlet so the image choice
-    doesn't favor one side; otherwise the first cited article with a photo."""
-    with_images = [a for a in cited if a.image]
-    if not with_images:
-        return None
-    chosen = next((a for a in with_images if lean_bucket(a.source.lean) == "center"), with_images[0])
-    return {"url": chosen.image, "credit": chosen.source.name, "article_url": chosen.url}
+    doesn't favor one side. Uses the feed's photo first; if no cited article has one,
+    `preview(url)` can look up an article's own preview photo."""
+    center_first = sorted(cited, key=lambda a: lean_bucket(a.source.lean) != "center")
+    chosen = next((a for a in center_first if a.image), None)
+    if chosen:
+        return {"url": chosen.image, "credit": chosen.source.name, "article_url": chosen.url, "kind": "news"}
+    if preview:
+        for article in center_first[:4]:
+            url = preview(article.url)
+            if url:
+                return {"url": url, "credit": article.source.name, "article_url": article.url, "kind": "news"}
+    return None
 
 
-def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article]) -> dict:
+def finish_images(topics: list[dict], pexels_key: str = "", stock=None) -> None:
+    """Fill remaining gaps with an illustrative stock photo, and give each topic intro
+    the photo of its first story that has a real news photo."""
+    if pexels_key:
+        stock = stock or (lambda query, exclude: images.pexels_photo(query, pexels_key, exclude))
+    used = {s["image"]["url"] for t in topics for s in t["stories"] if s.get("image")}
+    for topic in topics:
+        for story in topic["stories"]:
+            if story.get("image") or not stock or not story.get("photo_query"):
+                continue
+            photo = stock(story["photo_query"], used)
+            if photo:
+                story["image"] = photo
+                used.add(photo["url"])
+        photos = [s["image"] for s in topic["stories"] if s.get("image")]
+        news = [p for p in photos if p.get("kind") == "news"]
+        topic["image"] = (news or photos or [None])[0]
+
+
+def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article], preview=None) -> dict:
     stories = []
     for i, s in enumerate(draft.stories, start=1):
         cited = [by_id[a] for a in dict.fromkeys(s.article_ids) if a in by_id]
@@ -189,7 +217,8 @@ def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article]) -> 
                 "key_figure": s.key_figure or None,
                 "key_figure_label": s.key_figure_label or None,
                 "location": s.location or None,
-                "image": pick_image(cited),
+                "photo_query": s.photo_query or None,
+                "image": pick_image(cited, preview),
                 "coverage": coverage,
                 "blindspot": blindspot,
                 "sources": sources,
@@ -257,11 +286,12 @@ def main() -> int:
         if draft is None:
             skipped[topic_id] = "model declined"
             continue
-        topics.append(build_topic(topic_id, draft, by_id))
+        topics.append(build_topic(topic_id, draft, by_id, preview=images.article_preview_image))
 
     if not topics:
         print("No topics produced; keeping the previous edition.", file=sys.stderr)
         return 1
+    finish_images(topics, os.environ.get("PEXELS_API_KEY", "").strip())
 
     now = datetime.now(timezone.utc)
     edition = {

@@ -71,6 +71,10 @@ Settings go in **Settings → Secrets and variables → Actions**. *Variables* t
 
 Remove the `TTS_PROVIDER` variable to switch back to the iPhone voice.
 
+## Photos
+
+Every story looks for a photo in this order: the photo in the news feed, then the article's own preview photo, then (optional) an illustrative stock photo from Pexels, labeled "Illustrative photo" in the app. Topic intro pages use the photo of their first story. For stock photos, add a free key from pexels.com/api as the secret `PEXELS_API_KEY`. Without it, the rare story with no photo shows the designed card.
+
 ## Running the backend locally
 
 ```bash

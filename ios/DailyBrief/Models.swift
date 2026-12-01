@@ -56,6 +56,7 @@ struct Topic: Codable, Hashable, Identifiable {
     let overview: String
     let introNarration: String?
     let introAudio: AudioClip?
+    let image: StoryImage?
     let stories: [Story]
 
     /// "Markets & Economy" -> "Markets", for the topic picker.
@@ -91,6 +92,11 @@ struct StoryImage: Codable, Hashable {
     let url: String
     let credit: String
     let articleUrl: String
+    /// "news" for a photo from the reporting, "stock" for an illustrative stock photo.
+    let kind: String?
+
+    var isIllustrative: Bool { kind == "stock" }
+    var creditLine: String { isIllustrative ? "Illustrative photo · \(credit)" : "Photo: \(credit)" }
 }
 
 struct Perspective: Codable, Hashable, Identifiable {

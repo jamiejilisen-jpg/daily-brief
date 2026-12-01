@@ -40,6 +40,12 @@ struct IntroPage: View {
                 .font(.system(size: 260, weight: .thin))
                 .foregroundStyle(.white.opacity(0.07))
                 .offset(x: 90, y: -120)
+            if let image = topic.image {
+                PhotoLayer(image: image)
+                // Tint with the topic colour so the title stays readable on any photo.
+                LinearGradient(colors: TopicStyle.colors(topic.id).map { $0.opacity(0.82) },
+                               startPoint: .top, endPoint: .bottom)
+            }
 
             VStack(alignment: .leading, spacing: 16) {
                 Spacer()
@@ -160,19 +166,32 @@ private struct StoryBackground: View {
         GeometryReader { geo in
             ZStack {
                 DesignedCard(story: story, topicID: topicID)
-                if let image = story.image, let url = URL(string: image.url) {
-                    AsyncImage(url: url, transaction: Transaction(animation: .easeIn(duration: 0.3))) { phase in
-                        if case .success(let picture) = phase {
-                            picture
-                                .resizable()
-                                .scaledToFill()
-                                .frame(width: geo.size.width, height: geo.size.height)
-                                .clipped()
-                        }
-                    }
+                if let image = story.image {
+                    PhotoLayer(image: image)
                 }
             }
             .frame(width: geo.size.width, height: geo.size.height)
+        }
+    }
+}
+
+/// A full-screen photo that fades in once loaded; shows nothing if it fails to load.
+private struct PhotoLayer: View {
+    let image: StoryImage
+
+    var body: some View {
+        GeometryReader { geo in
+            if let url = URL(string: image.url) {
+                AsyncImage(url: url, transaction: Transaction(animation: .easeIn(duration: 0.3))) { phase in
+                    if case .success(let picture) = phase {
+                        picture
+                            .resizable()
+                            .scaledToFill()
+                            .frame(width: geo.size.width, height: geo.size.height)
+                            .clipped()
+                    }
+                }
+            }
         }
     }
 }
@@ -237,7 +256,7 @@ private struct MetaRow: View {
                     .background(.white.opacity(0.2), in: Capsule())
             }
             if let image = story.image {
-                Text("Photo: \(image.credit)")
+                Text(image.creditLine)
                     .font(.caption2)
                     .foregroundStyle(.white.opacity(0.7))
                     .lineLimit(1)

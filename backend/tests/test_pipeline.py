@@ -61,7 +61,7 @@ def test_build_topic_links_sources_and_flags_blindspots(tmp_path):
         return generate.StoryDraft(
             headline="h", summary="s", key_facts=["f"], perspectives=[generate.Perspective(viewpoint="v", held_by="w")],
             framing_note="n", unknowns=[], why_it_matters="m", narration="spoken", key_figure="4%",
-            key_figure_label="rate", location="", article_ids=ids,
+            key_figure_label="rate", location="", photo_query="oil tanker", article_ids=ids,
         )
 
     draft = generate.TopicDraft(overview="o", intro_narration="intro", stories=[story(["A1", "A2"]), story(["A1", "A3"]), story(["A99"]), story(["A2"])])
@@ -109,3 +109,59 @@ def test_pick_image_prefers_center_outlet():
     assert generate.pick_image([left, center])["credit"] == "C"
     assert generate.pick_image([left, none])["url"] == "https://img/l.jpg"
     assert generate.pick_image([none]) is None
+
+
+
+# ---------- photos ----------
+
+import images  # noqa: E402
+
+
+def test_preview_image_in_html_reads_og_and_twitter_tags():
+    page = """<html><head><meta name="twitter:image" content="https://x/tw.jpg">
+    <meta content='https://x/og.jpg?a=1&amp;b=2' property='og:image'></head>"""
+    assert images.preview_image_in_html(page, "https://site/a") == "https://x/og.jpg?a=1&b=2"
+    assert images.preview_image_in_html('<meta property="og:image" content="/img/p.jpg">', "https://site/a/b") == "https://site/img/p.jpg"
+    assert images.preview_image_in_html('<meta property="og:image" content="http://insecure/p.jpg">', "https://s") is None
+    assert images.preview_image_in_html("<p>no tags</p>", "https://s") is None
+
+
+def test_pick_image_falls_back_to_article_preview_center_first():
+    left = fetch.Article("A1", Source("L", "u", "world", "left", "US"), "t", "s", "http://l", NOW)
+    center = fetch.Article("A2", Source("C", "u", "world", "center", "UK"), "t", "s", "http://c", NOW)
+    asked = []
+
+    def preview(url):
+        asked.append(url)
+        return "https://img/preview.jpg"
+
+    img = generate.pick_image([left, center], preview)
+    assert asked == ["http://c"] and img == {
+        "url": "https://img/preview.jpg", "credit": "C", "article_url": "http://c", "kind": "news"}
+    assert generate.pick_image([left], lambda url: None) is None
+
+
+def test_finish_images_fills_gaps_with_stock_and_sets_topic_photo():
+    news = {"url": "https://n/1.jpg", "credit": "BBC", "article_url": "x", "kind": "news"}
+    topics = [{"id": "world", "stories": [
+        {"id": "w1", "photo_query": "harbor", "image": None},
+        {"id": "w2", "photo_query": "skyline", "image": news},
+        {"id": "w3", "photo_query": None, "image": None},
+    ]}]
+    calls = []
+
+    def stock(query, exclude):
+        calls.append((query, set(exclude)))
+        return {"url": f"https://p/{query}.jpg", "credit": "Ann / Pexels", "article_url": "p", "kind": "stock"}
+
+    generate.finish_images(topics, stock=stock)
+    stories = topics[0]["stories"]
+    assert stories[0]["image"]["kind"] == "stock" and stories[2]["image"] is None
+    assert calls == [("harbor", {"https://n/1.jpg"})]
+    assert topics[0]["image"] == news  # intro prefers a real news photo
+
+
+def test_finish_images_without_key_changes_nothing_but_topic_photo():
+    topics = [{"id": "t", "stories": [{"id": "s", "photo_query": "x", "image": None}]}]
+    generate.finish_images(topics)
+    assert topics[0]["stories"][0]["image"] is None and topics[0]["image"] is None
