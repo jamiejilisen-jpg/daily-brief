@@ -1,7 +1,7 @@
 # Generate the Xcode project on your Mac with:  brew install xcodegen && xcodegen
 name: DailyBrief
 options:
-  bundleIdPrefix: com.example
+  bundleIdPrefix: com.jamiejilisen
   deploymentTarget:
     iOS: "17.0"
 targets:
@@ -11,7 +11,7 @@ targets:
     sources: [DailyBrief]
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.dailybrief   # change "com.example" to something unique to you
+        PRODUCT_BUNDLE_IDENTIFIER: com.jamiejilisen.dailybrief
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Daily Brief
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
