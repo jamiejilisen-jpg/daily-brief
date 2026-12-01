@@ -22,6 +22,13 @@ struct AboutView: View {
                 } header: {
                     Text("About lean labels")
                 }
+                Section {
+                    LabeledContent("Voice", value: Narrator.voiceDescription)
+                    Text("For a more natural voice, download a Premium English voice on your iPhone: Settings → Accessibility → Spoken Content → Voices → English. Then restart Daily Brief.")
+                        .font(.footnote)
+                } header: {
+                    Text("Narration")
+                }
                 if let edition {
                     Section("This edition") {
                         LabeledContent("Date", value: edition.date)

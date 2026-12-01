@@ -1,6 +1,6 @@
 # Daily Brief
 
-An iPhone app with an AI-written daily news briefing on **Markets & Economy**, **Geopolitics & World** and **Tech & Science**, built to be as neutral as possible.
+An iPhone app with an AI-written daily news briefing you swipe through like short videos: each story has a photo or designed card, is read aloud by the iPhone's voice with live captions, and moves on by itself. About 3–4 minutes per topic. It covers **Markets & Economy**, **Geopolitics & World** and **Tech & Science**, built to be as neutral as possible.
 
 ## How it stays neutral
 

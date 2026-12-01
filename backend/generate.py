@@ -25,6 +25,8 @@ from sources import SOURCES, TOPICS, lean_bucket
 
 MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-opus-5-5")
 STORIES_PER_TOPIC = int(os.environ.get("DAILY_BRIEF_STORIES", "6"))
+# ~150 spoken words per minute: 6 stories x ~90 words + intro is about 3.5-4 minutes per topic.
+NARRATION_WORDS = os.environ.get("DAILY_BRIEF_NARRATION_WORDS", "80-100")
 ARCHIVE_DAYS = 30
 
 
@@ -43,11 +45,16 @@ class StoryDraft(BaseModel):
     framing_note: str
     unknowns: list[str]
     why_it_matters: str
+    narration: str  # spoken script for the voice-over
+    key_figure: str  # e.g. "4.25%" or "" if none
+    key_figure_label: str  # e.g. "benchmark interest rate"
+    location: str  # main place, e.g. "Strait of Hormuz", or ""
     article_ids: list[str]
 
 
 class TopicDraft(BaseModel):
     overview: str
+    intro_narration: str
     stories: list[StoryDraft]
 
 
@@ -66,8 +73,13 @@ Your job:
    - framing_note: one or two sentences on how coverage differs between outlets: what each emphasizes, omits or how word choice differs. Name outlets. If coverage is consistent, say so. If only one side of the spectrum covered it, say that.
    - unknowns: what is not yet confirmed or remains disputed. Use an empty list if nothing material.
    - why_it_matters: one sentence on concrete consequences for ordinary people, markets or policy, without predicting outcomes as certain.
+   - narration: the script a news presenter reads aloud over this story, {words} words. Written for the ear: short sentences, plain words, numbers and symbols written the way they are spoken ("four point two five percent", "three billion dollars"), no parentheses, no URLs, no abbreviations a listener would not know. Cover what happened, the key facts, the main competing perspectives with attribution, and why it matters. Do not start with "In today's news" or similar filler; do not repeat the headline word for word. Same neutrality rules as everything else.
+   - key_figure: the single most informative number in the story, as it should appear on screen (for example "4.25%", "$3.1bn", "-2.4%"). Empty string if no number is central.
+   - key_figure_label: 2-5 words explaining key_figure (for example "benchmark interest rate"). Empty string if key_figure is empty.
+   - location: the main place the story is about, as short as possible (for example "Strait of Hormuz", "Madrid", "Global"). Empty string if not about a place.
    - article_ids: every article id you drew on for this story.
 4. overview: two sentences summarizing the day in this topic.
+5. intro_narration: one or two spoken sentences (under 35 words) introducing this topic's briefing, naming the main stories ahead, written for the ear.
 
 Neutrality rules, which override everything else:
 - Attribute every claim that is contested or comes from an interested party ("the ministry said", "critics argue").
@@ -94,7 +106,7 @@ def format_articles(articles: list[Article]) -> str:
 
 def draft_topic(client: anthropic.Anthropic, topic_id: str, articles: list[Article]) -> TopicDraft | None:
     """One Claude call per topic. Returns None if the model declined."""
-    system = SYSTEM_PROMPT.format(n=STORIES_PER_TOPIC, topic=TOPICS[topic_id])
+    system = SYSTEM_PROMPT.format(n=STORIES_PER_TOPIC, topic=TOPICS[topic_id], words=NARRATION_WORDS)
     user = (
         f"Topic: {TOPICS[topic_id]}\nArticles ({len(articles)}):\n\n{format_articles(articles)}\n\n"
         f"Write today's briefing for this topic."
@@ -133,6 +145,16 @@ def coverage_and_blindspot(sources: list[dict]) -> tuple[dict, str | None]:
     return coverage, None
 
 
+def pick_image(cited: list[Article]) -> dict | None:
+    """Photo for the story card. Prefer a center-rated outlet so the image choice
+    doesn't favor one side; otherwise the first cited article with a photo."""
+    with_images = [a for a in cited if a.image]
+    if not with_images:
+        return None
+    chosen = next((a for a in with_images if lean_bucket(a.source.lean) == "center"), with_images[0])
+    return {"url": chosen.image, "credit": chosen.source.name, "article_url": chosen.url}
+
+
 def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article]) -> dict:
     stories = []
     for i, s in enumerate(draft.stories, start=1):
@@ -163,12 +185,23 @@ def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article]) -> 
                 "framing_note": s.framing_note,
                 "unknowns": s.unknowns,
                 "why_it_matters": s.why_it_matters,
+                "narration": s.narration,
+                "key_figure": s.key_figure or None,
+                "key_figure_label": s.key_figure_label or None,
+                "location": s.location or None,
+                "image": pick_image(cited),
                 "coverage": coverage,
                 "blindspot": blindspot,
                 "sources": sources,
             }
         )
-    return {"id": topic_id, "title": TOPICS[topic_id], "overview": draft.overview, "stories": stories}
+    return {
+        "id": topic_id,
+        "title": TOPICS[topic_id],
+        "overview": draft.overview,
+        "intro_narration": draft.intro_narration,
+        "stories": stories,
+    }
 
 
 METHODOLOGY = (

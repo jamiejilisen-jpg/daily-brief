@@ -15,6 +15,7 @@ struct Topic: Codable, Hashable, Identifiable {
     let id: String
     let title: String
     let overview: String
+    let introNarration: String?
     let stories: [Story]
 
     /// "Markets & Economy" -> "Markets", for the topic picker.
@@ -32,9 +33,23 @@ struct Story: Codable, Hashable, Identifiable {
     let framingNote: String
     let unknowns: [String]
     let whyItMatters: String
+    let narration: String?
+    let keyFigure: String?
+    let keyFigureLabel: String?
+    let location: String?
+    let image: StoryImage?
     let coverage: Coverage
     let blindspot: String?
     let sources: [NewsSource]
+
+    /// What the narrator reads. Older editions have no script, so fall back to the summary.
+    var spokenText: String { narration ?? "\(headline). \(summary)" }
+}
+
+struct StoryImage: Codable, Hashable {
+    let url: String
+    let credit: String
+    let articleUrl: String
 }
 
 struct Perspective: Codable, Hashable, Identifiable {

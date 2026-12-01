@@ -6,7 +6,7 @@ struct DailyBriefApp: App {
 
     var body: some Scene {
         WindowGroup {
-            EditionView()
+            FeedView()
                 .environment(store)
         }
     }

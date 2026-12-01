@@ -27,6 +27,7 @@ class Article:
     summary: str
     url: str
     published: float | None  # unix seconds
+    image: str | None = None  # photo URL from the feed, if any
 
 
 @dataclass
@@ -58,6 +59,35 @@ def _published(entry) -> float | None:
     return None
 
 
+_IMG_SRC = re.compile(r"""<img[^>]+src=["']([^"']+)["']""", re.I)
+
+
+def _image(entry) -> str | None:
+    """Best photo URL the feed offers for an entry (https only)."""
+    candidates: list[tuple[int, str]] = []
+    for media in entry.get("media_content") or []:
+        url, medium, mime = media.get("url", ""), media.get("medium", ""), media.get("type", "")
+        if url and (medium == "image" or mime.startswith("image/") or (not medium and not mime)):
+            candidates.append((int(media.get("width") or 0), url))
+    for thumb in entry.get("media_thumbnail") or []:
+        if thumb.get("url"):
+            candidates.append((int(thumb.get("width") or 0), thumb["url"]))
+    for link in entry.get("links") or []:
+        if link.get("rel") == "enclosure" and link.get("type", "").startswith("image/") and link.get("href"):
+            candidates.append((0, link["href"]))
+    if not candidates:
+        html_parts = [entry.get("summary", "")] + [c.get("value", "") for c in entry.get("content") or []]
+        for part in html_parts:
+            match = _IMG_SRC.search(part or "")
+            if match:
+                candidates.append((0, html.unescape(match.group(1))))
+                break
+    for _, url in sorted(candidates, key=lambda c: -c[0]):
+        if url.startswith("https://"):
+            return url
+    return None
+
+
 def parse_feed(source: Source, content: bytes) -> list[dict]:
     feed = feedparser.parse(content)
     items = []
@@ -69,7 +99,9 @@ def parse_feed(source: Source, content: bytes) -> list[dict]:
         summary = clean_text(entry.get("summary", "") or entry.get("description", ""))
         if len(summary) > SUMMARY_CHARS:
             summary = summary[:SUMMARY_CHARS].rsplit(" ", 1)[0] + "…"
-        items.append({"title": title, "summary": summary, "url": url, "published": _published(entry)})
+        items.append(
+            {"title": title, "summary": summary, "url": url, "published": _published(entry), "image": _image(entry)}
+        )
     return items
 
 
@@ -122,6 +154,7 @@ def fetch_all(sources: list[Source], max_age_hours: float = 30, now: float | Non
                     summary=item["summary"],
                     url=item["url"],
                     published=item["published"],
+                    image=item["image"],
                 )
             )
             next_id += 1
