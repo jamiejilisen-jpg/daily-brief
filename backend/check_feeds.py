@@ -12,26 +12,8 @@ from sources import SOURCES, Source
 
 # Possible additions, tested alongside the current feeds. Lean labels are approximate
 # (AllSides / Ad Fontes style), as in sources.py.
-CANDIDATES = [
-    Source("CNN World", "http://rss.cnn.com/rss/edition_world.rss", "world", "lean_left", "US"),
-    Source("CNN Business", "http://rss.cnn.com/rss/money_latest.rss", "markets", "lean_left", "US"),
-    Source("CNN Tech", "http://rss.cnn.com/rss/edition_technology.rss", "tech", "lean_left", "US"),
-    Source("HuffPost World", "https://www.huffpost.com/section/world-news/feed", "world", "left", "US"),
-    Source("Vox", "https://www.vox.com/rss/index.xml", "world", "left", "US"),
-    Source("The Guardian Technology", "https://www.theguardian.com/uk/technology/rss", "tech", "left", "UK"),
-    Source("Washington Times World", "https://www.washingtontimes.com/rss/headlines/news/world/", "world", "lean_right", "US"),
-    Source("Washington Times Business", "https://www.washingtontimes.com/rss/headlines/news/business-economy/", "markets", "lean_right", "US"),
-    Source("Washington Times Tech", "https://www.washingtontimes.com/rss/headlines/culture/technology/", "tech", "lean_right", "US"),
-    Source("Washington Examiner", "https://www.washingtonexaminer.com/feed", "world", "lean_right", "US"),
-    Source("The Telegraph World", "https://www.telegraph.co.uk/news/world/rss.xml", "world", "lean_right", "UK"),
-    Source("The Telegraph Business", "https://www.telegraph.co.uk/business/rss.xml", "markets", "lean_right", "UK"),
-    Source("The Telegraph Technology", "https://www.telegraph.co.uk/technology/rss.xml", "tech", "lean_right", "UK"),
-    Source("National Review", "https://www.nationalreview.com/feed/", "world", "right", "US"),
-    Source("Reason", "https://reason.com/feed/", "tech", "lean_right", "US"),
-    Source("The Daily Signal", "https://www.dailysignal.com/feed/", "world", "right", "US"),
-    Source("Sky News World", "https://feeds.skynews.com/feeds/rss/world.xml", "world", "center", "UK"),
-    Source("Sky News Business", "https://feeds.skynews.com/feeds/rss/business.xml", "markets", "center", "UK"),
-    Source("Sky News Technology", "https://feeds.skynews.com/feeds/rss/technology.xml", "tech", "center", "UK"),
+CANDIDATES: list[Source] = [
+    # Add feeds here to test them before putting them in sources.py.
 ]
 
 

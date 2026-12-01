@@ -39,7 +39,8 @@ SOURCES: list[Source] = [
     Source("Fox Business Economy", "https://moxie.foxbusiness.com/google-publisher/economy.xml", "markets", "lean_right", "US"),
     Source("New York Post Business", "https://nypost.com/business/feed/", "markets", "lean_right", "US"),
     Source("NYT Business", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", "markets", "lean_left", "US"),
-    Source("The Independent Business", "https://www.independent.co.uk/news/business/rss", "markets", "lean_left", "UK"),
+    Source("The Telegraph Business", "https://www.telegraph.co.uk/business/rss.xml", "markets", "lean_right", "UK"),
+    Source("Sky News Business", "https://feeds.skynews.com/feeds/rss/business.xml", "markets", "center", "UK"),
     Source("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml", "markets", "center", "UK"),
     Source("DW Business", "https://rss.dw.com/rdf/rss-en-bus", "markets", "center", "EU"),
     # --- Geopolitics & world ---
@@ -50,7 +51,9 @@ SOURCES: list[Source] = [
     Source("France 24", "https://www.france24.com/en/rss", "world", "center", "EU"),
     Source("NPR World", "https://feeds.npr.org/1004/rss.xml", "world", "lean_left", "US"),
     Source("NYT World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "world", "lean_left", "US"),
-    Source("The Independent World", "https://www.independent.co.uk/news/world/rss", "world", "lean_left", "UK"),
+    Source("CNN World", "http://rss.cnn.com/rss/edition_world.rss", "world", "lean_left", "US"),
+    Source("HuffPost World", "https://www.huffpost.com/section/world-news/feed", "world", "left", "US"),
+    Source("Washington Examiner", "https://www.washingtonexaminer.com/feed", "world", "lean_right", "US"),
     Source("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "world", "lean_left", "Middle East"),
     Source("Fox News World", "https://moxie.foxnews.com/google-publisher/world.xml", "world", "right", "US"),
     Source("New York Post World", "https://nypost.com/world-news/feed/", "world", "lean_right", "US"),
@@ -64,10 +67,10 @@ SOURCES: list[Source] = [
     Source("The Verge", "https://www.theverge.com/rss/index.xml", "tech", "lean_left", "US"),
     Source("NYT Technology", "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "tech", "lean_left", "US"),
     Source("NPR Science", "https://feeds.npr.org/1007/rss.xml", "tech", "lean_left", "US"),
-    Source("The Independent Tech", "https://www.independent.co.uk/tech/rss", "tech", "lean_left", "UK"),
+    Source("CNN Tech", "http://rss.cnn.com/rss/edition_technology.rss", "tech", "lean_left", "US"),
     Source("Fox News Tech", "https://moxie.foxnews.com/google-publisher/tech.xml", "tech", "right", "US"),
     Source("Fox News Science", "https://moxie.foxnews.com/google-publisher/science.xml", "tech", "right", "US"),
-    Source("New York Post Tech", "https://nypost.com/tech/feed/", "tech", "lean_right", "US"),
+    Source("The Telegraph Technology", "https://www.telegraph.co.uk/technology/rss.xml", "tech", "lean_right", "UK"),
 ]
 
 
