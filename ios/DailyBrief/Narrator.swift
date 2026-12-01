@@ -1,8 +1,9 @@
 import AVFoundation
 import Observation
 
-/// Reads stories aloud with the built-in iOS voice and reports which word is being
-/// spoken, so the caption bar can highlight it.
+/// Reads feed items aloud. Plays the recorded voice-over when the edition has one;
+/// otherwise (or if the recording can't load) uses the iPhone's built-in voice.
+/// Publishes which word is being spoken so the caption bar can highlight it.
 @MainActor
 @Observable
 final class Narrator {
@@ -17,46 +18,65 @@ final class Narrator {
 
     static let rates: [Float] = [1.0, 1.25, 1.5]
 
+    // Built-in voice
     @ObservationIgnored private let synthesizer = AVSpeechSynthesizer()
     @ObservationIgnored private let delegate = SpeechDelegate()
     @ObservationIgnored private var utteranceID: ObjectIdentifier?
     @ObservationIgnored private var offset = 0
     @ObservationIgnored private var restartOnResume = false
 
+    // Recorded voice-over
+    @ObservationIgnored private var player: AVPlayer?
+    @ObservationIgnored private var timeObserver: Any?
+    @ObservationIgnored private var endObserver: NSObjectProtocol?
+    @ObservationIgnored private var statusObservation: NSKeyValueObservation?
+    @ObservationIgnored private var wordStarts: [NSRange] = []
+
     init() {
         synthesizer.delegate = delegate
         delegate.onWord = { [weak self] id, range in self?.handleWord(id, range) }
-        delegate.onFinish = { [weak self] id in self?.handleFinish(id) }
+        delegate.onFinish = { [weak self] id in self?.handleSpeechFinish(id) }
         // Plays even with the silent switch on, and lowers other audio while speaking.
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
     }
 
-    func play(_ text: String, id: String) {
+    func play(_ text: String, id: String, audioURL: URL?) {
+        stopEngines()
         currentID = id
         self.text = text
         spokenRange = nil
         isPaused = false
         restartOnResume = false
-        start(from: 0)
+        if let audioURL {
+            startRecording(audioURL)
+        } else {
+            startSpeech(from: 0)
+        }
     }
 
     func togglePause() {
-        isPaused ? resume() : pause()
+        if isPaused { resume() } else { pause() }
     }
 
     func pause() {
         guard currentID != nil, !isPaused else { return }
-        synthesizer.pauseSpeaking(at: .word)
+        if let player {
+            player.pause()
+        } else {
+            synthesizer.pauseSpeaking(at: .word)
+        }
         isPaused = true
     }
 
     func resume() {
         guard currentID != nil, isPaused else { return }
         isPaused = false
-        if restartOnResume || !synthesizer.isPaused {
+        if let player {
+            player.playImmediately(atRate: rate)
+        } else if restartOnResume || !synthesizer.isPaused {
             restartOnResume = false
-            start(from: spokenRange?.location ?? 0)
+            startSpeech(from: spokenRange?.location ?? 0)
         } else {
             synthesizer.continueSpeaking()
         }
@@ -66,22 +86,108 @@ final class Narrator {
         let index = Self.rates.firstIndex(of: rate) ?? 0
         rate = Self.rates[(index + 1) % Self.rates.count]
         guard currentID != nil else { return }
-        if isPaused {
+        if let player {
+            player.defaultRate = rate
+            if !isPaused { player.rate = rate }
+        } else if isPaused {
             restartOnResume = true // apply the new speed when playback resumes
         } else {
-            start(from: spokenRange?.location ?? 0)
+            startSpeech(from: spokenRange?.location ?? 0)
         }
     }
 
     func stop() {
-        synthesizer.stopSpeaking(at: .immediate)
-        utteranceID = nil
+        stopEngines()
         currentID = nil
         spokenRange = nil
         isPaused = false
     }
 
-    private func start(from location: Int) {
+    // MARK: Recorded voice-over
+
+    private func startRecording(_ url: URL) {
+        wordStarts = Self.wordRanges(in: text)
+        let item = AVPlayerItem(url: url)
+        item.audioTimePitchAlgorithm = .timeDomain // natural-sounding speech at 1.25x / 1.5x
+        let player = AVPlayer(playerItem: item)
+        player.defaultRate = rate
+        self.player = player
+
+        timeObserver = player.addPeriodicTimeObserver(
+            forInterval: CMTime(seconds: 0.12, preferredTimescale: 600), queue: .main
+        ) { [weak self] time in
+            MainActor.assumeIsolated { self?.updateCaption(at: time) }
+        }
+        endObserver = NotificationCenter.default.addObserver(
+            forName: AVPlayerItem.didPlayToEndTimeNotification, object: item, queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { self?.handleRecordingFinish() }
+        }
+        statusObservation = item.observe(\.status) { [weak self] item, _ in
+            guard item.status == .failed else { return }
+            Task { @MainActor in self?.fallBackToSpeech() }
+        }
+        player.playImmediately(atRate: rate)
+    }
+
+    /// Captions for recordings: estimate the spoken word from playback progress.
+    private func updateCaption(at time: CMTime) {
+        guard let duration = player?.currentItem?.duration, duration.isNumeric, duration.seconds > 0,
+              !wordStarts.isEmpty else { return }
+        let progress = min(max(time.seconds / duration.seconds, 0), 1)
+        let target = Int(progress * Double((text as NSString).length))
+        let word = wordStarts.last { $0.location <= target } ?? wordStarts[0]
+        if spokenRange != word { spokenRange = word }
+    }
+
+    private func handleRecordingFinish() {
+        guard let finished = currentID else { return }
+        stopEngines()
+        onFinish?(finished)
+    }
+
+    /// The recording couldn't load (offline, missing file): read the item with the built-in voice.
+    private func fallBackToSpeech() {
+        guard player != nil, currentID != nil else { return }
+        stopEngines()
+        if !isPaused { startSpeech(from: 0) } else { restartOnResume = true }
+    }
+
+    private func stopEngines() {
+        synthesizer.stopSpeaking(at: .immediate)
+        utteranceID = nil
+        if let player {
+            player.pause()
+            if let timeObserver { player.removeTimeObserver(timeObserver) }
+        }
+        if let endObserver { NotificationCenter.default.removeObserver(endObserver) }
+        statusObservation?.invalidate()
+        player = nil
+        timeObserver = nil
+        endObserver = nil
+        statusObservation = nil
+    }
+
+    static func wordRanges(in text: String) -> [NSRange] {
+        var ranges: [NSRange] = []
+        let ns = text as NSString
+        var location = 0
+        while location < ns.length {
+            let rest = NSRange(location: location, length: ns.length - location)
+            let start = ns.rangeOfCharacter(from: .whitespacesAndNewlines.inverted, options: [], range: rest)
+            guard start.location != NSNotFound else { break }
+            let afterStart = NSRange(location: start.location, length: ns.length - start.location)
+            let end = ns.rangeOfCharacter(from: .whitespacesAndNewlines, options: [], range: afterStart)
+            let endLocation = end.location == NSNotFound ? ns.length : end.location
+            ranges.append(NSRange(location: start.location, length: endLocation - start.location))
+            location = endLocation
+        }
+        return ranges
+    }
+
+    // MARK: Built-in voice
+
+    private func startSpeech(from location: Int) {
         synthesizer.stopSpeaking(at: .immediate)
         let full = text as NSString
         guard location < full.length else { return }
@@ -99,7 +205,7 @@ final class Narrator {
         spokenRange = NSRange(location: range.location + offset, length: range.length)
     }
 
-    private func handleFinish(_ id: ObjectIdentifier) {
+    private func handleSpeechFinish(_ id: ObjectIdentifier) {
         guard id == utteranceID, let finished = currentID else { return }
         utteranceID = nil
         onFinish?(finished)

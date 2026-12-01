@@ -4,13 +4,24 @@ import Foundation
 enum FeedItem: Identifiable, Hashable {
     case intro(Topic)
     case story(Story, topicID: String, index: Int, count: Int)
-    case end
+    case end(text: String, audio: AudioClip?)
+
+    static let defaultOutro = "That's your Daily Brief for today. Check the sources on each story for the full reporting."
 
     var id: String {
         switch self {
         case .intro(let topic): "intro-\(topic.id)"
         case .story(let story, _, _, _): story.id
         case .end: "end"
+        }
+    }
+
+    /// Pre-recorded voice-over, if the edition has one; otherwise the iPhone voice reads `spokenText`.
+    var audio: AudioClip? {
+        switch self {
+        case .intro(let topic): topic.introAudio
+        case .story(let story, _, _, _): story.audio
+        case .end(_, let audio): audio
         }
     }
 
@@ -26,7 +37,7 @@ enum FeedItem: Identifiable, Hashable {
         switch self {
         case .intro(let topic): topic.introNarration ?? "\(topic.title). \(topic.overview)"
         case .story(let story, _, _, _): story.spokenText
-        case .end: "That's your Daily Brief for today. Check the sources on each story for the full reporting."
+        case .end(let text, _): text
         }
     }
 
@@ -39,7 +50,7 @@ enum FeedItem: Identifiable, Hashable {
                 items.append(.story(story, topicID: topic.id, index: index + 1, count: topic.stories.count))
             }
         }
-        items.append(.end)
+        items.append(.end(text: edition.outroNarration ?? defaultOutro, audio: edition.outroAudio))
         return items
     }
 }

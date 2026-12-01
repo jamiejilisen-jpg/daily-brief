@@ -50,6 +50,27 @@ cd ios && xcodegen && open DailyBrief.xcodeproj
 ```
 The edition URL is set in `ios/DailyBrief/AppConfig.swift`. Select an iPhone simulator and press Run. To install on your own phone, choose your Apple ID team under **Signing & Capabilities**. Until the URL is set, the app shows the bundled sample edition.
 
+## Natural voices (optional)
+
+Without this, the app reads stories with the iPhone's built-in voice. With it, the daily job records each item with two presenters who take turns, and the app plays those recordings (falling back to the iPhone voice if a recording is missing). Audio is published with the website but never committed, so the repository stays small.
+
+**One-time switch (required once the workflow publishes audio):** in **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+Settings go in **Settings → Secrets and variables → Actions**. *Variables* tab for plain settings, *Secrets* tab for keys.
+
+**ElevenLabs** (most natural, about $1.20/day per language)
+- Variable `TTS_PROVIDER` = `elevenlabs`
+- Secret `ELEVENLABS_API_KEY` = your key (elevenlabs.io → Developers → API Keys)
+- Variables `TTS_VOICE_A` and `TTS_VOICE_B` = two voice IDs from the ElevenLabs voice library (open a voice → "Copy voice ID"). ElevenLabs' old default voices expire at the end of 2026, so pick voices from the library.
+- Optional variable `ELEVENLABS_MODEL` (default `eleven_multilingual_v2`)
+
+**Google Cloud, Chirp 3 HD** (very natural, about $0.35/day per language)
+- Variable `TTS_PROVIDER` = `google`
+- Secret `GOOGLE_TTS_CREDENTIALS` = the full JSON of a service-account key for a Google Cloud project with the Text-to-Speech API enabled
+- Optional variables `TTS_VOICE_A` / `TTS_VOICE_B` (default `en-US-Chirp3-HD-Kore` and `en-US-Chirp3-HD-Charon`)
+
+Remove the `TTS_PROVIDER` variable to switch back to the iPhone voice.
+
 ## Running the backend locally
 
 ```bash

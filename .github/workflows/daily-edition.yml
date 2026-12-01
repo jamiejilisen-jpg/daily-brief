@@ -6,7 +6,9 @@ on:
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 
 permissions:
-  contents: write            # to commit the new edition
+  contents: write            # to commit the new edition text
+  pages: write               # to publish the site (edition + audio)
+  id-token: write            # required by the Pages deployment
 
 concurrency:
   group: daily-edition
@@ -15,7 +17,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +43,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python generate.py --out ../docs
 
-      - name: Commit edition
+      - name: Commit edition text
         run: |
           git config user.name "daily-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,3 +51,26 @@ jobs:
           git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -m "Edition $(date -u +%Y-%m-%d)"
           git push
+
+      # Audio is published with the site but never committed, so the repo stays small.
+      - name: Generate voice-over
+        working-directory: backend
+        env:
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
+          TTS_VOICE_A: ${{ vars.TTS_VOICE_A }}
+          TTS_VOICE_B: ${{ vars.TTS_VOICE_B }}
+          ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GOOGLE_TTS_CREDENTIALS: ${{ secrets.GOOGLE_TTS_CREDENTIALS }}
+        run: |
+          rm -rf ../site && cp -r ../docs ../site
+          python tts.py --site ../site
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -9,6 +9,16 @@ struct Edition: Codable, Hashable {
     let isSample: Bool
     let methodology: String
     let topics: [Topic]
+    let outroNarration: String?
+    let outroAudio: AudioClip?
+}
+
+/// A pre-recorded voice-over clip. `url` is relative to the edition's address.
+struct AudioClip: Codable, Hashable {
+    let url: String
+    let presenter: String?
+
+    var resolvedURL: URL? { AppConfig.resolve(url) }
 }
 
 struct Topic: Codable, Hashable, Identifiable {
@@ -16,6 +26,7 @@ struct Topic: Codable, Hashable, Identifiable {
     let title: String
     let overview: String
     let introNarration: String?
+    let introAudio: AudioClip?
     let stories: [Story]
 
     /// "Markets & Economy" -> "Markets", for the topic picker.
@@ -38,6 +49,7 @@ struct Story: Codable, Hashable, Identifiable {
     let keyFigureLabel: String?
     let location: String?
     let image: StoryImage?
+    let audio: AudioClip?
     let coverage: Coverage
     let blindspot: String?
     let sources: [NewsSource]

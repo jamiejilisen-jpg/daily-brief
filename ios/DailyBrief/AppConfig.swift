@@ -10,4 +10,9 @@ enum AppConfig {
     static var editionURL: URL? {
         editionURLString.contains("YOUR-GITHUB-USERNAME") ? nil : URL(string: editionURLString)
     }
+
+    /// Turns a path from the edition (e.g. "audio/2026-12-01/markets-1.mp3") into a full URL.
+    static func resolve(_ path: String) -> URL? {
+        URL(string: path, relativeTo: editionURL)?.absoluteURL
+    }
 }
