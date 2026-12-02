@@ -264,30 +264,44 @@ private struct TopBar: View {
                     .background(.orange.opacity(0.85), in: Capsule())
                     .foregroundStyle(.black)
             } else if let updatedAt {
-                // Re-evaluated every minute, so "5 minutes ago" keeps counting.
-                TimelineView(.periodic(from: .now, by: 60)) { context in
-                    UpdatedLabel(updatedAt: updatedAt, now: context.date)
-                }
+                UpdatedLabel(updatedAt: updatedAt)
             }
         }
         .shadow(color: .black.opacity(0.5), radius: 6)
     }
 }
 
-/// "Updated 2 hours ago"; turns orange when an edition seems to have been missed.
+/// "Updated 2 hours ago", shown for a few seconds when the app opens or a new edition
+/// arrives, then faded out. Orange when an edition seems to have been missed.
 private struct UpdatedLabel: View {
     let updatedAt: Date
-    let now: Date
+
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var visible = false
+    @State private var shownAt = Date()
 
     /// Editions come every 6 hours; older than this means one did not arrive.
     static let staleAfter: TimeInterval = 9 * 3600
+    static let showFor: Duration = .seconds(3)
 
     var body: some View {
-        let stale = now.timeIntervalSince(updatedAt) > Self.staleAfter
+        let stale = shownAt.timeIntervalSince(updatedAt) > Self.staleAfter
         let relative = updatedAt.formatted(.relative(presentation: .named, unitsStyle: .wide))
         Label("Updated \(relative)", systemImage: stale ? "exclamationmark.circle" : "clock")
             .font(.caption2.weight(.medium))
             .foregroundStyle(stale ? Color.orange : Color.white.opacity(0.7))
             .accessibilityLabel(stale ? "News may be out of date. Updated \(relative)" : "Updated \(relative)")
+            .opacity(visible ? 1 : 0)
+            .task(id: updatedAt) { await flash() }
+            .onChange(of: scenePhase) { _, phase in
+                if phase == .active { Task { await flash() } }
+            }
+    }
+
+    private func flash() async {
+        shownAt = Date()
+        withAnimation(.easeIn(duration: 0.2)) { visible = true }
+        try? await Task.sleep(for: Self.showFor)
+        withAnimation(.easeOut(duration: 0.6)) { visible = false }
     }
 }
