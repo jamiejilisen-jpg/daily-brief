@@ -3,8 +3,13 @@ name: Daily edition
 on:
   schedule:
     # Three editions a day, ready just before 06:00, 12:00 and 18:00 Dutch winter time
-    # (an hour later in summer). Times are UTC; GitHub may start scheduled runs late.
+    # (an hour later in summer). Times are UTC; GitHub may start scheduled runs late
+    # or occasionally skip one.
     - cron: "31 4,10,16 * * *"
+    # Backup runs 35 minutes later. A scheduled run that finds an edition made in the
+    # last 100 minutes stops straight away (no cost), so this only matters when the
+    # main run was skipped or started very late.
+    - cron: "6 5,11,17 * * *"
   workflow_dispatch:          # lets you run it by hand from the Actions tab
     inputs:
       publish_only:
@@ -25,24 +30,51 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      skip: ${{ steps.fresh.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip if this edition was already made
+        id: fresh
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          skip = False
+          if os.environ["EVENT"] == "schedule":
+              try:
+                  made = json.load(open("docs/edition.json"))["generated_at"]
+                  age = (datetime.now(timezone.utc) - datetime.fromisoformat(made)).total_seconds() / 60
+                  skip = age < 100
+                  print(f"Latest edition is {age:.0f} minutes old.")
+              except Exception as exc:
+                  print(f"Could not read the latest edition ({exc}); making a new one.")
+          print("Skipping: an edition was made recently." if skip else "Making a new edition.")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"skip={'true' if skip else 'false'}\n")
+          PY
+
       - uses: actions/setup-python@v5
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: backend/requirements.txt
 
       - name: Install
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
         run: pip install -r backend/requirements.txt pytest
 
       - name: Test
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
         working-directory: backend
         run: python -m pytest -q tests
 
       - name: Generate edition
-        if: ${{ !inputs.publish_only }}
+        if: ${{ steps.fresh.outputs.skip != 'true' && !inputs.publish_only }}
         working-directory: backend
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -50,17 +82,19 @@ jobs:
         run: python generate.py --out ../docs
 
       - name: Commit edition text
-        if: ${{ !inputs.publish_only }}
+        if: ${{ steps.fresh.outputs.skip != 'true' && !inputs.publish_only }}
         run: |
           git config user.name "daily-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
           git diff --cached --quiet && { echo "No changes"; exit 0; }
-          git commit -m "Edition $(date -u +%Y-%m-%d)"
+          git commit -m "Edition $(date -u +%Y-%m-%d %H:%M) UTC"
+          git pull --rebase origin main   # code may have been pushed while this ran
           git push
 
       # Audio is published with the site but never committed, so the repo stays small.
       - name: Generate voice-over
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
         working-directory: backend
         env:
           TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
@@ -75,13 +109,15 @@ jobs:
           python tts.py --site ../site
 
       - uses: actions/configure-pages@v5
-
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ steps.fresh.outputs.skip != 'true' }}
         with:
           path: site
 
   deploy:
     needs: build
+    if: ${{ needs.build.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:

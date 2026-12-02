@@ -161,4 +161,7 @@ extension JSONDecoder {
 extension Edition {
     /// Identifies this edition for saved stories; there can be several editions a day.
     var key: String { editionId ?? date }
+
+    /// When this edition was made.
+    var generatedDate: Date? { ISO8601DateFormatter().date(from: generatedAt) }
 }

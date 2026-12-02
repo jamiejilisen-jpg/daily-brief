@@ -49,8 +49,9 @@ struct FeedView: View {
                     topics: store.edition?.topics ?? [],
                     currentTopicID: currentItem?.topicID,
                     isSample: store.edition?.isSample ?? false,
-                    onSelectTopic: { topicID in jump(to: "intro-\(topicID)") },
+                    updatedAt: store.edition?.generatedDate,
                     savedCount: saved.items.count,
+                    onSelectTopic: { topicID in jump(to: "intro-\(topicID)") },
                     onShowSaved: { showingSaved = true },
                     onShowList: { showingList = true },
                     onShowAbout: { showingAbout = true }
@@ -205,6 +206,7 @@ private struct TopBar: View {
     let topics: [Topic]
     let currentTopicID: String?
     let isSample: Bool
+    let updatedAt: Date?
     let savedCount: Int
     let onSelectTopic: (String) -> Void
     let onShowSaved: () -> Void
@@ -261,8 +263,31 @@ private struct TopBar: View {
                     .padding(.vertical, 3)
                     .background(.orange.opacity(0.85), in: Capsule())
                     .foregroundStyle(.black)
+            } else if let updatedAt {
+                // Re-evaluated every minute, so "5 minutes ago" keeps counting.
+                TimelineView(.periodic(from: .now, by: 60)) { context in
+                    UpdatedLabel(updatedAt: updatedAt, now: context.date)
+                }
             }
         }
         .shadow(color: .black.opacity(0.5), radius: 6)
+    }
+}
+
+/// "Updated 2 hours ago"; turns orange when an edition seems to have been missed.
+private struct UpdatedLabel: View {
+    let updatedAt: Date
+    let now: Date
+
+    /// Editions come every 6 hours; older than this means one did not arrive.
+    static let staleAfter: TimeInterval = 9 * 3600
+
+    var body: some View {
+        let stale = now.timeIntervalSince(updatedAt) > Self.staleAfter
+        let relative = updatedAt.formatted(.relative(presentation: .named, unitsStyle: .wide))
+        Label("Updated \(relative)", systemImage: stale ? "exclamationmark.circle" : "clock")
+            .font(.caption2.weight(.medium))
+            .foregroundStyle(stale ? Color.orange : Color.white.opacity(0.7))
+            .accessibilityLabel(stale ? "News may be out of date. Updated \(relative)" : "Updated \(relative)")
     }
 }
