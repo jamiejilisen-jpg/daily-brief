@@ -2,7 +2,9 @@ name: Daily edition
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # every day at 10:17 UTC (about 5am US Eastern). Change to suit you.
+    # Three editions a day, ready just before 06:00, 12:00 and 18:00 Dutch winter time
+    # (an hour later in summer). Times are UTC; GitHub may start scheduled runs late.
+    - cron: "31 4,10,16 * * *"
   workflow_dispatch:          # lets you run it by hand from the Actions tab
     inputs:
       publish_only:

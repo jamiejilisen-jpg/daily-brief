@@ -6,10 +6,11 @@ struct SavedStory: Codable, Identifiable, Hashable {
     let story: Story
     let topicTitle: String
     let editionDate: String
+    /// Which edition it came from ("2026-12-02-0531"); story ids repeat in every edition.
+    let editionKey: String?
     let savedAt: Date
 
-    /// Story ids repeat every day ("markets-1"), so the edition date is part of the key.
-    var id: String { SavedStore.key(story, editionDate) }
+    var id: String { SavedStore.key(story, editionKey ?? editionDate) }
 }
 
 /// Saved stories, stored on this phone only.
@@ -31,18 +32,20 @@ final class SavedStore {
         }
     }
 
-    nonisolated static func key(_ story: Story, _ date: String) -> String { "\(date)/\(story.id)" }
+    nonisolated static func key(_ story: Story, _ editionKey: String) -> String { "\(editionKey)/\(story.id)" }
 
-    func isSaved(_ story: Story, date: String) -> Bool {
-        items.contains { $0.id == Self.key(story, date) }
+    func isSaved(_ story: Story, editionKey: String) -> Bool {
+        items.contains { $0.id == Self.key(story, editionKey) }
     }
 
-    func toggle(_ story: Story, topicTitle: String, date: String) {
-        let key = Self.key(story, date)
+    func toggle(_ story: Story, topicTitle: String, date: String, editionKey: String) {
+        let key = Self.key(story, editionKey)
         if let index = items.firstIndex(where: { $0.id == key }) {
             items.remove(at: index)
         } else {
-            items.insert(SavedStory(story: story, topicTitle: topicTitle, editionDate: date, savedAt: .now), at: 0)
+            let item = SavedStory(story: story, topicTitle: topicTitle, editionDate: date,
+                                  editionKey: editionKey, savedAt: .now)
+            items.insert(item, at: 0)
         }
         persist()
     }

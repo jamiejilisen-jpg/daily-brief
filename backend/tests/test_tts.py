@@ -25,6 +25,7 @@ class FakeProvider:
 def edition():
     return {
         "date": "2026-12-01",
+        "edition_id": "2026-12-01-0531",
         "topics": [
             {"id": "markets", "intro_narration": "Intro M.", "stories": [
                 {"id": "markets-1", "narration": "Story M1."}, {"id": "markets-2", "narration": "Story M2."}]},
@@ -43,11 +44,11 @@ def test_presenters_alternate_in_feed_order_and_files_are_written(tmp_path):
         ("Intro W.", "voiceB"), ("Story W1.", "voiceA"), (tts.OUTRO, "voiceB"),
     ])
     m = e["topics"][0]
-    assert m["intro_audio"] == {"url": "audio/2026-12-01/intro-markets.mp3", "presenter": "A"}
+    assert m["intro_audio"] == {"url": "audio/2026-12-01-0531/intro-markets.mp3", "presenter": "A"}
     assert m["stories"][0]["audio"]["presenter"] == "B"
     assert "audio" not in e["topics"][1]["stories"][1]
-    assert e["outro_audio"]["url"] == "audio/2026-12-01/outro.mp3"
-    assert (tmp_path / "audio/2026-12-01/markets-1.mp3").read_bytes() == b"MP3Story M1."
+    assert e["outro_audio"]["url"] == "audio/2026-12-01-0531/outro.mp3"
+    assert (tmp_path / "audio/2026-12-01-0531/markets-1.mp3").read_bytes() == b"MP3Story M1."
     assert e["diagnostics"]["failed_audio"] == {}
 
 

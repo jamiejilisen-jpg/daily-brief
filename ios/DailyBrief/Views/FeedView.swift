@@ -130,7 +130,8 @@ struct FeedView: View {
 
         switch item {
         case .intro(let topic):
-            IntroPage(topic: topic, date: store.edition?.date ?? "", caption: caption)
+            IntroPage(topic: topic, date: store.edition?.date ?? "",
+                      editionLabel: store.edition?.editionLabel, caption: caption)
                 .contentShape(Rectangle())
                 .onTapGesture { narrator.togglePause() }
         case .story(let story, let topicID, let index, let count):
@@ -169,13 +170,13 @@ struct FeedView: View {
     }
 
     private func isSaved(_ story: Story) -> Bool {
-        saved.isSaved(story, date: store.edition?.date ?? "")
+        saved.isSaved(story, editionKey: store.edition?.key ?? "")
     }
 
     private func toggleSave(_ story: Story) {
         guard let edition = store.edition else { return }
         let topic = edition.topics.first { $0.stories.contains(story) }
-        saved.toggle(story, topicTitle: topic?.title ?? "", date: edition.date)
+        saved.toggle(story, topicTitle: topic?.title ?? "", date: edition.date, editionKey: edition.key)
     }
 
     /// Fetch the next few pages' photos now, so they are ready when you swipe.

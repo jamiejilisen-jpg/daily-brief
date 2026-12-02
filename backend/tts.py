@@ -262,7 +262,8 @@ def clips_in_feed_order(edition: dict) -> list[tuple[str, dict, str, str]]:
 
 
 def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> dict:
-    folder = Path("audio") / edition["date"]
+    # Each edition gets its own folder, so a phone never mixes up morning and evening audio.
+    folder = Path("audio") / edition.get("edition_id", edition["date"])
     (site / folder).mkdir(parents=True, exist_ok=True)
     clips = clips_in_feed_order(edition)
 

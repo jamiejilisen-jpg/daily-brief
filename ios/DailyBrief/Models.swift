@@ -4,6 +4,10 @@ import Foundation
 
 struct Edition: Codable, Hashable {
     let date: String
+    /// Unique per edition, e.g. "2026-12-02-0531" (older editions: none).
+    let editionId: String?
+    /// "Morning edition", "Midday edition" or "Evening edition".
+    let editionLabel: String?
     let generatedAt: String
     let model: String
     let isSample: Bool
@@ -152,4 +156,9 @@ extension JSONDecoder {
         decoder.keyDecodingStrategy = .convertFromSnakeCase
         return decoder
     }()
+}
+
+extension Edition {
+    /// Identifies this edition for saved stories; there can be several editions a day.
+    var key: String { editionId ?? date }
 }

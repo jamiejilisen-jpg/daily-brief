@@ -15,6 +15,7 @@ import json
 import os
 import sys
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import anthropic
@@ -29,7 +30,8 @@ MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-opus-5-5")
 STORIES_PER_TOPIC = int(os.environ.get("DAILY_BRIEF_STORIES", "6"))
 # ~150 spoken words per minute: 6 stories x ~90 words + intro is about 3.5-4 minutes per topic.
 NARRATION_WORDS = os.environ.get("DAILY_BRIEF_NARRATION_WORDS", "80-100")
-ARCHIVE_DAYS = 30
+ARCHIVE_EDITIONS = 90  # three editions a day, about a month
+LOCAL_TZ = ZoneInfo("Europe/Amsterdam")  # editions are named by this clock
 
 
 # ---------- What Claude must return (enforced by structured outputs) ----------
@@ -108,13 +110,22 @@ def format_articles(articles: list[Article]) -> str:
     return "\n".join(lines)
 
 
-def draft_topic(client: anthropic.Anthropic, topic_id: str, articles: list[Article]) -> TopicDraft | None:
-    """One Claude call per topic. Returns None if the model declined."""
+def draft_topic(
+    client: anthropic.Anthropic, topic_id: str, articles: list[Article], earlier: list[str] | None = None
+) -> TopicDraft | None:
+    """One Claude call per topic. Returns None if the model declined.
+    `earlier` holds headlines already covered in an earlier edition today."""
     system = SYSTEM_PROMPT.format(n=STORIES_PER_TOPIC, topic=TOPICS[topic_id], words=NARRATION_WORDS)
-    user = (
-        f"Topic: {TOPICS[topic_id]}\nArticles ({len(articles)}):\n\n{format_articles(articles)}\n\n"
-        f"Write today's briefing for this topic."
-    )
+    user = f"Topic: {TOPICS[topic_id]}\nArticles ({len(articles)}):\n\n{format_articles(articles)}\n\n"
+    if earlier:
+        listed = "\n".join(f"- {h}" for h in earlier)
+        user += (
+            "An earlier edition today already covered these stories:\n"
+            f"{listed}\n\n"
+            "Prefer stories that are new since then. Include an earlier story again only if there "
+            "is a significant new development, and then lead with what is new.\n\n"
+        )
+    user += "Write the briefing for this topic."
     # Streaming avoids HTTP timeouts on long outputs. `fallbacks: "default"` lets the
     # API retry on another model automatically if a safety classifier declines.
     with client.beta.messages.stream(
@@ -266,13 +277,35 @@ def write_edition(edition: dict, out_dir: Path) -> None:
     archive.mkdir(parents=True, exist_ok=True)
     payload = json.dumps(edition, ensure_ascii=False, indent=2)
     (out_dir / "edition.json").write_text(payload, encoding="utf-8")
-    (archive / f"{edition['date']}.json").write_text(payload, encoding="utf-8")
+    (archive / f"{edition['edition_id']}.json").write_text(payload, encoding="utf-8")
 
-    dated = sorted((p for p in archive.glob("????-??-??.json")), reverse=True)
-    for old in dated[ARCHIVE_DAYS:]:
+    saved = sorted((p for p in archive.glob("????-??-??*.json")), reverse=True)
+    for old in saved[ARCHIVE_EDITIONS:]:
         old.unlink()
-    index = [p.stem for p in dated[:ARCHIVE_DAYS]]
-    (archive / "index.json").write_text(json.dumps({"dates": index}, indent=2), encoding="utf-8")
+    index = [p.stem for p in saved[:ARCHIVE_EDITIONS]]
+    (archive / "index.json").write_text(json.dumps({"editions": index}, indent=2), encoding="utf-8")
+
+
+def edition_names(now: datetime) -> dict:
+    """Date, unique id and label ("Morning edition"...) by the Dutch clock."""
+    local = now.astimezone(LOCAL_TZ)
+    label = "Morning" if local.hour < 10 else "Midday" if local.hour < 15 else "Evening"
+    return {
+        "date": local.strftime("%Y-%m-%d"),
+        "edition_id": local.strftime("%Y-%m-%d-%H%M"),
+        "edition_label": f"{label} edition",
+    }
+
+
+def earlier_headlines(out_dir: Path, date: str) -> dict[str, list[str]]:
+    """Headlines per topic from the previous edition, if it was published on the same day."""
+    try:
+        previous = json.loads((out_dir / "edition.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if previous.get("date") != date or previous.get("is_sample"):
+        return {}
+    return {t["id"]: [s["headline"] for s in t.get("stories", [])] for t in previous.get("topics", [])}
 
 
 def main() -> int:
@@ -293,6 +326,8 @@ def main() -> int:
         return 0
 
     client = anthropic.Anthropic()
+    names = edition_names(datetime.now(timezone.utc))
+    earlier = earlier_headlines(Path(args.out), names["date"])
     by_id = {a.id: a for a in fetched.articles}
     topics, skipped = [], {}
     for topic_id in topic_ids:
@@ -301,7 +336,7 @@ def main() -> int:
             skipped[topic_id] = f"only {len(articles)} articles fetched"
             continue
         print(f"Writing {TOPICS[topic_id]} from {len(articles)} articles…")
-        draft = draft_topic(client, topic_id, articles)
+        draft = draft_topic(client, topic_id, articles, earlier.get(topic_id))
         if draft is None:
             skipped[topic_id] = "model declined"
             continue
@@ -314,7 +349,7 @@ def main() -> int:
 
     now = datetime.now(timezone.utc)
     edition = {
-        "date": now.strftime("%Y-%m-%d"),
+        **names,
         "generated_at": now.isoformat(timespec="seconds"),
         "model": MODEL,
         "is_sample": False,
@@ -327,7 +362,7 @@ def main() -> int:
         },
     }
     write_edition(edition, Path(args.out))
-    print(f"Wrote edition {edition['date']} with {sum(len(t['stories']) for t in topics)} stories.")
+    print(f"Wrote {edition['edition_label']} {edition['edition_id']} with {sum(len(t['stories']) for t in topics)} stories.")
     return 0
 
 

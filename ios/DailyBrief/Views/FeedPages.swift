@@ -31,6 +31,7 @@ enum TopicStyle {
 struct IntroPage: View {
     let topic: Topic
     let date: String
+    let editionLabel: String?
     let caption: CaptionLine
 
     var body: some View {
@@ -49,7 +50,7 @@ struct IntroPage: View {
 
             VStack(alignment: .leading, spacing: 16) {
                 Spacer()
-                Text(Formatting.longDate(date).uppercased())
+                Text([Formatting.longDate(date), editionLabel].compactMap { $0 }.joined(separator: " · ").uppercased())
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.7))
                 Text(topic.title)

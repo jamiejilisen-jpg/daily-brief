@@ -75,10 +75,10 @@ def test_build_topic_links_sources_and_flags_blindspots(tmp_path):
     assert balanced["narration"] == "spoken" and balanced["key_figure"] == "4%" and balanced["location"] is None
     assert topic["intro_narration"] == "intro"
 
-    edition = {"date": "2026-12-01", "topics": [topic]}
+    edition = {"date": "2026-12-01", "edition_id": "2026-12-01-0531", "topics": [topic]}
     generate.write_edition(edition, tmp_path)
     assert json.loads((tmp_path / "edition.json").read_text())["date"] == "2026-12-01"
-    assert json.loads((tmp_path / "editions/index.json").read_text()) == {"dates": ["2026-12-01"]}
+    assert json.loads((tmp_path / "editions/index.json").read_text()) == {"editions": ["2026-12-01-0531"]}
 
 
 def test_every_topic_has_sources_from_left_and_right():
@@ -178,3 +178,56 @@ def test_finish_images_without_key_changes_nothing_but_topic_photo():
     topics = [{"id": "t", "stories": [{"id": "s", "photo_query": "x", "image": None}]}]
     generate.finish_images(topics)
     assert topics[0]["stories"][0]["image"] is None and topics[0]["image"] is None
+
+
+
+# ---------- several editions a day ----------
+
+from datetime import datetime, timezone  # noqa: E402
+
+
+def test_edition_names_follow_dutch_clock():
+    winter_morning = generate.edition_names(datetime(2026, 12, 2, 4, 40, tzinfo=timezone.utc))
+    assert winter_morning == {"date": "2026-12-02", "edition_id": "2026-12-02-0540", "edition_label": "Morning edition"}
+    assert generate.edition_names(datetime(2026, 12, 2, 10, 40, tzinfo=timezone.utc))["edition_label"] == "Midday edition"
+    assert generate.edition_names(datetime(2026, 12, 2, 16, 40, tzinfo=timezone.utc))["edition_label"] == "Evening edition"
+    # Late evening UTC is already the next day in the Netherlands.
+    assert generate.edition_names(datetime(2026, 12, 2, 23, 30, tzinfo=timezone.utc))["date"] == "2026-12-03"
+
+
+def test_earlier_headlines_only_from_same_day(tmp_path):
+    previous = {"date": "2026-12-02", "topics": [{"id": "world", "stories": [{"headline": "Talks resume"}]}]}
+    (tmp_path / "edition.json").write_text(json.dumps(previous))
+    assert generate.earlier_headlines(tmp_path, "2026-12-02") == {"world": ["Talks resume"]}
+    assert generate.earlier_headlines(tmp_path, "2026-12-03") == {}
+    assert generate.earlier_headlines(tmp_path / "missing", "2026-12-02") == {}
+
+
+def test_earlier_headlines_reach_the_prompt():
+    sent = {}
+
+    class Stream:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def get_final_message(self):
+            class M:
+                stop_reason = "end_turn"
+                parsed_output = None
+            return M()
+
+    class Client:
+        class beta:
+            class messages:
+                @staticmethod
+                def stream(**kwargs):
+                    sent.update(kwargs)
+                    return Stream()
+
+    article = fetch.Article("A1", Source("L", "u", "world", "left", "US"), "t", "s", "http://l", NOW)
+    generate.draft_topic(Client(), "world", [article], earlier=["Talks resume"])
+    prompt = sent["messages"][0]["content"]
+    assert "- Talks resume" in prompt and "new since then" in prompt
