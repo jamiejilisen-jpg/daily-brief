@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import anthropic
+from concurrent.futures import ThreadPoolExecutor
 from pydantic import BaseModel
 
 import images
@@ -148,20 +149,35 @@ def coverage_and_blindspot(sources: list[dict]) -> tuple[dict, str | None]:
     return coverage, None
 
 
+def collect_images(cited: list[Article], preview=None, limit: int = 3) -> list[dict]:
+    """Up to `limit` photos for a story, one per outlet, center-rated outlets first so the
+    lead image doesn't favor one side. For each article the large preview photo from the
+    article page (`preview(url)`) is preferred over the feed's photo, which is often a
+    small thumbnail."""
+    by_outlet: dict[str, Article] = {}
+    for article in sorted(cited, key=lambda a: lean_bucket(a.source.lean) != "center"):
+        by_outlet.setdefault(article.source.name, article)
+    candidates = list(by_outlet.values())[: limit + 3]
+
+    def best_photo(article: Article) -> str | None:
+        return (preview(article.url) if preview else None) or images.upgrade_thumbnail(article.image)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        urls = list(pool.map(best_photo, candidates))
+    photos, seen = [], set()
+    for article, url in zip(candidates, urls):
+        if url and url not in seen:
+            seen.add(url)
+            photos.append({"url": url, "credit": article.source.name, "article_url": article.url, "kind": "news"})
+        if len(photos) == limit:
+            break
+    return photos
+
+
 def pick_image(cited: list[Article], preview=None) -> dict | None:
-    """Photo for the story card. Prefer a center-rated outlet so the image choice
-    doesn't favor one side. Uses the feed's photo first; if no cited article has one,
-    `preview(url)` can look up an article's own preview photo."""
-    center_first = sorted(cited, key=lambda a: lean_bucket(a.source.lean) != "center")
-    chosen = next((a for a in center_first if a.image), None)
-    if chosen:
-        return {"url": chosen.image, "credit": chosen.source.name, "article_url": chosen.url, "kind": "news"}
-    if preview:
-        for article in center_first[:4]:
-            url = preview(article.url)
-            if url:
-                return {"url": url, "credit": article.source.name, "article_url": article.url, "kind": "news"}
-    return None
+    """The lead photo for a story (see collect_images)."""
+    photos = collect_images(cited, preview, limit=1)
+    return photos[0] if photos else None
 
 
 def finish_images(topics: list[dict], pexels_key: str = "", stock=None) -> None:
@@ -177,6 +193,7 @@ def finish_images(topics: list[dict], pexels_key: str = "", stock=None) -> None:
             photo = stock(story["photo_query"], used)
             if photo:
                 story["image"] = photo
+                story["images"] = [photo]
                 used.add(photo["url"])
         photos = [s["image"] for s in topic["stories"] if s.get("image")]
         news = [p for p in photos if p.get("kind") == "news"]
@@ -203,6 +220,7 @@ def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article], pre
             for a in cited
         ]
         coverage, blindspot = coverage_and_blindspot(sources)
+        photos = collect_images(cited, preview)
         stories.append(
             {
                 "id": f"{topic_id}-{i}",
@@ -218,7 +236,8 @@ def build_topic(topic_id: str, draft: TopicDraft, by_id: dict[str, Article], pre
                 "key_figure_label": s.key_figure_label or None,
                 "location": s.location or None,
                 "photo_query": s.photo_query or None,
-                "image": pick_image(cited, preview),
+                "images": photos,
+                "image": photos[0] if photos else None,
                 "coverage": coverage,
                 "blindspot": blindspot,
                 "sources": sources,

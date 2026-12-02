@@ -58,6 +58,17 @@ def article_preview_image(url: str) -> str | None:
         return None
 
 
+def upgrade_thumbnail(url: str | None) -> str | None:
+    """Ask image servers we know for a phone-sized version instead of a small thumbnail."""
+    if not url:
+        return url
+    url = re.sub(r"(ichef\.bbci\.co\.uk/(?:ace|news)/(?:standard|ws)?/?)\d{2,3}/", r"\g<1>976/", url)
+    url = re.sub(r"([?&]w=)\d+", r"\g<1>1440", url)  # WordPress-style resizers (The Hill, ...)
+    if re.match(r"https://images\.(wsj\.net|mktw\.net)/im-\d+$", url):
+        url += "?width=1280"
+    return url
+
+
 def pexels_photo(query: str, api_key: str, exclude: set[str] = frozenset()) -> dict | None:
     """A portrait stock photo for `query` from Pexels, with credit. Never raises."""
     try:

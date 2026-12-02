@@ -126,19 +126,32 @@ def test_preview_image_in_html_reads_og_and_twitter_tags():
     assert images.preview_image_in_html("<p>no tags</p>", "https://s") is None
 
 
-def test_pick_image_falls_back_to_article_preview_center_first():
+def test_pick_image_uses_article_preview_center_first():
     left = fetch.Article("A1", Source("L", "u", "world", "left", "US"), "t", "s", "http://l", NOW)
     center = fetch.Article("A2", Source("C", "u", "world", "center", "UK"), "t", "s", "http://c", NOW)
-    asked = []
-
-    def preview(url):
-        asked.append(url)
-        return "https://img/preview.jpg"
-
-    img = generate.pick_image([left, center], preview)
-    assert asked == ["http://c"] and img == {
-        "url": "https://img/preview.jpg", "credit": "C", "article_url": "http://c", "kind": "news"}
+    img = generate.pick_image([left, center], lambda url: f"https://img/{url[-1]}.jpg")
+    assert img == {"url": "https://img/c.jpg", "credit": "C", "article_url": "http://c", "kind": "news"}
     assert generate.pick_image([left], lambda url: None) is None
+
+
+def test_collect_images_one_per_outlet_preview_first_and_upgraded():
+    def art(i, name, lean, feed_img):
+        return fetch.Article(f"A{i}", Source(name, "u", "world", lean, "US"), "t", "s", f"http://a/{i}", NOW, feed_img)
+
+    cited = [
+        art(1, "Left", "left", "https://ichef.bbci.co.uk/ace/standard/240/x.jpg"),
+        art(2, "Left", "left", "https://img/left-second.jpg"),  # same outlet: skipped
+        art(3, "Center", "center", "https://img/center-feed.jpg"),
+        art(4, "Right", "right", None),
+        art(5, "Other", "center", None),
+    ]
+    previews = {"http://a/3": "https://img/center-og.jpg", "http://a/4": "https://img/right-og.jpg"}
+    photos = generate.collect_images(cited, lambda url: previews.get(url))
+    assert [(p["credit"], p["url"]) for p in photos] == [
+        ("Center", "https://img/center-og.jpg"),  # preview beats feed thumbnail, center first
+        ("Left", "https://ichef.bbci.co.uk/ace/standard/976/x.jpg"),  # small BBC thumbnail upgraded
+        ("Right", "https://img/right-og.jpg"),
+    ]
 
 
 def test_finish_images_fills_gaps_with_stock_and_sets_topic_photo():

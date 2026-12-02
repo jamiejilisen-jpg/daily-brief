@@ -79,6 +79,8 @@ struct Story: Codable, Hashable, Identifiable {
     let keyFigureLabel: String?
     let location: String?
     let image: StoryImage?
+    /// Up to three photos from different outlets (older editions only have `image`).
+    let images: [StoryImage]?
     let audio: AudioClip?
     let coverage: Coverage
     let blindspot: String?
@@ -86,6 +88,8 @@ struct Story: Codable, Hashable, Identifiable {
 
     /// What the narrator reads. Older editions have no script, so fall back to the summary.
     var spokenText: String { narration ?? "\(headline). \(summary)" }
+
+    var photos: [StoryImage] { images ?? (image.map { [$0] } ?? []) }
 }
 
 struct StoryImage: Codable, Hashable {

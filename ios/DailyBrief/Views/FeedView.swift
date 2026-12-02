@@ -4,12 +4,14 @@ import SwiftUI
 /// When a story finishes, the feed moves on to the next one by itself.
 struct FeedView: View {
     @Environment(EditionStore.self) private var store
+    @Environment(SavedStore.self) private var saved
     @Environment(\.scenePhase) private var scenePhase
     @State private var narrator = Narrator()
     @State private var currentID: String?
     @State private var detailStory: Story?
     @State private var showingList = false
     @State private var showingAbout = false
+    @State private var showingSaved = false
 
     private var items: [FeedItem] {
         store.edition.map(FeedItem.feed(for:)) ?? []
@@ -48,6 +50,8 @@ struct FeedView: View {
                     currentTopicID: currentItem?.topicID,
                     isSample: store.edition?.isSample ?? false,
                     onSelectTopic: { topicID in jump(to: "intro-\(topicID)") },
+                    savedCount: saved.items.count,
+                    onShowSaved: { showingSaved = true },
                     onShowList: { showingList = true },
                     onShowAbout: { showingAbout = true }
                 )
@@ -63,7 +67,10 @@ struct FeedView: View {
             narrator.stop()
             UIApplication.shared.isIdleTimerDisabled = false
         }
-        .onChange(of: currentID) { _, _ in playCurrent() }
+        .onChange(of: currentID) { _, _ in
+            playCurrent()
+            prefetchUpcomingPhotos()
+        }
         .onChange(of: store.edition?.generatedAt) { _, _ in
             // A new edition arrived: start again from the top.
             narrator.stop()
@@ -85,11 +92,25 @@ struct FeedView: View {
             NavigationStack {
                 StoryDetailView(story: story)
                     .toolbar {
+                        ToolbarItem(placement: .topBarLeading) {
+                            let alreadySaved = isSaved(story)
+                            Button {
+                                toggleSave(story)
+                            } label: {
+                                Label(alreadySaved ? "Saved" : "Save",
+                                      systemImage: alreadySaved ? "bookmark.fill" : "bookmark")
+                            }
+                        }
                         ToolbarItem(placement: .confirmationAction) {
                             Button("Done") { detailStory = nil }
                         }
                     }
             }
+        }
+        .sheet(isPresented: $showingSaved, onDismiss: { narrator.resume() }) {
+            SavedView()
+                .environment(saved)
+                .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingList, onDismiss: { narrator.resume() }) {
             EditionView()
@@ -118,10 +139,13 @@ struct FeedView: View {
                 topicID: topicID,
                 position: "\(index) of \(count)",
                 caption: caption,
+                isActive: currentID == item.id,
                 isPaused: isCurrent && narrator.isPaused,
+                isSaved: isSaved(story),
                 rate: narrator.rate,
                 onTogglePause: { narrator.togglePause() },
                 onCycleRate: { narrator.cycleRate() },
+                onToggleSave: { toggleSave(story) },
                 onShowDetails: { detailStory = story }
             )
         case .end:
@@ -139,9 +163,34 @@ struct FeedView: View {
         guard finishedID == currentID,
               let index = items.firstIndex(where: { $0.id == finishedID }),
               index + 1 < items.count,
-              detailStory == nil, !showingList, !showingAbout
+              detailStory == nil, !showingList, !showingAbout, !showingSaved
         else { return }
         jump(to: items[index + 1].id)
+    }
+
+    private func isSaved(_ story: Story) -> Bool {
+        saved.isSaved(story, date: store.edition?.date ?? "")
+    }
+
+    private func toggleSave(_ story: Story) {
+        guard let edition = store.edition else { return }
+        let topic = edition.topics.first { $0.stories.contains(story) }
+        saved.toggle(story, topicTitle: topic?.title ?? "", date: edition.date)
+    }
+
+    /// Fetch the next few pages' photos now, so they are ready when you swipe.
+    private func prefetchUpcomingPhotos() {
+        guard let index = items.firstIndex(where: { $0.id == currentID }) else { return }
+        let upcoming = items.dropFirst(index + 1).prefix(3)
+        var urls: [URL] = []
+        for item in upcoming {
+            switch item {
+            case .story(let story, _, _, _): urls += story.photos.compactMap { URL(string: $0.url) }
+            case .intro(let topic): urls += [topic.image].compactMap { $0 }.compactMap { URL(string: $0.url) }
+            case .end: break
+            }
+        }
+        ImageLoader.shared.prefetch(urls)
     }
 
     private func jump(to id: String?) {
@@ -155,18 +204,20 @@ private struct TopBar: View {
     let topics: [Topic]
     let currentTopicID: String?
     let isSample: Bool
+    let savedCount: Int
     let onSelectTopic: (String) -> Void
+    let onShowSaved: () -> Void
     let onShowList: () -> Void
     let onShowAbout: () -> Void
 
     var body: some View {
         VStack(spacing: 6) {
             HStack(spacing: 0) {
-                Button(action: onShowList) {
-                    Image(systemName: "list.bullet")
+                Button(action: onShowSaved) {
+                    Image(systemName: savedCount > 0 ? "bookmark.fill" : "bookmark")
                         .frame(width: 44, height: 44)
                 }
-                .accessibilityLabel("Show as list")
+                .accessibilityLabel("Saved stories, \(savedCount)")
 
                 Spacer(minLength: 4)
 
@@ -188,11 +239,15 @@ private struct TopBar: View {
 
                 Spacer(minLength: 4)
 
-                Button(action: onShowAbout) {
-                    Image(systemName: "info.circle")
+                Menu {
+                    Button(action: onShowList) { Label("Show as list", systemImage: "list.bullet") }
+                    Button(action: onShowSaved) { Label("Saved stories", systemImage: "bookmark") }
+                    Button(action: onShowAbout) { Label("About Daily Brief", systemImage: "info.circle") }
+                } label: {
+                    Image(systemName: "ellipsis.circle")
                         .frame(width: 44, height: 44)
                 }
-                .accessibilityLabel("About Daily Brief")
+                .accessibilityLabel("More")
             }
             .font(.title3)
             .foregroundStyle(.white)

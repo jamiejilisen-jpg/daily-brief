@@ -81,15 +81,20 @@ struct StoryPage: View {
     let topicID: String
     let position: String
     let caption: CaptionLine
+    let isActive: Bool
     let isPaused: Bool
+    let isSaved: Bool
     let rate: Float
     let onTogglePause: () -> Void
     let onCycleRate: () -> Void
+    let onToggleSave: () -> Void
     let onShowDetails: () -> Void
+
+    @State private var shownPhoto: StoryImage?
 
     var body: some View {
         ZStack(alignment: .bottom) {
-            StoryBackground(story: story, topicID: topicID)
+            StoryBackground(story: story, topicID: topicID, isActive: isActive, shown: $shownPhoto)
                 .contentShape(Rectangle())
                 .onTapGesture(perform: onTogglePause)
 
@@ -108,7 +113,7 @@ struct StoryPage: View {
 
             HStack(alignment: .bottom, spacing: 12) {
                 VStack(alignment: .leading, spacing: 10) {
-                    MetaRow(story: story, position: position)
+                    MetaRow(story: story, position: position, shown: shownPhoto)
                     Text(story.headline)
                         .font(.title3.weight(.bold))
                         .fixedSize(horizontal: false, vertical: true)
@@ -118,9 +123,11 @@ struct StoryPage: View {
                 ActionRail(
                     story: story,
                     isPaused: isPaused,
+                    isSaved: isSaved,
                     rate: rate,
                     onTogglePause: onTogglePause,
                     onCycleRate: onCycleRate,
+                    onToggleSave: onToggleSave,
                     onShowDetails: onShowDetails
                 )
             }
@@ -161,14 +168,14 @@ struct EndPage: View {
 private struct StoryBackground: View {
     let story: Story
     let topicID: String
+    let isActive: Bool
+    @Binding var shown: StoryImage?
 
     var body: some View {
         GeometryReader { geo in
             ZStack {
                 DesignedCard(story: story, topicID: topicID)
-                if let image = story.image {
-                    PhotoLayer(image: image)
-                }
+                StoryGallery(photos: story.photos, isActive: isActive, shown: $shown)
             }
             .frame(width: geo.size.width, height: geo.size.height)
         }
@@ -239,6 +246,7 @@ private struct DesignedCard: View {
 private struct MetaRow: View {
     let story: Story
     let position: String
+    let shown: StoryImage?
 
     var body: some View {
         HStack(spacing: 8) {
@@ -247,7 +255,7 @@ private struct MetaRow: View {
                 .padding(.horizontal, 7)
                 .padding(.vertical, 3)
                 .background(.white.opacity(0.2), in: Capsule())
-            if story.image != nil, let figure = story.keyFigure {
+            if shown != nil, let figure = story.keyFigure {
                 // The designed card shows the key number; on a photo, show it as a chip.
                 Text(figure)
                     .font(.caption.weight(.bold))
@@ -255,13 +263,33 @@ private struct MetaRow: View {
                     .padding(.vertical, 3)
                     .background(.white.opacity(0.2), in: Capsule())
             }
-            if let image = story.image {
-                Text(image.creditLine)
+            if let shown {
+                if story.photos.count > 1 {
+                    PhotoDots(count: story.photos.count, current: story.photos.firstIndex(of: shown) ?? 0)
+                }
+                Text(shown.creditLine)
                     .font(.caption2)
                     .foregroundStyle(.white.opacity(0.7))
                     .lineLimit(1)
             }
         }
+    }
+}
+
+/// Which of the story's photos is showing, e.g. ● ○ ○
+private struct PhotoDots: View {
+    let count: Int
+    let current: Int
+
+    var body: some View {
+        HStack(spacing: 3) {
+            ForEach(0..<count, id: \.self) { i in
+                Circle()
+                    .fill(.white.opacity(i == current ? 0.95 : 0.4))
+                    .frame(width: 5, height: 5)
+            }
+        }
+        .accessibilityLabel("Photo \(current + 1) of \(count)")
     }
 }
 
@@ -305,9 +333,11 @@ struct CaptionBar: View {
 private struct ActionRail: View {
     let story: Story
     let isPaused: Bool
+    let isSaved: Bool
     let rate: Float
     let onTogglePause: () -> Void
     let onCycleRate: () -> Void
+    let onToggleSave: () -> Void
     let onShowDetails: () -> Void
 
     var body: some View {
@@ -318,6 +348,9 @@ private struct ActionRail: View {
             RailButton(symbol: "gauge.with.dots.needle.67percent",
                        label: rate == 1 ? "1×" : String(format: "%g×", Double(rate)),
                        action: onCycleRate)
+            RailButton(symbol: isSaved ? "bookmark.fill" : "bookmark",
+                       label: isSaved ? "Saved" : "Save",
+                       action: onToggleSave)
             RailButton(symbol: "text.magnifyingglass", label: "Details", action: onShowDetails)
             if let first = story.sources.first, let url = URL(string: first.url) {
                 ShareLink(item: url, subject: Text(story.headline)) {
