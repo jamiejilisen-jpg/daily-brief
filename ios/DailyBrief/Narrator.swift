@@ -38,8 +38,12 @@ final class Narrator {
         delegate.onWord = { [weak self] id, range in self?.handleWord(id, range) }
         delegate.onFinish = { [weak self] id in self?.handleSpeechFinish(id) }
         // Plays even with the silent switch on, and lowers other audio while speaking.
-        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
-        try? AVAudioSession.sharedInstance().setActive(true)
+        // Set up off the main thread: these calls can block, which would freeze the screen.
+        Task.detached(priority: .userInitiated) {
+            let session = AVAudioSession.sharedInstance()
+            try? session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+            try? session.setActive(true)
+        }
     }
 
     func play(_ text: String, id: String, audio: AudioClip?) {
