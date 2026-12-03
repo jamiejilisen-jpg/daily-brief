@@ -12,6 +12,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.jamiejilisen.dailybrief
+        DEVELOPMENT_TEAM: UNFMVMGC88   # Apple Developer team (Jamie Jilisen)
+        CODE_SIGN_STYLE: Automatic
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Daily Brief
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
