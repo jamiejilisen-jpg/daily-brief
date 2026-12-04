@@ -227,6 +227,8 @@ private struct TopBar: View {
     let onShowList: () -> Void
     let onShowAbout: () -> Void
 
+    @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
+
     var body: some View {
         VStack(spacing: 6) {
             HStack(spacing: 0) {
@@ -259,6 +261,14 @@ private struct TopBar: View {
                 Menu {
                     Button(action: onShowList) { Label("Show as list", systemImage: "list.bullet") }
                     Button(action: onShowSaved) { Label("Saved stories", systemImage: "bookmark") }
+                    Picker(selection: $captionStyle) {
+                        ForEach(CaptionStyle.allCases) { style in
+                            Text(style.title).tag(style)
+                        }
+                    } label: {
+                        Label("Caption style", systemImage: "captions.bubble")
+                    }
+                    .pickerStyle(.menu)
                     Button(action: onShowAbout) { Label("About Daily Brief", systemImage: "info.circle") }
                 } label: {
                     Image(systemName: "ellipsis.circle")

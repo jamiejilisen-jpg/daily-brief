@@ -45,6 +45,7 @@ struct StoryPage: View {
     let onShowDetails: () -> Void
 
     @State private var shownPhoto: StoryImage?
+    @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
 
     var body: some View {
         ZStack(alignment: .bottom) {
@@ -66,10 +67,8 @@ struct StoryPage: View {
                     .allowsHitTesting(false)
             }
 
-            // The sentence being read, in the middle of the screen.
-            CaptionBar(caption: caption, prominent: true)
-                .padding(.horizontal, 20)
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            // The sentence being read, in the reader's chosen caption style.
+            CaptionView(caption: caption, style: captionStyle)
                 .allowsHitTesting(false)
 
             HStack(alignment: .bottom, spacing: 12) {
@@ -276,27 +275,6 @@ private struct CoverageRow: View {
                     .accessibilityLabel(story.blindspot ?? "Coverage blindspot")
             }
         }
-    }
-}
-
-/// The sentence being read, with the current word highlighted.
-struct CaptionBar: View {
-    let caption: CaptionLine
-    /// Large and centered, for the middle of the screen.
-    var prominent = false
-
-    var body: some View {
-        (Text(caption.before) + Text(caption.word).foregroundStyle(.yellow).bold() + Text(caption.after))
-            .font(prominent ? .title3.weight(.semibold) : .callout.weight(.medium))
-            .foregroundStyle(.white)
-            .multilineTextAlignment(prominent ? .center : .leading)
-            .lineLimit(prominent ? 5 : 4)
-            .frame(maxWidth: .infinity, alignment: prominent ? .center : .leading)
-            .padding(prominent ? 16 : 12)
-            .background(.black.opacity(prominent ? 0.55 : 0.45), in: RoundedRectangle(cornerRadius: 16))
-            .shadow(color: .black.opacity(prominent ? 0.35 : 0), radius: 12, y: 4)
-            .animation(nil, value: caption)
-            .accessibilityHidden(true) // VoiceOver users hear the narration itself
     }
 }
 
