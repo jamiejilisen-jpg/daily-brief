@@ -21,6 +21,25 @@ enum TopicStyle {
         }
     }
 
+    /// A light tint of the topic color, for labels on the topic background.
+    static func accent(_ topicID: String?) -> Color {
+        switch topicID {
+        case "markets": Color(red: 0.55, green: 0.92, blue: 0.82)
+        case "world": Color(red: 0.70, green: 0.76, blue: 1.0)
+        case "tech": Color(red: 0.86, green: 0.72, blue: 1.0)
+        default: Color.white.opacity(0.75)
+        }
+    }
+
+    static func title(_ topicID: String?) -> String? {
+        switch topicID {
+        case "markets": "Markets & Economy"
+        case "world": "Geopolitics & World"
+        case "tech": "Tech & Science"
+        default: nil
+        }
+    }
+
     static func gradient(_ topicID: String?) -> LinearGradient {
         LinearGradient(colors: colors(topicID), startPoint: .topLeading, endPoint: .bottomTrailing)
     }
