@@ -1,0 +1,2028 @@
+{
+  "date": "2026-12-04",
+  "edition_id": "2026-12-04-0640",
+  "edition_label": "Morning edition",
+  "generated_at": "2026-12-04T05:45:42+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "overview": "Nvidia chief executive Jensen Huang faced sharp Senate questioning over AI chip smuggling to China, while bitcoin fell to a two-year low after US security agencies warned that artificial intelligence could threaten encryption. Elsewhere, the Federal Reserve is expected to raise rates next week, US jobless claims hit their lowest since 1969, India's central bank made a larger-than-expected rate hike, and the World Economic Forum forecast large AI-driven job shifts by 2032.",
+      "intro_narration": "In markets and the economy: Nvidia's chief faces the Senate, bitcoin slides on encryption fears, the Fed and US jobs data, India raises rates, and a new global jobs forecast.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Nvidia CEO Jensen Huang acknowledges chip smuggling to China at Senate hearing",
+          "summary": "Nvidia chief executive Jensen Huang testified for about three hours before a Senate committee on Thursday, acknowledging that the company's AI chips were smuggled into China while saying in prepared remarks that he and Nvidia broke no laws. Senators questioned him about his relationship with Alice Huang, whom US officials believe to be a Chinese intelligence asset, and he confirmed she had applied for a job at Nvidia. Reports say the Justice Department has subpoenaed Nvidia in a probe into Singapore-based Megaspeed, and senators voted to subpoena Commerce Secretary Howard Lutnick if he skips a December 17 hearing. Nvidia shares slipped during the testimony.",
+          "key_facts": [
+            "Huang testified before senators for about three hours on Thursday.",
+            "He acknowledged that Nvidia AI chips were smuggled into China.",
+            "In prepared remarks he said he and Nvidia broke no laws.",
+            "Senators voted to subpoena Commerce Secretary Howard Lutnick if he skips a December 17 hearing.",
+            "Huang returned as Nvidia CEO on November 23 after resigning the previous month."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Huang and Nvidia did not break any laws, according to Huang's prepared remarks.",
+              "held_by": "Jensen Huang"
+            },
+            {
+              "viewpoint": "Huang's account has shifted and his answers lack credibility; he should have recognized warning signs, and the Commerce Department must explain what it knew.",
+              "held_by": "Senators from both parties questioning Huang"
+            },
+            {
+              "viewpoint": "Huang's return to lead Nvidia sends a troubling message and reflects a gender double standard compared with how other executives have been treated.",
+              "held_by": "Some women tech leaders and former Astronomer executive Kristin Cabot"
+            }
+          ],
+          "framing_note": "The New York Post focused heavily on the personal relationship and ran a sharply critical column on Huang's answers, while the NYT emphasized Republican senators' break with President Trump and timeline discrepancies. The BBC led with the smuggling admission, and MarketWatch and WSJ focused on market exposure and share moves.",
+          "unknowns": [
+            "What Huang knew about Megaspeed and when, which lawmakers say remains disputed.",
+            "The scope and outcome of the reported Justice Department probe.",
+            "Whether Commerce Secretary Lutnick will appear at the December 17 hearing.",
+            "Whether Huang will remain Nvidia CEO."
+          ],
+          "why_it_matters": "Nvidia is central to the AI buildout that one estimate says accounts for about 40% of the S&P 500's value, so questions over its leadership and export compliance could affect retirement savings and US chip policy.",
+          "narration": "Nvidia chief executive Jensen Huang faced about three hours of tough questions from senators on Thursday. He acknowledged that the company's AI chips were smuggled into China, but said he and Nvidia broke no laws. Senators also pressed him about his relationship with Alice Huang, whom United States officials believe is a Chinese intelligence asset. One senator told him he lacked credibility. Reports say the Justice Department has subpoenaed Nvidia, and senators may subpoena the commerce secretary. Nvidia shares slipped. One estimate says about forty percent of the S and P five hundred rides on the AI buildout.",
+          "key_figure": "~40%",
+          "key_figure_label": "S&P 500 tied to AI",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-20033790?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 9,
+            "center": 7,
+            "right": 8
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+              "published": "2026-12-03T10:03:25+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Jensen Huang Faces Tough Questions",
+              "url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+              "published": "2026-12-03T21:28:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+              "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+              "published": "2026-12-04T00:17:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
+              "url": "https://nypost.com/2026/12/03/business/what-prediction-markets-can-teach-us-about-jensen-huangs-future-as-nvidia-ceo/",
+              "published": "2026-12-04T00:57:09+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Naive, stumbling Jensen Huang is indispensable to our economy? Really!? His answers were stupefying",
+              "url": "https://nypost.com/2026/12/03/business/naive-stumbling-jensen-huang-is-indispensable-to-the-economy-really/",
+              "published": "2026-12-03T22:09:10+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Senators vote to subpoena Commerce Sec Howard Lutnick if he skips upcoming Nvidia hearing",
+              "url": "https://nypost.com/2026/12/03/us-news/senators-vote-to-subpoena-howard-lutnick-if-he-skips-upcoming-nvidia-hearing/",
+              "published": "2026-12-03T18:29:12+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "DOJ sent Nvidia subpoenas as part of probe into China chip smuggling: reports",
+              "url": "https://nypost.com/2026/12/03/business/doj-sent-nvidia-subpoenas-as-part-of-probe-into-china-chip-smuggling-reports/",
+              "published": "2026-12-03T18:08:17+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Coldplay kiss cam exec calls out double standard in Nvidia CEO Jensen Huang’s return: ‘Gender is certainly largely at play’",
+              "url": "https://nypost.com/2026/12/03/media/coldplay-kiss-cam-exec-calls-out-double-standard-in-nvidia-ceo-jensen-huangs-return-gender-is-certainly-largely-at-play/",
+              "published": "2026-12-03T17:27:30+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Sen. John Kennedy rips Jensen Huang, 63, for not seeing ‘red flag’ when young Chinese woman wanted sex",
+              "url": "https://nypost.com/2026/12/03/us-news/gop-senator-rips-jensen-huang-63-for-not-seeing-red-flag-when-young-chinese-woman-wanted-sex/",
+              "published": "2026-12-03T17:20:07+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Jensen Huang changes his story at Senate hearing — dropping hedge on Chinese lover, conceding chip smuggling",
+              "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-changes-his-story-at-senate-hearing-concedes-nvidia-chip-smuggling/",
+              "published": "2026-12-03T15:52:14+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+              "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+              "published": "2026-12-04T01:51:18+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+              "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
+              "published": "2026-12-03T21:02:22+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+              "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+              "published": "2026-12-03T17:38:36+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+              "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+              "published": "2026-12-03T19:40:43+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+              "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
+              "published": "2026-12-03T16:15:04+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+              "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+              "published": "2026-12-03T14:52:43+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+              "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+              "published": "2026-12-03T14:21:32+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+              "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+              "published": "2026-12-03T13:08:01+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Round 2 in Washington for Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
+              "published": "2026-12-03T13:22:21+00:00"
+            },
+            {
+              "name": "The Telegraph Business",
+              "lean": "lean_right",
+              "region": "UK",
+              "title": "Huang admits suspected spy applied for job at Nvidia",
+              "url": "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/",
+              "published": "2026-12-03T19:01:05+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T23:02:31+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T22:51:27+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T10:18:30+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+              "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T00:31:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Bitcoin falls to two-year low after warnings AI could threaten encryption",
+          "summary": "Bitcoin fell on Thursday to its lowest level in more than two years after US security agencies, including the NSA, and major tech companies warned that artificial intelligence could threaten the encryption systems digital assets rely on. The New York Post reported a drop of as much as 15%, with ether and solana also tumbling. Cybersecurity stocks rallied, and shares of AI developer Anthropic reached a new high. Tech firms urged organizations to upgrade encryption, a fix MarketWatch described as costly.",
+          "key_facts": [
+            "Bitcoin hit its lowest level in more than two years on Thursday.",
+            "The fall followed warnings from US security agencies and tech companies about AI threats to encryption.",
+            "Other cryptocurrencies and crypto shares also fell.",
+            "Cybersecurity stocks rallied on the same day."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage of the cause is consistent across the NYT, BBC, DW and WSJ; the New York Post additionally highlighted a large anonymous bitcoin holder moving funds, WSJ framed it as the latest blow to a trade that had already lost luster, and MarketWatch focused on the cost of a broad encryption overhaul.",
+          "unknowns": [
+            "How soon AI could realistically break current encryption standards.",
+            "Whether the large bitcoin holder's transfer reported by the New York Post contributed to the fall."
+          ],
+          "why_it_matters": "The selloff affects crypto investors directly, and the warnings could require costly security upgrades by businesses and organizations that rely on encryption to protect data.",
+          "narration": "Bitcoin fell as much as fifteen percent on Thursday by one account, reaching its lowest level in more than two years. The trigger was a warning from United States security agencies, including the National Security Agency, that artificial intelligence could threaten the encryption that digital currencies rely on. Major tech companies urged organizations to upgrade their security. Ether and solana also tumbled, while cybersecurity stocks rallied and shares of AI developer Anthropic hit a new high. Analysts say an encryption overhaul could be costly. The drop matters for crypto holders and for any business that relies on encryption.",
+          "key_figure": "-15%",
+          "key_figure_label": "bitcoin's intraday drop",
+          "location": "Global",
+          "photo_query": "cryptocurrency coins close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-03859219?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 8,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+              "published": "2026-12-03T10:03:25+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "AI Is Threatening to Swallow the Crypto Trade",
+              "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
+              "published": "2026-12-03T21:55:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Jensen Huang Faces Tough Questions",
+              "url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+              "published": "2026-12-03T21:28:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+              "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+              "published": "2026-12-03T22:26:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+              "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+              "published": "2026-12-03T21:39:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin takes beating on fears AI could crack crypto — as mysterious bitcoin holder moves giant trove",
+              "url": "https://nypost.com/2026/12/03/business/bitcoin-takes-a-beating-on-fears-ai-could-crack-crypto/",
+              "published": "2026-12-03T19:55:52+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+              "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+              "published": "2026-12-03T19:23:05+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bitcoin hits two-year low over AI encryption fears",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T04:33:50+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Tech companies issue urgent call for advanced security over AI threat",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T14:55:41+00:00"
+            },
+            {
+              "name": "DW Business",
+              "lean": "center",
+              "region": "EU",
+              "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+              "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-bus-2091-rdf",
+              "published": "2026-12-03T13:45:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Trump says Fed chair Warsh called him as Fed is expected to raise rates",
+          "summary": "President Trump said on Thursday that he received a phone call from Federal Reserve chair Warsh ahead of next week's Fed meeting, and that the two discussed the economy and the labor market. According to the NYT, Trump said Warsh called to praise the strength of the economy. The Fed is expected to raise interest rates next week, despite Trump's ongoing push for lower borrowing costs.",
+          "key_facts": [
+            "Trump said Warsh phoned him ahead of next week's Fed meeting.",
+            "Trump said they discussed the economy and the labor market.",
+            "The Fed is expected to raise interest rates next week.",
+            "Trump has continued to push for lower borrowing costs."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Borrowing costs should be lower, and the economy is strong.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "The Fed is expected to raise rates next week, in line with expectations reported by the NYT.",
+              "held_by": "Market expectations as reported by the NYT"
+            }
+          ],
+          "framing_note": "CNBC focused on Trump's description of the call's content, while the NYT placed it alongside the expected rate increase and Trump's push for lower rates.",
+          "unknowns": [
+            "Warsh's own account of the call is not reported.",
+            "Whether the Fed will raise rates and by how much."
+          ],
+          "why_it_matters": "A rate increase would affect the cost of mortgages, car loans and credit cards, and contact between the president and the Fed chair bears on questions of central bank independence.",
+          "narration": "President Trump says he got a phone call from Federal Reserve chair Warsh ahead of the central bank's meeting next week. According to Mr. Trump, the two discussed the economy and the job market, and the New York Times reports the president said Warsh praised the economy's strength. Warsh's own account of the call has not been reported. The Fed is widely expected to raise interest rates next week. That would run against the president's ongoing push for lower borrowing costs. Any rate increase would feed through to the cost of mortgages, car loans and credit cards.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "US dollar bills close up",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-trump-fed-fqkv/03dc-trump-fed-fqkv-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080",
+            "credit": "CNBC Economy",
+            "article_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+              "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+              "published": "2026-12-03T22:50:01+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+              "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+              "published": "2026-12-04T04:52:09+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "US jobless claims fall to lowest level since 1969 ahead of November jobs report",
+          "summary": "New US jobless claims fell to 181,000, the lowest since May 1969, the Labor Department reported on Thursday. The November jobs report is due Friday, with forecasts cited by CNBC pointing to about 86,000 new payrolls after October's gain of 165,000. Separately, outplacement firm Challenger, Gray & Christmas reported that layoff announcements spiked last month, with AI blamed for nearly three in 10 of the cuts.",
+          "key_facts": [
+            "New jobless claims fell to 181,000, the lowest since May 1969.",
+            "The November jobs report is due Friday.",
+            "Forecasts point to about 86,000 payrolls added in November, after 165,000 in October.",
+            "Challenger, Gray & Christmas said AI was blamed for nearly three in 10 announced layoffs last month."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Record-low jobless claims show a resilient labor market, and AI-related job losses remain well below dire predictions.",
+              "held_by": "Labor Department data as framed by Fox Business and the New York Post"
+            },
+            {
+              "viewpoint": "A spike in layoff announcements and expected slower hiring in November point to growing pressure, with AI increasingly cited as a cause.",
+              "held_by": "Challenger, Gray & Christmas report and payroll forecasts cited by CNBC"
+            }
+          ],
+          "framing_note": "Fox Business emphasized the historic low in claims as a sign of resilience, the New York Post stressed that AI-linked job losses fell short of predictions, and CNBC focused neutrally on expectations for Friday's report.",
+          "unknowns": [
+            "The actual November payroll figure, due Friday.",
+            "How lasting the AI-linked rise in layoff announcements will be."
+          ],
+          "why_it_matters": "Labor market data influences Fed rate decisions and signals how secure jobs are for American workers.",
+          "narration": "New claims for unemployment benefits in the United States fell to one hundred eighty-one thousand, the lowest since May nineteen sixty-nine, the Labor Department said on Thursday. The figure comes ahead of Friday's November jobs report. Forecasts cited by CNBC suggest employers added about eighty-six thousand jobs, after a gain of one hundred sixty-five thousand in October. Separately, the firm Challenger, Gray and Christmas found layoff announcements spiked last month, with artificial intelligence blamed for nearly three in ten cuts. Some see a resilient job market, while others point to rising layoffs. The data could inform the Fed's next decision.",
+          "key_figure": "181,000",
+          "key_figure_label": "weekly jobless claims",
+          "location": "United States",
+          "photo_query": "job fair hiring sign",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/10/0/0/job-seekers-job-fair.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150875179.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/03/business/ai-blamed-for-more-job-losses-last-month-but-still-far-less-than-doomers-dire-predictions/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080",
+            "credit": "CNBC Economy",
+            "article_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The big November jobs report will be released Friday. Here's what to expect",
+              "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+              "published": "2026-12-03T21:28:10+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Jobless claims plunge to lowest level since 1969",
+              "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969",
+              "published": "2026-12-03T19:35:21+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "AI blamed for more job losses last month — but still far less than doomers’ dire predictions",
+              "url": "https://nypost.com/2026/12/03/business/ai-blamed-for-more-job-losses-last-month-but-still-far-less-than-doomers-dire-predictions/",
+              "published": "2026-12-04T00:09:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "India's central bank raises rates by 50 basis points as inflation rises",
+          "summary": "India's central bank raised interest rates by 50 basis points, a larger increase than expected, citing rising inflation risks, CNBC reported on December 4. Retail inflation reached 6.09% in October, and several economists expect it to stay around that level until mid-2027.",
+          "key_facts": [
+            "India's central bank raised rates by 50 basis points.",
+            "The increase was larger than expected.",
+            "Retail inflation was 6.09% in October.",
+            "Several economists expect inflation to remain elevated until mid-2027."
+          ],
+          "perspectives": [],
+          "framing_note": "Only CNBC covered the decision among the supplied outlets.",
+          "unknowns": [
+            "The new level of the benchmark rate is not given in the report.",
+            "Whether further increases will follow."
+          ],
+          "why_it_matters": "Higher rates aim to slow price rises in India but also increase borrowing costs for households and businesses.",
+          "narration": "India's central bank has raised interest rates by fifty basis points, or half a percentage point. That is a bigger move than economists had expected. The bank acted as inflation risks rise. Retail inflation reached six point zero nine percent in October, and several economists expect it to stay around that level until the middle of twenty twenty-seven. The decision was reported by CNBC. Higher rates are meant to slow price increases, but they also make borrowing more expensive for households and businesses. Markets will be watching whether more increases follow in the months ahead.",
+          "key_figure": "50 bps",
+          "key_figure_label": "rate hike",
+          "location": "India",
+          "photo_query": "Mumbai skyline",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080",
+            "credit": "CNBC Economy",
+            "article_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+              "published": "2026-12-04T05:34:09+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "WEF forecasts 89 million net new jobs by 2032 as AI reshapes work",
+          "summary": "The World Economic Forum said employers expect 217 million jobs to be created and 128 million displaced worldwide by 2032, a net gain of 89 million, with AI driving much of the change. The report warns of a skills gap, with 64% of workers possibly needing training, and says many displaced workers may struggle to find new employment.",
+          "key_facts": [
+            "Employers expect 217 million jobs created and 128 million displaced by 2032.",
+            "The net gain is 89 million jobs.",
+            "AI is driving much of the change.",
+            "64% of workers may need training to keep pace."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC highlighted the net job gain alongside the skills gap, Sky News stressed the 'catch' that displaced workers may struggle, and DW emphasized both creation and destruction of jobs; Sky described the period as the next five years while CNBC and DW cite 2032.",
+          "unknowns": [
+            "How many displaced workers will be able to move into newly created roles."
+          ],
+          "why_it_matters": "The forecast affects how workers, employers and governments plan for retraining and education as AI changes job requirements.",
+          "narration": "The World Economic Forum says employers expect two hundred seventeen million jobs to be created and one hundred twenty-eight million displaced worldwide by twenty thirty-two. That leaves a net gain of about eighty-nine million jobs. Artificial intelligence is driving much of the change. The forum warns of a skills gap, with sixty-four percent of workers possibly needing training to keep up. It also says many workers who lose their jobs may struggle to find new ones. The findings matter for workers weighing retraining, and for governments and employers planning education and hiring as AI reshapes millions of roles.",
+          "key_figure": "89m",
+          "key_figure_label": "net new jobs by 2032",
+          "location": "Global",
+          "photo_query": "workers in training classroom",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/11/1920x1080/skynews-ai-chatbots-claude_7416846.jpg?20261126083357",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/ai-to-create-millions-of-jobs-but-theres-a-big-catch-13619417",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/79979721_6.jpg",
+              "credit": "DW Business",
+              "article_url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108256390-1769185145192-gettyimages-2256907598-davos_2026-01-18_1.jpeg?v=1782495399&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/11/1920x1080/skynews-ai-chatbots-claude_7416846.jpg?20261126083357",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/ai-to-create-millions-of-jobs-but-theres-a-big-catch-13619417",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+              "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+              "published": "2026-12-03T02:44:30+00:00"
+            },
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "AI to create millions of jobs - but there's a big catch",
+              "url": "https://news.sky.com/story/ai-to-create-millions-of-jobs-but-theres-a-big-catch-13619417",
+              "published": "2026-12-03T02:57:00+00:00"
+            },
+            {
+              "name": "DW Business",
+              "lean": "center",
+              "region": "EU",
+              "title": "AI to create and destroy millions of jobs by 2032, says WEF",
+              "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+              "published": "2026-12-03T17:16:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "overview": "Russia pressed heavy strikes on Kyiv and summoned British and French envoys over a call London and Paris say never happened, while Houthi attacks reached central Riyadh and a Saudi base where Syria's navy chief died. Venezuela's exiled opposition figure Edmundo González returned home, Israel's opposition moved closer to replacing Benjamin Netanyahu, and Nvidia's chief executive faced senators over chips reaching China.",
+      "intro_narration": "Today in world affairs: deadly Russian strikes on Kyiv, a disputed call transcript, Houthi attacks on Saudi Arabia, Venezuela's returning opposition figure, Israel's coalition race, and Nvidia's chief before the Senate.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Russian strikes hit Kyiv shopping centre as Rubio tells NATO Moscow is not serious about peace",
+          "summary": "A wave of Russian drone and missile attacks on Kyiv overwhelmed air defences, with a missile striking the roof of a shopping centre in the northern Obolon district and setting it on fire, Mayor Vitali Klitschko said. The New York Post reported four dead in the mall strike after days of attacks that killed dozens across Ukraine, and the New York Times reported strikes that also hit the city's opera house. Separately, US Secretary of State Marco Rubio told NATO officials that Russia is not serious about peace, according to the Wall Street Journal, and warned the war could spill into other countries.",
+          "key_facts": [
+            "A Russian missile hit a shopping centre in Kyiv's Obolon district.",
+            "The volume of drones and missiles overwhelmed Kyiv's air defences, according to the BBC.",
+            "Rubio told NATO officials Russia is not serious about peace in Ukraine.",
+            "Rubio's assessment contrasts with that of Trump envoys Steve Witkoff and Jared Kushner, the WSJ reported."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Russia is not serious about a peace deal, and escalating drone attacks risk spreading the war beyond Ukraine's borders.",
+              "held_by": "US Secretary of State Marco Rubio, as reported by the WSJ and NPR"
+            },
+            {
+              "viewpoint": "A different, contrasting assessment of Russia's intentions on peace talks.",
+              "held_by": "Trump envoys Steve Witkoff and Jared Kushner, as reported by the WSJ"
+            }
+          ],
+          "framing_note": "The BBC emphasized overwhelmed air defences and chaos in Kyiv, the New York Times highlighted strikes including on the opera house, and the New York Post led with the death toll citing Klitschko. Rubio's remarks were covered by the WSJ, which focused on his split with Trump envoys, and NPR, which stressed the risk of wider conflict.",
+          "unknowns": [
+            "The total death toll from the latest day of strikes on Kyiv.",
+            "The extent of damage to the opera house and other buildings.",
+            "How the differing US assessments will affect Washington's approach to peace talks."
+          ],
+          "why_it_matters": "The attacks and the split in US assessments bear on Ukrainian civilian safety, peace negotiations and NATO's concerns about a wider conflict.",
+          "narration": "Russian missiles and drones pounded Kyiv on Thursday, overwhelming the city's air defences. A missile hit the roof of a shopping centre in the northern Obolon district, and the New York Post reported four people killed. The New York Times reported strikes that also hit the city's opera house. Secretary of State Marco Rubio told NATO officials that Russia is not serious about peace, the Wall Street Journal reported, a view at odds with Trump envoys Steve Witkoff and Jared Kushner. Rubio also warned the war could spill into other countries. The attacks weigh on peace efforts and on European security.",
+          "key_figure": "4",
+          "key_figure_label": "killed in mall strike",
+          "location": "Kyiv",
+          "photo_query": "Kyiv city skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-72798339?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T22:21:29+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+              "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+              "published": "2026-12-03T17:34:19+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "4 dead in Russian strike on Kyiv shopping mall after days of attacks killed dozens in Ukraine",
+              "url": "https://nypost.com/2026/12/03/world-news/4-killed-in-russian-strike-on-kyiv-shopping-mall-after-days-of-deadly-attacks/",
+              "published": "2026-12-03T13:09:52+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+              "url": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
+              "published": "2026-12-03T20:58:00+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+              "published": "2026-12-03T11:44:42+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Russia summons UK and French ambassadors over call transcript both countries say is fake",
+          "summary": "Moscow summoned the British and French ambassadors on Thursday over a purported transcript of a phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to prolong the war in Ukraine and are preparing for a nuclear confrontation, and issued threats toward the West. British and French officials say the call never took place and the document is fake; analysts quoted by the New York Times say it has the hallmarks of a state-sponsored disinformation campaign.",
+          "key_facts": [
+            "Russia summoned the UK and French ambassadors on Thursday.",
+            "The dispute centres on a purported call between Andy Burnham and Emmanuel Macron.",
+            "The Kremlin says the transcript shows plans to drag out the Ukraine war and prepare for nuclear confrontation.",
+            "London and Paris reject the transcript as fake."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The transcript shows Britain and France want to prolong the war in Ukraine and are preparing for a nuclear confrontation with Russia.",
+              "held_by": "The Kremlin"
+            },
+            {
+              "viewpoint": "The call never happened and the transcript is a forgery, bearing the hallmarks of state-sponsored disinformation.",
+              "held_by": "British and French officials; analysts quoted by the New York Times"
+            }
+          ],
+          "framing_note": "All outlets report the British and French denial; France 24 quoted the 'crude forgery' description and named both purported participants, the New York Times framed the claim as a 'widely dismissed tale' citing analysts, while Fox News and the WSJ headlines led with Moscow's accusations and threats before noting the denial.",
+          "unknowns": [
+            "Who produced the purported transcript.",
+            "What reciprocal or retaliatory steps, if any, Moscow intends to take."
+          ],
+          "why_it_matters": "The dispute adds diplomatic strain between Russia and two major European powers at a time of efforts to end the war in Ukraine.",
+          "narration": "Russia summoned the British and French ambassadors on Thursday over what it says is a transcript of a phone call between Andy Burnham and Emmanuel Macron. The Kremlin says the document shows both countries want to drag out the war in Ukraine and are preparing for a nuclear confrontation. London and Paris say the call never happened and the transcript is fake. Analysts quoted by the New York Times say it has the hallmarks of a state-sponsored disinformation campaign. The dispute adds strain to relations between Moscow and two major European powers amid efforts to end the war.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Moscow",
+          "photo_query": "Moscow Kremlin walls",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-16880660?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1280/p:16x9/AP26246381389752.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/world/03int-russia-disinformation-001/03int-russia-disinformation-001-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-16880660?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+              "url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
+              "published": "2026-12-03T18:41:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+              "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+              "published": "2026-12-03T17:13:53+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+              "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+              "published": "2026-12-03T23:31:14+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+              "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+              "published": "2026-12-03T20:22:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Houthi attacks reach central Riyadh as Syria's navy chief dies at Saudi base",
+          "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people, the first reported strike on central Riyadh in the conflict, according to France 24. The head of Syria's navy and three others died at a Saudi military base; the New York Times said this occurred during a training exercise. Syrian officials told Reuters they were killed in a Houthi strike, and the Houthis say they attacked two Saudi bases. The deaths come as Saudi Arabia seeks backing from other nations and Syria weighs sending troops to help.",
+          "key_facts": [
+            "Debris from a Houthi missile struck an office tower in central Riyadh, injuring four, Saudi Arabia said.",
+            "Syria's navy chief and three others died at a Saudi military base.",
+            "The Houthis say they attacked two Saudi bases.",
+            "Syria is considering whether to send troops to support Saudi Arabia, the New York Times reported."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The Syrian officers were killed in a Houthi strike on a Saudi base.",
+              "held_by": "Syrian officials speaking to Reuters, as reported by the BBC"
+            },
+            {
+              "viewpoint": "The group carried out attacks on two Saudi bases.",
+              "held_by": "The Houthis"
+            }
+          ],
+          "framing_note": "The WSJ and New York Times described the Syrian deaths as an 'incident' during an exercise without assigning cause, while the BBC reported Syrian officials attributing them to a Houthi strike; France 24 focused on the Riyadh debris strike. The WSJ and NYT added context on Saudi efforts to rally allies and Syria's troop decision.",
+          "unknowns": [
+            "The confirmed cause of the Syrian officers' deaths.",
+            "The extent of damage at the Saudi bases the Houthis say they attacked.",
+            "Whether Syria will send troops to Saudi Arabia."
+          ],
+          "why_it_matters": "Strikes reaching the Saudi capital and possible Syrian involvement could widen the Yemen conflict and affect regional security.",
+          "narration": "Yemen's Houthis say they attacked two Saudi military bases, and Saudi Arabia says a Houthi missile targeted Riyadh on Thursday. Falling debris struck an office tower in the city centre, injuring four people, the first reported strike on central Riyadh in the conflict. Syria's navy chief and three others died at a Saudi base during an exercise. Syrian officials told Reuters they were killed in a Houthi strike, while other outlets described an incident without confirming the cause. The New York Times reports Syria is weighing whether to send troops to help Saudi Arabia, which could widen the conflict.",
+          "key_figure": "4",
+          "key_figure_label": "Syrians killed incl. navy chief",
+          "location": "Saudi Arabia",
+          "photo_query": "Riyadh city skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-11472055?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/1f200992-ef01-11f1-add5-39135063a4e7/w:1280/p:16x9/d6f6a59a159977fdd0699333b5f6d83d6006e4ad.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T19:10:57+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base",
+              "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
+              "published": "2026-12-03T17:27:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+              "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+              "published": "2026-12-03T22:39:23+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+              "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+              "published": "2026-12-03T17:09:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Venezuelan opposition figure Edmundo González returns after two years in exile",
+          "summary": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile and was greeted by large crowds of supporters. Many of them regard him as the rightful winner of the disputed 2024 election, which Nicolás Maduro claimed. His return follows that of ally María Corina Machado and comes during a political transition after the US overthrow of Maduro in January, France 24 reported. Al Jazeera reported that Venezuela's Rodriguez called for unity as he returned.",
+          "key_facts": [
+            "González returned to Venezuela on Thursday after two years in exile.",
+            "Nicolás Maduro claimed victory in the disputed 2024 election.",
+            "His ally María Corina Machado returned earlier.",
+            "Venezuela is in a political transition following Maduro's removal by the US in January."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "González is the rightful winner of the 2024 presidential election.",
+              "held_by": "His supporters and the Venezuelan opposition"
+            },
+            {
+              "viewpoint": "Venezuelans should unite as he returns.",
+              "held_by": "Venezuela's Rodriguez, as reported by Al Jazeera"
+            }
+          ],
+          "framing_note": "The New York Times headline describes González outright as the winner of the 2024 vote, while the BBC, France 24 and Al Jazeera attribute that view to supporters or 'many'; France 24 stressed the US overthrow of Maduro and Al Jazeera the call for unity. Coverage came from center and lean-left outlets; no right-leaning outlets in this set covered it.",
+          "unknowns": [
+            "What role González will take in the transition.",
+            "How the current Venezuelan authorities will engage with him."
+          ],
+          "why_it_matters": "His return could influence the direction of Venezuela's political transition and its relations with the US and neighbours.",
+          "narration": "Edmundo González Urrutia is back in Venezuela after two years in exile. The former opposition presidential candidate received a hero's welcome on Thursday from supporters who see him as the rightful winner of the disputed twenty twenty-four election, which Nicolás Maduro claimed. His return follows that of his ally María Corina Machado and comes during a political transition after the United States overthrew Maduro in January, France twenty-four reported. Al Jazeera reported that Venezuela's Rodriguez called for unity as he returned. How González fits into the transition could shape the country's political future.",
+          "key_figure": "2 years",
+          "key_figure_label": "time in exile",
+          "location": "Venezuela",
+          "photo_query": "Caracas city skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1280/p:16x9/AP25029696674356.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/02/multimedia/03int-venezuela-gonzalez-1/02int-veenzuela-1-gmjv-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+              "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T04:22:31+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Venezuela opposition figure González Urrutia returns home from exile",
+              "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+              "published": "2026-12-04T03:49:54+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+              "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+              "published": "2026-12-04T02:36:54+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+              "published": "2026-12-04T05:12:21+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+              "published": "2026-12-04T03:07:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Eisenkot's bid to replace Netanyahu resumes after Bennett coalition dispute",
+          "summary": "Israeli opposition leader Gadi Eisenkot's effort to form a government replacing caretaker Prime Minister Benjamin Netanyahu was briefly thrown into doubt when Naftali Bennett said he would not join a government relying on an Arab party's support and set tough conditions for ultra-Orthodox parties. The New York Times reported that a mutiny within Bennett's party put the effort back on track, and the New York Post said Eisenkot cleared two key hurdles on Thursday. Coalition talks face a Sunday deadline.",
+          "key_facts": [
+            "Eisenkot is seeking to form a coalition to replace caretaker Prime Minister Netanyahu.",
+            "Bennett said he would not join a government relying on an Arab party's support.",
+            "Bennett set conditions for ultra-Orthodox parties joining.",
+            "Reports Thursday said the effort was back on track ahead of a Sunday deadline."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A new government should not rely on Arab party support, and ultra-Orthodox parties must meet strict conditions to join.",
+              "held_by": "Naftali Bennett"
+            },
+            {
+              "viewpoint": "A broad coalition can be assembled to replace Netanyahu's government.",
+              "held_by": "Gadi Eisenkot and his allies"
+            }
+          ],
+          "framing_note": "The BBC focused on Bennett's ultimatum, while the New York Times, HuffPost and New York Post later reported the bid back on track; the New York Post had earlier reported the plan 'could already be falling apart'. Coverage was otherwise consistent across the spectrum.",
+          "unknowns": [
+            "Whether a coalition will be formed by the Sunday deadline.",
+            "Whether ultra-Orthodox parties will accept Bennett's conditions."
+          ],
+          "why_it_matters": "The outcome will determine who leads Israel's next government and the direction of its domestic and regional policies.",
+          "narration": "Israeli opposition leader Gadi Eisenkot is pressing ahead with his bid to form a government and replace caretaker Prime Minister Benjamin Netanyahu. The effort stalled briefly when Naftali Bennett said he would not join a government relying on an Arab party's support, and set tough conditions for ultra-Orthodox parties. The New York Times reported that a mutiny within Bennett's own party got talks moving again, and the New York Post said Eisenkot cleared two key hurdles on Thursday. A deadline to form a coalition falls on Sunday. The outcome will determine who leads Israel's next government.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Israel",
+          "photo_query": "Jerusalem old city skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://img.huffingtonpost.com/asset/6b115ba916000055b0ba22e4.jpeg?cache=9ZWxaHfdDI&ops=1200_630",
+              "credit": "HuffPost World",
+              "article_url": "https://www.huffpost.com/entry/eisenkot-clears-key-coalition-hurdle_n_6b115846e4b027e2a872239b",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Race to form new Israeli governing coalition hit by ultimatum",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T13:51:18+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+              "published": "2026-12-03T21:02:45+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Israel's Eisenkot Back On Track In Bid To Oust Netanyahu After Brief Coalition Snag",
+              "url": "https://www.huffpost.com/entry/eisenkot-clears-key-coalition-hurdle_n_6b115846e4b027e2a872239b",
+              "published": "2026-12-03T12:11:49+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israeli opposition leader Gadi Eisenkot clears two key hurdles to oust Netanyahu: reports",
+              "url": "https://nypost.com/2026/12/03/world-news/eisenkot-clears-two-key-hurdles-to-oust-netanyahu-reports/",
+              "published": "2026-12-03T20:43:26+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israeli opposition leader Gadi Eisenkot’s plan to outst Netanyahu could already be falling apart",
+              "url": "https://nypost.com/2026/12/02/world-news/israeli-opposition-leaders-plan-to-outst-netanyahu-could-already-be-falling-apart/",
+              "published": "2026-12-02T23:51:46+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Nvidia's Jensen Huang tells Senate some restricted chips likely reached China",
+          "summary": "Nvidia chief executive Jensen Huang testified publicly for the first time before the Senate Banking Committee on Thursday, acknowledging that some restricted Nvidia chips likely reached China through supply chain 'leakages'. Lawmakers questioned his ties to Megaspeed and its former executive Alice Huang, described in reports as a suspected Chinese intelligence asset with whom he had an affair, a day after Nvidia's general counsel gave an account a lawmaker said differed from Huang's. Senator Elizabeth Warren accused him of lying and said she may pursue a criminal referral, Republican Senator Jim Banks said there was a 'good chance' he lied, and Senator Thom Tillis sought to subpoena Commerce Secretary Howard Lutnick for a December 17 hearing.",
+          "key_facts": [
+            "Huang testified for more than three hours before the Senate Banking Committee.",
+            "He said some restricted chips likely reached China via supply chain leakages.",
+            "Warren said she would begin a process toward a possible perjury referral.",
+            "Tillis moved to subpoena Commerce Secretary Lutnick for a December 17 hearing."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Huang was not forthcoming with lawmakers and the public about chip diversion and his ties, and may have lied to Congress.",
+              "held_by": "Senators Elizabeth Warren (Democrat) and Jim Banks (Republican)"
+            },
+            {
+              "viewpoint": "Some restricted chips reached China through leakages in the supply chain.",
+              "held_by": "Jensen Huang"
+            },
+            {
+              "viewpoint": "Nvidia has effectively been setting US policy on China.",
+              "held_by": "Rep. Ro Khanna (Democrat)"
+            }
+          ],
+          "framing_note": "France 24 labeled it a 'scandal' and DW referred to an affair with a suspected Chinese intelligence asset, WSJ opinion pieces were sharply critical of Huang, the Washington Examiner reported accusations from senators of both parties, and the South China Morning Post focused on a Huawei warning missing from his prepared remarks.",
+          "unknowns": [
+            "Whether Huang's testimony was accurate, which senators dispute.",
+            "Whether a criminal referral or Lutnick subpoena will proceed.",
+            "The full nature of Huang's ties to Megaspeed and Alice Huang."
+          ],
+          "why_it_matters": "The inquiry could shape how US export controls on advanced AI chips to China are enforced, with implications for Nvidia, investors and US-China tech competition.",
+          "narration": "Nvidia boss Jensen Huang told senators on Thursday that some restricted chips likely reached China through what he called supply chain leakages. It was his first public testimony since reports of his ties to a woman accused of being a Chinese intelligence asset. Democratic Senator Elizabeth Warren accused him of lying to the public and said she may seek a criminal referral for perjury. Republican Senator Jim Banks said there was a good chance he lied. Huang had previously said clients had not diverted advanced chips to China. The case tests America's chip export controls.",
+          "key_figure": "3+ hrs",
+          "key_figure_label": "public Senate testimony",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-18580322?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337549138684-e1796311487372.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80133645_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-18580322?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 13,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling",
+              "url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=rss_worldnews",
+              "published": "2026-12-03T19:50:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+              "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews",
+              "published": "2026-12-03T02:47:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Jensen Huang Deserves the Hook",
+              "url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=rss_worldnews",
+              "published": "2026-12-03T23:23:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
+              "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=rss_worldnews",
+              "published": "2026-12-03T22:51:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Warren grills Huang over chips smuggled to China: 'You lied to the public'",
+              "url": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
+              "published": "2026-12-03T17:04:03+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Tillis asks to subpoena Lutnick for Senate hearing",
+              "url": "https://thehill.com/homenews/senate/6256938-tillis-asks-to-subpoena-lutnick-for-senate-hearing/",
+              "published": "2026-12-03T16:29:20+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Khanna: Nvidia making US policy on China",
+              "url": "https://thehill.com/homenews/house/6256477-ro-khanna-jensen-huang-nvidia-us-policy-china-criticism/",
+              "published": "2026-12-03T16:03:29+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+              "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-03T14:57:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+              "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
+              "published": "2026-12-03T17:52:01+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+              "url": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
+              "published": "2026-12-03T17:10:39+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
+              "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
+              "published": "2026-12-03T17:07:25+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+              "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+              "published": "2026-12-03T17:05:38+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "GOP Sen. Jim Banks says ‘good chance’ Jensen Huang lied to Senate",
+              "url": "https://www.washingtonexaminer.com/news/senate/4822828/jim-banks-good-chance-jensen-huang-lied-senate/",
+              "published": "2026-12-04T04:26:16+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing",
+              "url": "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
+              "published": "2026-12-04T02:14:53+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+              "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+              "published": "2026-12-04T04:49:47+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "overview": "Nvidia chief executive Jensen Huang faced three hours of bipartisan questioning in the Senate over an affair with a woman US officials link to Chinese intelligence and over alleged chip smuggling to China. Major technology companies and the NSA urged a faster move to quantum-safe encryption, and Bitcoin fell sharply. Separately, UN forecasters warned of El Niño-driven floods and heat, US job cuts rose, Ford issued a safety recall and OpenAI's nonprofit was reported as the largest US charity.",
+      "intro_narration": "Tech and science now. Jensen Huang faces senators, an encryption warning shakes Bitcoin, an El Niño outlook, November layoffs, a Ford safety recall, and OpenAI's foundation becomes America's largest charity.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Senate Banking Committee questions Nvidia CEO Jensen Huang over affair and alleged chip smuggling to China",
+          "summary": "Nvidia CEO Jensen Huang testified under oath for about three hours before the Senate Banking Committee on Thursday. It was his first public testimony since reports of affairs, one with Alice Huang, a former Megaspeed executive whom US officials believe spied on him, which led to his brief resignation and later reinstatement. Senators from both parties pressed him on national security and the alleged smuggling of Nvidia chips to China through Megaspeed. Earlier in the week, House lawmakers said Huang and Nvidia general counsel Tim Teter gave contradicting information to two House committees.",
+          "key_facts": [
+            "Huang testified for about three hours under oath before the Senate Banking Committee on Thursday.",
+            "It was his first public testimony since reports of his affair with Alice Huang, a former Megaspeed executive linked by US officials to Chinese intelligence.",
+            "Senators from both parties questioned him about alleged smuggling of Nvidia chips to China.",
+            "The committee approved a motion to subpoena Commerce Secretary Howard Lutnick if he does not appear voluntarily for a hearing.",
+            "Huang had briefly resigned from Nvidia before being reinstated."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Huang gave false answers to Congress and should be referred to the Justice Department for further accountability.",
+              "held_by": "Sen. Elizabeth Warren, ranking Democrat on the Banking Committee"
+            },
+            {
+              "viewpoint": "The investigation of Nvidia and its leadership should be strong, tough and concise, but leading Democratic critics of Huang deserve criticism.",
+              "held_by": "President Trump, in a Truth Social post"
+            },
+            {
+              "viewpoint": "Nvidia is important to US national security and Huang is the best person to lead it, though some argue the president should not have been involved in his reinstatement.",
+              "held_by": "President Trump, as described by commentator Bill O'Reilly, who disagreed with Trump's involvement"
+            }
+          ],
+          "framing_note": "The Hill focused on the bipartisan nature of the scrutiny, political reactions and procedural steps such as the Lutnick subpoena; the New York Times stressed Huang's stumbles, the wider US-China AI race and even his attire; The Verge ran commentary questioning claims that Huang is indispensable. No right-leaning outlet in this set covered the hearing.",
+          "unknowns": [
+            "Whether the Senate Banking Committee will formally refer Huang to the Justice Department.",
+            "The full extent of any chip smuggling to China involving Megaspeed.",
+            "Whether Commerce Secretary Lutnick will appear voluntarily."
+          ],
+          "why_it_matters": "The inquiry could shape how the US enforces export controls on advanced AI chips and affect one of the world's most valuable companies.",
+          "narration": "Nvidia chief executive Jensen Huang faced about three hours of questioning under oath from the Senate Banking Committee on Thursday. It was his first public testimony since reports of an affair with Alice Huang, a former Megaspeed executive whom American officials believe spied on him. Senators from both parties pressed him on alleged smuggling of Nvidia chips to China. Democratic Senator Elizabeth Warren said he lied to Congress and wants a Justice Department referral. President Trump said the probe should be tough, while criticizing leading Democratic critics. The outcome could shape how America polices its advanced chip exports.",
+          "key_figure": "3 hours",
+          "key_figure_label": "Senate testimony under oath",
+          "location": "Washington",
+          "photo_query": "US Capitol building exterior",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337718760029-e1796356453784.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337718760029-e1796356453784.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 11,
+            "center": 9,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
+              "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+              "published": "2026-12-04T03:56:38+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+              "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
+              "published": "2026-12-04T01:09:34+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Jensen Huang endures brutal hearing: 5 takeaways",
+              "url": "https://thehill.com/policy/technology/6258367-nvidia-ceo-huang-senate-hearing-takeaways/",
+              "published": "2026-12-03T22:59:39+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Warren will 'start the process' of referring Huang to DOJ: He 'demonstrably lied to Congress'",
+              "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/",
+              "published": "2026-12-03T22:56:30+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Why Jensen Huang is uniting Democrats and Republicans",
+              "url": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan/",
+              "published": "2026-12-03T21:31:16+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Jensen Huang takes fire at tense Senate Banking hearing; Trump signs over 60 pardons, commutations",
+              "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
+              "published": "2026-12-03T21:21:59+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate Banking panel moves to subpoena Lutnick if he doesn't appear for hearing",
+              "url": "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
+              "published": "2026-12-03T18:29:40+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump fires off lengthy post amid heated Huang hearing",
+              "url": "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/",
+              "published": "2026-12-03T17:14:35+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "O'Reilly says Trump shouldn't have played a role in Huang reinstatement",
+              "url": "https://thehill.com/homenews/administration/6256959-bill-oreilly-trump-nvidia/",
+              "published": "2026-12-03T16:36:13+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Silicon Valley, is this your king?",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+              "published": "2026-12-03T23:15:00+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "9 big moments from Jensen Huang’s hearing",
+              "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+              "published": "2026-12-03T21:47:18+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Congress to Jensen: Seriously?",
+              "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+              "published": "2026-12-03T21:36:56+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+              "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+              "published": "2026-12-03T20:49:07+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+              "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+              "published": "2026-12-03T21:25:26+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+              "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+              "published": "2026-12-03T19:40:56+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jensen Huang’s New Jackets",
+              "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+              "published": "2026-12-04T00:26:24+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+              "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+              "published": "2026-12-03T22:43:33+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Woman at the Center of the Nvidia Spy Saga",
+              "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+              "published": "2026-12-03T11:00:10+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
+              "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+              "published": "2026-12-03T10:04:25+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+              "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+              "published": "2026-12-03T11:51:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Tech companies and NSA urge move to quantum-safe encryption; Bitcoin falls about 14%",
+          "summary": "Several of the largest technology companies, including Amazon, Anthropic and Google, issued a joint warning urging organizations to strengthen encryption amid advances in artificial intelligence and quantum computing. The NSA advised an immediate transition to quantum-safe cryptography, and the US government said firms should upgrade their cyber-security. Bitcoin fell nearly 14 percent on Thursday to $51,359, its lowest level since September 2024, according to Coin Metrics.",
+          "key_facts": [
+            "A group of major tech firms including Amazon, Anthropic and Google jointly urged stronger encryption standards.",
+            "The NSA advised a transition to quantum-safe cryptography.",
+            "Bitcoin fell nearly 14% on Thursday to $51,359, per Coin Metrics.",
+            "Other cryptocurrencies also slid after the warnings."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The threat is serious and organizations should adopt stronger encryption as soon as possible.",
+              "held_by": "Major technology companies and Cloudflare CEO Matthew Prince"
+            },
+            {
+              "viewpoint": "The concern is being overstated and should be tempered.",
+              "held_by": "Some leading experts cited by the New York Times"
+            }
+          ],
+          "framing_note": "The Hill led with the Bitcoin drop; Ars Technica offered practical guidance while noting the NSA's vagueness; The Verge framed the warnings as recurring 'rumors' of an encryption 'apocalypse'; the New York Times included experts seeking to temper concern; the BBC ran an explainer. No right-leaning outlet in this set covered it.",
+          "unknowns": [
+            "What specific development prompted the NSA and the companies to issue their warnings now.",
+            "How close quantum or AI tools are to breaking current encryption."
+          ],
+          "why_it_matters": "Businesses and governments may face costly security upgrades, and the warnings have already moved cryptocurrency markets.",
+          "narration": "Several of the biggest technology companies, including Amazon, Anthropic and Google, jointly urged organizations on Thursday to strengthen their encryption, citing rapid advances in artificial intelligence and quantum computing. The National Security Agency also advised a move to quantum-safe cryptography. Bitcoin fell nearly fourteen percent, to about fifty-one thousand dollars, its lowest level since September twenty twenty-four. Cloudflare's chief executive warned people not to underestimate the threat. Some leading experts sought to temper the concern, and observers note the agency has been vague about its reasons. The warnings could mean security upgrades for businesses and governments.",
+          "key_figure": "$51,359",
+          "key_figure_label": "Bitcoin price Thursday",
+          "location": "Global",
+          "photo_query": "padlock on computer keyboard",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Zoom-In-Crypto_111821_AP_Kin-Cheung.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6256527-tech-firms-warn-cryptocurrency-security/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "What is the threat to online security and how worried should we be?",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T17:33:59+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Bitcoin tumbles after cryptography upgrade warning",
+              "url": "https://thehill.com/policy/technology/6256527-tech-firms-warn-cryptocurrency-security/",
+              "published": "2026-12-03T15:16:00+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The NSA's six steps to prepare for post-quantum cryptography",
+              "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+              "published": "2026-12-03T22:46:16+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+              "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+              "published": "2026-12-03T19:28:02+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rumors of the encryption AI apocalypse keep coming",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+              "published": "2026-12-03T22:59:14+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+              "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+              "published": "2026-12-03T20:29:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "UN weather body says El Niño will bring more floods and extreme heat",
+          "summary": "The United Nations' weather and climate body says the El Niño climate phenomenon will bring more floods and extreme heat globally. The outlook comes as the BBC describes 2026 as one of the most extraordinary weather years on record, with severe storms, drought, wildfires and extreme summer heatwaves.",
+          "key_facts": [
+            "The UN's weather and climate body forecasts more floods and extreme heat linked to El Niño.",
+            "2026 saw severe storms, drought, wildfires and extreme summer heatwaves.",
+            "The BBC describes 2026 as one of the most extraordinary weather years on record."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered this in the supplied articles, through explainer pieces; no other outlet reported it.",
+          "unknowns": [
+            "Which regions will be most affected and for how long."
+          ],
+          "why_it_matters": "Floods and heat linked to El Niño can affect food production, health, infrastructure and emergency planning worldwide.",
+          "narration": "The United Nations weather and climate agency says the El Niño pattern will bring more floods and extreme heat around the world. The warning comes at the end of what the BBC describes as one of the most extraordinary weather years on record. Twenty twenty-six has brought severe storms, drought, wildfires and extreme summer heatwaves. The agency's outlook points to further disruption ahead. Forecasts like this help governments, farmers and emergency services plan for possible floods, crop stress and heat risks in the months to come.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "flooded street after storm",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+              "credit": "BBC Science",
+              "article_url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+            "credit": "BBC Science",
+            "article_url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "How 2026 became one of the most extraordinary weather years on record",
+              "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T00:56:00+00:00"
+            },
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "How is El Niño impacting global weather?",
+              "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-03T18:02:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "US employers cut 75,321 jobs in November, up 71% from October",
+          "summary": "US employers shed 75,321 jobs in November, according to career coaching firm Challenger, Gray & Christmas. The total was 71 percent higher than October and 6 percent higher than November 2025. The report links the cuts to high costs and a shift toward automation.",
+          "key_facts": [
+            "75,321 job cuts were reported for November.",
+            "Cuts rose 71% from October.",
+            "Cuts were 6% higher than in November 2025.",
+            "The figures come from Challenger, Gray & Christmas."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill reported this among the supplied articles, describing November's layoffs as the highest in years.",
+          "unknowns": [
+            "Which industries accounted for most of the cuts.",
+            "How much of the increase is attributable to automation versus costs."
+          ],
+          "why_it_matters": "Rising job cuts can signal a cooling labor market, with implications for workers, consumer spending and economic policy.",
+          "narration": "Employers in the United States shed seventy-five thousand, three hundred twenty-one jobs in November, according to the career coaching firm Challenger, Gray and Christmas. That is a seventy-one percent jump from October, and six percent more than in November of last year. The report says companies are grappling with high costs and a shift toward automation. The Hill describes the monthly total as the highest in years. The figures come from a private firm rather than a government agency. Rising job cuts can point to a cooling labor market, which matters for workers, household spending and economic policy.",
+          "key_figure": "75,321",
+          "key_figure_label": "US job cuts in November",
+          "location": "United States",
+          "photo_query": "empty office desks",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25121582476444-e1796309280311.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25121582476444-e1796309280311.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "November layoffs highest in years: Report",
+              "url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows/",
+              "published": "2026-12-03T14:48:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Ford recalls vehicles after exhaust leaks linked to two deaths",
+          "summary": "Ford has issued a large recall after exhaust leaks were linked to two deaths, Ars Technica reported. Cracks in the catalyst's intake cone can allow carbon monoxide into the vehicle cabin.",
+          "key_facts": [
+            "Exhaust leaks have been linked to two deaths.",
+            "Cracks in the catalyst's intake cone can let carbon monoxide into the cabin.",
+            "Ford has issued a recall to address the problem."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this among the supplied articles, describing the recall as 'massive'.",
+          "unknowns": [
+            "Which models and how many vehicles are covered.",
+            "What the repair involves and when it will be available."
+          ],
+          "why_it_matters": "Carbon monoxide entering the cabin is a direct safety risk for drivers and passengers in affected vehicles.",
+          "narration": "Ford has issued a large recall after exhaust leaks were linked to two deaths, according to the technology site Ars Technica. The fault involves cracks in the catalyst's intake cone, part of the exhaust system. Those cracks can allow carbon monoxide into the cabin, where drivers and passengers sit. Reports so far do not say which models are covered, how many vehicles are affected, or what the repair will involve. For owners, the concern is a safety risk inside the cabin itself, and the size of the recall suggests many drivers could be affected.",
+          "key_figure": "2",
+          "key_figure_label": "deaths linked to leaks",
+          "location": "United States",
+          "photo_query": "car exhaust pipe close up",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ford issues massive recall after exhaust leaks kill two",
+              "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+              "published": "2026-12-03T15:00:02+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "OpenAI Foundation becomes largest US charity with $167 billion in assets",
+          "summary": "A tax filing revealed the most recent value of the OpenAI Foundation's assets at $167 billion, making the nonprofit the largest charity in the United States, the New York Times reported. The assets include the foundation's stake in the OpenAI artificial intelligence lab.",
+          "key_facts": [
+            "The OpenAI Foundation's assets were valued at $167 billion in a tax filing.",
+            "The total makes it the largest US charity.",
+            "The assets include its stake in the OpenAI lab."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times reported this among the supplied articles.",
+          "unknowns": [
+            "How the foundation plans to use its assets.",
+            "How the stake in OpenAI was valued."
+          ],
+          "why_it_matters": "A charity of this size could carry significant weight in philanthropy and in the development of artificial intelligence.",
+          "narration": "The nonprofit OpenAI Foundation is now the largest charity in the United States, according to The New York Times. A tax filing revealed the most recent value of the foundation's assets, at one hundred sixty-seven billion dollars. Those assets include its stake in the artificial intelligence lab OpenAI. The filing offers a new look at the finances behind the company. Reports so far do not say how the foundation plans to use its holdings, or how the value was calculated. A charity of this size could carry significant weight in philanthropy and in debates over artificial intelligence.",
+          "key_figure": "$167bn",
+          "key_figure_label": "foundation assets",
+          "location": "United States",
+          "photo_query": "tax documents on desk",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-openai-foundation-wqjz/01biz-openai-foundation-wqjz-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-openai-foundation-wqjz/01biz-openai-foundation-wqjz-mediumSquareAt3X.jpg",
+            "credit": "NYT Technology",
+            "article_url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+              "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+              "published": "2026-12-04T02:14:38+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337718760029-e1796356453784.jpg?w=1440",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 308,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
