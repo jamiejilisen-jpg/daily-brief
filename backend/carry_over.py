@@ -1,0 +1,87 @@
+"""Keep the audio of recent editions on the website.
+
+Each deploy replaces the whole site, and audio is never committed to the repository,
+so older editions would lose their voice-over. Before deploying, this copies the
+archived JSON and audio of the most recent earlier editions from the live site into
+the new site folder. If something can't be fetched, that edition keeps its text-only
+copy and the app reads it with the iPhone voice.
+
+    python carry_over.py --site ../site [--keep 8] [--base-url https://owner.github.io/repo]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+import httpx
+
+
+def default_base_url() -> str | None:
+    repo = os.environ.get("GITHUB_REPOSITORY", "")  # "owner/name", set by GitHub Actions
+    if "/" not in repo:
+        return None
+    owner, name = repo.split("/", 1)
+    return f"https://{owner.lower()}.github.io/{name}"
+
+
+def audio_paths(edition: dict) -> list[str]:
+    clips = [t.get("intro_audio") for t in edition.get("topics", [])]
+    clips += [s.get("audio") for t in edition.get("topics", []) for s in t.get("stories", [])]
+    clips.append(edition.get("outro_audio"))
+    return [c["url"] for c in clips if c and c.get("url")]
+
+
+def carry_over(site: Path, base_url: str, keep: int, get=httpx.get) -> list[str]:
+    """Returns the edition ids whose audio was carried over."""
+    try:
+        ids = json.loads((site / "editions" / "index.json").read_text())["editions"]
+        current = json.loads((site / "edition.json").read_text()).get("edition_id")
+    except (OSError, ValueError, KeyError):
+        return []
+    carried = []
+    for edition_id in [i for i in ids if i != current][:keep]:
+        try:
+            resp = get(f"{base_url}/editions/{edition_id}.json", timeout=20)
+            if resp.status_code != 200:
+                continue
+            edition = resp.json()
+            files = {}
+            for path in audio_paths(edition):
+                audio = get(f"{base_url}/{path}", timeout=30)
+                if audio.status_code != 200:
+                    raise ValueError(f"missing {path}")
+                files[path] = audio.content
+        except Exception as exc:  # keep the text-only copy for this edition
+            print(f"  - {edition_id}: not carried over ({exc})", file=sys.stderr)
+            continue
+        if not files:
+            continue
+        for path, data in files.items():
+            target = site / path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+        (site / "editions" / f"{edition_id}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=2))
+        carried.append(edition_id)
+    print(f"Carried over audio for {len(carried)} earlier edition(s): {', '.join(carried) or 'none'}")
+    return carried
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--site", default="../site")
+    parser.add_argument("--keep", type=int, default=8, help="how many earlier editions keep their audio")
+    parser.add_argument("--base-url", default=default_base_url())
+    args = parser.parse_args()
+    if not args.base_url:
+        print("No base URL (set --base-url or GITHUB_REPOSITORY); skipping.")
+        return 0
+    carry_over(Path(args.site), args.base_url.rstrip("/"), args.keep)
+    return 0  # never fail the deploy over older audio
+
+
+if __name__ == "__main__":
+    sys.exit(main())

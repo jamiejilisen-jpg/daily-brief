@@ -1,66 +1,85 @@
 import Foundation
 
+/// A story in the feed, with the edition and topic it belongs to.
+struct StoryContext: Hashable {
+    let story: Story
+    let topicID: String
+    let topicTitle: String
+    let index: Int
+    let count: Int
+    let editionKey: String
+    let editionDate: String
+    let editionLabel: String?
+    /// False for stories from earlier editions, which show an edition badge.
+    let isLatest: Bool
+
+    /// "Midday edition · 3 Dec", shown on stories from earlier editions.
+    var editionBadge: String? {
+        guard !isLatest else { return nil }
+        let parser = DateFormatter()
+        parser.locale = Locale(identifier: "en_US_POSIX")
+        parser.dateFormat = "yyyy-MM-dd"
+        parser.timeZone = TimeZone(identifier: "UTC")
+        let day = parser.date(from: editionDate).map { date -> String in
+            let out = DateFormatter()
+            out.locale = Locale(identifier: "en_GB")
+            out.timeZone = TimeZone(identifier: "UTC")
+            out.dateFormat = "d MMM"
+            return out.string(from: date)
+        } ?? editionDate
+        return [editionLabel, day].compactMap { $0 }.joined(separator: " · ")
+    }
+}
+
+extension StoryContext: Identifiable {
+    var id: String { "\(editionKey)/\(story.id)" }
+}
+
 /// One full-screen page in the swipe feed.
 enum FeedItem: Identifiable, Hashable {
-    case intro(Topic)
-    case story(Story, topicID: String, index: Int, count: Int)
-    case end(text: String, audio: AudioClip?)
+    case story(StoryContext)
+    /// Placeholder at the bottom that loads the next earlier edition when reached.
+    case loadMore
+    /// Shown when there are no earlier editions left (or the limit is reached).
+    case end
 
-    static let defaultOutro = "That's your Daily Brief for today. Check the sources on each story for the full reporting."
+    static let loadMoreID = "load-more"
 
     var id: String {
         switch self {
-        case .intro(let topic): "intro-\(topic.id)"
-        case .story(let story, _, _, _): story.id
+        case .story(let context): "\(context.editionKey)/\(context.story.id)"
+        case .loadMore: Self.loadMoreID
         case .end: "end"
         }
     }
 
+    var context: StoryContext? {
+        if case .story(let context) = self { return context }
+        return nil
+    }
+
     /// Pre-recorded voice-over, if the edition has one; otherwise the iPhone voice reads `spokenText`.
-    var audio: AudioClip? {
-        switch self {
-        case .intro(let topic): topic.introAudio
-        case .story(let story, _, _, _): story.audio
-        case .end(_, let audio): audio
-        }
-    }
+    var audio: AudioClip? { context?.story.audio }
+    var topicID: String? { context?.topicID }
+    var spokenText: String { context?.story.spokenText ?? "" }
 
-    var topicID: String? {
-        switch self {
-        case .intro(let topic): topic.id
-        case .story(_, let topicID, _, _): topicID
-        case .end: nil
-        }
-    }
-
-    var spokenText: String {
-        switch self {
-        case .intro(let topic): topic.introNarration ?? "\(topic.title). \(topic.overview)"
-        case .story(let story, _, _, _): story.spokenText
-        case .end(let text, _): text
-        }
-    }
-
-    /// Topic intro, then its stories, for every topic; then a closing page.
-    static func feed(for edition: Edition) -> [FeedItem] {
+    /// The newest edition's stories, then each earlier edition's, without intro pages.
+    static func feed(for editions: [Edition], canLoadMore: Bool) -> [FeedItem] {
         var items: [FeedItem] = []
-        for topic in edition.topics where !topic.stories.isEmpty {
-            items.append(.intro(topic))
-            for (index, story) in topic.stories.enumerated() {
-                items.append(.story(story, topicID: topic.id, index: index + 1, count: topic.stories.count))
+        for (position, edition) in editions.enumerated() {
+            for topic in edition.topics {
+                for (index, story) in topic.stories.enumerated() {
+                    items.append(.story(StoryContext(
+                        story: story, topicID: topic.id, topicTitle: topic.title,
+                        index: index + 1, count: topic.stories.count,
+                        editionKey: edition.key, editionDate: edition.date,
+                        editionLabel: edition.editionLabel, isLatest: position == 0
+                    )))
+                }
             }
         }
-        items.append(.end(text: edition.outroNarration ?? defaultOutro, audio: edition.outroAudio))
+        items.append(canLoadMore ? .loadMore : .end)
         return items
-    }
-}
-
-extension Topic {
-    /// Rough listening time: spoken English is about 160 words per minute at normal speed.
-    var listeningMinutes: Int {
-        let text = ([introNarration ?? overview] + stories.map(\.spokenText)).joined(separator: " ")
-        let words = text.split(whereSeparator: \.isWhitespace).count
-        return max(1, Int((Double(words) / 160).rounded(.up)))
     }
 }
 

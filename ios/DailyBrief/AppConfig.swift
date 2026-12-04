@@ -11,6 +11,10 @@ enum AppConfig {
         editionURLString.contains("YOUR-GITHUB-USERNAME") ? nil : URL(string: editionURLString)
     }
 
+    /// How many editions someone can scroll through (the latest plus earlier ones).
+    /// nil means no limit. Set a number later to keep older news for paying users.
+    static let maxEditionsInFeed: Int? = nil
+
     /// Turns a path from the edition (e.g. "audio/2026-12-01/markets-1.mp3") into a full URL.
     static func resolve(_ path: String) -> URL? {
         URL(string: path, relativeTo: editionURL)?.absoluteURL

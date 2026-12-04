@@ -311,7 +311,12 @@ def main() -> int:
     path = site / "edition.json"
     edition = json.loads(path.read_text(encoding="utf-8"))
     add_audio(edition, site, provider, voices)
-    path.write_text(json.dumps(edition, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload = json.dumps(edition, ensure_ascii=False, indent=2)
+    path.write_text(payload, encoding="utf-8")
+    # The archived copy gets the audio too, so the app can play older editions.
+    archived = site / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
+    if archived.parent.is_dir():
+        archived.write_text(payload, encoding="utf-8")
     return 0
 
 

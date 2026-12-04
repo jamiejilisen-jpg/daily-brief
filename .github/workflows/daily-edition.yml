@@ -107,6 +107,7 @@ jobs:
         run: |
           rm -rf ../site && cp -r ../docs ../site
           python tts.py --site ../site
+          python carry_over.py --site ../site --keep 8
 
       - uses: actions/configure-pages@v5
         if: ${{ steps.fresh.outputs.skip != 'true' }}

@@ -279,7 +279,7 @@ def write_edition(edition: dict, out_dir: Path) -> None:
     (out_dir / "edition.json").write_text(payload, encoding="utf-8")
     (archive / f"{edition['edition_id']}.json").write_text(payload, encoding="utf-8")
 
-    saved = sorted((p for p in archive.glob("????-??-??*.json")), reverse=True)
+    saved = sorted(archive.glob("????-??-??*.json"), key=lambda p: p.stem, reverse=True)
     for old in saved[ARCHIVE_EDITIONS:]:
         old.unlink()
     index = [p.stem for p in saved[:ARCHIVE_EDITIONS]]

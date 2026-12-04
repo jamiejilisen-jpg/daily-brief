@@ -1,20 +1,21 @@
 import SwiftUI
 
 /// Full-screen vertical feed: swipe between stories, each one read aloud with live captions.
-/// When a story finishes, the feed moves on to the next one by itself.
+/// When a story finishes, the feed moves on to the next one by itself. After the latest
+/// edition come the earlier ones, loaded as you reach them.
 struct FeedView: View {
     @Environment(EditionStore.self) private var store
     @Environment(SavedStore.self) private var saved
     @Environment(\.scenePhase) private var scenePhase
     @State private var narrator = Narrator()
     @State private var currentID: String?
-    @State private var detailStory: Story?
+    @State private var detail: StoryContext?
     @State private var showingList = false
     @State private var showingAbout = false
     @State private var showingSaved = false
 
     private var items: [FeedItem] {
-        store.edition.map(FeedItem.feed(for:)) ?? []
+        FeedItem.feed(for: store.editions, canLoadMore: store.canLoadOlder)
     }
 
     private var currentItem: FeedItem? {
@@ -25,7 +26,7 @@ struct FeedView: View {
         ZStack(alignment: .top) {
             Color.black.ignoresSafeArea()
 
-            if items.isEmpty {
+            if store.edition == nil {
                 ContentUnavailableView("No edition yet", systemImage: "newspaper",
                                        description: Text(store.errorMessage ?? "Today's brief hasn't been downloaded."))
                     .foregroundStyle(.white)
@@ -51,7 +52,7 @@ struct FeedView: View {
                     isSample: store.edition?.isSample ?? false,
                     updatedAt: store.edition?.generatedDate,
                     savedCount: saved.items.count,
-                    onSelectTopic: { topicID in jump(to: "intro-\(topicID)") },
+                    onSelectTopic: { topicID in jumpToTopic(topicID) },
                     onShowSaved: { showingSaved = true },
                     onShowList: { showingList = true },
                     onShowAbout: { showingAbout = true }
@@ -85,25 +86,25 @@ struct FeedView: View {
             default: break
             }
         }
-        .onChange(of: detailStory) { _, story in
-            if story == nil { narrator.resume() } else { narrator.pause() }
+        .onChange(of: detail) { _, context in
+            if context == nil { narrator.resume() } else { narrator.pause() }
         }
         .task { await store.refresh() }
-        .sheet(item: $detailStory) { story in
+        .sheet(item: $detail) { context in
             NavigationStack {
-                StoryDetailView(story: story)
+                StoryDetailView(story: context.story)
                     .toolbar {
                         ToolbarItem(placement: .topBarLeading) {
-                            let alreadySaved = isSaved(story)
+                            let alreadySaved = isSaved(context)
                             Button {
-                                toggleSave(story)
+                                toggleSave(context)
                             } label: {
                                 Label(alreadySaved ? "Saved" : "Save",
                                       systemImage: alreadySaved ? "bookmark.fill" : "bookmark")
                             }
                         }
                         ToolbarItem(placement: .confirmationAction) {
-                            Button("Done") { detailStory = nil }
+                            Button("Done") { detail = nil }
                         }
                     }
             }
@@ -126,37 +127,38 @@ struct FeedView: View {
 
     @ViewBuilder
     private func page(for item: FeedItem) -> some View {
-        let isCurrent = narrator.currentID == item.id
-        let caption = CaptionLine.current(in: item.spokenText, spokenRange: isCurrent ? narrator.spokenRange : nil)
-
         switch item {
-        case .intro(let topic):
-            IntroPage(topic: topic, date: store.edition?.date ?? "",
-                      editionLabel: store.edition?.editionLabel, caption: caption)
-                .contentShape(Rectangle())
-                .onTapGesture { narrator.togglePause() }
-        case .story(let story, let topicID, let index, let count):
+        case .story(let context):
+            let isCurrent = narrator.currentID == item.id
             StoryPage(
-                story: story,
-                topicID: topicID,
-                position: "\(index) of \(count)",
-                caption: caption,
+                story: context.story,
+                topicID: context.topicID,
+                position: "\(context.index) of \(context.count)",
+                editionBadge: context.editionBadge,
+                caption: CaptionLine.current(in: item.spokenText,
+                                             spokenRange: isCurrent ? narrator.spokenRange : nil),
                 isActive: currentID == item.id,
                 isPaused: isCurrent && narrator.isPaused,
-                isSaved: isSaved(story),
+                isSaved: isSaved(context),
                 rate: narrator.rate,
                 onTogglePause: { narrator.togglePause() },
                 onCycleRate: { narrator.cycleRate() },
-                onToggleSave: { toggleSave(story) },
-                onShowDetails: { detailStory = story }
+                onToggleSave: { toggleSave(context) },
+                onShowDetails: { detail = context }
             )
+        case .loadMore:
+            LoadingPage()
+                .task { await loadOlder() }
         case .end:
             EndPage(onRestart: { jump(to: items.first?.id) })
         }
     }
 
     private func playCurrent() {
-        guard let item = currentItem else { return }
+        guard let item = currentItem, item.context != nil else {
+            narrator.stop()
+            return
+        }
         guard narrator.currentID != item.id else { return }
         narrator.play(item.spokenText, id: item.id, audio: item.audio)
     }
@@ -165,33 +167,45 @@ struct FeedView: View {
         guard finishedID == currentID,
               let index = items.firstIndex(where: { $0.id == finishedID }),
               index + 1 < items.count,
-              detailStory == nil, !showingList, !showingAbout, !showingSaved
+              detail == nil, !showingList, !showingAbout, !showingSaved
         else { return }
         jump(to: items[index + 1].id)
     }
 
-    private func isSaved(_ story: Story) -> Bool {
-        saved.isSaved(story, editionKey: store.edition?.key ?? "")
+    /// Loads the next earlier edition; if the reader is waiting on the loading page,
+    /// moves on to its first story.
+    private func loadOlder() async {
+        let position = items.firstIndex { $0.id == FeedItem.loadMoreID }
+        await store.loadOlder()
+        if currentID == FeedItem.loadMoreID, let position, position < items.count,
+           items[position].id != FeedItem.loadMoreID {
+            currentID = items[position].id
+        }
     }
 
-    private func toggleSave(_ story: Story) {
-        guard let edition = store.edition else { return }
-        let topic = edition.topics.first { $0.stories.contains(story) }
-        saved.toggle(story, topicTitle: topic?.title ?? "", date: edition.date, editionKey: edition.key)
+    /// Topic tabs jump to that topic's first story in the edition you are reading.
+    private func jumpToTopic(_ topicID: String) {
+        let editionKey = currentItem?.context?.editionKey ?? store.edition?.key
+        let target = items.first { $0.context?.editionKey == editionKey && $0.topicID == topicID }
+            ?? items.first { $0.topicID == topicID }
+        jump(to: target?.id)
+    }
+
+    private func isSaved(_ context: StoryContext) -> Bool {
+        saved.isSaved(context.story, editionKey: context.editionKey)
+    }
+
+    private func toggleSave(_ context: StoryContext) {
+        saved.toggle(context.story, topicTitle: context.topicTitle,
+                     date: context.editionDate, editionKey: context.editionKey)
     }
 
     /// Fetch the next few pages' photos now, so they are ready when you swipe.
     private func prefetchUpcomingPhotos() {
         guard let index = items.firstIndex(where: { $0.id == currentID }) else { return }
-        let upcoming = items.dropFirst(index + 1).prefix(3)
-        var urls: [URL] = []
-        for item in upcoming {
-            switch item {
-            case .story(let story, _, _, _): urls += story.photos.compactMap { URL(string: $0.url) }
-            case .intro(let topic): urls += [topic.image].compactMap { $0 }.compactMap { URL(string: $0.url) }
-            case .end: break
-            }
-        }
+        let urls = items.dropFirst(index + 1).prefix(3)
+            .compactMap(\.context)
+            .flatMap { $0.story.photos.compactMap { URL(string: $0.url) } }
         ImageLoader.shared.prefetch(urls)
     }
 

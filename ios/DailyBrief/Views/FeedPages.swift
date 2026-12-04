@@ -28,59 +28,12 @@ enum TopicStyle {
 
 // MARK: - Pages
 
-struct IntroPage: View {
-    let topic: Topic
-    let date: String
-    let editionLabel: String?
-    let caption: CaptionLine
-
-    var body: some View {
-        ZStack {
-            TopicStyle.gradient(topic.id)
-            Image(systemName: TopicStyle.symbol(topic.id))
-                .font(.system(size: 260, weight: .thin))
-                .foregroundStyle(.white.opacity(0.07))
-                .offset(x: 90, y: -120)
-            if let image = topic.image {
-                PhotoLayer(image: image)
-                // Tint with the topic colour so the title stays readable on any photo.
-                LinearGradient(colors: TopicStyle.colors(topic.id).map { $0.opacity(0.82) },
-                               startPoint: .top, endPoint: .bottom)
-            }
-
-            VStack(alignment: .leading, spacing: 16) {
-                Spacer()
-                Text([Formatting.longDate(date), editionLabel].compactMap { $0 }.joined(separator: " · ").uppercased())
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.white.opacity(0.7))
-                Text(topic.title)
-                    .font(.system(size: 40, weight: .heavy, design: .rounded))
-                Text(topic.overview)
-                    .font(.title3)
-                    .foregroundStyle(.white.opacity(0.9))
-                Label("\(topic.stories.count) stories · about \(topic.listeningMinutes) min",
-                      systemImage: "headphones")
-                    .font(.subheadline.weight(.medium))
-                    .foregroundStyle(.white.opacity(0.75))
-                Spacer()
-                CaptionBar(caption: caption)
-                Label("Swipe up for the next story", systemImage: "chevron.up")
-                    .font(.caption)
-                    .foregroundStyle(.white.opacity(0.6))
-                    .frame(maxWidth: .infinity)
-            }
-            .foregroundStyle(.white)
-            .padding(.horizontal, 22)
-            .padding(.top, 120)
-            .padding(.bottom, 44)
-        }
-    }
-}
-
 struct StoryPage: View {
     let story: Story
     let topicID: String
     let position: String
+    /// "Midday edition · 3 Dec" on stories from earlier editions.
+    let editionBadge: String?
     let caption: CaptionLine
     let isActive: Bool
     let isPaused: Bool
@@ -106,20 +59,34 @@ struct StoryPage: View {
 
             if isPaused {
                 Image(systemName: "play.fill")
-                    .font(.system(size: 64))
+                    .font(.system(size: 56))
                     .foregroundStyle(.white.opacity(0.8))
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .offset(y: -110) // above the caption
                     .allowsHitTesting(false)
             }
 
+            // The sentence being read, in the middle of the screen.
+            CaptionBar(caption: caption, prominent: true)
+                .padding(.horizontal, 20)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .allowsHitTesting(false)
+
             HStack(alignment: .bottom, spacing: 12) {
                 VStack(alignment: .leading, spacing: 10) {
+                    if let editionBadge {
+                        Label(editionBadge, systemImage: "clock.arrow.circlepath")
+                            .font(.caption.weight(.semibold))
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 3)
+                            .background(.orange.opacity(0.85), in: Capsule())
+                            .foregroundStyle(.black)
+                    }
                     MetaRow(story: story, position: position, shown: shownPhoto)
                     Text(story.headline)
                         .font(.title3.weight(.bold))
                         .fixedSize(horizontal: false, vertical: true)
                     CoverageRow(story: story)
-                    CaptionBar(caption: caption)
                 }
                 ActionRail(
                     story: story,
@@ -148,10 +115,12 @@ struct EndPage: View {
             VStack(spacing: 18) {
                 Image(systemName: "checkmark.seal.fill")
                     .font(.system(size: 64))
-                Text("You're up to date")
+                Text("You've seen it all")
                     .font(.title.bold())
-                Text("A new Daily Brief arrives every morning.")
+                Text("New editions arrive in the morning, at midday and in the evening.")
+                    .multilineTextAlignment(.center)
                     .foregroundStyle(.white.opacity(0.75))
+                    .padding(.horizontal, 32)
                 Button(action: onRestart) {
                     Label("Start over", systemImage: "arrow.counterclockwise")
                         .padding(.horizontal, 18)
@@ -160,6 +129,23 @@ struct EndPage: View {
                 }
             }
             .foregroundStyle(.white)
+        }
+    }
+}
+
+/// Shown at the bottom of the feed while the next earlier edition loads.
+struct LoadingPage: View {
+    var body: some View {
+        ZStack {
+            TopicStyle.gradient(nil)
+            VStack(spacing: 14) {
+                ProgressView()
+                    .tint(.white)
+                    .controlSize(.large)
+                Text("Loading earlier news…")
+                    .font(.headline)
+                    .foregroundStyle(.white.opacity(0.85))
+            }
         }
     }
 }
@@ -179,27 +165,6 @@ private struct StoryBackground: View {
                 StoryGallery(photos: story.photos, isActive: isActive, shown: $shown)
             }
             .frame(width: geo.size.width, height: geo.size.height)
-        }
-    }
-}
-
-/// A full-screen photo that fades in once loaded; shows nothing if it fails to load.
-private struct PhotoLayer: View {
-    let image: StoryImage
-
-    var body: some View {
-        GeometryReader { geo in
-            if let url = URL(string: image.url) {
-                AsyncImage(url: url, transaction: Transaction(animation: .easeIn(duration: 0.3))) { phase in
-                    if case .success(let picture) = phase {
-                        picture
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: geo.size.width, height: geo.size.height)
-                            .clipped()
-                    }
-                }
-            }
         }
     }
 }
@@ -317,15 +282,19 @@ private struct CoverageRow: View {
 /// The sentence being read, with the current word highlighted.
 struct CaptionBar: View {
     let caption: CaptionLine
+    /// Large and centered, for the middle of the screen.
+    var prominent = false
 
     var body: some View {
         (Text(caption.before) + Text(caption.word).foregroundStyle(.yellow).bold() + Text(caption.after))
-            .font(.callout.weight(.medium))
+            .font(prominent ? .title3.weight(.semibold) : .callout.weight(.medium))
             .foregroundStyle(.white)
-            .lineLimit(4)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(12)
-            .background(.black.opacity(0.45), in: RoundedRectangle(cornerRadius: 12))
+            .multilineTextAlignment(prominent ? .center : .leading)
+            .lineLimit(prominent ? 5 : 4)
+            .frame(maxWidth: .infinity, alignment: prominent ? .center : .leading)
+            .padding(prominent ? 16 : 12)
+            .background(.black.opacity(prominent ? 0.55 : 0.45), in: RoundedRectangle(cornerRadius: 16))
+            .shadow(color: .black.opacity(prominent ? 0.35 : 0), radius: 12, y: 4)
             .animation(nil, value: caption)
             .accessibilityHidden(true) // VoiceOver users hear the narration itself
     }
