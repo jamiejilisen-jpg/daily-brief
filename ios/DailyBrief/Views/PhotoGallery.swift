@@ -110,6 +110,7 @@ struct PhotoFrame: View {
     let animate: Bool
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @AppStorage(ReaderSettings.photoMotionKey) private var photoMotion = true
     @State private var zoomed = false
 
     private var isPortrait: Bool {
@@ -153,7 +154,7 @@ struct PhotoFrame: View {
     }
 
     private func startZoom() {
-        guard animate, !reduceMotion else { return }
+        guard animate, photoMotion, !reduceMotion else { return }
         withAnimation(.linear(duration: StoryGallery.secondsPerPhoto + 2)) { zoomed = true }
     }
 }

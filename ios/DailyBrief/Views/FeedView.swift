@@ -13,9 +13,16 @@ struct FeedView: View {
     @State private var showingList = false
     @State private var showingAbout = false
     @State private var showingSaved = false
+    @State private var showingSettings = false
+
+    @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
+    @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
+    @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
+
+    private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
 
     private var items: [FeedItem] {
-        FeedItem.feed(for: store.editions, canLoadMore: store.canLoadOlder)
+        FeedItem.feed(for: store.editions, canLoadMore: store.canLoadOlder, hiddenTopics: hiddenTopics)
     }
 
     private var currentItem: FeedItem? {
@@ -47,7 +54,7 @@ struct FeedView: View {
                 .ignoresSafeArea()
 
                 TopBar(
-                    topics: store.edition?.topics ?? [],
+                    topics: (store.edition?.topics ?? []).filter { !hiddenTopics.contains($0.id) },
                     currentTopicID: currentItem?.topicID,
                     isSample: store.edition?.isSample ?? false,
                     updatedAt: store.edition?.generatedDate,
@@ -55,6 +62,7 @@ struct FeedView: View {
                     onSelectTopic: { topicID in jumpToTopic(topicID) },
                     onShowSaved: { showingSaved = true },
                     onShowList: { showingList = true },
+                    onShowSettings: { showingSettings = true },
                     onShowAbout: { showingAbout = true }
                 )
             }
@@ -85,6 +93,11 @@ struct FeedView: View {
             case .background: narrator.pause()
             default: break
             }
+        }
+        .onChange(of: speed) { _, newSpeed in narrator.setRate(Float(newSpeed)) }
+        .onChange(of: hiddenTopicsStored) { _, _ in
+            // The story being read may have been hidden: continue with the first visible one.
+            if currentItem == nil { currentID = items.first?.id }
         }
         .onChange(of: detail) { _, context in
             if context == nil { narrator.resume() } else { narrator.pause() }
@@ -117,6 +130,11 @@ struct FeedView: View {
         .sheet(isPresented: $showingList, onDismiss: { narrator.resume() }) {
             EditionView()
                 .environment(store)
+                .onAppear { narrator.pause() }
+        }
+        .sheet(isPresented: $showingSettings, onDismiss: { narrator.resume() }) {
+            SettingsView(topics: store.edition?.topics ?? [])
+                .environment(saved)
                 .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingAbout, onDismiss: { narrator.resume() }) {
@@ -167,7 +185,8 @@ struct FeedView: View {
         guard finishedID == currentID,
               let index = items.firstIndex(where: { $0.id == finishedID }),
               index + 1 < items.count,
-              detail == nil, !showingList, !showingAbout, !showingSaved
+              autoAdvance,
+              detail == nil, !showingList, !showingAbout, !showingSaved, !showingSettings
         else { return }
         jump(to: items[index + 1].id)
     }
@@ -225,9 +244,8 @@ private struct TopBar: View {
     let onSelectTopic: (String) -> Void
     let onShowSaved: () -> Void
     let onShowList: () -> Void
+    let onShowSettings: () -> Void
     let onShowAbout: () -> Void
-
-    @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
 
     var body: some View {
         VStack(spacing: 6) {
@@ -261,14 +279,7 @@ private struct TopBar: View {
                 Menu {
                     Button(action: onShowList) { Label("Show as list", systemImage: "list.bullet") }
                     Button(action: onShowSaved) { Label("Saved stories", systemImage: "bookmark") }
-                    Picker(selection: $captionStyle) {
-                        ForEach(CaptionStyle.allCases) { style in
-                            Text(style.title).tag(style)
-                        }
-                    } label: {
-                        Label("Caption style", systemImage: "captions.bubble")
-                    }
-                    .pickerStyle(.menu)
+                    Button(action: onShowSettings) { Label("Settings", systemImage: "gearshape") }
                     Button(action: onShowAbout) { Label("About Daily Brief", systemImage: "info.circle") }
                 } label: {
                     Image(systemName: "ellipsis.circle")

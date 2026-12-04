@@ -64,10 +64,10 @@ enum FeedItem: Identifiable, Hashable {
     var spokenText: String { context?.story.spokenText ?? "" }
 
     /// The newest edition's stories, then each earlier edition's, without intro pages.
-    static func feed(for editions: [Edition], canLoadMore: Bool) -> [FeedItem] {
+    static func feed(for editions: [Edition], canLoadMore: Bool, hiddenTopics: Set<String> = []) -> [FeedItem] {
         var items: [FeedItem] = []
         for (position, edition) in editions.enumerated() {
-            for topic in edition.topics {
+            for topic in edition.topics where !hiddenTopics.contains(topic.id) {
                 for (index, story) in topic.stories.enumerated() {
                     items.append(.story(StoryContext(
                         story: story, topicID: topic.id, topicTitle: topic.title,

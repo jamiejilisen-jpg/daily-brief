@@ -57,6 +57,11 @@ final class SavedStore {
         persist()
     }
 
+    func removeAll() {
+        items.removeAll()
+        persist()
+    }
+
     private func persist() {
         guard let data = try? Self.encoder.encode(items) else { return }
         try? data.write(to: fileURL, options: .atomic)

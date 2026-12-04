@@ -46,6 +46,7 @@ struct StoryPage: View {
 
     @State private var shownPhoto: StoryImage?
     @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
+    @AppStorage(ReaderSettings.showCaptionsKey) private var showCaptions = true
 
     var body: some View {
         ZStack(alignment: .bottom) {
@@ -68,8 +69,10 @@ struct StoryPage: View {
             }
 
             // The sentence being read, in the reader's chosen caption style.
-            CaptionView(caption: caption, style: captionStyle)
-                .allowsHitTesting(false)
+            if showCaptions {
+                CaptionView(caption: caption, style: captionStyle)
+                    .allowsHitTesting(false)
+            }
 
             HStack(alignment: .bottom, spacing: 12) {
                 VStack(alignment: .leading, spacing: 10) {
@@ -294,7 +297,7 @@ private struct ActionRail: View {
                        label: isPaused ? "Play" : "Pause",
                        action: onTogglePause)
             RailButton(symbol: "gauge.with.dots.needle.67percent",
-                       label: rate == 1 ? "1×" : String(format: "%g×", Double(rate)),
+                       label: ReaderSettings.speedLabel(Double(rate)),
                        action: onCycleRate)
             RailButton(symbol: isSaved ? "bookmark.fill" : "bookmark",
                        label: isSaved ? "Saved" : "Save",

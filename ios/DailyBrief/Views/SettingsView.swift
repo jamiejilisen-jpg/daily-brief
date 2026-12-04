@@ -1,0 +1,118 @@
+import SwiftUI
+
+/// Reader settings: listening, captions, photos, topics, saved stories and app info.
+struct SettingsView: View {
+    let topics: [Topic]
+
+    @Environment(SavedStore.self) private var saved
+    @Environment(\.dismiss) private var dismiss
+
+    @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
+    @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
+    @AppStorage(ReaderSettings.showCaptionsKey) private var showCaptions = true
+    @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
+    @AppStorage(ReaderSettings.photoMotionKey) private var photoMotion = true
+    @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
+
+    @State private var confirmingClear = false
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section {
+                    Picker("Reading speed", selection: $speed) {
+                        ForEach(ReaderSettings.speeds, id: \.self) { value in
+                            Text(value == 1 ? "Normal (1×)" : ReaderSettings.speedLabel(value)).tag(value)
+                        }
+                    }
+                    Toggle("Play the next story automatically", isOn: $autoAdvance)
+                } header: {
+                    Text("Listening")
+                } footer: {
+                    Text("The speed button on each story also switches between 0.75×, 1×, 1.25× and 1.5×.")
+                }
+
+                Section("Captions") {
+                    Toggle("Show captions", isOn: $showCaptions)
+                    if showCaptions {
+                        Picker("Caption style", selection: $captionStyle) {
+                            ForEach(CaptionStyle.allCases) { style in
+                                Text(style.title).tag(style)
+                            }
+                        }
+                    }
+                }
+
+                Section {
+                    Toggle("Slow zoom on photos", isOn: $photoMotion)
+                } header: {
+                    Text("Photos")
+                } footer: {
+                    Text("Turned off automatically when Reduce Motion is on in your iPhone's accessibility settings.")
+                }
+
+                if !topics.isEmpty {
+                    Section {
+                        ForEach(topics) { topic in
+                            Toggle(topic.title, isOn: topicBinding(topic.id))
+                                .disabled(isLastVisible(topic.id))
+                        }
+                    } header: {
+                        Text("Topics")
+                    } footer: {
+                        Text("Hidden topics are skipped in the feed. At least one topic stays on.")
+                    }
+                }
+
+                Section("Saved stories") {
+                    LabeledContent("Saved", value: "\(saved.items.count)")
+                    Button("Remove all saved stories", role: .destructive) { confirmingClear = true }
+                        .disabled(saved.items.isEmpty)
+                }
+
+                Section("About") {
+                    LabeledContent("Version", value: Self.version)
+                    Link("Privacy policy", destination: URL(string: "https://jamiejilisen-jpg.github.io/daily-brief/privacy.html")!)
+                    Text("Send feedback through the TestFlight app: open Daily Brief there and tap Send Beta Feedback.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .navigationTitle("Settings")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
+            .confirmationDialog("Remove all \(saved.items.count) saved stories?",
+                                isPresented: $confirmingClear, titleVisibility: .visible) {
+                Button("Remove all", role: .destructive) { saved.removeAll() }
+            }
+        }
+    }
+
+    private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
+
+    private func topicBinding(_ id: String) -> Binding<Bool> {
+        Binding(
+            get: { !hiddenTopics.contains(id) },
+            set: { visible in
+                var hidden = hiddenTopics
+                if visible { hidden.remove(id) } else { hidden.insert(id) }
+                hiddenTopicsStored = ReaderSettings.storeHiddenTopics(hidden)
+            }
+        )
+    }
+
+    private func isLastVisible(_ id: String) -> Bool {
+        !hiddenTopics.contains(id) && topics.filter { !hiddenTopics.contains($0.id) }.count == 1
+    }
+
+    private static var version: String {
+        let info = Bundle.main.infoDictionary
+        let short = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(short) (\(build))"
+    }
+}

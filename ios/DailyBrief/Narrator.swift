@@ -11,12 +11,11 @@ final class Narrator {
     private(set) var text = ""
     private(set) var spokenRange: NSRange?
     private(set) var isPaused = false
-    private(set) var rate: Float = 1.0
+    private(set) var rate: Float = Float(ReaderSettings.savedSpeed)
 
     /// Called with the item id when an item has been read to the end.
     @ObservationIgnored var onFinish: ((String) -> Void)?
 
-    static let rates: [Float] = [1.0, 1.25, 1.5]
 
     // Built-in voice
     @ObservationIgnored private let synthesizer = AVSpeechSynthesizer()
@@ -88,9 +87,17 @@ final class Narrator {
         }
     }
 
+    /// The speed button: next quick speed (0.75× → 1× → 1.25× → 1.5× → 0.75×), saved as the default.
     func cycleRate() {
-        let index = Self.rates.firstIndex(of: rate) ?? 0
-        rate = Self.rates[(index + 1) % Self.rates.count]
+        let quick = ReaderSettings.quickSpeeds.map { Float($0) }
+        let next = quick.first { $0 > rate + 0.01 } ?? quick[0]
+        UserDefaults.standard.set(Double(next), forKey: ReaderSettings.speedKey)
+        setRate(next)
+    }
+
+    func setRate(_ newRate: Float) {
+        guard abs(newRate - rate) > 0.001 else { return }
+        rate = newRate
         guard currentID != nil else { return }
         if let player {
             player.defaultRate = rate
