@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "edition_id": "2026-12-05-1227",
-  "edition_label": "Midday edition",
-  "generated_at": "2026-12-05T11:32:02+00:00",
+  "edition_id": "2026-12-05-1822",
+  "edition_label": "Evening edition",
+  "generated_at": "2026-12-05T17:27:31+00:00",
   "model": "claude-opus-5-5",
   "is_sample": false,
   "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
@@ -10,306 +10,31 @@
     {
       "id": "markets",
       "title": "Markets & Economy",
-      "overview": "Nvidia remained at the center of market news as the House released its chief executive's closed-door testimony and President Trump publicly defended him, while US exchanges prepared to begin near round-the-clock trading. Other developments included a reported cancellation of a large chip plant in New York, a Trump call with Warsh ahead of the Fed meeting, Medicare plan caps turning away applicants, and Christine Lagarde's move to the World Economic Forum.",
-      "intro_narration": "Markets and the economy now: new details from Nvidia's testimony in Washington, twenty-three-hour stock trading, a cancelled chip plant, a presidential call ahead of the Fed meeting, Medicare plan limits, and Lagarde's next job.",
+      "overview": "US markets fell on Friday as a report that OpenAI is missing revenue targets, Nvidia's delayed quarterly filing and an unexpected drop in November payrolls weighed on investors, while bitcoin fell below $50,000 for the first time since August 2024. The OECD raised its global growth forecast but warned that thinning economic buffers and an AI stock sell-off pose risks, and authorities in Pakistan reported a deadly hostage-taking attack on a large mining project.",
+      "intro_narration": "Ahead: a surprise fall in US jobs, an AI-led stock slide, Nvidia's missed filing, bitcoin under fifty thousand dollars, a new global growth outlook, and an attack on a Pakistani mine.",
       "stories": [
         {
           "id": "markets-1",
-          "headline": "House releases Nvidia chief's closed-door testimony as Trump defends Huang",
-          "summary": "The US House released a transcript of the nearly 11-hour closed-door testimony Nvidia chief executive Jensen Huang gave on Tuesday, moments after Nvidia acknowledged a delay to a key quarterly filing. In the testimony, Huang explained why he cut off contact with Alice Huang, whom the BBC describes as an alleged Chinese spy with whom he had an affair. On Friday President Trump defended Huang, calling chips \"the most powerful weapon in the world\" and saying Huang must be protected. The New York Times reports lawmakers may call Huang back over what he and the company knew about chips being smuggled into China.",
+          "headline": "US employers cut 6,000 jobs in November as unemployment rate falls to 4%",
+          "summary": "The Labor Department reported on Friday that US nonfarm payrolls fell by 6,000 in November, against economists' expectations of a gain of about 90,000, according to the BBC. The unemployment rate edged down to 4%, which the New York Post said is its lowest level in nearly two years. Coverage attributed the gap between falling payrolls and falling unemployment to a shrinking workforce and changes in US population trends. The report came ahead of a Federal Reserve interest rate decision.",
           "key_facts": [
-            "The House released a transcript of Huang's nearly 11-hour closed-door testimony given on Tuesday.",
-            "The release came shortly after Nvidia acknowledged a delay to its quarterly filing.",
-            "Huang testified about why he cut off contact with Alice Huang.",
-            "President Trump said Huang must be protected and called chips \"the most powerful weapon in the world.\"",
-            "Huang told a Senate hearing that AI chips had been smuggled into China."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Advanced chips are a strategic national asset, and Nvidia's chief executive should be protected rather than undermined.",
-              "held_by": "President Trump"
-            },
-            {
-              "viewpoint": "Nvidia and its leadership must answer for chip smuggling into China and related national security concerns, and tougher export controls are needed.",
-              "held_by": "US lawmakers from both parties, according to the New York Times and BBC"
-            },
-            {
-              "viewpoint": "Treating Nvidia as a national champion that cannot fail makes the US more vulnerable and the AI industry more fragile.",
-              "held_by": "WSJ opinion column"
-            },
-            {
-              "viewpoint": "The congressional questioning of Huang had a racial dimension.",
-              "held_by": "Some Chinese commentators, as reported by the New York Times"
-            }
-          ],
-          "framing_note": "The New York Post refers to an \"affair scandal\" and emphasizes the share price fall, the New York Times uses \"spy scandal\" and reports reaction in China, and the BBC describes Alice Huang as an \"alleged Chinese spy\" and leads on Trump's defense. A WSJ opinion piece argues against treating Nvidia as too big to fail.",
-          "unknowns": [
-            "Whether lawmakers will call Huang back for further questioning.",
-            "When Nvidia will file its delayed quarterly report.",
-            "The full extent of chip smuggling into China."
-          ],
-          "why_it_matters": "Nvidia is one of the most heavily weighted stocks in major indexes, so the outcome of congressional scrutiny and any tighter chip export rules could affect retirement savings, the technology sector and US-China trade.",
-          "narration": "The House has released the full transcript of Jensen Huang's closed-door testimony. The Nvidia chief executive spoke for nearly eleven hours on Tuesday. The release came moments after Nvidia confirmed a delay to a key quarterly filing. In the transcript, Huang explains why he cut off contact with Alice Huang, a woman the BBC describes as an alleged Chinese spy. President Trump defended him on Friday, calling chips the most powerful weapon in the world and saying Huang must be protected. Some lawmakers want more answers on chips smuggled into China. Nvidia shares have fallen more than thirty percent since October.",
-          "key_figure": "30%+",
-          "key_figure_label": "Nvidia share fall since October",
-          "location": "Washington",
-          "photo_query": "computer chip close up",
-          "images": [
-            {
-              "url": "https://images.mktw.net/im-97498503?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-              "kind": "news"
-            },
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-              "credit": "BBC Business",
-              "article_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.wsj.net/im-31417536?width=1280",
-              "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.mktw.net/im-97498503?width=1280",
-            "credit": "MarketWatch",
-            "article_url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 4,
-            "center": 5,
-            "right": 1
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-              "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-              "published": "2026-12-05T03:07:00+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-              "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-              "published": "2026-12-05T08:22:37+00:00"
-            },
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T02:34:15+00:00"
-            },
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "The biggest revelations of Jensen Huang's week in Washington",
-              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T02:08:26+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-              "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-              "published": "2026-12-05T09:55:43+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Congress Isn’t Done With Jensen Huang",
-              "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
-              "published": "2026-12-04T12:55:00+00:00"
-            },
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-04T12:41:08+00:00"
-            },
-            {
-              "name": "New York Post Business",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "Nvidia throwing extra shares at workers to stop them from bolting as Jensen Huang’s affair scandal sinks stock",
-              "url": "https://nypost.com/2026/12/04/business/nvidia-throws-extra-shares-at-workers-amid-jensen-huang-scandal-to-stop-them-from-bolting/",
-              "published": "2026-12-04T18:35:25+00:00"
-            },
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Nvidia Should Not Be Too Big to Fail",
-              "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
-              "published": "2026-12-05T02:00:00+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
-              "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
-              "published": "2026-12-04T17:35:15+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-2",
-          "headline": "US exchanges to extend stock trading to 23 hours a day",
-          "summary": "Nasdaq and NYSE Arca will add an overnight session that expands stock trading to 23 hours a day, five days a week, according to MarketWatch. The BBC reports that round-the-clock trading begins this Sunday for five US stock exchanges, including Nasdaq.",
-          "key_facts": [
-            "Nasdaq and NYSE Arca are adding an overnight trading session.",
-            "Trading will expand to 23 hours a day, five days a week.",
-            "The BBC reports the extended trading begins Sunday at five US exchanges."
+            "Nonfarm payrolls fell by 6,000 in November 2026.",
+            "Economists had expected a gain of about 90,000 jobs, according to the BBC.",
+            "The unemployment rate edged down to 4%.",
+            "The data was released ahead of the Federal Reserve's next rate decision."
           ],
           "perspectives": [],
-          "framing_note": "Coverage is consistent; MarketWatch frames it as a guide for individual investors, while the BBC describes it as \"all-night\" share trading.",
+          "framing_note": "CNBC quoted the drop as 'shocking' and stressed uncertainty for the Fed, while the New York Post described a labor market 'losing steam, but not stalling'. The NYT focused on how population changes explain a lower jobless rate alongside weaker hiring; the BBC and Fox Business emphasized that the decline was unexpected.",
           "unknowns": [
-            "How much trading volume the overnight session will attract.",
-            "The full list of the five exchanges taking part was not given in the excerpts."
+            "How the Federal Reserve will weigh the report in its upcoming rate decision.",
+            "Whether the November figure will be revised in later releases."
           ],
-          "why_it_matters": "Longer hours would let investors in the US and other time zones trade American shares in response to news outside the traditional session.",
-          "narration": "Wall Street is moving toward near round-the-clock trading. Nasdaq and another exchange, NYSE Arca, are adding an overnight session that stretches stock trading to twenty-three hours a day, five days a week. The BBC reports the longer hours begin this Sunday at five American exchanges, including the tech-heavy Nasdaq. MarketWatch says investors will soon be able to trade stocks almost all day long. The change means people in other time zones, and those reacting to news outside normal hours, could buy and sell American shares when markets used to be closed. How much trading will happen overnight is not yet clear.",
-          "key_figure": "23 hours",
-          "key_figure_label": "daily trading window",
-          "location": "New York",
-          "photo_query": "stock exchange trading screen",
-          "images": [
-            {
-              "url": "https://images.mktw.net/im-88911176?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-              "kind": "news"
-            },
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
-              "credit": "BBC Business",
-              "article_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.mktw.net/im-88911176?width=1280",
-            "credit": "MarketWatch",
-            "article_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-              "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-              "published": "2026-12-05T02:02:00+00:00"
-            },
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "Wall Street to launch all-night share trading",
-              "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-04T13:26:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-3",
-          "headline": "SK Hynix plan for $45bn New York chip plant ended over China dispute, report says",
-          "summary": "Plans for SK Hynix's US subsidiary to build a chip plant in New York worth more than $45 billion have been dropped because of a technology dispute involving China, the New York Post reported on Friday, citing unnamed sources.",
-          "key_facts": [
-            "The planned plant in New York was valued at more than $45 billion.",
-            "The project was led by SK Hynix's US subsidiary.",
-            "The New York Post attributes the cancellation to a China-related technology dispute, citing sources."
-          ],
-          "perspectives": [],
-          "framing_note": "Only the New York Post reported this story among the supplied articles, and its account relies on unnamed sources.",
-          "unknowns": [
-            "Whether SK Hynix has confirmed the cancellation.",
-            "The specific nature of the China-related dispute.",
-            "Whether the project could be revived or relocated."
-          ],
-          "why_it_matters": "If confirmed, the loss of a project of this size would affect expected jobs and investment in New York and US efforts to expand chip manufacturing.",
-          "narration": "A planned computer chip plant in New York worth more than forty-five billion dollars has been called off, according to the New York Post. Citing unnamed sources, the paper reports that the project by the American subsidiary of chipmaker SK Hynix was sunk by a dispute over technology involving China. The company's confirmation was not part of the report, and details of the dispute have not been made public. No other outlet in today's coverage has reported the story. If confirmed, it would mean the loss of one of the largest proposed factory investments in the state, along with the jobs it was expected to bring.",
-          "key_figure": "$45bn+",
-          "key_figure_label": "planned chip plant value",
-          "location": "New York",
-          "photo_query": "semiconductor factory clean room",
-          "images": [
-            {
-              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/145847800.jpg?quality=75&strip=all&w=1200",
-              "credit": "New York Post Business",
-              "article_url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/145847800.jpg?quality=75&strip=all&w=1200",
-            "credit": "New York Post Business",
-            "article_url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 0,
-            "right": 1
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "New York Post Business",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
-              "url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/",
-              "published": "2026-12-04T22:22:04+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-4",
-          "headline": "Trump says Warsh called him ahead of Federal Reserve meeting",
-          "summary": "President Trump said on Friday that he received a phone call from Warsh ahead of the Federal Reserve's upcoming meeting, and that the two discussed the economy and the labor market, CNBC reported. The call comes as the Fed prepares for a rate decision after data showed US employers shed 6,000 jobs in November, against economists' expectations of a 90,000 gain, while the unemployment rate edged down to 4%.",
-          "key_facts": [
-            "Trump said he received a call from Warsh ahead of the Fed meeting.",
-            "Trump said they discussed the economy and the labor market.",
-            "November payrolls fell by 6,000; economists had expected a gain of 90,000.",
-            "The unemployment rate edged down to 4%."
-          ],
-          "perspectives": [],
-          "framing_note": "Only CNBC reported the call among the supplied articles; the BBC and CNBC both link the weak jobs data to the upcoming Fed decision.",
-          "unknowns": [
-            "Warsh's own account of the call.",
-            "Whether the call will have any bearing on the Fed's decision."
-          ],
-          "why_it_matters": "The Fed's rate decision affects borrowing costs on mortgages, loans and credit cards, and contact between the White House and Fed officials is closely watched by markets.",
-          "narration": "President Trump says he took a phone call from Warsh ahead of the Federal Reserve's next meeting. According to CNBC, Trump said the two discussed the economy and the labor market. The call comes as the central bank prepares a rate decision after a weak jobs report. Employers shed six thousand jobs in November, while economists had expected a gain of ninety thousand. The unemployment rate edged down to four percent. CNBC says the figures cloud the picture for the Fed. Warsh's account of the call was not included in the report. Rate decisions shape borrowing costs for households and businesses.",
+          "why_it_matters": "Weaker hiring could influence Federal Reserve interest rate decisions, which affect borrowing costs, wages and job security for households.",
+          "narration": "America's employers cut six thousand jobs in November, according to the Labor Department. Economists had expected a gain of about ninety thousand. Yet the unemployment rate fell to four percent, which the New York Post says is its lowest level in nearly two years. Coverage links that gap to a shrinking workforce and shifts in population trends. The report arrives just before the Federal Reserve's next interest rate decision, and it runs against earlier signs that hiring had steadied. The numbers will shape the outlook for wages, job security and borrowing costs in the months ahead.",
           "key_figure": "-6,000",
-          "key_figure_label": "November US payroll change",
-          "location": "Washington",
-          "photo_query": "Federal Reserve building exterior",
+          "key_figure_label": "November payroll change",
+          "location": "United States",
+          "photo_query": "job fair hiring sign",
           "images": [
             {
               "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
@@ -318,15 +43,15 @@
               "kind": "news"
             },
             {
-              "url": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080",
+              "url": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
               "credit": "CNBC Economy",
-              "article_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+              "article_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
               "kind": "news"
             },
             {
-              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/jobs_graph_update.jpg?quality=75&strip=all&w=1200",
-              "credit": "New York Post Business",
-              "article_url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/home-construction-workers-building.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
               "kind": "news"
             }
           ],
@@ -337,9 +62,9 @@
             "kind": "news"
           },
           "coverage": {
-            "left": 2,
+            "left": 3,
             "center": 1,
-            "right": 1
+            "right": 2
           },
           "blindspot": null,
           "sources": [
@@ -347,9 +72,33 @@
               "name": "CNBC Economy",
               "lean": "lean_left",
               "region": "US",
-              "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-              "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-              "published": "2026-12-04T13:25:44+00:00"
+              "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+              "published": "2026-12-04T15:52:20+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US economy unexpectedly shed 6,000 jobs in November",
+              "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+              "published": "2026-12-04T13:33:27+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
+              "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
+              "published": "2026-12-04T14:19:09+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+              "published": "2026-12-04T16:22:59+00:00"
             },
             {
               "name": "BBC Business",
@@ -360,56 +109,433 @@
               "published": "2026-12-04T14:59:42+00:00"
             },
             {
-              "name": "CNBC Economy",
+              "name": "NYT Business",
               "lean": "lean_left",
               "region": "US",
-              "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-              "published": "2026-12-04T15:52:20+00:00"
+              "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+              "published": "2026-12-04T21:05:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "US stocks fall as OpenAI revenue report and Nvidia testimony weigh on AI shares",
+          "summary": "US stocks fell sharply on Friday, led by Nvidia and other artificial intelligence shares. The Wall Street Journal reported that OpenAI is lagging its internal revenue targets, and the company issued a revenue-growth warning, while investors also weighed Nvidia chief executive Jensen Huang's testimony to lawmakers. The tech-heavy Nasdaq was down more than 2% during the session, and the NYT said weaker-than-expected jobs data added to the pressure.",
+          "key_facts": [
+            "Nvidia and other AI stocks led US shares lower on Friday.",
+            "The Wall Street Journal reported that OpenAI is lagging internal revenue targets.",
+            "The Nasdaq fell more than 2% during Friday's session, according to the New York Post.",
+            "Cryptocurrencies also declined on the day."
+          ],
+          "perspectives": [],
+          "framing_note": "The WSJ framed the sell-off as a 'crisis of confidence' in the AI boom and called Huang's Senate testimony 'unconvincing'; the BBC described 'ongoing AI concerns' more generally. The NYT gave equal weight to the weak jobs report, while the New York Post highlighted the Nasdaq and Dow declines.",
+          "unknowns": [
+            "How far OpenAI is behind its internal revenue targets.",
+            "Whether the decline in AI stocks will continue."
+          ],
+          "why_it_matters": "The OECD warned the same day that an AI stock sell-off could weigh on global growth, and the moves affect the value of many investment and retirement accounts.",
+          "narration": "Wall Street fell sharply on Friday, led by Nvidia and other artificial intelligence stocks. The Wall Street Journal reported that OpenAI is falling short of its internal revenue targets, and the company warned about slower revenue growth. Investors also weighed Nvidia chief Jensen Huang's testimony to lawmakers, which the Journal called unconvincing. The tech-heavy Nasdaq dropped more than two percent during the session, and weaker jobs data added to the pressure. The same day, an international economic body warned that a sell-off in AI stocks could weigh on global growth.",
+          "key_figure": "-2%",
+          "key_figure_label": "Nasdaq intraday decline",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-89852685?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150977926-1.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-89852685?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Wall Street’s AI Revival Is Running on Fumes",
+              "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+              "published": "2026-12-04T22:18:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "OpenAI Misses Targets",
+              "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "published": "2026-12-04T21:24:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+              "published": "2026-12-04T21:52:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+              "published": "2026-12-04T19:41:00+00:00"
             },
             {
               "name": "New York Post Business",
               "lean": "lean_right",
               "region": "US",
-              "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
-              "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
-              "published": "2026-12-04T14:19:09+00:00"
+              "title": "Nasdaq drops 2%, Dow plummets as OpenAI, Nvidia face new struggles",
+              "url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+              "published": "2026-12-04T16:27:11+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+              "published": "2026-12-04T21:05:12+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T21:14:42+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Nvidia misses quarterly filing deadline, citing weaknesses in internal controls",
+          "summary": "Nvidia missed a deadline to file its quarterly report with the US Securities and Exchange Commission, saying it had found material weaknesses in its internal controls. The company said failures in the reporting of executives' relationships mean past audit reports cannot be relied upon. The New York Post reported that Nvidia shares fell 8% after the company warned the filing would be further delayed, that the stock is down more than 30% since October, and that the company is granting extra shares to employees to retain them.",
+          "key_facts": [
+            "Nvidia missed an SEC deadline for its quarterly report.",
+            "The company cited material weaknesses in internal controls tied to reporting of executives' relationships.",
+            "Nvidia said past audit reports can no longer be relied upon.",
+            "The company is giving employees additional shares, according to the New York Post."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Chips are 'the most powerful weapon in the world' and Huang must be protected.",
+              "held_by": "President Donald Trump, according to the BBC"
+            },
+            {
+              "viewpoint": "Treating Nvidia as a national champion that is too big to fail makes the US more vulnerable and the AI industry more fragile.",
+              "held_by": "A Wall Street Journal opinion piece"
+            }
+          ],
+          "framing_note": "The WSJ led with the accounting and audit implications, while the New York Post tied the stock decline to what it called Huang's 'affair scandal' and the NYT referred to an 'Nvidia spy scandal'. The BBC described an affair with an 'alleged Chinese spy' alongside lawmakers' questions on chip smuggling.",
+          "unknowns": [
+            "When Nvidia will file its quarterly report.",
+            "Whether previously reported results will need to be restated.",
+            "Whether regulators will take action over the control weaknesses."
+          ],
+          "why_it_matters": "Nvidia is among the most widely held stocks, so uncertainty over its financial reporting affects many investors and broader market sentiment.",
+          "narration": "Nvidia has missed a deadline to file its quarterly report with US regulators. The chipmaker says it found material weaknesses in its internal controls, tied to failures in reporting executives' relationships, and that past audit reports can no longer be relied on. The New York Post reports the shares fell eight percent on the news and are down more than thirty percent since October. President Trump has said Huang must be protected, calling chips the most powerful weapon in the world. A Wall Street Journal opinion piece argued Nvidia should not be treated as too big to fail.",
+          "key_figure": "-8%",
+          "key_figure_label": "Nvidia shares after warning",
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-61049744?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/nvidia-10-q-delay.jpg?quality=75&strip=all&1796381109&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-61049744?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+              "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+              "published": "2026-12-05T01:19:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+              "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+              "published": "2026-12-04T22:27:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia shares plunge 8% after warning quarterly filing will be further delayed",
+              "url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
+              "published": "2026-12-04T16:17:15+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia throwing extra shares at workers to stop them from bolting as Jensen Huang’s affair scandal sinks stock",
+              "url": "https://nypost.com/2026/12/04/business/nvidia-throws-extra-shares-at-workers-amid-jensen-huang-scandal-to-stop-them-from-bolting/",
+              "published": "2026-12-04T18:35:25+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T02:34:15+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Should Not Be Too Big to Fail",
+              "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
+              "published": "2026-12-05T02:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Bitcoin falls below $50,000 for first time since August 2024",
+          "summary": "Bitcoin dropped below $50,000 on Friday for the first time since August 2024 and was later reported trading under $49,000. Fox Business linked the decline to a warning from the US National Security Agency that operators should move their encryption to post-quantum cryptography standards. The New York Post described investors as worried that AI could soon advance enough to break cryptocurrency safeguards.",
+          "key_facts": [
+            "Bitcoin fell below $50,000 on Friday, December 4.",
+            "It was the first time below that level since August 2024.",
+            "The NSA this week urged operators to adopt post-quantum cryptography standards.",
+            "The decline extended a broader crypto slide, according to the WSJ."
+          ],
+          "perspectives": [],
+          "framing_note": "Fox Business attributed the fall to the NSA's quantum computing warning, while the New York Post framed it around fears that AI could hack cryptographic safeguards. The WSJ mentioned the drop briefly as part of a continuing crypto slide amid wider market losses.",
+          "unknowns": [
+            "How much of the decline is due to the NSA warning versus the wider market sell-off.",
+            "How quickly cryptocurrency networks could adopt quantum-resistant encryption."
+          ],
+          "why_it_matters": "The drop reduces the value of holdings for crypto investors and raises questions about the long-term security of digital assets.",
+          "narration": "Bitcoin slid below fifty thousand dollars on Friday for the first time since August twenty twenty-four, and later traded under forty-nine thousand. Fox Business tied the fall to a warning from the National Security Agency, which told operators to switch their encryption to standards built to withstand quantum computers. The New York Post said investors were worried that artificial intelligence could soon break the cryptographic protections behind digital currencies. The slide came alongside broader losses in stocks. It hits people holding crypto and puts fresh attention on how secure digital assets will be as computing advances.",
+          "key_figure": "$50,000",
+          "key_figure_label": "Bitcoin price threshold",
+          "location": "Global",
+          "photo_query": "cryptocurrency coins on table",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-08311044?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&tl=1",
+              "credit": "Fox Business",
+              "article_url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151007417.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-08311044?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+              "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+              "published": "2026-12-04T19:48:56+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
+              "url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/",
+              "published": "2026-12-04T21:06:21+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin falls below $49,000: Will it rebound or crash out?",
+              "url": "https://nypost.com/2026/12/04/business/bitcoin-is-testing-50000-will-it-rebound-or-crash-out/",
+              "published": "2026-12-04T16:54:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "OpenAI Misses Targets",
+              "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "published": "2026-12-04T21:24:00+00:00"
             }
           ]
         },
         {
           "id": "markets-5",
-          "headline": "Membership caps on some private Medicare plans turn away older Americans before deadline",
-          "summary": "New limits on membership in some private Medicare plans have led to applications being rejected, forcing some older Americans to look for alternative coverage, the New York Times reported. People are racing to secure insurance ahead of Monday's enrollment deadline.",
+          "headline": "OECD raises global growth forecast but warns of thinning economic buffers",
+          "summary": "The Organisation for Economic Co-operation and Development raised its global growth forecast on Friday, while warning that inflation, high debt and financial market risks could test an increasingly thin economic cushion. CNBC reported that the OECD said an AI stock sell-off could hamper global growth. The organisation also upgraded its UK growth outlook, but said higher energy costs and weather volatility could undermine growth next year, according to the BBC.",
           "key_facts": [
-            "New caps limit membership in some private Medicare plans.",
-            "Some applicants' initial plan choices were rejected under the limits.",
-            "The enrollment deadline is Monday."
+            "The OECD raised its global growth forecast on December 4.",
+            "It warned of risks from inflation, high debt and financial markets.",
+            "It said an AI sell-off could hamper global growth.",
+            "The OECD upgraded its UK growth outlook."
           ],
           "perspectives": [],
-          "framing_note": "Only the New York Times covered this story among the supplied articles.",
+          "framing_note": "CNBC led with the warning that buffers are 'wearing thin' and the AI sell-off risk, while the BBC focused on the UK upgrade and inflation risks from energy costs and weather. Coverage is otherwise consistent.",
           "unknowns": [
-            "How many people have been rejected under the caps.",
-            "Which plans and regions are most affected."
+            "The size of the forecast revisions, which the excerpts do not give."
           ],
-          "why_it_matters": "Older Americans who cannot secure their preferred plan before the deadline may face different coverage, providers or costs next year.",
-          "narration": "Some older Americans are being turned away from private Medicare plans as new membership caps take effect. The New York Times reports that limits on how many people some plans can enroll have led to applications being rejected. Those affected have had to search for other plans. The pressure is building because the enrollment deadline is Monday. The report does not say how many people have been rejected or which areas are hit hardest. For those who miss out on their first choice, the plan they end up with could mean different doctors, different coverage, or different costs in the year ahead.",
+          "why_it_matters": "OECD forecasts inform government and central bank decisions on spending and interest rates, which affect jobs and prices.",
+          "narration": "The Organisation for Economic Co-operation and Development raised its forecast for global growth on Friday, but warned that the world economy's buffers are wearing thin. The group pointed to inflation, high debt and financial market risks, and said a sell-off in artificial intelligence stocks could hamper growth. It also upgraded its outlook for Britain, while cautioning that higher energy costs and volatile weather could undermine growth next year. Forecasts like these feed into decisions by governments and central banks on spending and interest rates, which in turn shape jobs and prices for ordinary households.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "United States",
-          "photo_query": "senior reviewing insurance paperwork",
+          "location": "Global",
+          "photo_query": "world map with currency",
           "images": [
             {
-              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+              "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+              "published": "2026-12-04T13:57:27+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+              "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T12:17:21+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Attack on mining project in Pakistan's Balochistan leaves five dead, authorities say",
+          "summary": "Insurgents attacked a large mining project in Pakistan's Balochistan province and took hostages, according to local authorities. Officials said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held, authorities said.",
+          "key_facts": [
+            "The attack targeted a large mining project in Balochistan province.",
+            "Authorities said four civilians and one security official were killed.",
+            "More than 950 people, including foreign nationals, were brought to safety.",
+            "About two dozen people were still being held, according to authorities."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the NYT covered this story among the supplied outlets, and its report relies on statements from Pakistani authorities.",
+          "unknowns": [
+            "Which group carried out the attack.",
+            "The fate of the remaining hostages.",
+            "Whether operations at the mining project have been halted."
+          ],
+          "why_it_matters": "The attack endangers workers at a major resource project and may affect foreign investment in mining in the region.",
+          "narration": "Authorities in Pakistan's Balochistan province say insurgents attacked a large mining project and took hostages. Officials said four civilians and one security official were killed. More than nine hundred and fifty people, including foreign nationals, were brought to safety, but around two dozen were still being held, according to the authorities. So far the details come from officials, and reports do not yet name the group responsible or say whether work at the site has stopped. The attack puts workers at risk and may weigh on foreign investment in big mining projects in the region.",
+          "key_figure": "950+",
+          "key_figure_label": "people brought to safety",
+          "location": "Balochistan, Pakistan",
+          "photo_query": "open pit mine landscape",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
             "credit": "NYT Business",
-            "article_url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+            "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
             "kind": "news"
           },
           "coverage": {
@@ -423,145 +549,88 @@
               "name": "NYT Business",
               "lean": "lean_left",
               "region": "US",
-              "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-              "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
-              "published": "2026-12-05T10:02:06+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-6",
-          "headline": "World Economic Forum picks Christine Lagarde as its next head",
-          "summary": "The World Economic Forum, which organizes the annual Davos meeting, said it has chosen Christine Lagarde, president of the European Central Bank, to lead the organization. The New York Times reports she has been offered the job and will likely begin in March, while DW reports she was elected to the post if the ECB agrees.",
-          "key_facts": [
-            "The World Economic Forum named Christine Lagarde as its choice to lead the group.",
-            "Lagarde is the current president of the European Central Bank.",
-            "Her ECB term is ending."
-          ],
-          "perspectives": [],
-          "framing_note": "Coverage is broadly consistent; the New York Times describes an offer with a likely March start, while DW says she was elected and stresses the move depends on the ECB's agreement.",
-          "unknowns": [
-            "Whether the ECB will formally agree to the move.",
-            "The exact start date, which the New York Times reports as likely March."
-          ],
-          "why_it_matters": "Lagarde's departure affects leadership transition at the central bank that sets interest rates for the euro area.",
-          "narration": "Christine Lagarde, president of the European Central Bank, has been chosen to lead the World Economic Forum, the group behind the yearly gathering in Davos. The New York Times says she has been offered the top job and will likely start in March. Germany's DW reports that she was elected to the post, but notes the move depends on agreement from her current employer, the central bank. Her time at the bank is coming to an end. The change matters for Europe because it shapes the leadership transition at the institution that sets interest rates for countries using the euro.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Davos",
-          "photo_query": "Swiss alpine town in winter",
-          "images": [
-            {
-              "url": "https://static.dw.com/image/80146556_6.jpg",
-              "credit": "DW Business",
-              "article_url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
-              "kind": "news"
-            },
-            {
-              "url": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-lagarde-wef-zkbm/00biz-lagarde-wef-zkbm-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://static.dw.com/image/80146556_6.jpg",
-            "credit": "DW Business",
-            "article_url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
-              "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-              "published": "2026-12-04T18:17:50+00:00"
-            },
-            {
-              "name": "DW Business",
-              "lean": "center",
-              "region": "EU",
-              "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
-              "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
-              "published": "2026-12-04T20:03:00+00:00"
+              "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+              "published": "2026-12-05T10:16:42+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.mktw.net/im-97498503?width=1280",
-        "credit": "MarketWatch",
-        "article_url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+        "credit": "BBC Business",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "kind": "news"
       }
     },
     {
       "id": "world",
       "title": "Geopolitics & World",
-      "overview": "Militants seized hostages at a Canadian-run mine in Pakistan's Balochistan province, and Indonesian police reported at least 62 deaths in riots linked to Papua's independence movement. Gambia votes on whether to give its president a third term, Israel's opposition seeks a coalition deal to replace Benjamin Netanyahu, Ethiopia moves to a presidential system, and Britain is reported to be blocking an Emirati candidate for UN Secretary General.",
-      "intro_narration": "Coming up: hostages taken at a mine in Pakistan, deadly riots in Indonesia's Papua region, Gambia's election, coalition talks in Israel, Ethiopia's new constitution and the race to lead the United Nations.",
+      "overview": "A US F-16 went down near the Strait of Hormuz and its pilot was rescued; Iran's military first claimed to have hit it and now blames friendly fire, while Iran's foreign minister defended strikes on US bases and warned against renewed protests. Elsewhere, Hezbollah supporters clashed with police in Lebanon, a blast killed five at Russia's main nuclear weapons research center, and Britain's spy chief and European governments issued new warnings about Russia.",
+      "intro_narration": "Ahead: an American jet lost near the Strait of Hormuz, Iran's foreign minister on war and protests, unrest in Lebanon, a deadly Russian nuclear site blast, and fresh warnings about Moscow.",
       "stories": [
         {
           "id": "world-1",
-          "headline": "Militants kill five and take hostages at Reko Diq mine in Pakistan's Balochistan",
-          "summary": "Gunmen attacked the Reko Diq gold and copper mining project in Pakistan's Balochistan province, run by Canada's Barrick, killing five people and taking hostages, including foreign nationals. A Pakistani official said on Saturday that four civilians and one security force member were killed. Outlets report different hostage figures: around 30 according to France 24 and Al Jazeera, about two dozen still held according to NPR and the New York Post. Separatists in Balochistan claimed responsibility, according to the WSJ.",
+          "headline": "US F-16 goes down near Strait of Hormuz; pilot rescued as Iran now cites friendly fire",
+          "summary": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday, and the pilot was rescued after ejecting near the coast of Oman, with help from a drone boat. President Donald Trump said the pilot is \"in great shape\" and that \"nobody knows exactly what happened to the plane.\" Iran's military initially claimed its forces shot the jet down, but on Saturday said it was mistakenly hit by another US F-16. US Central Command has not confirmed that account, and officials say an investigation is underway.",
           "key_facts": [
-            "The attack targeted the Reko Diq copper and gold project in Balochistan, operated by Canada's Barrick",
-            "Five people were killed, four civilians and one security force member, according to a Pakistani official",
-            "At least two Australians are among the hostages, and two other captives appear to be South African",
-            "Balochistan separatists claimed responsibility"
+            "A US F-16 went down near the Strait of Hormuz on Friday.",
+            "The pilot was rescued and is reported to be in good condition.",
+            "A drone boat was involved in the rescue.",
+            "The US military has not stated a cause; an investigation is underway."
           ],
-          "perspectives": [],
-          "framing_note": "WSJ and France 24 highlight the Canadian operator, and France 24 adds that the attack could hurt Islamabad's drive for foreign investment. NPR and the New York Post focus on casualties and cite about two dozen hostages still held. Al Jazeera and France 24 report at least 30 taken.",
+          "perspectives": [
+            {
+              "viewpoint": "The jet was shot down by mistake by another US F-16; this replaced an earlier claim that Iranian forces had downed it.",
+              "held_by": "Iran's military headquarters and state media"
+            },
+            {
+              "viewpoint": "The cause of the crash is not yet known and is being investigated; the priority was the pilot's safe rescue.",
+              "held_by": "President Trump and US military officials"
+            }
+          ],
+          "framing_note": "The New York Post framed the story around Iran changing its account, while France 24 led with the friendly-fire claim and noted it is unconfirmed. Fox News, HuffPost and the WSJ emphasized the drone-boat rescue, and DW stressed that it was unclear whether the jet was shot down or had mechanical problems, describing the war with Iran as entering its 10th month.",
           "unknowns": [
-            "The exact number of hostages still held",
-            "The demands, if any, of the group holding the hostages",
-            "The full nationalities of the captives"
+            "What caused the jet to go down.",
+            "Whether any weapon fire was involved, and from whom.",
+            "When the US investigation will report."
           ],
-          "why_it_matters": "The attack puts foreign workers at risk and may affect investor confidence in one of Pakistan's largest mining projects.",
-          "narration": "Gunmen attacked a mining camp in Pakistan's Balochistan province and took hostages, including foreign workers. A Pakistani official said five people were killed, four civilians and one member of the security forces. Reports differ on how many are still held. Some outlets say about two dozen, others say around thirty. At least two Australians are among the captives, and two others appear to be South African. Separatists in Balochistan have claimed responsibility. The site is the Reko Diq gold and copper project, run by Canada's Barrick. France twenty four noted the attack could set back Pakistan's efforts to attract foreign investment.",
-          "key_figure": "5",
-          "key_figure_label": "people killed in attack",
-          "location": "Balochistan, Pakistan",
-          "photo_query": "open pit copper mine",
+          "why_it_matters": "An incident involving US forces in the Strait of Hormuz bears on the course of the US-Iran conflict and on security in a waterway used by commercial shipping.",
+          "narration": "An American F sixteen fighter jet went down near the Strait of Hormuz on Friday. The pilot ejected near the coast of Oman and was rescued with help from a drone boat. President Donald Trump said the pilot is in great shape, adding that nobody knows exactly what happened to the plane. Iran's military first claimed its forces hit the jet. It now says another American F sixteen shot it down by mistake. United States Central Command has not confirmed that, and officials say an investigation is under way. The crash comes as the war with Iran stretches into its tenth month.",
+          "key_figure": "10th month",
+          "key_figure_label": "of US-Iran war",
+          "location": "Strait of Hormuz",
+          "photo_query": "fighter jet over sea",
           "images": [
             {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
               "credit": "BBC World",
-              "article_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
               "kind": "news"
             },
             {
-              "url": "https://images.wsj.net/im-61602958?width=1280",
+              "url": "https://images.wsj.net/im-65989281?width=1280",
               "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
+              "article_url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
               "kind": "news"
             },
             {
-              "url": "https://static.dw.com/image/76301867_6.jpg",
-              "credit": "DW World",
-              "article_url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/AP24304488205054-e1777985484655.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
             "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
             "kind": "news"
           },
           "coverage": {
-            "left": 2,
-            "center": 4,
-            "right": 1
+            "left": 1,
+            "center": 7,
+            "right": 2
           },
           "blindspot": null,
           "sources": [
@@ -569,169 +638,409 @@
               "name": "BBC World",
               "lean": "center",
               "region": "UK",
-              "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T08:10:36+00:00"
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T12:28:39+00:00"
             },
             {
               "name": "WSJ World",
               "lean": "center",
               "region": "US",
-              "title": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan",
-              "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-              "published": "2026-12-05T09:40:00+00:00"
+              "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+              "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
+              "published": "2026-12-05T00:03:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+              "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+              "published": "2026-12-04T23:59:20+00:00"
             },
             {
               "name": "DW World",
               "lean": "center",
               "region": "EU",
-              "title": "Pakistan: Militants storm mining project and take foreign hostages",
-              "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-12-05T04:04:00+00:00"
+              "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+              "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-05T00:33:00+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
-              "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-              "published": "2026-12-05T06:12:11+00:00"
+              "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+              "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+              "published": "2026-12-05T16:25:48+00:00"
             },
             {
-              "name": "NPR World",
-              "lean": "lean_left",
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+              "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+              "published": "2026-12-05T14:37:16+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+              "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+              "published": "2026-12-05T14:34:00+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
               "region": "US",
-              "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-              "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-              "published": "2026-12-05T10:43:08+00:00"
+              "title": "F-16 Fighter Jet Goes Down Over The Strait Of Hormuz And A Drone Boat Helps Rescue The Pilot",
+              "url": "https://www.huffpost.com/entry/iran-us-fighter-jet-hormuz-strait_n_6b13519ee4b0113c43ab4036",
+              "published": "2026-12-04T23:51:44+00:00"
             },
             {
-              "name": "Al Jazeera",
-              "lean": "lean_left",
-              "region": "Middle East",
-              "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-              "published": "2026-12-05T08:27:25+00:00"
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+              "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+              "published": "2026-12-05T01:18:40+00:00"
             },
             {
               "name": "New York Post World",
               "lean": "lean_right",
               "region": "US",
-              "title": "Five killed, two dozen taken hostage in Pakistan mine camp attack",
-              "url": "https://nypost.com/2026/12/05/world-news/pakistan-terror-attack-kills-5-gunmen-take-dozens-hostage-at-balochistan-mine-camp/",
-              "published": "2026-12-05T10:37:11+00:00"
+              "title": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
+              "url": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+              "published": "2026-12-05T15:00:16+00:00"
             }
           ]
         },
         {
           "id": "world-2",
-          "headline": "Police say at least 62 killed in Indonesia riots linked to Papua independence movement",
-          "summary": "Indonesian police said on Friday that at least 62 people were killed over two days of riots linked to the independence movement in the country's Papua region, according to France 24. The unrest was triggered by a deadly attack on a dormitory housing Papuan students on another Indonesian island. One person died in that attack, but misinformation spread online claiming 18 had been killed.",
+          "headline": "Iran's foreign minister defends strikes on US bases and warns protesters at Doha Forum",
+          "summary": "Iranian Foreign Minister Abbas Araghchi, speaking at a forum in Qatar on Saturday, said Iran cannot strike US soil but targets US bases in neighboring countries, describing this as self-defense. He said US war goals had failed and urged a negotiated solution. He also said authorities would crack down hard if protesters rise up again, weeks before the first anniversary of demonstrations that shook the government. On Friday, Tehran hosted a summit of the Economic Cooperation Organization as a US naval blockade restricts its oil exports.",
           "key_facts": [
-            "Police say at least 62 people were killed over two days",
-            "The violence is linked to the Papua independence movement",
-            "It followed an attack on a dormitory housing Papuan students on another island",
-            "One person died in the dormitory attack; online claims put the toll at 18"
+            "Araghchi spoke at a forum in Qatar on Saturday.",
+            "He said Iran targets US bases in the region because it cannot strike US soil.",
+            "He called for a negotiated solution to the conflict.",
+            "Iran hosted a summit of the Economic Cooperation Organization, whose nine other members are growing trade partners amid a US naval blockade."
           ],
-          "perspectives": [],
-          "framing_note": "Only France 24 reported this story among the supplied outlets, and it emphasizes the role of online misinformation in triggering the violence.",
+          "perspectives": [
+            {
+              "viewpoint": "Iran has the right to defend itself by striking US targets in the region, US war aims have failed, the conflict should be settled by negotiation, and renewed unrest would be met firmly.",
+              "held_by": "Iranian Foreign Minister Abbas Araghchi"
+            },
+            {
+              "viewpoint": "The crackdown on protests earlier this year was bloody and has left government opponents in disarray.",
+              "held_by": "Opponents of Iran's government, as reported by the WSJ"
+            }
+          ],
+          "framing_note": "The WSJ led with Araghchi's warning to protesters and uses the word \"regime\", while Al Jazeera led with his remarks on US bases and on negotiations. AP, carried by The Hill, focused on Iran's regional summit as a way to blunt US sanctions.",
           "unknowns": [
-            "Who carried out the dormitory attack",
-            "The identities of those killed in the riots and how they died",
-            "Whether the violence has ended"
+            "Whether any negotiations with the United States are under way.",
+            "How much regional trade can offset the effect of the blockade on Iran's oil exports."
           ],
-          "why_it_matters": "The death toll and the role of online misinformation may shape Indonesia's security policy in Papua and its approach to regulating social media.",
-          "narration": "Police in Indonesia say at least sixty two people have been killed in two days of riots linked to the independence movement in the Papua region. According to France twenty four, the unrest began after a deadly attack on a dormitory housing Papuan students on another Indonesian island. One person died in that attack, but false claims spread online that eighteen had been killed. Among the sources reviewed, only France twenty four reported the violence, and details on the victims remain limited. The events raise questions about security in the region and the role of online misinformation.",
-          "key_figure": "62",
-          "key_figure_label": "people killed in riots",
-          "location": "Papua, Indonesia",
-          "photo_query": "tropical highlands village landscape",
+          "why_it_matters": "Iran's stated willingness to keep targeting US bases in neighboring states affects security across the Gulf, while the blockade and sanctions shape oil flows and Iran's economy.",
+          "narration": "Iran's foreign minister, Abbas Araghchi, spoke at a forum in Qatar on Saturday. He said Iran cannot strike American soil, but it does target United States bases in neighboring countries, which he called self-defense. He said Washington's war goals have failed, and he urged a negotiated solution. He also warned that authorities would crack down hard if protesters rise up again, weeks before the first anniversary of mass demonstrations. Opponents of the government told the Wall Street Journal the earlier crackdown left them in disarray. Meanwhile, Tehran hosted regional neighbors, seeking trade as a United States naval blockade restricts its oil exports.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Iran",
+          "photo_query": "Tehran city skyline",
           "images": [
             {
-              "url": "https://s.france24.com/media/display/7a98ac16-f08c-11f1-8b34-3d6b480227b1/w:1280/p:16x9/EN-20261205-080233-080356-CS.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
+              "url": "https://images.wsj.net/im-08833118?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b12cdd2f08114.47068043.jpeg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/ap/ap-international/ap-iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-2/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?resize=1920%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://s.france24.com/media/display/7a98ac16-f08c-11f1-8b34-3d6b480227b1/w:1280/p:16x9/EN-20261205-080233-080356-CS.jpg",
-            "credit": "France 24",
-            "article_url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
+            "url": "https://images.wsj.net/im-08833118?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 1,
+            "left": 2,
+            "center": 3,
             "right": 0
           },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "France 24",
+              "name": "WSJ World",
               "lean": "center",
-              "region": "EU",
-              "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
-              "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
-              "published": "2026-12-05T10:07:17+00:00"
+              "region": "US",
+              "title": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says",
+              "url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
+              "published": "2026-12-05T16:22:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
+              "url": "https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7?mod=rss_worldnews",
+              "published": "2026-12-04T17:26:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+              "url": "https://thehill.com/homenews/ap/ap-international/ap-iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-2/",
+              "published": "2026-12-04T14:23:20+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+              "published": "2026-12-05T15:33:49+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+              "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+              "published": "2026-12-05T15:20:01+00:00"
             }
           ]
         },
         {
           "id": "world-3",
-          "headline": "Gambia votes as President Adama Barrow seeks third term",
-          "summary": "Gambians voted on Saturday in a presidential election in which incumbent Adama Barrow, who ended Yahya Jammeh's 22-year rule, is favoured by polls to win a third term. Voters have raised concerns about inflation, unemployment, migration, an unstable electricity supply and unfinished democratic reform. Ballots are cast by dropping marbles into drums, and final results are expected on Sunday.",
+          "headline": "Protests and clashes in Lebanon after Hezbollah calls 'day of rage' over disarmament dispute",
+          "summary": "Hezbollah called a \"day of rage\" in Lebanon after explosives were seized and some of its members were arrested. Protesters gathered outside mosques across the country, and police and demonstrators clashed in southern Beirut, where the group has a strong base. Hezbollah's leader cast the standoff with the Lebanese government as a fight for survival, amid a dispute over the government's efforts to disarm the Iran-backed group.",
           "key_facts": [
-            "Incumbent Adama Barrow is seeking a third term and leads in polls",
-            "Gambia uses a marble-and-drum voting system that has endured for more than half a century",
-            "Final results are expected on Sunday",
-            "Barrow says he will revive a push for term limits if he wins"
+            "Hezbollah called a 'day of rage' after explosives were seized and members arrested.",
+            "Protesters gathered outside mosques across Lebanon.",
+            "Police and demonstrators clashed in southern Beirut.",
+            "The dispute centers on the government's efforts to disarm Hezbollah."
           ],
           "perspectives": [
             {
-              "viewpoint": "Barrow's campaign presents him as the leader who ended dictatorship, and he pledges to revive efforts to introduce presidential term limits.",
-              "held_by": "President Adama Barrow"
+              "viewpoint": "The seizures, arrests and disarmament push threaten the group's existence, making the confrontation a fight for survival.",
+              "held_by": "Hezbollah's leader"
             },
             {
-              "viewpoint": "Voters frustrated with his record point to inflation, unemployment, power cuts and democratic reforms they say remain unfinished.",
-              "held_by": "Critics and concerned voters, as reported by DW and France 24"
+              "viewpoint": "The state is pressing ahead with efforts to disarm Hezbollah, including seizing explosives and making arrests.",
+              "held_by": "Lebanese government, as described in coverage"
             }
           ],
-          "framing_note": "DW emphasizes economic concerns, France 24 calls Barrow a 'controversial leader' and focuses on his legacy, Al Jazeera highlights his term-limits pledge, and the NYT focuses on the future of the marble voting system and proposals to replace it with AI.",
+          "framing_note": "Only DW and the NYT covered this among the supplied outlets. DW emphasized the trigger and the street clashes, while the NYT focused on the broader disarmament dispute and referred to Hezbollah as a militia.",
           "unknowns": [
-            "The election result",
-            "Turnout and whether the vote count will be contested"
+            "The number of people injured or arrested in the clashes.",
+            "Details of the seized explosives and those detained."
           ],
-          "why_it_matters": "The result will decide whether Gambia's president extends his rule while promising term limits, with implications for its democratic reforms and economic policy.",
-          "narration": "Voters in Gambia are choosing a president today, and incumbent Adama Barrow is seeking a third term. Polls show him on course to win. Barrow ended Yahya Jammeh's twenty two year rule, and he says he will revive a push for presidential term limits if re-elected. Critics point to inflation, unemployment, migration and an unreliable electricity supply, and some say democratic reforms remain unfinished. Gambians vote by dropping marbles into metal drums, a tradition of more than half a century that some want to modernize. Final results are expected on Sunday.",
-          "key_figure": "3rd",
-          "key_figure_label": "term sought by Barrow",
-          "location": "Gambia",
-          "photo_query": "glass marbles close up",
+          "why_it_matters": "The confrontation over Hezbollah's weapons affects Lebanon's internal stability and wider regional tensions tied to the war involving Iran.",
+          "narration": "Protesters and police clashed in Lebanon after Hezbollah called for a day of rage. The Iran-backed group was angered by the seizure of explosives and the arrest of some of its members. Demonstrators gathered outside mosques across the country, and there were clashes in southern Beirut, where Hezbollah has a strong base. Hezbollah's leader has described the standoff with the government as a fight for survival. At the heart of the dispute are the Lebanese government's efforts to disarm the group. How the confrontation unfolds could affect Lebanon's stability and wider regional tensions linked to the war with Iran.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Beirut",
+          "photo_query": "Beirut city street",
           "images": [
             {
-              "url": "https://static.dw.com/image/80148011_6.jpg",
+              "url": "https://static.dw.com/image/80144806_6.jpg",
               "credit": "DW World",
-              "article_url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+              "article_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
               "kind": "news"
             },
             {
-              "url": "https://s.france24.com/media/display/4a7a5d0a-f086-11f1-9f2f-7347ce762d59/w:1280/p:16x9/451c9221d02dcc36db38a3117229ab0c76942525.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
-              "kind": "news"
-            },
-            {
-              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg",
               "credit": "NYT World",
-              "article_url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+              "article_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static.dw.com/image/80148011_6.jpg",
+            "url": "https://static.dw.com/image/80144806_6.jpg",
             "credit": "DW World",
-            "article_url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+            "article_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+              "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-04T17:30:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+              "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+              "published": "2026-12-05T15:13:11+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Five killed in blast and fire at Russia's main nuclear weapons research center in Sarov",
+          "summary": "An explosion and fire killed five people at the All-Russian Scientific Research Institute of Experimental Physics in Sarov, Russia's main nuclear weapons research center, authorities said Friday. Officials said the accident occurred at a shop making conventional weapons and released no radiation, and Russia's Emergency Ministry said radiation levels were normal. Experts cited by DW said the incident is not comparable to Chernobyl but that questions remain.",
+          "key_facts": [
+            "Five people were killed at the nuclear research center in Sarov.",
+            "Russian authorities said no radiation was released.",
+            "Officials said the accident occurred at a shop making conventional weapons."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The accident involved conventional weapons production, released no radiation and poses no threat.",
+              "held_by": "Russian authorities and the Emergency Ministry"
+            },
+            {
+              "viewpoint": "The incident is not comparable to Chernobyl, but questions remain about what happened at the secretive site.",
+              "held_by": "Experts cited by DW"
+            }
+          ],
+          "framing_note": "AP, via The Hill, and Fox News emphasized official assurances that no radiation leaked, while DW highlighted unanswered questions and the BBC offered a summary of what is known. Accounts are otherwise consistent, though Fox described a fire and AP an explosion and fire.",
+          "unknowns": [
+            "The cause of the explosion and fire.",
+            "Whether there were additional injuries."
+          ],
+          "why_it_matters": "Safety at Russia's main nuclear weapons research site is of concern to nearby residents and to governments monitoring nuclear facilities.",
+          "narration": "Five people were killed in an explosion and fire at Russia's main nuclear weapons research center, in the secretive city of Sarov. Russian authorities said the accident happened in a workshop making conventional weapons, and that no radiation was released. The Emergency Ministry said radiation levels were normal and there was no threat. Experts speaking to the German broadcaster Deutsche Welle said the incident is not comparable to Chernobyl, but that questions remain about what happened. The cause has not been publicly explained. Because the site is central to Russian nuclear weapons research, its safety is watched closely beyond Russia.",
+          "key_figure": "5",
+          "key_figure_label": "people killed",
+          "location": "Sarov, Russia",
+          "photo_query": "industrial facility at night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b12d611677e40.57337336.jpeg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80141723_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "What we know about deadly accident at Russian nuclear centre",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T14:19:25+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+              "url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+              "published": "2026-12-04T18:55:50+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Russia: What really happened at the nuclear research center blast?",
+              "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-04T23:59:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+              "published": "2026-12-04T17:53:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "MI6 chief says global conflicts are merging and estimates over 600,000 Russian troops killed in Ukraine",
+          "summary": "Blaise Metreweli, head of Britain's foreign intelligence service MI6, told a security forum in Qatar on Saturday that global conflicts are merging and becoming harder to end, naming Russia and Iran as the most acute threats to peace. She said more than 600,000 Russian troops have been killed in Ukraine since the full-scale invasion nearly five years ago, part of over 1.6 million Russian casualties, with about 50,000 dead or wounded each month. She also urged leaders to \"act now\" on risks from artificial intelligence and warned of a period of \"broad, complex cyber disruption.\"",
+          "key_facts": [
+            "MI6 chief Blaise Metreweli spoke at a security forum in Qatar.",
+            "She named Russia and Iran as the most acute threats to peace.",
+            "She estimated more than 600,000 Russian troops killed and over 1.6 million casualties in Ukraine.",
+            "She called for global action on AI-related risks."
+          ],
+          "perspectives": [],
+          "framing_note": "The NYT led with the warning that conflicts are merging, DW and Al Jazeera led with the AI and cyber warnings, and the South China Morning Post led with the Russian casualty estimates. Only center and lean-left outlets covered it in the supplied set.",
+          "unknowns": [
+            "The casualty figures are MI6 estimates and have not been independently confirmed in the supplied reports.",
+            "No Russian response to the figures is included in the coverage."
+          ],
+          "why_it_matters": "Intelligence assessments of Russia's losses and of AI-driven cyber threats can inform Western defense spending, sanctions and technology policy.",
+          "narration": "The head of Britain's intelligence service MI6, Blaise Metreweli, told a security forum in Qatar that global conflicts are merging, making them harder to end. She named Russia and Iran as the most acute threats to peace. She said more than six hundred thousand Russian troops have been killed in Ukraine since the full-scale invasion nearly five years ago, part of over one point six million casualties. She put the toll at about fifty thousand dead or wounded every month. She also urged leaders to act now on the risks of artificial intelligence, warning of complex cyber disruption.",
+          "key_figure": "600,000",
+          "key_figure_label": "Russian troops killed, MI6 estimate",
+          "location": "Global",
+          "photo_query": "London skyline Thames river",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80149608_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/05/4a751397-f046-41e3-80cd-d312de1e4fb2_e3832939.jpg?itok=G46Ax0kq&v=1796472692",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80149608_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
             "kind": "news"
           },
           "coverage": {
@@ -745,289 +1054,171 @@
               "name": "DW World",
               "lean": "center",
               "region": "EU",
-              "title": "Barrow seeking third term in Gambia's presidential election",
-              "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-12-05T10:56:00+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
-              "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
-              "published": "2026-12-05T06:34:09+00:00"
+              "title": "'Act now' on AI weapons threat, warns UK spy chief",
+              "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-05T13:45:00+00:00"
             },
             {
               "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
-              "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-              "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-              "published": "2026-12-05T11:12:17+00:00"
+              "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+              "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+              "published": "2026-12-05T17:13:38+00:00"
             },
             {
               "name": "Al Jazeera",
               "lean": "lean_left",
               "region": "Middle East",
-              "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-              "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-              "published": "2026-12-05T08:01:58+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-4",
-          "headline": "Eisenkot says he aims to form new Israeli government within a week",
-          "summary": "Gadi Eisenkot, the former Israeli military chief seeking to replace Prime Minister Benjamin Netanyahu, said he hopes to have a new government in place within the next week, according to the NYT. The WSJ reports he will likely need a deal with the small ultra-Orthodox United Torah Judaism party, which could act as kingmaker.",
-          "key_facts": [
-            "Gadi Eisenkot is seeking to replace Benjamin Netanyahu as prime minister",
-            "Eisenkot says he hopes to form a government within the next week",
-            "He will likely need the backing of the United Torah Judaism party"
-          ],
-          "perspectives": [],
-          "framing_note": "The WSJ focuses on United Torah Judaism's kingmaker role, while the NYT emphasizes Eisenkot's timeline and his effort to reassure voters. Coverage is otherwise consistent.",
-          "unknowns": [
-            "Whether United Torah Judaism will agree to join an Eisenkot-led coalition and on what terms",
-            "How Netanyahu's camp will respond"
-          ],
-          "why_it_matters": "A change of government would determine who leads Israel and could shift its domestic and foreign policy.",
-          "narration": "In Israel, former military chief Gadi Eisenkot says he hopes to have a new government in place within the next week. Eisenkot is trying to replace Prime Minister Benjamin Netanyahu. According to the Wall Street Journal, he will likely need a deal with United Torah Judaism, a small ultra-Orthodox party that could decide who governs. The New York Times reports that Eisenkot has sought to reassure voters while courting the party. The terms of any agreement have not been made public. The outcome will decide who leads Israel and could shape its policies at home and abroad.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Israel",
-          "photo_query": "Jerusalem city skyline",
-          "images": [
-            {
-              "url": "https://images.wsj.net/im-65573216?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
-              "kind": "news"
+              "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+              "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+              "published": "2026-12-05T15:01:59+00:00"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-israel-politics-01-gbpv/04int-israel-politics-01-gbpv-mediumSquareAt3X.jpg",
-              "credit": "NYT World",
-              "article_url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.wsj.net/im-65573216?width=1280",
-            "credit": "WSJ World",
-            "article_url": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "WSJ World",
+              "name": "South China Morning Post",
               "lean": "center",
-              "region": "US",
-              "title": "The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel",
-              "url": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
-              "published": "2026-12-04T18:43:00+00:00"
-            },
-            {
-              "name": "NYT World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-              "published": "2026-12-04T17:47:35+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-5",
-          "headline": "Ethiopian lawmakers approve move to presidential system, allowing Abiy to stay on as president",
-          "summary": "Ethiopian lawmakers changed the country's 1995 constitution, moving from a parliamentary to a presidential system, according to France 24. The change permits Prime Minister Abiy Ahmed to remain in power as the country's first president.",
-          "key_facts": [
-            "Lawmakers amended Ethiopia's 1995 constitution",
-            "The country moves from a parliamentary to a presidential system",
-            "The change allows Abiy Ahmed to become Ethiopia's first president"
-          ],
-          "perspectives": [],
-          "framing_note": "Only France 24 reported this among the supplied outlets, as part of an Africa news roundup.",
-          "unknowns": [
-            "When the new system takes effect and how the president will be chosen",
-            "What term limits, if any, apply to the new presidency",
-            "Reaction from opposition parties and regional governments"
-          ],
-          "why_it_matters": "The change alters how power is distributed in Ethiopia's government and extends the current leader's hold on office.",
-          "narration": "Ethiopian lawmakers have voted to change the country's nineteen ninety five constitution, moving from a parliamentary system to a presidential one. According to France twenty four, the change allows Prime Minister Abiy Ahmed to remain in power as Ethiopia's first president. The report did not say when the new system takes effect, how the president will be chosen, or what limits will apply to the office. Reaction from opposition parties and regional authorities was not included in the available coverage. The shift alters the balance between parliament and the executive in Ethiopia.",
-          "key_figure": "1995",
-          "key_figure_label": "constitution amended",
-          "location": "Ethiopia",
-          "photo_query": "Addis Ababa city skyline",
-          "images": [
-            {
-              "url": "https://s.france24.com/media/display/540dbafc-f026-11f1-8f75-3d6b480227b1/w:1280/p:16x9/DL00006204-VOD-00023681-01.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://s.france24.com/media/display/540dbafc-f026-11f1-8f75-3d6b480227b1/w:1280/p:16x9/DL00006204-VOD-00023681-01.jpg",
-            "credit": "France 24",
-            "article_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
-              "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
-              "published": "2026-12-04T22:03:42+00:00"
+              "region": "Asia",
+              "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+              "published": "2026-12-05T12:11:43+00:00"
             }
           ]
         },
         {
           "id": "world-6",
-          "headline": "Britain reported to block Emirati diplomat's bid for UN Secretary General over Sudan war",
-          "summary": "Britain is blocking Emirati diplomat Lana Nusseibeh's bid to become the next UN Secretary General over the UAE's role in Sudan's war, the NYT reports. DW notes that Nusseibeh has denied UN reports about UAE ties to war crimes in Sudan. The NYT says the dispute is testing Britain's relations with a powerful Gulf ally.",
+          "headline": "France and Britain call purported leaders' call transcript a forgery as Moscow cites it in Ukraine talks dispute",
+          "summary": "France and Britain dismissed as a \"crude forgery\" a transcript of a purported phone call between President Emmanuel Macron and British leader Burnham about keeping the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts. The European Union said the text was \"taken directly from the Russian propaganda playbook.\" Moscow says the transcript is proof of anti-Russian scheming, and the NYT reports the Kremlin is using it to argue against European involvement in Ukraine talks. Separately, French Foreign Minister Jean-Noël Barrot said Paris will halve the number of tourist visas issued to Russians, amid European warnings about foreign interference.",
           "key_facts": [
-            "Lana Nusseibeh of the UAE is a candidate for UN Secretary General",
-            "Britain is reported to be blocking her candidacy",
-            "The objection relates to the UAE's role in Sudan's war",
-            "Nusseibeh has denied UN reports linking the UAE to war crimes in Sudan"
+            "A transcript of a purported Macron-Burnham call has circulated.",
+            "France and Britain call it a forgery; the EU called it Russian propaganda.",
+            "Moscow says it shows anti-Russian scheming.",
+            "France says it will halve tourist visas for Russian nationals."
           ],
           "perspectives": [
             {
-              "viewpoint": "The UAE's role in the Sudan conflict makes its diplomat unsuitable to lead the UN.",
-              "held_by": "Britain, according to the NYT"
+              "viewpoint": "The transcript is a crude forgery and part of a Russian effort to distract from Ukraine peace efforts.",
+              "held_by": "French and British governments, the European Union"
             },
             {
-              "viewpoint": "UN reports linking the UAE to war crimes in Sudan are inaccurate.",
-              "held_by": "Lana Nusseibeh, as reported by DW"
+              "viewpoint": "The transcript is proof that European leaders are scheming against Russia, which bears on their role in Ukraine talks.",
+              "held_by": "The Kremlin"
             }
           ],
-          "framing_note": "DW frames the story around whether Nusseibeh would serve the UAE or the world, while the NYT focuses on Britain's opposition and the strain on UK-Gulf relations.",
+          "framing_note": "The NYT described the transcript in its own voice as implausible and widely considered bogus, while France 24 put 'Fake' in quotation marks and focused on Moscow's aims. Only center and lean-left outlets covered it in the supplied set.",
           "unknowns": [
-            "Whether other Security Council members share Britain's objection",
-            "How the UAE government has responded to the reported block"
+            "Who produced the transcript and how it first surfaced.",
+            "When the French visa reduction takes effect."
           ],
-          "why_it_matters": "The selection will determine who leads the United Nations and may affect diplomatic pressure over the war in Sudan.",
-          "narration": "The race to become the next Secretary General of the United Nations is being shaped by the war in Sudan. The New York Times reports that Britain is blocking the bid of Emirati diplomat Lana Nusseibeh over the United Arab Emirates' role in the Sudan conflict. Germany's broadcaster DW notes that Nusseibeh has denied United Nations reports linking her country to war crimes in Sudan. According to the Times, the dispute is testing Britain's ties with a powerful Gulf ally. The outcome will decide who leads the world body.",
+          "why_it_matters": "The dispute could affect whether and how European governments take part in negotiations over the war in Ukraine.",
+          "narration": "France and Britain have dismissed as a crude forgery a transcript of a supposed phone call between President Emmanuel Macron and British leader Burnham, in which they discuss keeping the war in Ukraine going. The two governments accuse Russia of a new low, aimed at distracting from peace efforts. The European Union said the text came straight from the Russian propaganda playbook. Moscow says it proves anti-Russian scheming, and The New York Times reports the Kremlin is using it to argue against a European role in Ukraine talks. Separately, France will halve tourist visas for Russians, amid interference concerns.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "United Nations",
-          "photo_query": "row of national flags",
+          "location": "Europe",
+          "photo_query": "telephone on office desk",
           "images": [
             {
-              "url": "https://static.dw.com/image/80133328_6.jpg",
-              "credit": "DW World",
-              "article_url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
+              "url": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1280/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
               "kind": "news"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg",
+              "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
               "credit": "NYT World",
-              "article_url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+              "article_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static.dw.com/image/80133328_6.jpg",
-            "credit": "DW World",
-            "article_url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
+            "url": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1280/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
             "kind": "news"
           },
           "coverage": {
             "left": 1,
-            "center": 1,
+            "center": 2,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "DW World",
+              "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
-              "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-12-04T07:40:00+00:00"
+              "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+              "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+              "published": "2026-12-05T15:55:18+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+              "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+              "published": "2026-12-05T15:27:36+00:00"
             },
             {
               "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
-              "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-              "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-              "published": "2026-12-05T05:01:18+00:00"
+              "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+              "published": "2026-12-04T16:33:03+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
         "credit": "BBC World",
-        "article_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
         "kind": "news"
       }
     },
     {
       "id": "tech",
       "title": "Tech & Science",
-      "overview": "Fallout from Nvidia chief executive Jensen Huang's congressional testimony widened: the company disclosed internal control weaknesses, and senators subpoenaed Commerce Secretary Howard Lutnick. Elsewhere, tech companies agreed to AI principles in the UK, California set a rule giving customers access to a human agent, a medical device maker reported a data breach, and a study linked glucosamine to faster dementia progression.",
-      "intro_narration": "In tech and science: Nvidia discloses internal control weaknesses, senators subpoena the Commerce Secretary, tech firms sign AI principles, California's human-agent rule, a medical data breach, and a supplement study.",
+      "overview": "Newly released testimony from Nvidia chief executive Jensen Huang's closed-door House interview kept the company's national security controversy in focus, as TSMC broke ground on its fifth Arizona chip plant with President Trump in attendance. Also in the news: a record El Niño driving global weather extremes, a reported federal push to split the MMR vaccine, Google's accelerated move to post-quantum web security, and research on TikTok recommendations to teen accounts.",
+      "intro_narration": "In tech and science: Jensen Huang's closed-door testimony is made public, TSMC breaks ground in Arizona, a record El Niño, a reported plan to split the MMR vaccine, and more.",
       "stories": [
         {
           "id": "tech-1",
-          "headline": "Nvidia reports internal control weaknesses and will miss quarterly filing deadline as Huang's security clearance is confirmed revoked",
-          "summary": "Nvidia said in a corporate filing that it will miss the deadline to file a quarterly report after identifying a series of \"material weaknesses\" in its internal communications and controls. On Friday, Energy Secretary Chris Wright told NBC News that chief executive Jensen Huang lost the security clearance needed for government lab access when he left Nvidia, and that there are \"no plans\" to reinstate it. A released transcript of Huang's nearly 12-hour closed-door session with House committees shows he said he met Alice Huang, a woman linked to Chinese intelligence, after joining President Trump on a trip to China in May. Huang has since returned as chief executive.",
+          "headline": "Huang's closed-door House testimony released, says he met Alice Huang after Trump's May China trip",
+          "summary": "More than 250 pages of testimony that Nvidia CEO Jensen Huang gave to the House Foreign Affairs and China Select committees on Tuesday were released Friday evening. Huang spent nearly 12 hours answering questions about his extramarital relationship with Alice Huang, whom reports describe as a suspected Chinese spy or a woman linked to Chinese intelligence. According to the New York Times, he told House members he met with her after joining President Trump on a trip to China in May. The release followed a roughly three-hour public Senate Banking Committee hearing on Thursday that drew bipartisan criticism as well as defenses from President Trump and Sen. Ted Cruz.",
           "key_facts": [
-            "Nvidia said it will miss a deadline to file a quarterly report.",
-            "The company identified a series of \"material weaknesses\" in communications and controls.",
-            "Energy Secretary Chris Wright said Huang's security clearance was revoked when he left Nvidia, with no plans for reinstatement.",
-            "Huang spent nearly 12 hours in a closed-door session with the House Foreign Affairs and China Select committees; a transcript of more than 250 pages was released.",
-            "Huang told House members he met Alice Huang after President Trump's May visit to China."
+            "Huang was interviewed behind closed doors for nearly 12 hours on Tuesday by two House committees.",
+            "The transcript runs to more than 250 pages and was released Friday evening.",
+            "Huang told House members he met Alice Huang after the May presidential trip to China, according to the New York Times.",
+            "He testified publicly before the Senate Banking Committee on Thursday for about three hours."
           ],
           "perspectives": [
             {
-              "viewpoint": "Huang's testimony did not resolve their concerns, and they will keep focusing on Nvidia's role in national security.",
-              "held_by": "Lawmakers in both parties, as reported by the NYT"
+              "viewpoint": "Huang is a world-changing entrepreneur whose value to the United States should be preserved; President Trump said he does not want to 'lose Babe Ruth' and Sen. Cruz said critics claiming to be China hawks were misguided.",
+              "held_by": "President Trump, Sen. Ted Cruz (R-Texas), many in the Silicon Valley tech community"
             },
             {
-              "viewpoint": "Nvidia did nothing wrong.",
-              "held_by": "Jensen Huang, as characterized by Ars Technica"
+              "viewpoint": "Huang's answers left serious national security questions unresolved; Sen. McCormick called him 'compromised and naive,' and former officials said the bipartisan criticism signals something is wrong and could lead to further investigation.",
+              "held_by": "Sen. Dave McCormick (R-Pa.), other senators of both parties, former CIA Director John Brennan, former White House chief of staff Mick Mulvaney"
             }
           ],
-          "framing_note": "The NYT focused on the corporate filing and Huang's disclosure about meeting Alice Huang after the May trip, while The Hill emphasized the security clearance and published the full transcript. Ars Technica (\"Unbelievable\") and The Verge (\"does not compute\") used more openly critical headline language.",
+          "framing_note": "The Hill ran the widest range of reactions, giving space to both defenders and critics; the New York Times led on the post-China-trip meeting and continuing national security scrutiny, while Ars Technica focused on what it called Huang's 'biggest stumbles' and Fox News described the hearing as 'bruising.' Outlets vary in describing Alice Huang, from 'suspected Chinese spy' to 'woman linked to Chinese intelligence.'",
           "unknowns": [
-            "When Nvidia will file the delayed quarterly report.",
-            "The specific nature of the control weaknesses the company identified.",
-            "Whether Huang's security clearance could be restored in future."
+            "Whether any criminal or further congressional investigation will follow.",
+            "The full nature of Alice Huang's alleged ties to Chinese intelligence.",
+            "Whether Huang will remain Nvidia's chief executive; President Trump said that was largely up to the senators."
           ],
-          "why_it_matters": "A delayed filing from a major chipmaker can affect investors, and the clearance issue bears on national security oversight of advanced chip technology.",
-          "narration": "Nvidia says it will miss the deadline for its quarterly report. A corporate filing says the chipmaker found a series of material weaknesses in its internal communications and controls. Energy Secretary Chris Wright said chief executive Jensen Huang lost the security clearance for government lab access when he resigned, and there are no plans to restore it. Huang has since been reinstated. Privately, Huang told House members he met Alice Huang, a woman linked to Chinese intelligence, after a May trip to China with President Trump. Lawmakers say their scrutiny will continue. The delay leaves investors without timely results.",
-          "key_figure": "12 hrs",
-          "key_figure_label": "closed-door House testimony",
+          "why_it_matters": "The inquiry into one of the most important chip companies could shape US export controls, national security oversight of tech executives and investor confidence in Nvidia.",
+          "narration": "Testimony that Nvidia chief executive Jensen Huang gave behind closed doors has now been made public. The transcript runs to more than two hundred fifty pages. Huang spent nearly twelve hours on Tuesday answering questions from two House committees about his extramarital relationship with Alice Huang, whom reports describe as a suspected Chinese intelligence asset. According to the New York Times, he told members he met her after joining President Trump on a trip to China in May. Reaction is split. President Trump and Senator Ted Cruz defended Huang. Senator Dave McCormick called him compromised and naive.",
+          "key_figure": "12 hours",
+          "key_figure_label": "closed-door House interview",
           "location": "Washington",
-          "photo_query": "computer chip close up",
+          "photo_query": "US Capitol building exterior",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26306653674343-e1793729683516.jpg?w=1440",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
               "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
-              "kind": "news"
-            },
-            {
-              "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
-              "credit": "NYT Technology",
-              "article_url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+              "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
               "kind": "news"
             },
             {
@@ -1035,44 +1226,50 @@
               "credit": "Ars Technica",
               "article_url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
               "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+              "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26306653674343-e1793729683516.jpg?w=1440",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
             "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+            "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
             "kind": "news"
           },
           "coverage": {
-            "left": 6,
-            "center": 2,
-            "right": 0
+            "left": 4,
+            "center": 8,
+            "right": 1
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
             {
-              "name": "NYT Technology",
-              "lean": "lean_left",
+              "name": "The Hill Technology",
+              "lean": "center",
               "region": "US",
-              "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
-              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-              "published": "2026-12-04T23:56:41+00:00"
+              "title": "5 new details from Huang's closed-door House hearing",
+              "url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+              "published": "2026-12-05T14:27:55+00:00"
             },
             {
               "name": "The Hill Technology",
               "lean": "center",
               "region": "US",
-              "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
-              "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
-              "published": "2026-12-05T01:18:36+00:00"
+              "title": "Jensen Huang divides Silicon Valley from Congress",
+              "url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+              "published": "2026-12-05T11:00:00+00:00"
             },
             {
-              "name": "NYT Technology",
-              "lean": "lean_left",
+              "name": "The Hill Technology",
+              "lean": "center",
               "region": "US",
-              "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-              "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-              "published": "2026-12-05T03:37:41+00:00"
+              "title": "Cruz defends Huang, breaking with Senate colleagues",
+              "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+              "published": "2026-12-05T02:08:29+00:00"
             },
             {
               "name": "The Hill Technology",
@@ -1083,143 +1280,12 @@
               "published": "2026-12-05T01:47:16+00:00"
             },
             {
-              "name": "NYT Technology",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-              "published": "2026-12-05T00:58:32+00:00"
-            },
-            {
-              "name": "NYT Technology",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "The Public Interrogation of Jensen Huang",
-              "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-              "published": "2026-12-04T15:08:51+00:00"
-            },
-            {
-              "name": "Ars Technica",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-              "published": "2026-12-04T21:12:07+00:00"
-            },
-            {
-              "name": "The Verge",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Jensen Huang’s testimony does not compute",
-              "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-              "published": "2026-12-04T15:03:43+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-2",
-          "headline": "Senate subpoenas Commerce Secretary Lutnick over Nvidia as reactions to Huang testimony split",
-          "summary": "The Senate Banking Committee on Thursday subpoenaed Commerce Secretary Howard Lutnick to appear at a December 17 hearing about his role in the Nvidia matter, amid scrutiny of how Nvidia's advanced chips reached China. Senate Commerce Committee members including Tim Sheehy and Jacky Rosen are pushing to join that hearing. President Trump praised Lutnick at the TSMC groundbreaking in Phoenix on Friday and defended Jensen Huang. Senator Ted Cruz also defended Huang, while other lawmakers and former officials sharply criticized his testimony.",
-          "key_facts": [
-            "The Senate Banking Committee subpoenaed Lutnick for a December 17 hearing.",
-            "Senate Commerce members Tim Sheehy and Jacky Rosen are among those seeking to join the hearing.",
-            "Trump said Lutnick is doing \"a fantastic job\" and said of Huang's testimony there had been \"nothing criminal, certainly.\"",
-            "Sen. Dave McCormick called Huang \"compromised and naive.\""
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Huang's testimony raised serious national security concerns; he appeared compromised, and a criminal investigation may follow.",
-              "held_by": "Sen. Dave McCormick (R), former White House chief of staff Mick Mulvaney, former CIA Director John Brennan"
-            },
-            {
-              "viewpoint": "Huang is a valuable, world-changing entrepreneur; the questioning was tough but showed nothing criminal, and Lutnick is doing a good job.",
-              "held_by": "President Trump, Sen. Ted Cruz (R)"
-            }
-          ],
-          "framing_note": "The Hill carried extensive reactions from both critics and defenders, including Cruz's break with Senate colleagues. The Verge asked whether Trump was shifting position, citing his remark to the Times a day earlier; Fox News called the hearing \"bruising,\" and Ars Technica highlighted Huang's \"biggest stumbles.\"",
-          "unknowns": [
-            "Whether the Justice Department will open any investigation.",
-            "Whether Senate Commerce members will be included in the December 17 hearing.",
-            "Whether Huang will remain as chief executive; Trump said that was \"largely\" up to the senators."
-          ],
-          "why_it_matters": "The hearing could influence how the US government oversees exports of advanced chips to China.",
-          "narration": "The Senate Banking Committee has subpoenaed Commerce Secretary Howard Lutnick to appear on December seventeenth over his role in the Nvidia matter. Senate Commerce Committee members want to join it. Reaction to Jensen Huang's testimony remains split. Republican Senator Dave McCormick called Huang compromised and naive, and former officials Mick Mulvaney and John Brennan said the hearing raised serious concerns. President Trump said he saw nothing criminal and called Huang the Babe Ruth he wants on his team, while praising Lutnick's work. Senator Ted Cruz also defended him. The hearing could shape how Washington oversees chip sales to China.",
-          "key_figure": "Dec 17",
-          "key_figure_label": "Lutnick hearing date",
-          "location": "Washington",
-          "photo_query": "US Capitol building",
-          "images": [
-            {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a7736a4b05851.05182497-e1796411564110.jpeg?w=1440",
-              "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-              "kind": "news"
-            },
-            {
-              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
-              "credit": "The Verge",
-              "article_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-              "kind": "news"
-            },
-            {
-              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-december-3-2026.jpg",
-              "credit": "Fox News Tech",
-              "article_url": "https://www.foxnews.com/tech/ai-newsletter-top-moments-nvidia-hearing",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a7736a4b05851.05182497-e1796411564110.jpeg?w=1440",
-            "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 8,
-            "right": 1
-          },
-          "blindspot": null,
-          "sources": [
-            {
               "name": "The Hill Technology",
               "lean": "center",
               "region": "US",
-              "title": "Senate Commerce members push to join Lutnick hearing",
-              "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-              "published": "2026-12-04T19:45:44+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Trump praises Lutnick amid Nvidia scrutiny",
-              "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
-              "published": "2026-12-04T21:23:20+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
-              "url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
-              "published": "2026-12-04T14:35:25+00:00"
-            },
-            {
-              "name": "The Verge",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-              "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-              "published": "2026-12-04T18:45:03+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Cruz defends Huang, breaking with Senate colleagues",
-              "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
-              "published": "2026-12-05T02:08:29+00:00"
+              "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
+              "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+              "published": "2026-12-04T21:57:54+00:00"
             },
             {
               "name": "The Hill Technology",
@@ -1241,17 +1307,41 @@
               "name": "The Hill Technology",
               "lean": "center",
               "region": "US",
-              "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
-              "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
-              "published": "2026-12-04T21:57:54+00:00"
+              "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
+              "url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
+              "published": "2026-12-04T14:35:25+00:00"
             },
             {
-              "name": "The Hill Technology",
-              "lean": "center",
+              "name": "Ars Technica",
+              "lean": "lean_left",
               "region": "US",
-              "title": "Jensen Huang divides Silicon Valley from Congress",
-              "url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
-              "published": "2026-12-05T11:00:00+00:00"
+              "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+              "published": "2026-12-04T21:12:07+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+              "published": "2026-12-05T00:58:32+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+              "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+              "published": "2026-12-05T13:08:28+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Public Interrogation of Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+              "published": "2026-12-04T15:08:51+00:00"
             },
             {
               "name": "Fox News Tech",
@@ -1264,100 +1354,203 @@
           ]
         },
         {
-          "id": "tech-3",
-          "headline": "Tech companies agree to 10 AI development principles after meeting with the King",
-          "summary": "Technology companies have agreed to ten rules for AI development, called the Dumfries House Principles, following a meeting between tech leaders and the King, the BBC reported on Thursday. The principles focus on responsibility and human-centred AI. Separately, Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not prepared for the true impact of AI and must regulate it.",
+          "id": "tech-2",
+          "headline": "TSMC breaks ground on fifth Arizona chip plant with Trump in attendance",
+          "summary": "Taiwan Semiconductor Manufacturing Company broke ground on its fifth chipmaking facility in Arizona on Friday at a ceremony in Phoenix attended by President Trump. Tech leaders including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon also attended. A White House official said the multibillion-dollar expansion is expected to support more than 21,000 direct and indirect jobs. At the event, Trump praised Commerce Secretary Howard Lutnick, who faces scrutiny over Nvidia chips reaching China.",
           "key_facts": [
-            "The agreement is called the Dumfries House Principles.",
-            "It sets out 10 rules for AI development.",
-            "The principles focus on responsibility and human-centred AI.",
-            "The rules followed a meeting between tech leaders and the King."
+            "The groundbreaking was for TSMC's fifth Arizona plant, in Phoenix.",
+            "President Trump attended along with several major tech executives.",
+            "A White House official said the project would support more than 21,000 direct and indirect jobs.",
+            "TSMC is the world's leading producer of advanced chips."
           ],
           "perspectives": [],
-          "framing_note": "Only the BBC covered the agreement among the supplied outlets.",
+          "framing_note": "The Verge and the New York Times focused on the plant and attendees, while The Hill tied the visit to ongoing scrutiny of Nvidia and Commerce Secretary Lutnick. Coverage of the core facts was consistent.",
           "unknowns": [
-            "Which companies signed the principles.",
-            "Whether the principles include any enforcement or monitoring mechanism."
+            "The exact investment amount and timeline for the new plant were not given in the reports.",
+            "The 21,000 jobs figure is a White House estimate."
           ],
-          "why_it_matters": "The principles add to debate over how AI is developed and governed in the UK and beyond.",
-          "narration": "Technology companies have agreed to ten rules for developing artificial intelligence after meeting with the King. The guidelines are called the Dumfries House Principles. They focus on responsibility and on AI that puts people at the centre. Initial reports did not say which firms signed or whether the rules can be enforced. Separately, Jaan Tallinn, a Skype co-founder and investor in the AI firm Anthropic, told the BBC that governments are not ready for AI's true impact and must regulate it. The principles add to debate over how AI should be governed.",
-          "key_figure": "10",
-          "key_figure_label": "AI development principles",
-          "location": "UK",
-          "photo_query": "circuit board abstract",
+          "why_it_matters": "Expanding advanced chip production in the US could affect supply chains, regional employment and US dependence on overseas manufacturing.",
+          "narration": "Taiwan Semiconductor Manufacturing Company has broken ground on its fifth chip plant in Arizona. President Trump joined the ceremony in Phoenix on Friday, alongside executives including A M D's Lisa Su, Broadcom's Hock Tan, Qualcomm's Cristiano Amon and former Apple chief executive Tim Cook. A White House official said the multibillion dollar expansion is expected to support more than twenty one thousand direct and indirect jobs. The company is the world's leading producer of advanced chips. At the event, the president praised Commerce Secretary Howard Lutnick, who faces scrutiny over Nvidia chips reaching China. The project expands advanced chipmaking in the United States.",
+          "key_figure": "21,000+",
+          "key_figure_label": "jobs, White House estimate",
+          "location": "Phoenix",
+          "photo_query": "semiconductor factory clean room",
           "images": [
             {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-              "credit": "BBC Technology",
-              "article_url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338729808706-e1796419132368.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-            "credit": "BBC Technology",
-            "article_url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338729808706-e1796419132368.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
+            "left": 2,
             "center": 2,
             "right": 0
           },
-          "blindspot": null,
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "BBC Technology",
+              "name": "The Hill Technology",
               "lean": "center",
-              "region": "UK",
-              "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-              "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-04T18:26:00+00:00"
+              "region": "US",
+              "title": "Trump praises Lutnick amid Nvidia scrutiny",
+              "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+              "published": "2026-12-04T21:23:20+00:00"
             },
             {
-              "name": "BBC Technology",
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Watch: Trump helps break ground on Arizona chip factory",
+              "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+              "published": "2026-12-04T19:09:19+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+              "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "published": "2026-12-04T22:57:28+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+              "published": "2026-12-04T21:06:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Record El Niño driving weather extremes worldwide, with food insecurity risk for millions",
+          "summary": "The strongest El Niño on record is helping drive extreme weather around the world, from floods to wildfires, the BBC reported on Friday. Ars Technica, describing the event as unprecedented, said it is worsening an already difficult climate situation and could push nearly 50 million more people into food insecurity.",
+          "key_facts": [
+            "The current El Niño is described as the strongest on record.",
+            "It is contributing to floods and wildfires in multiple regions.",
+            "It could push nearly 50 million more people into food insecurity, according to Ars Technica's reporting."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC focused on the range of weather extremes, while Ars Technica emphasized the humanitarian impact and links to broader climate change. Coverage was otherwise consistent.",
+          "unknowns": [
+            "How long the El Niño's effects will last.",
+            "Which regions will face the greatest food shortages."
+          ],
+          "why_it_matters": "Extreme weather tied to El Niño can damage crops, homes and infrastructure and may affect food supplies for tens of millions of people.",
+          "narration": "The strongest El Niño on record is helping drive extreme weather around the world, from floods to wildfires. That is according to the B B C. Ars Technica describes the event as unprecedented and says it is making an already difficult climate situation worse. Its reporting says the weather pattern could push nearly fifty million more people into food insecurity. Neither report sets out how long the effects will last or which regions will be hit hardest. For many communities, the main concerns are damage from floods and fires and possible pressure on food supplies.",
+          "key_figure": "50 million",
+          "key_figure_label": "more people facing food insecurity",
+          "location": "Global",
+          "photo_query": "flooded farmland under stormy sky",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
+              "credit": "BBC Science",
+              "article_url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
+            "credit": "BBC Science",
+            "article_url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Science",
               "lean": "center",
               "region": "UK",
-              "title": "Anthropic investor warns of 'human extinction' threat from AI",
-              "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T09:14:54+00:00"
+              "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+              "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T10:09:33+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "An unprecedented El Niño is making a bad climate situation worse",
+              "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+              "published": "2026-12-04T14:59:01+00:00"
             }
           ]
         },
         {
           "id": "tech-4",
-          "headline": "California to require large companies to offer customers a human agent starting in 2027",
-          "summary": "Starting in 2027, large companies in California must give customers access to a real person within 15 minutes or schedule a call, Ars Technica reported on Thursday. The requirement is aimed at customers frustrated with automated chatbot service.",
+          "headline": "Report says Trump wants MMR vaccine split into separate shots and FDA is pursuing it",
+          "summary": "President Trump wants the combined measles, mumps and rubella vaccine split into separate shots, and the Food and Drug Administration is pursuing the idea, according to a report covered by Ars Technica on Friday. Ars Technica described the idea of splitting the vaccine as based on anti-vaccine misinformation.",
           "key_facts": [
-            "The requirement takes effect in 2027.",
-            "It applies to large companies.",
-            "Companies must offer a real person within 15 minutes or schedule a call."
+            "A report says President Trump wants the MMR vaccine split into separate shots.",
+            "The FDA is reported to be pursuing the change.",
+            "The MMR vaccine currently combines measles, mumps and rubella protection in one shot."
           ],
-          "perspectives": [],
-          "framing_note": "Only Ars Technica covered this among the supplied outlets; it framed the rule around \"chatbot-weary customers.\"",
+          "perspectives": [
+            {
+              "viewpoint": "Offering the measles, mumps and rubella vaccines as separate shots is worth pursuing.",
+              "held_by": "President Trump, according to the report; the FDA is reported to be acting on it"
+            },
+            {
+              "viewpoint": "Splitting the combined vaccine rests on anti-vaccine misinformation and is not justified.",
+              "held_by": "Ars Technica's coverage"
+            }
+          ],
+          "framing_note": "Only Ars Technica covered this among the supplied outlets, using the word 'bafflingly' in its headline; no right-leaning or center outlet in this set reported it.",
           "unknowns": [
-            "Which companies qualify as large.",
-            "How the requirement will be enforced.",
-            "How businesses have responded."
+            "The original source of the report and whether the administration has confirmed it.",
+            "The administration's stated reasoning for the change.",
+            "Whether the FDA has taken any formal action or set a timeline."
           ],
-          "why_it_matters": "The rule could change how Californians reach customer service and how companies staff support operations that rely on automation.",
-          "narration": "California will soon give customers a way past the chatbot. Starting in twenty twenty-seven, large companies must offer callers a real person within fifteen minutes, or schedule a call with one. The requirement targets customers who are tired of automated service systems. Ars Technica reported the new rule. Details such as which businesses count as large, and how the requirement will be enforced, were not included in the report. Business reaction was not reported. The change could affect how residents reach customer service, and how companies staff their support lines and use artificial intelligence.",
-          "key_figure": "15 min",
-          "key_figure_label": "maximum wait for human",
-          "location": "California",
-          "photo_query": "call centre headset",
+          "why_it_matters": "A change to how the MMR vaccine is offered could affect vaccination schedules, costs and decisions by families and doctors.",
+          "narration": "A report says President Trump wants the combined measles, mumps and rubella vaccine split into separate shots, and that the Food and Drug Administration is pursuing the idea. The report was covered by Ars Technica, which said the idea of separate shots is based on anti-vaccine misinformation. The administration's reasoning was not set out in the coverage, and no formal decision by the agency has been described. It is also unclear whether the White House has confirmed the plan. Any change to how this vaccine is offered could affect vaccination schedules for families and doctors across the country.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "vaccine vial and syringe",
           "images": [
             {
-              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
               "credit": "Ars Technica",
-              "article_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+              "article_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
             "credit": "Ars Technica",
-            "article_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+            "article_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
             "kind": "news"
           },
           "coverage": {
@@ -1371,144 +1564,126 @@
               "name": "Ars Technica",
               "lean": "lean_left",
               "region": "US",
-              "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-              "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-              "published": "2026-12-04T22:52:03+00:00"
+              "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+              "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+              "published": "2026-12-04T19:39:23+00:00"
             }
           ]
         },
         {
           "id": "tech-5",
-          "headline": "Boston Scientific data breach exposes Social Security numbers and health data of more than 100,000 people",
-          "summary": "Hackers used voice phishing, known as vishing, to get into medical device maker Boston Scientific's cloud applications, exposing Social Security numbers and health data for more than 100,000 people, Fox News reported on Thursday. Separately, delivery company DoorDash said it was hit by a cyberattack involving AI last month.",
+          "headline": "Chrome to stop trusting widely used HTTPS certificates in March as Google speeds post-quantum shift",
+          "summary": "Google's Chrome browser will stop trusting some popular HTTPS certificates starting in March, Ars Technica reported on Friday. The outlet said Google is accelerating its move toward post-quantum HTTPS, encryption meant to resist attacks from future quantum computers.",
           "key_facts": [
-            "Attackers used voice phishing to access Boston Scientific's cloud applications.",
-            "Social Security numbers and health data were exposed.",
-            "More than 100,000 people were affected.",
-            "DoorDash separately disclosed a cyberattack last month."
+            "Chrome will stop trusting certain popular HTTPS certificates in March.",
+            "The change is tied to Google's push toward post-quantum HTTPS."
           ],
           "perspectives": [],
-          "framing_note": "Only Fox News covered the Boston Scientific breach among the supplied outlets; The Hill separately covered the DoorDash attack, describing it as AI-related.",
+          "framing_note": "Only Ars Technica covered this story among the supplied outlets, describing Google as 'suddenly hitting the gas.'",
           "unknowns": [
-            "Who carried out the Boston Scientific attack.",
-            "When the breach began and was detected.",
-            "Whether the exposed data has been misused."
+            "Which certificate providers are affected.",
+            "How many websites will need to change certificates before March."
           ],
-          "why_it_matters": "Exposure of Social Security numbers and health records can put affected people at risk of fraud and identity theft.",
-          "narration": "Medical device maker Boston Scientific has had sensitive personal data exposed in a hack. Fox News reports that attackers used voice phishing, phone calls meant to trick people, to get into the company's cloud applications. Social Security numbers and health information for more than one hundred thousand people were exposed. It is not yet clear who carried out the attack, when it began, or whether the data has been misused. Separately, delivery company DoorDash said it was hit by a cyberattack last month that involved artificial intelligence. Breaches of health and identity data can leave people at risk of fraud.",
-          "key_figure": "100,000+",
-          "key_figure_label": "people's data exposed",
-          "location": "United States",
-          "photo_query": "padlock on laptop keyboard",
+          "why_it_matters": "Websites that do not update their certificates in time could show warnings or fail to load for Chrome users.",
+          "narration": "Google's Chrome browser will stop trusting some widely used security certificates starting in March. These certificates are what allow websites to load over secure connections. Ars Technica reports that Google is moving quickly toward what is called post quantum security, meaning encryption designed to hold up against future quantum computers. The reporting describes the shift as sudden. It is not yet clear which certificate providers are affected or how many websites will need to make changes. Sites that do not update in time could show warnings or fail to load for people using Chrome.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "padlock icon on laptop screen",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/11/AP25309772430051_3715f2-e1764184598466.jpg?w=1440",
-              "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
-              "kind": "news"
-            },
-            {
-              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/carecloud-data-breach-1.jpg",
-              "credit": "Fox News Tech",
-              "article_url": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data",
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/11/AP25309772430051_3715f2-e1764184598466.jpg?w=1440",
-            "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 1
-          },
-          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "Fox News Tech",
-              "lean": "right",
-              "region": "US",
-              "title": "Medical device giant exposes sensitive personal data",
-              "url": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data",
-              "published": "2026-12-04T16:45:19+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "DoorDash impacted by an AI cyberattack: Here's what to know",
-              "url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
-              "published": "2026-12-04T20:13:39+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-6",
-          "headline": "Study links glucosamine supplement to faster progression from mild cognitive impairment to dementia",
-          "summary": "Researchers have linked glucosamine, a popular joint health supplement, to a 25% higher likelihood of progressing from mild cognitive impairment to dementia, ScienceDaily reported on Thursday. The researchers say the findings point to a hidden metabolic dysfunction that may contribute to Alzheimer's progression and could offer a new target for treatment.",
-          "key_facts": [
-            "Glucosamine is a popular joint health supplement.",
-            "The study linked it to a 25% higher likelihood of progressing from mild cognitive impairment to dementia.",
-            "Researchers point to a metabolic dysfunction as a possible contributor to Alzheimer's progression."
-          ],
-          "perspectives": [],
-          "framing_note": "Only ScienceDaily covered this study among the supplied outlets; its headline described the link as \"faster Alzheimer's progression.\"",
-          "unknowns": [
-            "Whether glucosamine itself causes the faster progression or the finding reflects an association.",
-            "Study size, design and population.",
-            "Whether the findings have been replicated."
-          ],
-          "why_it_matters": "Glucosamine is widely used, so the findings may prompt questions for patients and doctors about supplement use in people with early cognitive decline.",
-          "narration": "Researchers have linked glucosamine, a popular joint pain supplement, to faster progression of Alzheimer's disease. People with mild cognitive impairment, an early stage of memory and thinking decline, had a twenty-five percent higher likelihood of progressing to dementia. The researchers say the finding points to a hidden metabolic problem that may contribute to Alzheimer's, and that it could offer a new target for treatment. The research describes a link; it is not yet clear whether the supplement itself causes the decline. Because glucosamine is widely used, the results may raise questions for patients and doctors.",
-          "key_figure": "25%",
-          "key_figure_label": "higher dementia progression likelihood",
-          "location": null,
-          "photo_query": "supplement pills on table",
-          "images": [
-            {
-              "url": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
-              "credit": "ScienceDaily",
-              "article_url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
-            "credit": "ScienceDaily",
-            "article_url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
+            "left": 1,
+            "center": 0,
             "right": 0
           },
           "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "lean": "center",
+              "name": "Ars Technica",
+              "lean": "lean_left",
               "region": "US",
-              "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-              "published": "2026-12-04T18:28:02+00:00"
+              "title": "Chrome will stop trusting popular HTTPS certificates in March",
+              "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+              "published": "2026-12-04T20:09:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Researchers say TikTok recommended self-harm and looksmaxxing videos to test teen accounts",
+          "summary": "Researchers who set up fake teen accounts on TikTok say the platform recommended videos promoting self-harm and 'looksmaxxing,' content focused on improving physical appearance, Ars Technica reported on Friday. The researchers said one in four recommended videos violated TikTok's own safety policies.",
+          "key_facts": [
+            "Researchers used fake accounts posing as teenagers.",
+            "They reported that one in four recommended videos violated TikTok's safety policies.",
+            "Recommended content included self-harm and looksmaxxing videos, according to the researchers."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this study among the supplied outlets; its excerpt does not include a response from TikTok.",
+          "unknowns": [
+            "Who conducted the research and how many accounts were tested.",
+            "TikTok's response to the findings."
+          ],
+          "why_it_matters": "The findings add to debate over how social media recommendation systems affect teenagers and whether platforms enforce their own rules.",
+          "narration": "Researchers who created fake teenage accounts on TikTok say the app recommended videos about self harm and so called looksmaxxing, content focused on changing physical appearance. Ars Technica reports the researchers found that one in four recommended videos broke TikTok's own safety policies. The coverage does not say how TikTok has responded, and details such as how many accounts were tested were not given. The findings add to an ongoing debate over how recommendation systems affect young users and whether platforms enforce their own rules.",
+          "key_figure": "1 in 4",
+          "key_figure_label": "videos breaking safety policies",
+          "location": null,
+          "photo_query": "teenager scrolling smartphone",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+              "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+              "published": "2026-12-05T12:00:40+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26306653674343-e1793729683516.jpg?w=1440",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
         "credit": "The Hill Technology",
-        "article_url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+        "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
         "kind": "news"
       }
     }
   ],
   "diagnostics": {
-    "articles_considered": 315,
+    "articles_considered": 306,
     "failed_sources": {},
     "skipped_topics": {}
   }

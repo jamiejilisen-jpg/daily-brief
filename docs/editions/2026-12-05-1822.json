@@ -1,0 +1,1690 @@
+{
+  "date": "2026-12-05",
+  "edition_id": "2026-12-05-1822",
+  "edition_label": "Evening edition",
+  "generated_at": "2026-12-05T17:27:31+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "overview": "US markets fell on Friday as a report that OpenAI is missing revenue targets, Nvidia's delayed quarterly filing and an unexpected drop in November payrolls weighed on investors, while bitcoin fell below $50,000 for the first time since August 2024. The OECD raised its global growth forecast but warned that thinning economic buffers and an AI stock sell-off pose risks, and authorities in Pakistan reported a deadly hostage-taking attack on a large mining project.",
+      "intro_narration": "Ahead: a surprise fall in US jobs, an AI-led stock slide, Nvidia's missed filing, bitcoin under fifty thousand dollars, a new global growth outlook, and an attack on a Pakistani mine.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US employers cut 6,000 jobs in November as unemployment rate falls to 4%",
+          "summary": "The Labor Department reported on Friday that US nonfarm payrolls fell by 6,000 in November, against economists' expectations of a gain of about 90,000, according to the BBC. The unemployment rate edged down to 4%, which the New York Post said is its lowest level in nearly two years. Coverage attributed the gap between falling payrolls and falling unemployment to a shrinking workforce and changes in US population trends. The report came ahead of a Federal Reserve interest rate decision.",
+          "key_facts": [
+            "Nonfarm payrolls fell by 6,000 in November 2026.",
+            "Economists had expected a gain of about 90,000 jobs, according to the BBC.",
+            "The unemployment rate edged down to 4%.",
+            "The data was released ahead of the Federal Reserve's next rate decision."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC quoted the drop as 'shocking' and stressed uncertainty for the Fed, while the New York Post described a labor market 'losing steam, but not stalling'. The NYT focused on how population changes explain a lower jobless rate alongside weaker hiring; the BBC and Fox Business emphasized that the decline was unexpected.",
+          "unknowns": [
+            "How the Federal Reserve will weigh the report in its upcoming rate decision.",
+            "Whether the November figure will be revised in later releases."
+          ],
+          "why_it_matters": "Weaker hiring could influence Federal Reserve interest rate decisions, which affect borrowing costs, wages and job security for households.",
+          "narration": "America's employers cut six thousand jobs in November, according to the Labor Department. Economists had expected a gain of about ninety thousand. Yet the unemployment rate fell to four percent, which the New York Post says is its lowest level in nearly two years. Coverage links that gap to a shrinking workforce and shifts in population trends. The report arrives just before the Federal Reserve's next interest rate decision, and it runs against earlier signs that hiring had steadied. The numbers will shape the outlook for wages, job security and borrowing costs in the months ahead.",
+          "key_figure": "-6,000",
+          "key_figure_label": "November payroll change",
+          "location": "United States",
+          "photo_query": "job fair hiring sign",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/home-construction-workers-building.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+              "published": "2026-12-04T15:52:20+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US economy unexpectedly shed 6,000 jobs in November",
+              "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+              "published": "2026-12-04T13:33:27+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
+              "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
+              "published": "2026-12-04T14:19:09+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+              "published": "2026-12-04T16:22:59+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T14:59:42+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+              "published": "2026-12-04T21:05:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "US stocks fall as OpenAI revenue report and Nvidia testimony weigh on AI shares",
+          "summary": "US stocks fell sharply on Friday, led by Nvidia and other artificial intelligence shares. The Wall Street Journal reported that OpenAI is lagging its internal revenue targets, and the company issued a revenue-growth warning, while investors also weighed Nvidia chief executive Jensen Huang's testimony to lawmakers. The tech-heavy Nasdaq was down more than 2% during the session, and the NYT said weaker-than-expected jobs data added to the pressure.",
+          "key_facts": [
+            "Nvidia and other AI stocks led US shares lower on Friday.",
+            "The Wall Street Journal reported that OpenAI is lagging internal revenue targets.",
+            "The Nasdaq fell more than 2% during Friday's session, according to the New York Post.",
+            "Cryptocurrencies also declined on the day."
+          ],
+          "perspectives": [],
+          "framing_note": "The WSJ framed the sell-off as a 'crisis of confidence' in the AI boom and called Huang's Senate testimony 'unconvincing'; the BBC described 'ongoing AI concerns' more generally. The NYT gave equal weight to the weak jobs report, while the New York Post highlighted the Nasdaq and Dow declines.",
+          "unknowns": [
+            "How far OpenAI is behind its internal revenue targets.",
+            "Whether the decline in AI stocks will continue."
+          ],
+          "why_it_matters": "The OECD warned the same day that an AI stock sell-off could weigh on global growth, and the moves affect the value of many investment and retirement accounts.",
+          "narration": "Wall Street fell sharply on Friday, led by Nvidia and other artificial intelligence stocks. The Wall Street Journal reported that OpenAI is falling short of its internal revenue targets, and the company warned about slower revenue growth. Investors also weighed Nvidia chief Jensen Huang's testimony to lawmakers, which the Journal called unconvincing. The tech-heavy Nasdaq dropped more than two percent during the session, and weaker jobs data added to the pressure. The same day, an international economic body warned that a sell-off in AI stocks could weigh on global growth.",
+          "key_figure": "-2%",
+          "key_figure_label": "Nasdaq intraday decline",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-89852685?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150977926-1.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-89852685?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Wall Street’s AI Revival Is Running on Fumes",
+              "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+              "published": "2026-12-04T22:18:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "OpenAI Misses Targets",
+              "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "published": "2026-12-04T21:24:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+              "published": "2026-12-04T21:52:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+              "published": "2026-12-04T19:41:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nasdaq drops 2%, Dow plummets as OpenAI, Nvidia face new struggles",
+              "url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+              "published": "2026-12-04T16:27:11+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+              "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+              "published": "2026-12-04T21:05:12+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T21:14:42+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Nvidia misses quarterly filing deadline, citing weaknesses in internal controls",
+          "summary": "Nvidia missed a deadline to file its quarterly report with the US Securities and Exchange Commission, saying it had found material weaknesses in its internal controls. The company said failures in the reporting of executives' relationships mean past audit reports cannot be relied upon. The New York Post reported that Nvidia shares fell 8% after the company warned the filing would be further delayed, that the stock is down more than 30% since October, and that the company is granting extra shares to employees to retain them.",
+          "key_facts": [
+            "Nvidia missed an SEC deadline for its quarterly report.",
+            "The company cited material weaknesses in internal controls tied to reporting of executives' relationships.",
+            "Nvidia said past audit reports can no longer be relied upon.",
+            "The company is giving employees additional shares, according to the New York Post."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Chips are 'the most powerful weapon in the world' and Huang must be protected.",
+              "held_by": "President Donald Trump, according to the BBC"
+            },
+            {
+              "viewpoint": "Treating Nvidia as a national champion that is too big to fail makes the US more vulnerable and the AI industry more fragile.",
+              "held_by": "A Wall Street Journal opinion piece"
+            }
+          ],
+          "framing_note": "The WSJ led with the accounting and audit implications, while the New York Post tied the stock decline to what it called Huang's 'affair scandal' and the NYT referred to an 'Nvidia spy scandal'. The BBC described an affair with an 'alleged Chinese spy' alongside lawmakers' questions on chip smuggling.",
+          "unknowns": [
+            "When Nvidia will file its quarterly report.",
+            "Whether previously reported results will need to be restated.",
+            "Whether regulators will take action over the control weaknesses."
+          ],
+          "why_it_matters": "Nvidia is among the most widely held stocks, so uncertainty over its financial reporting affects many investors and broader market sentiment.",
+          "narration": "Nvidia has missed a deadline to file its quarterly report with US regulators. The chipmaker says it found material weaknesses in its internal controls, tied to failures in reporting executives' relationships, and that past audit reports can no longer be relied on. The New York Post reports the shares fell eight percent on the news and are down more than thirty percent since October. President Trump has said Huang must be protected, calling chips the most powerful weapon in the world. A Wall Street Journal opinion piece argued Nvidia should not be treated as too big to fail.",
+          "key_figure": "-8%",
+          "key_figure_label": "Nvidia shares after warning",
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-61049744?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/nvidia-10-q-delay.jpg?quality=75&strip=all&1796381109&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-61049744?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+              "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+              "published": "2026-12-05T01:19:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+              "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+              "published": "2026-12-04T22:27:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia shares plunge 8% after warning quarterly filing will be further delayed",
+              "url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
+              "published": "2026-12-04T16:17:15+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia throwing extra shares at workers to stop them from bolting as Jensen Huang’s affair scandal sinks stock",
+              "url": "https://nypost.com/2026/12/04/business/nvidia-throws-extra-shares-at-workers-amid-jensen-huang-scandal-to-stop-them-from-bolting/",
+              "published": "2026-12-04T18:35:25+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T02:34:15+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Should Not Be Too Big to Fail",
+              "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
+              "published": "2026-12-05T02:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Bitcoin falls below $50,000 for first time since August 2024",
+          "summary": "Bitcoin dropped below $50,000 on Friday for the first time since August 2024 and was later reported trading under $49,000. Fox Business linked the decline to a warning from the US National Security Agency that operators should move their encryption to post-quantum cryptography standards. The New York Post described investors as worried that AI could soon advance enough to break cryptocurrency safeguards.",
+          "key_facts": [
+            "Bitcoin fell below $50,000 on Friday, December 4.",
+            "It was the first time below that level since August 2024.",
+            "The NSA this week urged operators to adopt post-quantum cryptography standards.",
+            "The decline extended a broader crypto slide, according to the WSJ."
+          ],
+          "perspectives": [],
+          "framing_note": "Fox Business attributed the fall to the NSA's quantum computing warning, while the New York Post framed it around fears that AI could hack cryptographic safeguards. The WSJ mentioned the drop briefly as part of a continuing crypto slide amid wider market losses.",
+          "unknowns": [
+            "How much of the decline is due to the NSA warning versus the wider market sell-off.",
+            "How quickly cryptocurrency networks could adopt quantum-resistant encryption."
+          ],
+          "why_it_matters": "The drop reduces the value of holdings for crypto investors and raises questions about the long-term security of digital assets.",
+          "narration": "Bitcoin slid below fifty thousand dollars on Friday for the first time since August twenty twenty-four, and later traded under forty-nine thousand. Fox Business tied the fall to a warning from the National Security Agency, which told operators to switch their encryption to standards built to withstand quantum computers. The New York Post said investors were worried that artificial intelligence could soon break the cryptographic protections behind digital currencies. The slide came alongside broader losses in stocks. It hits people holding crypto and puts fresh attention on how secure digital assets will be as computing advances.",
+          "key_figure": "$50,000",
+          "key_figure_label": "Bitcoin price threshold",
+          "location": "Global",
+          "photo_query": "cryptocurrency coins on table",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-08311044?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&tl=1",
+              "credit": "Fox Business",
+              "article_url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151007417.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-08311044?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+              "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+              "published": "2026-12-04T19:48:56+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
+              "url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/",
+              "published": "2026-12-04T21:06:21+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bitcoin falls below $49,000: Will it rebound or crash out?",
+              "url": "https://nypost.com/2026/12/04/business/bitcoin-is-testing-50000-will-it-rebound-or-crash-out/",
+              "published": "2026-12-04T16:54:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "OpenAI Misses Targets",
+              "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+              "published": "2026-12-04T21:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "OECD raises global growth forecast but warns of thinning economic buffers",
+          "summary": "The Organisation for Economic Co-operation and Development raised its global growth forecast on Friday, while warning that inflation, high debt and financial market risks could test an increasingly thin economic cushion. CNBC reported that the OECD said an AI stock sell-off could hamper global growth. The organisation also upgraded its UK growth outlook, but said higher energy costs and weather volatility could undermine growth next year, according to the BBC.",
+          "key_facts": [
+            "The OECD raised its global growth forecast on December 4.",
+            "It warned of risks from inflation, high debt and financial markets.",
+            "It said an AI sell-off could hamper global growth.",
+            "The OECD upgraded its UK growth outlook."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC led with the warning that buffers are 'wearing thin' and the AI sell-off risk, while the BBC focused on the UK upgrade and inflation risks from energy costs and weather. Coverage is otherwise consistent.",
+          "unknowns": [
+            "The size of the forecast revisions, which the excerpts do not give."
+          ],
+          "why_it_matters": "OECD forecasts inform government and central bank decisions on spending and interest rates, which affect jobs and prices.",
+          "narration": "The Organisation for Economic Co-operation and Development raised its forecast for global growth on Friday, but warned that the world economy's buffers are wearing thin. The group pointed to inflation, high debt and financial market risks, and said a sell-off in artificial intelligence stocks could hamper growth. It also upgraded its outlook for Britain, while cautioning that higher energy costs and volatile weather could undermine growth next year. Forecasts like these feed into decisions by governments and central banks on spending and interest rates, which in turn shape jobs and prices for ordinary households.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "world map with currency",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+              "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+              "published": "2026-12-04T13:57:27+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+              "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T12:17:21+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Attack on mining project in Pakistan's Balochistan leaves five dead, authorities say",
+          "summary": "Insurgents attacked a large mining project in Pakistan's Balochistan province and took hostages, according to local authorities. Officials said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held, authorities said.",
+          "key_facts": [
+            "The attack targeted a large mining project in Balochistan province.",
+            "Authorities said four civilians and one security official were killed.",
+            "More than 950 people, including foreign nationals, were brought to safety.",
+            "About two dozen people were still being held, according to authorities."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the NYT covered this story among the supplied outlets, and its report relies on statements from Pakistani authorities.",
+          "unknowns": [
+            "Which group carried out the attack.",
+            "The fate of the remaining hostages.",
+            "Whether operations at the mining project have been halted."
+          ],
+          "why_it_matters": "The attack endangers workers at a major resource project and may affect foreign investment in mining in the region.",
+          "narration": "Authorities in Pakistan's Balochistan province say insurgents attacked a large mining project and took hostages. Officials said four civilians and one security official were killed. More than nine hundred and fifty people, including foreign nationals, were brought to safety, but around two dozen were still being held, according to the authorities. So far the details come from officials, and reports do not yet name the group responsible or say whether work at the site has stopped. The attack puts workers at risk and may weigh on foreign investment in big mining projects in the region.",
+          "key_figure": "950+",
+          "key_figure_label": "people brought to safety",
+          "location": "Balochistan, Pakistan",
+          "photo_query": "open pit mine landscape",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+              "published": "2026-12-05T10:16:42+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+        "credit": "BBC Business",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "overview": "A US F-16 went down near the Strait of Hormuz and its pilot was rescued; Iran's military first claimed to have hit it and now blames friendly fire, while Iran's foreign minister defended strikes on US bases and warned against renewed protests. Elsewhere, Hezbollah supporters clashed with police in Lebanon, a blast killed five at Russia's main nuclear weapons research center, and Britain's spy chief and European governments issued new warnings about Russia.",
+      "intro_narration": "Ahead: an American jet lost near the Strait of Hormuz, Iran's foreign minister on war and protests, unrest in Lebanon, a deadly Russian nuclear site blast, and fresh warnings about Moscow.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "US F-16 goes down near Strait of Hormuz; pilot rescued as Iran now cites friendly fire",
+          "summary": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday, and the pilot was rescued after ejecting near the coast of Oman, with help from a drone boat. President Donald Trump said the pilot is \"in great shape\" and that \"nobody knows exactly what happened to the plane.\" Iran's military initially claimed its forces shot the jet down, but on Saturday said it was mistakenly hit by another US F-16. US Central Command has not confirmed that account, and officials say an investigation is underway.",
+          "key_facts": [
+            "A US F-16 went down near the Strait of Hormuz on Friday.",
+            "The pilot was rescued and is reported to be in good condition.",
+            "A drone boat was involved in the rescue.",
+            "The US military has not stated a cause; an investigation is underway."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The jet was shot down by mistake by another US F-16; this replaced an earlier claim that Iranian forces had downed it.",
+              "held_by": "Iran's military headquarters and state media"
+            },
+            {
+              "viewpoint": "The cause of the crash is not yet known and is being investigated; the priority was the pilot's safe rescue.",
+              "held_by": "President Trump and US military officials"
+            }
+          ],
+          "framing_note": "The New York Post framed the story around Iran changing its account, while France 24 led with the friendly-fire claim and noted it is unconfirmed. Fox News, HuffPost and the WSJ emphasized the drone-boat rescue, and DW stressed that it was unclear whether the jet was shot down or had mechanical problems, describing the war with Iran as entering its 10th month.",
+          "unknowns": [
+            "What caused the jet to go down.",
+            "Whether any weapon fire was involved, and from whom.",
+            "When the US investigation will report."
+          ],
+          "why_it_matters": "An incident involving US forces in the Strait of Hormuz bears on the course of the US-Iran conflict and on security in a waterway used by commercial shipping.",
+          "narration": "An American F sixteen fighter jet went down near the Strait of Hormuz on Friday. The pilot ejected near the coast of Oman and was rescued with help from a drone boat. President Donald Trump said the pilot is in great shape, adding that nobody knows exactly what happened to the plane. Iran's military first claimed its forces hit the jet. It now says another American F sixteen shot it down by mistake. United States Central Command has not confirmed that, and officials say an investigation is under way. The crash comes as the war with Iran stretches into its tenth month.",
+          "key_figure": "10th month",
+          "key_figure_label": "of US-Iran war",
+          "location": "Strait of Hormuz",
+          "photo_query": "fighter jet over sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-65989281?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/AP24304488205054-e1777985484655.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 7,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T12:28:39+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+              "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
+              "published": "2026-12-05T00:03:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+              "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+              "published": "2026-12-04T23:59:20+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+              "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-05T00:33:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+              "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+              "published": "2026-12-05T16:25:48+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+              "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+              "published": "2026-12-05T14:37:16+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+              "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+              "published": "2026-12-05T14:34:00+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "F-16 Fighter Jet Goes Down Over The Strait Of Hormuz And A Drone Boat Helps Rescue The Pilot",
+              "url": "https://www.huffpost.com/entry/iran-us-fighter-jet-hormuz-strait_n_6b13519ee4b0113c43ab4036",
+              "published": "2026-12-04T23:51:44+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+              "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+              "published": "2026-12-05T01:18:40+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
+              "url": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+              "published": "2026-12-05T15:00:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Iran's foreign minister defends strikes on US bases and warns protesters at Doha Forum",
+          "summary": "Iranian Foreign Minister Abbas Araghchi, speaking at a forum in Qatar on Saturday, said Iran cannot strike US soil but targets US bases in neighboring countries, describing this as self-defense. He said US war goals had failed and urged a negotiated solution. He also said authorities would crack down hard if protesters rise up again, weeks before the first anniversary of demonstrations that shook the government. On Friday, Tehran hosted a summit of the Economic Cooperation Organization as a US naval blockade restricts its oil exports.",
+          "key_facts": [
+            "Araghchi spoke at a forum in Qatar on Saturday.",
+            "He said Iran targets US bases in the region because it cannot strike US soil.",
+            "He called for a negotiated solution to the conflict.",
+            "Iran hosted a summit of the Economic Cooperation Organization, whose nine other members are growing trade partners amid a US naval blockade."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Iran has the right to defend itself by striking US targets in the region, US war aims have failed, the conflict should be settled by negotiation, and renewed unrest would be met firmly.",
+              "held_by": "Iranian Foreign Minister Abbas Araghchi"
+            },
+            {
+              "viewpoint": "The crackdown on protests earlier this year was bloody and has left government opponents in disarray.",
+              "held_by": "Opponents of Iran's government, as reported by the WSJ"
+            }
+          ],
+          "framing_note": "The WSJ led with Araghchi's warning to protesters and uses the word \"regime\", while Al Jazeera led with his remarks on US bases and on negotiations. AP, carried by The Hill, focused on Iran's regional summit as a way to blunt US sanctions.",
+          "unknowns": [
+            "Whether any negotiations with the United States are under way.",
+            "How much regional trade can offset the effect of the blockade on Iran's oil exports."
+          ],
+          "why_it_matters": "Iran's stated willingness to keep targeting US bases in neighboring states affects security across the Gulf, while the blockade and sanctions shape oil flows and Iran's economy.",
+          "narration": "Iran's foreign minister, Abbas Araghchi, spoke at a forum in Qatar on Saturday. He said Iran cannot strike American soil, but it does target United States bases in neighboring countries, which he called self-defense. He said Washington's war goals have failed, and he urged a negotiated solution. He also warned that authorities would crack down hard if protesters rise up again, weeks before the first anniversary of mass demonstrations. Opponents of the government told the Wall Street Journal the earlier crackdown left them in disarray. Meanwhile, Tehran hosted regional neighbors, seeking trade as a United States naval blockade restricts its oil exports.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Iran",
+          "photo_query": "Tehran city skyline",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-08833118?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b12cdd2f08114.47068043.jpeg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/ap/ap-international/ap-iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-2/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?resize=1920%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-08833118?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says",
+              "url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
+              "published": "2026-12-05T16:22:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
+              "url": "https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7?mod=rss_worldnews",
+              "published": "2026-12-04T17:26:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+              "url": "https://thehill.com/homenews/ap/ap-international/ap-iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-2/",
+              "published": "2026-12-04T14:23:20+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+              "published": "2026-12-05T15:33:49+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+              "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+              "published": "2026-12-05T15:20:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Protests and clashes in Lebanon after Hezbollah calls 'day of rage' over disarmament dispute",
+          "summary": "Hezbollah called a \"day of rage\" in Lebanon after explosives were seized and some of its members were arrested. Protesters gathered outside mosques across the country, and police and demonstrators clashed in southern Beirut, where the group has a strong base. Hezbollah's leader cast the standoff with the Lebanese government as a fight for survival, amid a dispute over the government's efforts to disarm the Iran-backed group.",
+          "key_facts": [
+            "Hezbollah called a 'day of rage' after explosives were seized and members arrested.",
+            "Protesters gathered outside mosques across Lebanon.",
+            "Police and demonstrators clashed in southern Beirut.",
+            "The dispute centers on the government's efforts to disarm Hezbollah."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The seizures, arrests and disarmament push threaten the group's existence, making the confrontation a fight for survival.",
+              "held_by": "Hezbollah's leader"
+            },
+            {
+              "viewpoint": "The state is pressing ahead with efforts to disarm Hezbollah, including seizing explosives and making arrests.",
+              "held_by": "Lebanese government, as described in coverage"
+            }
+          ],
+          "framing_note": "Only DW and the NYT covered this among the supplied outlets. DW emphasized the trigger and the street clashes, while the NYT focused on the broader disarmament dispute and referred to Hezbollah as a militia.",
+          "unknowns": [
+            "The number of people injured or arrested in the clashes.",
+            "Details of the seized explosives and those detained."
+          ],
+          "why_it_matters": "The confrontation over Hezbollah's weapons affects Lebanon's internal stability and wider regional tensions tied to the war involving Iran.",
+          "narration": "Protesters and police clashed in Lebanon after Hezbollah called for a day of rage. The Iran-backed group was angered by the seizure of explosives and the arrest of some of its members. Demonstrators gathered outside mosques across the country, and there were clashes in southern Beirut, where Hezbollah has a strong base. Hezbollah's leader has described the standoff with the government as a fight for survival. At the heart of the dispute are the Lebanese government's efforts to disarm the group. How the confrontation unfolds could affect Lebanon's stability and wider regional tensions linked to the war with Iran.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Beirut",
+          "photo_query": "Beirut city street",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80144806_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80144806_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+              "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-04T17:30:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+              "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+              "published": "2026-12-05T15:13:11+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Five killed in blast and fire at Russia's main nuclear weapons research center in Sarov",
+          "summary": "An explosion and fire killed five people at the All-Russian Scientific Research Institute of Experimental Physics in Sarov, Russia's main nuclear weapons research center, authorities said Friday. Officials said the accident occurred at a shop making conventional weapons and released no radiation, and Russia's Emergency Ministry said radiation levels were normal. Experts cited by DW said the incident is not comparable to Chernobyl but that questions remain.",
+          "key_facts": [
+            "Five people were killed at the nuclear research center in Sarov.",
+            "Russian authorities said no radiation was released.",
+            "Officials said the accident occurred at a shop making conventional weapons."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The accident involved conventional weapons production, released no radiation and poses no threat.",
+              "held_by": "Russian authorities and the Emergency Ministry"
+            },
+            {
+              "viewpoint": "The incident is not comparable to Chernobyl, but questions remain about what happened at the secretive site.",
+              "held_by": "Experts cited by DW"
+            }
+          ],
+          "framing_note": "AP, via The Hill, and Fox News emphasized official assurances that no radiation leaked, while DW highlighted unanswered questions and the BBC offered a summary of what is known. Accounts are otherwise consistent, though Fox described a fire and AP an explosion and fire.",
+          "unknowns": [
+            "The cause of the explosion and fire.",
+            "Whether there were additional injuries."
+          ],
+          "why_it_matters": "Safety at Russia's main nuclear weapons research site is of concern to nearby residents and to governments monitoring nuclear facilities.",
+          "narration": "Five people were killed in an explosion and fire at Russia's main nuclear weapons research center, in the secretive city of Sarov. Russian authorities said the accident happened in a workshop making conventional weapons, and that no radiation was released. The Emergency Ministry said radiation levels were normal and there was no threat. Experts speaking to the German broadcaster Deutsche Welle said the incident is not comparable to Chernobyl, but that questions remain about what happened. The cause has not been publicly explained. Because the site is central to Russian nuclear weapons research, its safety is watched closely beyond Russia.",
+          "key_figure": "5",
+          "key_figure_label": "people killed",
+          "location": "Sarov, Russia",
+          "photo_query": "industrial facility at night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b12d611677e40.57337336.jpeg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80141723_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "What we know about deadly accident at Russian nuclear centre",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-04T14:19:25+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+              "url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+              "published": "2026-12-04T18:55:50+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Russia: What really happened at the nuclear research center blast?",
+              "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-04T23:59:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+              "published": "2026-12-04T17:53:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "MI6 chief says global conflicts are merging and estimates over 600,000 Russian troops killed in Ukraine",
+          "summary": "Blaise Metreweli, head of Britain's foreign intelligence service MI6, told a security forum in Qatar on Saturday that global conflicts are merging and becoming harder to end, naming Russia and Iran as the most acute threats to peace. She said more than 600,000 Russian troops have been killed in Ukraine since the full-scale invasion nearly five years ago, part of over 1.6 million Russian casualties, with about 50,000 dead or wounded each month. She also urged leaders to \"act now\" on risks from artificial intelligence and warned of a period of \"broad, complex cyber disruption.\"",
+          "key_facts": [
+            "MI6 chief Blaise Metreweli spoke at a security forum in Qatar.",
+            "She named Russia and Iran as the most acute threats to peace.",
+            "She estimated more than 600,000 Russian troops killed and over 1.6 million casualties in Ukraine.",
+            "She called for global action on AI-related risks."
+          ],
+          "perspectives": [],
+          "framing_note": "The NYT led with the warning that conflicts are merging, DW and Al Jazeera led with the AI and cyber warnings, and the South China Morning Post led with the Russian casualty estimates. Only center and lean-left outlets covered it in the supplied set.",
+          "unknowns": [
+            "The casualty figures are MI6 estimates and have not been independently confirmed in the supplied reports.",
+            "No Russian response to the figures is included in the coverage."
+          ],
+          "why_it_matters": "Intelligence assessments of Russia's losses and of AI-driven cyber threats can inform Western defense spending, sanctions and technology policy.",
+          "narration": "The head of Britain's intelligence service MI6, Blaise Metreweli, told a security forum in Qatar that global conflicts are merging, making them harder to end. She named Russia and Iran as the most acute threats to peace. She said more than six hundred thousand Russian troops have been killed in Ukraine since the full-scale invasion nearly five years ago, part of over one point six million casualties. She put the toll at about fifty thousand dead or wounded every month. She also urged leaders to act now on the risks of artificial intelligence, warning of complex cyber disruption.",
+          "key_figure": "600,000",
+          "key_figure_label": "Russian troops killed, MI6 estimate",
+          "location": "Global",
+          "photo_query": "London skyline Thames river",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80149608_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/05/4a751397-f046-41e3-80cd-d312de1e4fb2_e3832939.jpg?itok=G46Ax0kq&v=1796472692",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80149608_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "'Act now' on AI weapons threat, warns UK spy chief",
+              "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-05T13:45:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+              "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+              "published": "2026-12-05T17:13:38+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+              "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+              "published": "2026-12-05T15:01:59+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+              "published": "2026-12-05T12:11:43+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "France and Britain call purported leaders' call transcript a forgery as Moscow cites it in Ukraine talks dispute",
+          "summary": "France and Britain dismissed as a \"crude forgery\" a transcript of a purported phone call between President Emmanuel Macron and British leader Burnham about keeping the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts. The European Union said the text was \"taken directly from the Russian propaganda playbook.\" Moscow says the transcript is proof of anti-Russian scheming, and the NYT reports the Kremlin is using it to argue against European involvement in Ukraine talks. Separately, French Foreign Minister Jean-Noël Barrot said Paris will halve the number of tourist visas issued to Russians, amid European warnings about foreign interference.",
+          "key_facts": [
+            "A transcript of a purported Macron-Burnham call has circulated.",
+            "France and Britain call it a forgery; the EU called it Russian propaganda.",
+            "Moscow says it shows anti-Russian scheming.",
+            "France says it will halve tourist visas for Russian nationals."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The transcript is a crude forgery and part of a Russian effort to distract from Ukraine peace efforts.",
+              "held_by": "French and British governments, the European Union"
+            },
+            {
+              "viewpoint": "The transcript is proof that European leaders are scheming against Russia, which bears on their role in Ukraine talks.",
+              "held_by": "The Kremlin"
+            }
+          ],
+          "framing_note": "The NYT described the transcript in its own voice as implausible and widely considered bogus, while France 24 put 'Fake' in quotation marks and focused on Moscow's aims. Only center and lean-left outlets covered it in the supplied set.",
+          "unknowns": [
+            "Who produced the transcript and how it first surfaced.",
+            "When the French visa reduction takes effect."
+          ],
+          "why_it_matters": "The dispute could affect whether and how European governments take part in negotiations over the war in Ukraine.",
+          "narration": "France and Britain have dismissed as a crude forgery a transcript of a supposed phone call between President Emmanuel Macron and British leader Burnham, in which they discuss keeping the war in Ukraine going. The two governments accuse Russia of a new low, aimed at distracting from peace efforts. The European Union said the text came straight from the Russian propaganda playbook. Moscow says it proves anti-Russian scheming, and The New York Times reports the Kremlin is using it to argue against a European role in Ukraine talks. Separately, France will halve tourist visas for Russians, amid interference concerns.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Europe",
+          "photo_query": "telephone on office desk",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1280/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1280/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+              "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+              "published": "2026-12-05T15:55:18+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+              "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+              "published": "2026-12-05T15:27:36+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+              "published": "2026-12-04T16:33:03+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "overview": "Newly released testimony from Nvidia chief executive Jensen Huang's closed-door House interview kept the company's national security controversy in focus, as TSMC broke ground on its fifth Arizona chip plant with President Trump in attendance. Also in the news: a record El Niño driving global weather extremes, a reported federal push to split the MMR vaccine, Google's accelerated move to post-quantum web security, and research on TikTok recommendations to teen accounts.",
+      "intro_narration": "In tech and science: Jensen Huang's closed-door testimony is made public, TSMC breaks ground in Arizona, a record El Niño, a reported plan to split the MMR vaccine, and more.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Huang's closed-door House testimony released, says he met Alice Huang after Trump's May China trip",
+          "summary": "More than 250 pages of testimony that Nvidia CEO Jensen Huang gave to the House Foreign Affairs and China Select committees on Tuesday were released Friday evening. Huang spent nearly 12 hours answering questions about his extramarital relationship with Alice Huang, whom reports describe as a suspected Chinese spy or a woman linked to Chinese intelligence. According to the New York Times, he told House members he met with her after joining President Trump on a trip to China in May. The release followed a roughly three-hour public Senate Banking Committee hearing on Thursday that drew bipartisan criticism as well as defenses from President Trump and Sen. Ted Cruz.",
+          "key_facts": [
+            "Huang was interviewed behind closed doors for nearly 12 hours on Tuesday by two House committees.",
+            "The transcript runs to more than 250 pages and was released Friday evening.",
+            "Huang told House members he met Alice Huang after the May presidential trip to China, according to the New York Times.",
+            "He testified publicly before the Senate Banking Committee on Thursday for about three hours."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Huang is a world-changing entrepreneur whose value to the United States should be preserved; President Trump said he does not want to 'lose Babe Ruth' and Sen. Cruz said critics claiming to be China hawks were misguided.",
+              "held_by": "President Trump, Sen. Ted Cruz (R-Texas), many in the Silicon Valley tech community"
+            },
+            {
+              "viewpoint": "Huang's answers left serious national security questions unresolved; Sen. McCormick called him 'compromised and naive,' and former officials said the bipartisan criticism signals something is wrong and could lead to further investigation.",
+              "held_by": "Sen. Dave McCormick (R-Pa.), other senators of both parties, former CIA Director John Brennan, former White House chief of staff Mick Mulvaney"
+            }
+          ],
+          "framing_note": "The Hill ran the widest range of reactions, giving space to both defenders and critics; the New York Times led on the post-China-trip meeting and continuing national security scrutiny, while Ars Technica focused on what it called Huang's 'biggest stumbles' and Fox News described the hearing as 'bruising.' Outlets vary in describing Alice Huang, from 'suspected Chinese spy' to 'woman linked to Chinese intelligence.'",
+          "unknowns": [
+            "Whether any criminal or further congressional investigation will follow.",
+            "The full nature of Alice Huang's alleged ties to Chinese intelligence.",
+            "Whether Huang will remain Nvidia's chief executive; President Trump said that was largely up to the senators."
+          ],
+          "why_it_matters": "The inquiry into one of the most important chip companies could shape US export controls, national security oversight of tech executives and investor confidence in Nvidia.",
+          "narration": "Testimony that Nvidia chief executive Jensen Huang gave behind closed doors has now been made public. The transcript runs to more than two hundred fifty pages. Huang spent nearly twelve hours on Tuesday answering questions from two House committees about his extramarital relationship with Alice Huang, whom reports describe as a suspected Chinese intelligence asset. According to the New York Times, he told members he met her after joining President Trump on a trip to China in May. Reaction is split. President Trump and Senator Ted Cruz defended Huang. Senator Dave McCormick called him compromised and naive.",
+          "key_figure": "12 hours",
+          "key_figure_label": "closed-door House interview",
+          "location": "Washington",
+          "photo_query": "US Capitol building exterior",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 8,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "5 new details from Huang's closed-door House hearing",
+              "url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+              "published": "2026-12-05T14:27:55+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Jensen Huang divides Silicon Valley from Congress",
+              "url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+              "published": "2026-12-05T11:00:00+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Cruz defends Huang, breaking with Senate colleagues",
+              "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+              "published": "2026-12-05T02:08:29+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
+              "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+              "published": "2026-12-05T01:47:16+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
+              "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+              "published": "2026-12-04T21:57:54+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate Republican: Huang was 'compromised and naive'",
+              "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
+              "published": "2026-12-04T15:15:54+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Huang should fire his lawyers, Mulvaney says",
+              "url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+              "published": "2026-12-04T14:57:26+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
+              "url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
+              "published": "2026-12-04T14:35:25+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+              "published": "2026-12-04T21:12:07+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+              "published": "2026-12-05T00:58:32+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+              "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+              "published": "2026-12-05T13:08:28+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Public Interrogation of Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+              "published": "2026-12-04T15:08:51+00:00"
+            },
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Fox News AI Newsletter: Top moments from bruising Nvidia hearing",
+              "url": "https://www.foxnews.com/tech/ai-newsletter-top-moments-nvidia-hearing",
+              "published": "2026-12-04T19:06:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "TSMC breaks ground on fifth Arizona chip plant with Trump in attendance",
+          "summary": "Taiwan Semiconductor Manufacturing Company broke ground on its fifth chipmaking facility in Arizona on Friday at a ceremony in Phoenix attended by President Trump. Tech leaders including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon also attended. A White House official said the multibillion-dollar expansion is expected to support more than 21,000 direct and indirect jobs. At the event, Trump praised Commerce Secretary Howard Lutnick, who faces scrutiny over Nvidia chips reaching China.",
+          "key_facts": [
+            "The groundbreaking was for TSMC's fifth Arizona plant, in Phoenix.",
+            "President Trump attended along with several major tech executives.",
+            "A White House official said the project would support more than 21,000 direct and indirect jobs.",
+            "TSMC is the world's leading producer of advanced chips."
+          ],
+          "perspectives": [],
+          "framing_note": "The Verge and the New York Times focused on the plant and attendees, while The Hill tied the visit to ongoing scrutiny of Nvidia and Commerce Secretary Lutnick. Coverage of the core facts was consistent.",
+          "unknowns": [
+            "The exact investment amount and timeline for the new plant were not given in the reports.",
+            "The 21,000 jobs figure is a White House estimate."
+          ],
+          "why_it_matters": "Expanding advanced chip production in the US could affect supply chains, regional employment and US dependence on overseas manufacturing.",
+          "narration": "Taiwan Semiconductor Manufacturing Company has broken ground on its fifth chip plant in Arizona. President Trump joined the ceremony in Phoenix on Friday, alongside executives including A M D's Lisa Su, Broadcom's Hock Tan, Qualcomm's Cristiano Amon and former Apple chief executive Tim Cook. A White House official said the multibillion dollar expansion is expected to support more than twenty one thousand direct and indirect jobs. The company is the world's leading producer of advanced chips. At the event, the president praised Commerce Secretary Howard Lutnick, who faces scrutiny over Nvidia chips reaching China. The project expands advanced chipmaking in the United States.",
+          "key_figure": "21,000+",
+          "key_figure_label": "jobs, White House estimate",
+          "location": "Phoenix",
+          "photo_query": "semiconductor factory clean room",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338729808706-e1796419132368.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338729808706-e1796419132368.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump praises Lutnick amid Nvidia scrutiny",
+              "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+              "published": "2026-12-04T21:23:20+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Watch: Trump helps break ground on Arizona chip factory",
+              "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+              "published": "2026-12-04T19:09:19+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+              "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "published": "2026-12-04T22:57:28+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+              "published": "2026-12-04T21:06:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Record El Niño driving weather extremes worldwide, with food insecurity risk for millions",
+          "summary": "The strongest El Niño on record is helping drive extreme weather around the world, from floods to wildfires, the BBC reported on Friday. Ars Technica, describing the event as unprecedented, said it is worsening an already difficult climate situation and could push nearly 50 million more people into food insecurity.",
+          "key_facts": [
+            "The current El Niño is described as the strongest on record.",
+            "It is contributing to floods and wildfires in multiple regions.",
+            "It could push nearly 50 million more people into food insecurity, according to Ars Technica's reporting."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC focused on the range of weather extremes, while Ars Technica emphasized the humanitarian impact and links to broader climate change. Coverage was otherwise consistent.",
+          "unknowns": [
+            "How long the El Niño's effects will last.",
+            "Which regions will face the greatest food shortages."
+          ],
+          "why_it_matters": "Extreme weather tied to El Niño can damage crops, homes and infrastructure and may affect food supplies for tens of millions of people.",
+          "narration": "The strongest El Niño on record is helping drive extreme weather around the world, from floods to wildfires. That is according to the B B C. Ars Technica describes the event as unprecedented and says it is making an already difficult climate situation worse. Its reporting says the weather pattern could push nearly fifty million more people into food insecurity. Neither report sets out how long the effects will last or which regions will be hit hardest. For many communities, the main concerns are damage from floods and fires and possible pressure on food supplies.",
+          "key_figure": "50 million",
+          "key_figure_label": "more people facing food insecurity",
+          "location": "Global",
+          "photo_query": "flooded farmland under stormy sky",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
+              "credit": "BBC Science",
+              "article_url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
+            "credit": "BBC Science",
+            "article_url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+              "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T10:09:33+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "An unprecedented El Niño is making a bad climate situation worse",
+              "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+              "published": "2026-12-04T14:59:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Report says Trump wants MMR vaccine split into separate shots and FDA is pursuing it",
+          "summary": "President Trump wants the combined measles, mumps and rubella vaccine split into separate shots, and the Food and Drug Administration is pursuing the idea, according to a report covered by Ars Technica on Friday. Ars Technica described the idea of splitting the vaccine as based on anti-vaccine misinformation.",
+          "key_facts": [
+            "A report says President Trump wants the MMR vaccine split into separate shots.",
+            "The FDA is reported to be pursuing the change.",
+            "The MMR vaccine currently combines measles, mumps and rubella protection in one shot."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Offering the measles, mumps and rubella vaccines as separate shots is worth pursuing.",
+              "held_by": "President Trump, according to the report; the FDA is reported to be acting on it"
+            },
+            {
+              "viewpoint": "Splitting the combined vaccine rests on anti-vaccine misinformation and is not justified.",
+              "held_by": "Ars Technica's coverage"
+            }
+          ],
+          "framing_note": "Only Ars Technica covered this among the supplied outlets, using the word 'bafflingly' in its headline; no right-leaning or center outlet in this set reported it.",
+          "unknowns": [
+            "The original source of the report and whether the administration has confirmed it.",
+            "The administration's stated reasoning for the change.",
+            "Whether the FDA has taken any formal action or set a timeline."
+          ],
+          "why_it_matters": "A change to how the MMR vaccine is offered could affect vaccination schedules, costs and decisions by families and doctors.",
+          "narration": "A report says President Trump wants the combined measles, mumps and rubella vaccine split into separate shots, and that the Food and Drug Administration is pursuing the idea. The report was covered by Ars Technica, which said the idea of separate shots is based on anti-vaccine misinformation. The administration's reasoning was not set out in the coverage, and no formal decision by the agency has been described. It is also unclear whether the White House has confirmed the plan. Any change to how this vaccine is offered could affect vaccination schedules for families and doctors across the country.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "vaccine vial and syringe",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+              "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+              "published": "2026-12-04T19:39:23+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Chrome to stop trusting widely used HTTPS certificates in March as Google speeds post-quantum shift",
+          "summary": "Google's Chrome browser will stop trusting some popular HTTPS certificates starting in March, Ars Technica reported on Friday. The outlet said Google is accelerating its move toward post-quantum HTTPS, encryption meant to resist attacks from future quantum computers.",
+          "key_facts": [
+            "Chrome will stop trusting certain popular HTTPS certificates in March.",
+            "The change is tied to Google's push toward post-quantum HTTPS."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this story among the supplied outlets, describing Google as 'suddenly hitting the gas.'",
+          "unknowns": [
+            "Which certificate providers are affected.",
+            "How many websites will need to change certificates before March."
+          ],
+          "why_it_matters": "Websites that do not update their certificates in time could show warnings or fail to load for Chrome users.",
+          "narration": "Google's Chrome browser will stop trusting some widely used security certificates starting in March. These certificates are what allow websites to load over secure connections. Ars Technica reports that Google is moving quickly toward what is called post quantum security, meaning encryption designed to hold up against future quantum computers. The reporting describes the shift as sudden. It is not yet clear which certificate providers are affected or how many websites will need to make changes. Sites that do not update in time could show warnings or fail to load for people using Chrome.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "padlock icon on laptop screen",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Chrome will stop trusting popular HTTPS certificates in March",
+              "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+              "published": "2026-12-04T20:09:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Researchers say TikTok recommended self-harm and looksmaxxing videos to test teen accounts",
+          "summary": "Researchers who set up fake teen accounts on TikTok say the platform recommended videos promoting self-harm and 'looksmaxxing,' content focused on improving physical appearance, Ars Technica reported on Friday. The researchers said one in four recommended videos violated TikTok's own safety policies.",
+          "key_facts": [
+            "Researchers used fake accounts posing as teenagers.",
+            "They reported that one in four recommended videos violated TikTok's safety policies.",
+            "Recommended content included self-harm and looksmaxxing videos, according to the researchers."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this study among the supplied outlets; its excerpt does not include a response from TikTok.",
+          "unknowns": [
+            "Who conducted the research and how many accounts were tested.",
+            "TikTok's response to the findings."
+          ],
+          "why_it_matters": "The findings add to debate over how social media recommendation systems affect teenagers and whether platforms enforce their own rules.",
+          "narration": "Researchers who created fake teenage accounts on TikTok say the app recommended videos about self harm and so called looksmaxxing, content focused on changing physical appearance. Ars Technica reports the researchers found that one in four recommended videos broke TikTok's own safety policies. The coverage does not say how TikTok has responded, and details such as how many accounts were tested were not given. The findings add to an ongoing debate over how recommendation systems affect young users and whether platforms enforce their own rules.",
+          "key_figure": "1 in 4",
+          "key_figure_label": "videos breaking safety policies",
+          "location": null,
+          "photo_query": "teenager scrolling smartphone",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+              "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+              "published": "2026-12-05T12:00:40+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn51_w.jpg?w=1440",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 306,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
