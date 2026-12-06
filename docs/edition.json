@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "edition_id": "2026-12-06-1224",
-  "edition_label": "Midday edition",
-  "generated_at": "2026-12-06T11:28:04+00:00",
+  "edition_id": "2026-12-06-2353",
+  "edition_label": "Evening edition",
+  "generated_at": "2026-12-06T22:57:37+00:00",
   "model": "claude-opus-5-5",
   "is_sample": false,
   "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
@@ -10,150 +10,54 @@
     {
       "id": "markets",
       "title": "Markets & Economy",
-      "overview": "America's two largest stock exchanges began moving toward trading twenty-three hours a day, five days a week, while Nvidia faced investor questions over its past accounting and fresh scrutiny after the release of its chief executive's congressional testimony. Elsewhere, an attack on a partly Canadian-owned mine in Pakistan, high heating oil prices in the UK, leadership questions at Bank of America and a baseball lockout drew attention.",
-      "intro_narration": "Here is your markets and economy briefing. Wall Street moves toward nearly round-the-clock trading, Nvidia faces new questions, and an attack hits a mining project in Pakistan.",
+      "overview": "Warren Buffett's death at ninety-six prompted reflection on his investing record and on billionaire philanthropy, while U.S. stock funds near year-end up about 7% amid doubts over artificial intelligence and the Federal Reserve's next rate decision. Reports also covered Saudi Arabia's war-hit economy, new membership caps on some private Medicare plans, AI's effect on the U.S. labor market and a UK minister's warning against laws to slow AI.",
+      "intro_narration": "Markets and the economy now: remembering Warren Buffett, stocks near year-end, Saudi Arabia's shrinking economy, Medicare plan caps, artificial intelligence and jobs, and Britain's stance on AI rules.",
       "stories": [
         {
           "id": "markets-1",
-          "headline": "NYSE and Nasdaq Move to 23-Hour Trading, Five Days a Week",
-          "summary": "The New York Stock Exchange and the Nasdaq are introducing trading for 23 hours a day, five days a week, with a major step toward round-the-clock operations taking place this weekend. The New York Times described the change as a momentous shift in how the venues work. The Wall Street Journal reported that many traders plan to take it slow and wait until morning rather than trade overnight.",
+          "headline": "Warren Buffett Dies at 96",
+          "summary": "Warren Buffett, the investor known as the Oracle of Omaha, died on Tuesday at age 96, leaving a vast fortune, according to the Wall Street Journal. Coverage has focused on his legacy. The Journal says his approach set the model for billionaire giving, but that a growing wealth gap is bringing the fortunes of the ultrarich under more public scrutiny. Commentators in the Journal and MarketWatch also revisited his patient investing style and how his strategy changed over time.",
           "key_facts": [
-            "The NYSE and Nasdaq are enabling trading 23 hours a day, five days a week.",
-            "A major step toward round-the-clock operations takes place this weekend.",
-            "Many traders say they are not rushing to trade overnight."
+            "Warren Buffett died on Tuesday at age 96.",
+            "He was known as the Oracle of Omaha.",
+            "He left behind a vast fortune.",
+            "His approach to giving has served as a model for other billionaires."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "The extended hours represent a significant shift that gives investors far more time to trade.",
-              "held_by": "Exchanges, as described in New York Times coverage"
-            },
-            {
-              "viewpoint": "There is little immediate need to trade through the night, so a cautious, wait-and-see approach makes sense.",
-              "held_by": "Many traders cited by the Wall Street Journal"
-            }
-          ],
-          "framing_note": "The New York Times emphasizes the scale of the change for the exchanges, while the Wall Street Journal focuses on traders' cautious response.",
+          "perspectives": [],
+          "framing_note": "Coverage came from the Wall Street Journal and MarketWatch. The Journal's news coverage tied his legacy to debate over wealth concentration and philanthropy, while opinion and personal-finance pieces in both outlets emphasized lessons from his investing approach.",
           "unknowns": [
-            "How much trading volume will occur during overnight hours.",
-            "How brokers and individual investors will adapt."
+            "The cited articles do not describe plans for his fortune or for Berkshire Hathaway."
           ],
-          "why_it_matters": "The change could alter when and how ordinary investors and institutions can buy and sell US shares.",
-          "narration": "America's two biggest stock exchanges are moving toward nearly round-the-clock trading. The New York Stock Exchange and the Nasdaq will let investors trade twenty-three hours a day, five days a week, with a big step toward that taken this weekend. The New York Times calls it a momentous shift in how the venues operate. But the Wall Street Journal reports that many traders are in no hurry, and plan to wait until morning before placing orders. How much activity the overnight hours attract remains to be seen. The change could reshape when ordinary investors are able to buy and sell shares.",
-          "key_figure": "23 hours",
-          "key_figure_label": "daily trading window",
-          "location": "New York",
-          "photo_query": "stock exchange trading screen",
+          "why_it_matters": "Buffett's investing and giving approaches have shaped how many investors and wealthy families manage and donate money, and his death renews attention to those models.",
+          "narration": "Warren Buffett, the investor known as the Oracle of Omaha, died on Tuesday. He was ninety-six. He left behind a vast fortune and a long list of well-known sayings about money. Coverage this weekend has focused on his legacy. The Wall Street Journal notes that his approach set the model for billionaire giving, but says a widening wealth gap is bringing the fortunes of the ultrarich under growing public scrutiny. Other commentators point to his slow, patient approach to investing, and to how his strategy changed over time. His death brings fresh attention to how great fortunes are built and given away.",
+          "key_figure": "96",
+          "key_figure_label": "Buffett's age at death",
+          "location": "Omaha",
+          "photo_query": "financial newspaper and coffee",
           "images": [
             {
-              "url": "https://images.wsj.net/im-92919434?width=1280",
+              "url": "https://images.wsj.net/im-07094739?width=1280",
               "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
+              "article_url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
               "kind": "news"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.wsj.net/im-92919434?width=1280",
-            "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
-              "url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
-              "published": "2026-12-06T10:30:00+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-              "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-              "published": "2026-12-06T10:00:55+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-2",
-          "headline": "Nvidia Investors Seek Assurances on Past Results as House Releases Huang Testimony Transcript",
-          "summary": "Investors are seeking assurances that Nvidia's historical financial numbers remain sound and that its auditor stands behind them, following revelations about chief executive Jensen Huang's affair, the Wall Street Journal reported. The House released a transcript of nearly 11 hours of closed-door testimony Huang gave on Tuesday, and he also faced questioning in the Senate this past week. In China, some commentators saw a racial dimension in the hearings, while analysts saw a hardening bipartisan consensus in Washington for tougher controls on advanced chip exports.",
-          "key_facts": [
-            "Investors want confirmation that Nvidia's past financial statements and its auditor's backing still hold.",
-            "The House released a transcript of Huang's nearly 11-hour closed-door testimony given on Tuesday.",
-            "Huang was questioned in Congress about Chinese laws requiring nationals to cooperate with intelligence efforts.",
-            "Huang also appeared before the Senate this past week."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Huang's appearances went badly and his position at the company is at risk, with some backers expecting another ouster.",
-              "held_by": "New York Post, citing Huang's backers"
-            },
-            {
-              "viewpoint": "The hearings reflect a growing bipartisan push for tougher limits on advanced chip exports to China.",
-              "held_by": "Analysts cited by the New York Times"
-            },
-            {
-              "viewpoint": "The questioning of Huang carried a racial dimension.",
-              "held_by": "Some Chinese commentators, as reported by the New York Times"
-            }
-          ],
-          "framing_note": "The Wall Street Journal focuses on accounting and auditor concerns, the New York Times on the testimony transcript, Chinese law and reaction in China, and the BBC on a coming shift in Congress as Democrats take control. The New York Post uses stronger language, calling the Senate showing disastrous, while MarketWatch describes Huang as appearing humbled.",
-          "unknowns": [
-            "Whether Nvidia's auditor will reaffirm the company's past financial statements.",
-            "Whether Huang will remain chief executive.",
-            "Whether Congress will pursue new chip export restrictions."
-          ],
-          "why_it_matters": "Questions over Nvidia's accounting and leadership affect shareholders, the wider chip industry and US policy on technology exports to China.",
-          "narration": "Pressure on Nvidia is building on several fronts. The Wall Street Journal reports that investors want assurances the chip maker's past financial results are sound, and that its auditor still stands behind them, after revelations about chief executive Jensen Huang's affair. The House has released a transcript of nearly eleven hours of closed-door testimony Huang gave on Tuesday. In China, some commentators saw a racial dimension in the questioning, while analysts saw growing bipartisan support in Washington for tighter chip export controls. The New York Post reports some backers expect Huang to be ousted. The outcome matters for shareholders and the chip industry.",
-          "key_figure": "11 hours",
-          "key_figure_label": "length of closed-door testimony",
-          "location": "Washington",
-          "photo_query": "computer chip close up",
-          "images": [
-            {
-              "url": "https://images.wsj.net/im-89523024?width=1280",
-              "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.mktw.net/im-08451814?width=1280",
+              "url": "https://images.mktw.net/im-13795157?width=1280",
               "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-              "kind": "news"
-            },
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
-              "credit": "BBC Business",
-              "article_url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+              "article_url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.wsj.net/im-89523024?width=1280",
+            "url": "https://images.wsj.net/im-07094739?width=1280",
             "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+            "article_url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
             "kind": "news"
           },
           "coverage": {
-            "left": 3,
-            "center": 3,
-            "right": 1
+            "left": 0,
+            "center": 4,
+            "right": 0
           },
           "blindspot": null,
           "sources": [
@@ -161,252 +65,145 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
-              "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-              "published": "2026-12-06T10:30:00+00:00"
+              "title": "Did Warren Buffett Say It? Take Our Quiz",
+              "url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
+              "published": "2026-12-06T00:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+              "url": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
+              "published": "2026-12-06T16:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | The Oracle Knew How to Pivot",
+              "url": "https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_markets_main",
+              "published": "2026-12-06T19:59:00+00:00"
             },
             {
               "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-              "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-              "published": "2026-12-05T22:00:00+00:00"
-            },
-            {
-              "name": "New York Post Business",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster",
-              "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/",
-              "published": "2026-12-06T03:02:18+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-              "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-              "published": "2026-12-06T08:05:30+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-              "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-              "published": "2026-12-05T08:22:37+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-              "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-              "published": "2026-12-05T09:55:43+00:00"
-            },
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-              "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-06T01:04:36+00:00"
+              "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+              "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+              "published": "2026-12-06T17:30:00+00:00"
             }
           ]
         },
         {
-          "id": "markets-3",
-          "headline": "Eight Hostages Killed in Attack on Partly Canadian-Owned Mining Project in Pakistan",
-          "summary": "Militants took around two dozen people hostage at a large mining project in Pakistan and killed eight of them, the New York Times reported on December 5. The project is half owned by a Canadian company. Three foreigners were among those killed.",
+          "id": "markets-2",
+          "headline": "U.S. Stock Funds Up About 7% as Year Nears End",
+          "summary": "U.S. stock funds are up about 7% with the year nearly over, the Wall Street Journal reports, making a fourth consecutive year of double-digit gains uncertain. MarketWatch says stocks face two concerns: renewed doubts about artificial intelligence and the Federal Reserve's next interest-rate decision. A Journal analysis argues stocks remain too expensive and that a widely used earnings-based valuation measure may be misleading, particularly for tech.",
           "key_facts": [
-            "Eight hostages were killed in the attack.",
-            "Around two dozen people were taken hostage.",
-            "The mining project is half owned by a Canadian company.",
-            "Three foreigners were among the dead."
+            "Stock funds are up about 7% for the year so far.",
+            "A fourth straight year of double-digit gains is uncertain.",
+            "Investors are watching the Federal Reserve's next interest-rate decision.",
+            "AI plays a large role in market performance."
           ],
           "perspectives": [],
-          "framing_note": "Only the New York Times covered the attack among the supplied outlets; it describes the attackers as both insurgents and militants.",
+          "framing_note": "The Wall Street Journal and MarketWatch both framed the outlook around uncertainty. MarketWatch focused on AI doubts and the Fed, while a Journal analysis focused on valuations and argued stocks are too expensive.",
           "unknowns": [
-            "Which group carried out the attack.",
-            "The status of the remaining hostages.",
-            "The effect on the project's operations."
+            "The timing and direction of the Federal Reserve's next rate decision are not given in the articles.",
+            "Whether markets reach a double-digit annual gain remains uncertain."
           ],
-          "why_it_matters": "The attack raises security concerns for workers and foreign investment in large resource projects in Pakistan.",
-          "narration": "Armed attackers killed eight hostages at a mining project in Pakistan, the New York Times reports. Militants seized around two dozen people at the vast site, which is half owned by a Canadian company. Three foreigners were among those killed. The Times describes the attackers as insurgents. The coverage available does not identify the group responsible, say what happened to the remaining hostages, or describe the effect on the mine's operations. The attack raises fresh questions about the safety of workers at large resource projects in the country, and about the risks facing foreign investors there.",
-          "key_figure": "8",
-          "key_figure_label": "hostages killed",
-          "location": "Pakistan",
-          "photo_query": "open pit mine landscape",
-          "images": [
-            {
-              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-            "credit": "NYT Business",
-            "article_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 0,
-            "right": 0
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-              "published": "2026-12-05T22:08:11+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-4",
-          "headline": "UK Households Go Without Heating as Home Heating Oil Costs £485 for 500 Litres",
-          "summary": "Some people in the UK are going without heating because of the price of home heating oil, the BBC reported on December 6. The latest consumer council data shows 500 litres of heating oil cost £485.36 this week, or roughly 97 pence a litre. A description of the price as 'diabolical' featured in the coverage.",
-          "key_facts": [
-            "500 litres of home heating oil cost £485.36 this week, according to the consumer council.",
-            "That is roughly 97 pence per litre.",
-            "Some people report going without heating because of the cost."
-          ],
-          "perspectives": [],
-          "framing_note": "Only the BBC covered this among the supplied outlets; its coverage centres on the impact on households.",
-          "unknowns": [
-            "How many households are going without heating.",
-            "How prices compare with recent weeks."
-          ],
-          "why_it_matters": "Heating costs during winter directly affect household budgets and whether some families can keep their homes warm.",
-          "narration": "Some households in the United Kingdom are going without heating because of the cost of home heating oil, the BBC reports. The latest figures from the consumer council put the price of five hundred litres this week at four hundred and eighty-five pounds and thirty-six pence. That is close to one pound for every litre. The BBC's coverage quotes the price being described as diabolical. It is not clear from the report how many homes are affected, or how prices compare with recent weeks. As winter sets in, the cost of fuel is shaping whether some families can afford to keep warm.",
-          "key_figure": "£485.36",
-          "key_figure_label": "cost of 500 litres",
-          "location": "UK",
-          "photo_query": "home heating oil tank",
-          "images": [
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0d77/live/93250ba0-ef40-11f1-ac9e-c777e43aa98b.jpg",
-              "credit": "BBC Business",
-              "article_url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0d77/live/93250ba0-ef40-11f1-ac9e-c777e43aa98b.jpg",
-            "credit": "BBC Business",
-            "article_url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "lean": "center",
-              "region": "UK",
-              "title": "People going without heating due to 'diabolical' price of oil",
-              "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-06T00:04:01+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-5",
-          "headline": "Some Bank of America Investors Privately Question CEO's Future",
-          "summary": "Some Bank of America investors are privately questioning the future of the bank's chief executive, the Wall Street Journal reported on December 5. The available excerpt does not specify which investors are involved or what concerns they have raised.",
-          "key_facts": [
-            "Some Bank of America investors are privately raising questions about the CEO's future.",
-            "The concerns have been expressed privately rather than publicly."
-          ],
-          "perspectives": [],
-          "framing_note": "Only the Wall Street Journal reported this among the supplied outlets.",
-          "unknowns": [
-            "Which investors are raising questions and how many.",
-            "What specific concerns they have.",
-            "How the bank or its board has responded."
-          ],
-          "why_it_matters": "Leadership uncertainty at a major US bank can affect its strategy, its share price and its shareholders.",
-          "narration": "Some investors in Bank of America are privately questioning the future of the bank's chief executive, according to the Wall Street Journal. The available summary of the report does not say which investors are involved, how many there are, or what specific concerns they have raised. No response from the bank or its board appears in the coverage. Questions like these are closely watched by shareholders, because leadership uncertainty at a large bank can shape its direction. Any change at the top could affect the company's strategy and its share price, though nothing has been announced.",
-          "key_figure": null,
-          "key_figure_label": null,
+          "why_it_matters": "Year-end market performance affects the value of retirement accounts and other savings invested in stock funds.",
+          "narration": "With the year nearly over, stock funds are up about seven percent, according to the Wall Street Journal. That leaves hopes for a fourth straight year of double-digit gains uncertain. MarketWatch says markets face two concerns: fresh doubts about artificial intelligence, and the Federal Reserve's next decision on interest rates. A Journal analysis argues stocks remain too expensive, and that a widely watched measure based on expected earnings may be giving a misleading picture, especially in technology. The year's final weeks could matter for retirement accounts and other savings tied to the market.",
+          "key_figure": "7%",
+          "key_figure_label": "stock fund gains this year",
           "location": "United States",
-          "photo_query": "bank office building exterior",
+          "photo_query": "stock exchange trading screen",
           "images": [
             {
-              "url": "https://images.wsj.net/im-34306471?width=1280",
+              "url": "https://images.wsj.net/im-85317401?width=1280",
               "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+              "article_url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-95620674?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.wsj.net/im-34306471?width=1280",
+            "url": "https://images.wsj.net/im-85317401?width=1280",
             "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+            "article_url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 1,
+            "center": 3,
             "right": 0
           },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "blindspot": null,
           "sources": [
             {
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Bank of America Investors Privately Question CEO’s Future",
-              "url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
-              "published": "2026-12-05T11:56:00+00:00"
+              "title": "Stock Funds Are Up 7% as the Year Nears End",
+              "url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+              "published": "2026-12-06T15:00:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+              "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+              "published": "2026-12-06T14:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
+              "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+              "published": "2026-12-06T10:30:00+00:00"
             }
           ]
         },
         {
-          "id": "markets-6",
-          "headline": "Major League Baseball Enters Another Lockout With Wall Street Investors Involved",
-          "summary": "Major League Baseball is in another lockout, the New York Times reported on December 5. The paper said Wall Street now plays a role in the dispute and that team owners have differing incentives.",
+          "id": "markets-3",
+          "headline": "Saudi Economy Contracts as Houthis Strike Oil and Financial Targets",
+          "summary": "Saudi Arabia began the year expecting strong growth and progress in diversifying beyond energy, but two wars have instead brought economic contraction and uncertainty, The New York Times reports. Houthi forces have struck oil and financial targets in the kingdom.",
           "key_facts": [
-            "Major League Baseball is in a lockout.",
-            "It is not the league's first lockout.",
-            "Wall Street investors are now involved in team ownership dynamics."
+            "Saudi Arabia's economy has contracted this year, according to the report.",
+            "Houthi forces have hit oil and financial targets in the kingdom.",
+            "The kingdom had started the year expecting strong growth and progress on diversification.",
+            "Two wars are cited as the cause of the downturn."
           ],
           "perspectives": [],
-          "framing_note": "Only the New York Times covered the lockout among the supplied outlets; it emphasizes the role of financial investors and divisions among owners.",
+          "framing_note": "Only The New York Times covered this story among the supplied articles; no other outlet's framing is available for comparison.",
           "unknowns": [
-            "How long the lockout will last.",
-            "The specific issues in dispute.",
-            "How differing owner incentives will affect negotiations."
+            "The size of the contraction is not stated in the excerpt.",
+            "The extent of damage to oil facilities is not detailed."
           ],
-          "why_it_matters": "A prolonged stoppage could affect players, team staff, fans, businesses that depend on games and investors in teams.",
-          "narration": "Major League Baseball is in another lockout, and this time Wall Street is part of the picture, according to the New York Times. The paper reports that team owners have different incentives from one another, with financial investors now playing a role in the dispute. The available coverage does not detail the issues at stake, or how long the stoppage could last. Lockouts can halt the business of the sport. The standoff matters for players, team employees and fans, as well as for the local businesses that depend on games and the investors who have put money into teams.",
+          "why_it_matters": "Saudi Arabia is a major oil producer, so disruption to its economy and energy facilities can affect fuel prices and markets beyond the region.",
+          "narration": "Saudi Arabia is facing an economic contraction this year, according to reporting by The New York Times. The kingdom began the year expecting strong growth and progress in diversifying its economy beyond energy. Instead, the paper reports, two wars have brought shrinking output and uncertainty. Houthi forces have struck oil and financial targets in the country. The report did not give detailed figures on the size of the contraction. Saudi Arabia is one of the world's largest oil producers, so disruption to its economy and energy facilities can affect fuel markets well beyond the region.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "United States",
-          "photo_query": "empty baseball stadium seats",
+          "location": "Saudi Arabia",
+          "photo_query": "oil refinery in desert",
           "images": [
             {
-              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
+              "url": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
               "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+              "article_url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
+            "url": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
             "credit": "NYT Business",
-            "article_url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+            "article_url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
             "kind": "news"
           },
           "coverage": {
@@ -420,135 +217,244 @@
               "name": "NYT Business",
               "lean": "lean_left",
               "region": "US",
-              "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-              "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-              "published": "2026-12-05T23:49:32+00:00"
+              "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+              "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+              "published": "2026-12-05T20:35:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Membership Caps on Some Private Medicare Plans Turn Away Applicants Before Deadline",
+          "summary": "New limits on membership in some private Medicare plans are leaving some older Americans unable to join their first-choice plans, The New York Times reports. People have been racing to secure coverage ahead of Monday's enrollment deadline, and some have had to look for alternative plans after being rejected under the caps.",
+          "key_facts": [
+            "Some private Medicare plans now have caps on membership.",
+            "The enrollment deadline is Monday.",
+            "Some applicants have been rejected from their initial plan choices under the caps."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The New York Times covered this story among the supplied articles; its excerpt focuses on the experience of applicants rather than the reasons for the caps.",
+          "unknowns": [
+            "How many people have been affected.",
+            "Which plans or insurers set the caps and why."
+          ],
+          "why_it_matters": "Older Americans who cannot get into their preferred plan before the deadline may face different costs or access to care next year.",
+          "narration": "Some older Americans are being turned away from private Medicare plans because of new caps on membership. The New York Times reports that people have been racing to find coverage before Monday's enrollment deadline. Some applicants had their first choice of plan rejected under the limits, and have had to search for alternatives. The report did not say how many people have been affected or which plans set the caps. For those still shopping, the deadline leaves little time, and the plan they end up in will shape their costs and access to care next year.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "senior reviewing insurance paperwork",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+              "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+              "published": "2026-12-06T03:29:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Data Show AI Changing U.S. Hiring Without Mass Job Losses",
+          "summary": "Artificial intelligence has not caused large-scale job losses in the U.S., but data show it is changing hiring, job searching and how employees spend their time, CNBC reports. The Wall Street Journal reports that experienced workers are among those doing well in the AI economy. MarketWatch notes that AI's large role in markets and the economy gives it implications for jobs, inflation and interest rates.",
+          "key_facts": [
+            "AI has not caused massive U.S. job losses, according to available data.",
+            "AI is affecting hiring, job hunting and how employees use their time.",
+            "Experienced workers are faring well in the AI economy, per the Wall Street Journal."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC emphasized the absence of mass layoffs alongside changes in work patterns, the Wall Street Journal highlighted gains for experienced workers, and MarketWatch linked AI's labor effects to inflation and interest rates.",
+          "unknowns": [
+            "The longer-term effect of AI on overall employment levels."
+          ],
+          "why_it_matters": "Shifts in how employers hire and which skills they value could affect job seekers, while AI's labor effects may feed into inflation and interest-rate decisions.",
+          "narration": "Artificial intelligence has not caused large-scale job losses in the United States, but it is changing how people work and look for work. That is the finding highlighted by CNBC, which says data shows shifts in hiring, job hunting and how employees spend their time. The Wall Street Journal reports that experienced workers are among those doing well in the new economy. MarketWatch notes that because AI now plays such a large role in markets, its effects on jobs feed into inflation and interest rate decisions. For workers, the changes may shape which skills employers seek.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "office workers at computers",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-47609662?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-95620674?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-47609662?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "AI is changing the labor market — even if it’s not killing jobs",
+              "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+              "published": "2026-12-06T15:06:45+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Experienced Workers Are Winning in America’s AI Economy",
+              "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+              "published": "2026-12-06T11:52:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+              "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+              "published": "2026-12-06T14:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "UK Business Secretary Cautions Against Laws to Slow AI Development",
+          "summary": "UK Business Secretary Jonathan Reynolds has warned against legislation that would slow artificial intelligence development, the BBC reports. He said blocking progress in the sector would cause the UK to lose access to new AI models.",
+          "key_facts": [
+            "Jonathan Reynolds is the UK business secretary.",
+            "He warned against laws to slow AI development.",
+            "He said blocking progress would cost the UK access to new models."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered this story among the supplied articles; the excerpt presents the minister's position and does not detail the case made by supporters of tighter AI limits.",
+          "unknowns": [
+            "Which specific legislative proposals the minister was responding to.",
+            "The arguments of those favoring restrictions on AI development."
+          ],
+          "why_it_matters": "The UK government's position could influence how AI is regulated in Britain and how quickly new AI tools reach British businesses and consumers.",
+          "narration": "Britain's business secretary, Jonathan Reynolds, has cautioned against passing laws that would slow the development of artificial intelligence. In comments reported by the BBC, he said that blocking progress in the sector would leave the United Kingdom losing access to new AI models. The report did not detail which proposals he was responding to, or the arguments of those who favour tighter limits. The government's stance could influence how the technology is regulated in Britain, and how quickly new AI tools reach British businesses and consumers.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "London government buildings",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Business secretary warns against laws to slow AI development",
+              "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-06T14:43:37+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.wsj.net/im-92919434?width=1280",
+        "url": "https://images.wsj.net/im-07094739?width=1280",
         "credit": "WSJ Markets",
-        "article_url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
+        "article_url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
         "kind": "news"
       }
     },
     {
       "id": "world",
       "title": "Geopolitics & World",
-      "overview": "Israel's military says it killed the head of Hamas's armed wing in Gaza, while Israeli politics faces a Sunday-night deadline for Gadi Eisenkot to form a government that would replace Benjamin Netanyahu. A hostage siege at a Barrick-run mine in Pakistan ended with eight hostages dead and operations suspended, the US is investigating whether friendly fire downed an F-16 near Iran, warnings at the Doha Forum focused on Iran and AI-driven conflict, and Marine Le Pen met Giorgia Meloni in Rome.",
-      "intro_narration": "Here is the world briefing. Israel says it killed Hamas's military chief, a deadline looms for Netanyahu's rival, a Pakistan mine siege ends, and warnings from the Doha Forum.",
+      "overview": "Israeli opposition leader Gadi Eisenkot told the president he has formed a government that could replace Benjamin Netanyahu, while Yemen's Houthis struck another Riyadh skyscraper. Ukraine's president questioned his exclusion from the G20, Brazil's top court backed a law that could cut Jair Bolsonaro's sentence, attacks in central Nigeria killed scores, and Gambia's president won a third term.",
+      "intro_narration": "Coming up: Israel's opposition says it has a government ready to replace Netanyahu, another drone strike on Riyadh, Zelensky's G20 complaint, Brazil's Bolsonaro ruling, deadly attacks in Nigeria, and Gambia's election.",
       "stories": [
         {
           "id": "world-1",
-          "headline": "Israel says it killed head of Hamas military wing in overnight Gaza strike",
-          "summary": "The Israeli military says it killed Nafez Sabih, head of Hamas's military wing, in an overnight strike in Gaza. Prime Minister Benjamin Netanyahu announced the killing on Sunday and said no Hamas leader would be immune. The New York Post reports Sabih is the sixth senior Hamas figure killed by Israel in recent months.",
+          "headline": "Eisenkot tells Israeli president he has formed a government to replace Netanyahu",
+          "summary": "Israeli opposition leader Gadi Eisenkot informed President Isaac Herzog shortly before a midnight deadline on Sunday that he has formed a new government, a step toward unseating Benjamin Netanyahu, Israel's longest-serving prime minister. Reports describe the coalition as including right-wing, left-wing, ultra-Orthodox and Arab parties. The Wall Street Journal reports the coalition lacks a majority in the Knesset but believes it has enough support to win approval; a confidence vote is expected within days. Earlier on Sunday, Fox News reported Eisenkot had 47 seats.",
           "key_facts": [
-            "Nafez Sabih headed Hamas's military wing.",
-            "The Israeli military says he was killed in an overnight strike in Gaza.",
-            "Netanyahu announced the killing on Sunday."
+            "Eisenkot informed President Isaac Herzog on Sunday, before a midnight deadline, that he has formed a government.",
+            "The government must win a confidence vote in the Knesset, expected within days.",
+            "If approved, Eisenkot would replace Netanyahu and become Israel's 15th prime minister.",
+            "Eisenkot, 66, is a former military chief who was tasked with forming a government after the October election."
           ],
           "perspectives": [
             {
-              "viewpoint": "The strike was carried out \"to remove the threat he posed\"; Netanyahu said every Hamas leader will be held to account and none will be immune.",
-              "held_by": "Israeli military and Prime Minister Benjamin Netanyahu"
+              "viewpoint": "The coalition says it has secured enough backing to form a government and replace Netanyahu.",
+              "held_by": "Gadi Eisenkot and his coalition partners"
             }
           ],
-          "framing_note": "BBC attributes the killing to the IDF in its headline, France 24 states it directly as an Israeli killing, and the New York Post emphasizes that Sabih is the sixth leader killed recently and quotes Netanyahu's vow. None of the excerpts include a Hamas response.",
+          "framing_note": "Coverage was consistent across outlets on the basic facts. The Wall Street Journal stressed that the coalition lacks a Knesset majority, Al Jazeera called it an 'emergency government', and descriptions of Eisenkot differ: NYT calls him center-right, Al Jazeera calls his Yashar party centrist, and Fox News emphasizes his outreach to Haredi and Arab parties.",
           "unknowns": [
-            "Hamas's response and whether it confirms Sabih's death",
-            "Whether others were killed or injured in the strike"
+            "Whether the coalition will win the Knesset confidence vote, given reports it lacks an outright majority.",
+            "The exact date of the vote; the New York Post reported Netanyahu could leave office as early as Monday.",
+            "Netanyahu's response was not reported in the supplied coverage."
           ],
-          "why_it_matters": "The killing of Hamas's top military commander could affect security conditions in Gaza and the wider conflict.",
-          "narration": "Israel's military says it has killed Nafez Sabih, the head of Hamas's armed wing, in an overnight strike in Gaza. Prime Minister Benjamin Netanyahu announced the killing on Sunday. He said no Hamas leader would be immune, and that Israel would settle accounts with each of them. The army said the strike was meant to remove the threat Sabih posed. The New York Post counts him as the sixth senior Hamas figure killed in recent months. No response from Hamas appeared in the reports available. The killing could affect security conditions in Gaza and the wider region.",
-          "key_figure": "6th",
-          "key_figure_label": "Hamas leader killed recently",
-          "location": "Gaza",
-          "photo_query": "Gaza city skyline smoke",
-          "images": [
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-              "credit": "BBC World",
-              "article_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            },
-            {
-              "url": "https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1280/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-              "kind": "news"
-            },
-            {
-              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151182207.jpg?quality=75&strip=all&w=1200",
-              "credit": "New York Post World",
-              "article_url": "https://nypost.com/2026/12/06/world-news/israel-kills-chief-of-hamas-military-wing-nafez-sabih-in-gaza/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 1
-          },
-          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-06T09:08:08+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-              "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-              "published": "2026-12-06T06:15:29+00:00"
-            },
-            {
-              "name": "New York Post World",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "Israel kills Hamas military chief Nafez Sabih in overnight strike — sixth slain boss in recent months",
-              "url": "https://nypost.com/2026/12/06/world-news/israel-kills-chief-of-hamas-military-wing-nafez-sabih-in-gaza/",
-              "published": "2026-12-06T09:46:19+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-2",
-          "headline": "Eisenkot faces Sunday deadline to form Israeli government replacing Netanyahu",
-          "summary": "Former Israeli army chief Gadi Eisenkot, Prime Minister Benjamin Netanyahu's main rival, has until midnight on Sunday to announce a new government or request a two-week extension. Eisenkot said on Friday he would put a government to a Knesset vote next week even without a majority. A successful bid would end Netanyahu's time in power.",
-          "key_facts": [
-            "Eisenkot is a former Israeli army chief and Netanyahu's chief rival.",
-            "His deadline to announce a government is midnight on Sunday.",
-            "He can request a further two weeks if he cannot meet it.",
-            "He said he would bring a government to a Knesset vote next week even without a majority."
-          ],
-          "perspectives": [],
-          "framing_note": "France 24 and the New York Times report the deadline in similar factual terms, with France 24 framing it as a bid to end the 'Netanyahu era'. An Al Jazeera opinion piece argues that Netanyahu's alliance with far-right parties may now bring about his political demise.",
-          "unknowns": [
-            "Whether Eisenkot has secured enough support for a Knesset majority",
-            "Whether he will request the two-week extension",
-            "How Netanyahu's camp will respond"
-          ],
-          "why_it_matters": "A change of government in Israel could shift its domestic and foreign policy, including on Gaza.",
-          "narration": "Israel's political future may be decided tonight. Former army chief Gadi Eisenkot, Benjamin Netanyahu's main rival, has until midnight on Sunday to announce a new government. If he cannot, he can ask for two more weeks. On Friday, Eisenkot said he would put a government to a vote in the Knesset, Israel's parliament, next week, even without a majority. France twenty-four describes the effort as a bid to end the Netanyahu era. An opinion piece on Al Jazeera argued that Netanyahu's alliance with far-right parties may now cost him power. A new government could change Israel's policies at home and abroad.",
-          "key_figure": "2 weeks",
-          "key_figure_label": "possible deadline extension",
+          "why_it_matters": "A change of government would bring new leadership to decisions on Gaza, the wider regional conflict and Israel's domestic policy.",
+          "narration": "Israeli opposition leader Gadi Eisenkot says he has formed a new government, a step toward ending Benjamin Netanyahu's time as prime minister. Shortly before a midnight deadline on Sunday, the former military chief informed President Isaac Herzog that his coalition was ready. Reports say it brings together right-wing, left-wing, ultra-Orthodox and Arab parties. The Wall Street Journal reports the coalition lacks an outright majority in parliament, but believes it has enough support to win approval. A confidence vote is expected within days. If it passes, Eisenkot would become Israel's fifteenth prime minister, replacing its longest-serving leader.",
+          "key_figure": "15th",
+          "key_figure_label": "Israeli prime minister if approved",
           "location": "Israel",
-          "photo_query": "Knesset building Jerusalem",
+          "photo_query": "Jerusalem parliament building exterior",
           "images": [
+            {
+              "url": "https://images.wsj.net/im-69849222?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
+              "kind": "news"
+            },
             {
               "url": "https://s.france24.com/media/display/3ed0860e-f14f-11f1-8f22-bb901a9e300d/w:1280/p:16x9/2026-12-01T133517Z-1553880880-RC2OPOATB90N-RTRMADP-3-ISRAEL-POLITICS.jpg",
               "credit": "France 24",
@@ -556,263 +462,503 @@
               "kind": "news"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
-              "credit": "NYT World",
-              "article_url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f1ddfdd271-1796152799.jpg?resize=1920%2C1440",
-              "credit": "Al Jazeera",
-              "article_url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/e74cc392-8e52-46fc-958a-8244066c3ea0_1c3609d5.jpg?itok=9FMf3tMy&v=1796588941",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://s.france24.com/media/display/3ed0860e-f14f-11f1-8f22-bb901a9e300d/w:1280/p:16x9/2026-12-01T133517Z-1553880880-RC2OPOATB90N-RTRMADP-3-ISRAEL-POLITICS.jpg",
-            "credit": "France 24",
-            "article_url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+            "url": "https://images.wsj.net/im-69849222?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
             "kind": "news"
           },
           "coverage": {
-            "left": 2,
-            "center": 2,
-            "right": 0
+            "left": 9,
+            "center": 6,
+            "right": 4
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
             {
-              "name": "France 24",
+              "name": "WSJ World",
               "lean": "center",
-              "region": "EU",
-              "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
-              "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-              "published": "2026-12-06T08:32:22+00:00"
+              "region": "US",
+              "title": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
+              "url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
+              "published": "2026-12-06T20:42:00+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-              "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
-              "published": "2026-12-06T07:16:55+00:00"
+              "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+              "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+              "published": "2026-12-06T19:28:32+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
+              "url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
+              "published": "2026-12-06T15:43:36+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+              "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+              "published": "2026-12-06T14:29:20+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+              "published": "2026-12-06T20:46:57+00:00"
             },
             {
               "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
-              "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+              "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+              "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+              "published": "2026-12-06T22:11:15+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot still has work to do before he can become prime minister.",
+              "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+              "published": "2026-12-06T21:53:22+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Here are 5 things to know about Gadi Eisenkot.",
+              "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+              "published": "2026-12-06T19:55:10+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Here’s the latest.",
+              "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+              "published": "2026-12-06T21:06:36+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
               "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-              "published": "2026-12-06T11:02:48+00:00"
+              "published": "2026-12-06T15:05:08+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+              "url": "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+              "published": "2026-12-06T20:20:18+00:00"
             },
             {
               "name": "Al Jazeera",
               "lean": "lean_left",
               "region": "Middle East",
-              "title": "Netanyahu’s embrace of the far right may bring his demise",
-              "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
-              "published": "2026-12-06T07:00:36+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-3",
-          "headline": "Barrick suspends Pakistan mine operations after siege ends with eight hostages dead",
-          "summary": "Canadian miner Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan's Balochistan province after militants killed eight hostages, NPR reports. Authorities say the dead were five Pakistanis, an Australian and two South Africans. All seven attackers and a Pakistani soldier were killed in a rescue operation, and separatists claimed responsibility, according to the Wall Street Journal. Early reports had put the toll at five dead, with about two dozen people held hostage.",
-          "key_facts": [
-            "Eight hostages were killed: five Pakistanis, one Australian and two South Africans.",
-            "All seven attackers and one Pakistani soldier died during the rescue operation.",
-            "The Reko Diq copper and gold project in Chagai district is run by Canada's Barrick.",
-            "Barrick has suspended operations at the site."
-          ],
-          "perspectives": [],
-          "framing_note": "Coverage is broadly consistent across outlets. NPR leads on Barrick's suspension, the Wall Street Journal highlights the separatist claim of responsibility, and France 24 and DW detail the rescue operation. One France 24 report says two Australians were among the hostages, while others report one Australian among the dead.",
-          "unknowns": [
-            "How long Barrick's suspension will last",
-            "Which separatist group carried out the attack and its stated aims",
-            "The total number of people held hostage"
-          ],
-          "why_it_matters": "The attack and suspension raise questions about security for foreign workers and mining investment in Balochistan.",
-          "narration": "A deadly siege at a mine in southwest Pakistan is over, and the company running it has halted work. Officials say eight hostages were killed at the Reko Diq copper and gold project in Balochistan province. They were five Pakistanis, one Australian and two South Africans. All seven gunmen and a Pakistani soldier died during a rescue operation. According to the Wall Street Journal, separatists claimed the attack. Canadian mining company Barrick has now suspended operations at the site. The attack raises questions about security for foreign workers and for mining investment in the region.",
-          "key_figure": "8",
-          "key_figure_label": "hostages killed",
-          "location": "Balochistan",
-          "photo_query": "open pit copper mine",
-          "images": [
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-              "credit": "BBC World",
-              "article_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
+              "title": "Eisenkot announces new government in Israel",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+              "published": "2026-12-06T21:05:56+00:00"
             },
             {
-              "url": "https://images.wsj.net/im-61602958?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-              "kind": "news"
-            },
-            {
-              "url": "https://static.dw.com/image/76301867_6.jpg",
-              "credit": "DW World",
-              "article_url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 2,
-            "center": 6,
-            "right": 2
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-06T03:21:21+00:00"
-            },
-            {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Watch: What we know about attack on Pakistan mine",
-              "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T22:59:01+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
-              "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-              "published": "2026-12-06T08:50:00+00:00"
-            },
-            {
-              "name": "DW World",
-              "lean": "center",
-              "region": "EU",
-              "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-              "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-12-05T20:01:00+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Pakistan says all attackers are dead following a mining camp attack",
-              "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-              "published": "2026-12-06T09:52:02+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
-              "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
-              "published": "2026-12-05T22:02:53+00:00"
-            },
-            {
-              "name": "NPR World",
+              "name": "Al Jazeera",
               "lean": "lean_left",
-              "region": "US",
-              "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-              "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-              "published": "2026-12-06T08:53:14+00:00"
+              "region": "Middle East",
+              "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+              "published": "2026-12-06T19:37:35+00:00"
             },
             {
-              "name": "NPR World",
+              "name": "Al Jazeera",
               "lean": "lean_left",
-              "region": "US",
-              "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-              "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-              "published": "2026-12-05T10:43:08+00:00"
+              "region": "Middle East",
+              "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+              "published": "2026-12-06T19:28:45+00:00"
             },
             {
               "name": "Fox News World",
               "lean": "right",
               "region": "US",
-              "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-              "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-              "published": "2026-12-05T16:18:46+00:00"
+              "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+              "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+              "published": "2026-12-06T19:59:12+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
+              "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+              "published": "2026-12-06T12:39:16+00:00"
             },
             {
               "name": "New York Post World",
               "lean": "lean_right",
               "region": "US",
-              "title": "Five killed, two dozen taken hostage in Pakistan mine camp attack",
-              "url": "https://nypost.com/2026/12/05/world-news/pakistan-terror-attack-kills-5-gunmen-take-dozens-hostage-at-balochistan-mine-camp/",
-              "published": "2026-12-05T10:37:11+00:00"
+              "title": "Israeli opposition leader Gadi Eisenkot says he has formed government, will oust Netanyahu as prime minister",
+              "url": "https://nypost.com/2026/12/06/world-news/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-government-will-oust-netanyahu-as-prime-minister/",
+              "published": "2026-12-06T20:09:23+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israel’s Gadi Eisenkot, the ex-military chief set to replace Netanyahu",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+              "published": "2026-12-06T20:33:37+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+              "published": "2026-12-06T20:01:43+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Houthi drone strikes Faisaliah Tower in Riyadh",
+          "summary": "A drone struck Riyadh's landmark Faisaliah Tower on Sunday in an attack claimed by Yemen's Iran-backed Houthis. Authorities reported no injuries, and the New York Times said it was the fifth attack in the past month to damage an office tower in the Saudi capital. The New York Post reported the Houthis had called on employees to evacuate the building hours before, and Al Jazeera said the attack followed coalition strikes on Sanaa.",
+          "key_facts": [
+            "A drone hit the Faisaliah Tower in Riyadh on Sunday.",
+            "Yemen's Houthis, who are backed by Iran, claimed the attack.",
+            "No injuries were reported.",
+            "NYT reports it is the fifth attack in a month to damage a Riyadh office tower."
+          ],
+          "perspectives": [],
+          "framing_note": "NPR and the New York Post foreground the Houthis' Iranian backing, with NPR calling Saudi Arabia the most recent front in the 'Iran war'; Al Jazeera emphasizes that the strike came after coalition strikes on Sanaa, and the NYT focuses on the absence of injuries and the pattern of attacks.",
+          "unknowns": [
+            "The extent of damage to the tower.",
+            "Whether Saudi Arabia or the coalition will respond militarily."
+          ],
+          "why_it_matters": "Repeated strikes on Riyadh's commercial buildings raise security concerns for businesses and residents in the Saudi capital and widen the regional conflict.",
+          "narration": "A drone struck the Faisaliah Tower, a landmark skyscraper in Saudi Arabia's capital, Riyadh, on Sunday. Yemen's Houthi movement, which is backed by Iran, claimed the attack. Authorities reported no injuries. The New York Times says it is the fifth attack in the past month to damage an office tower in Riyadh. The New York Post reports the Houthis had called on employees to evacuate the building hours earlier. Al Jazeera notes the strike followed coalition attacks on Yemen's capital, Sanaa. NPR describes Saudi Arabia as the latest front in the war involving Iran.",
+          "key_figure": "5th",
+          "key_figure_label": "Riyadh tower attack this month",
+          "location": "Riyadh",
+          "photo_query": "Riyadh city skyline",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/a8ca9824-f186-11f1-b2a9-bb901a9e300d/w:1280/p:16x9/AP23005560694589.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+              "credit": "NPR World",
+              "article_url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/a8ca9824-f186-11f1-b2a9-bb901a9e300d/w:1280/p:16x9/AP23005560694589.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+              "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+              "published": "2026-12-06T15:44:27+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+              "published": "2026-12-06T17:13:38+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+              "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+              "published": "2026-12-06T20:37:49+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Houthi drone strikes iconic Riyadh tower",
+              "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+              "published": "2026-12-06T20:24:16+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
+              "url": "https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/",
+              "published": "2026-12-06T17:11:19+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Zelensky questions Ukraine's exclusion from G20 summit in Florida",
+          "summary": "Ukrainian President Volodymyr Zelensky on Sunday confirmed Ukraine was not invited to the G20 summit in Florida and asked on X who 'is the boss', President Trump or Russian President Vladimir Putin. Incoming White House press secretary Mike Waltz said the notion that Trump has not been tough on Russia is 'kind of ridiculous'. CIA Director John Ratcliffe said Putin does not want peace in Ukraine for now and that Russia is unlikely to end the war this winter.",
+          "key_facts": [
+            "Ukraine was not invited to the G20 summit hosted in Florida.",
+            "Zelensky asked publicly whether Trump or Putin is 'the boss'.",
+            "US envoys are seeking to broker peace talks.",
+            "CIA Director Ratcliffe said Russia is unlikely to end the war this winter."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Ukraine's exclusion raises the question of whether Washington or Moscow is setting the terms.",
+              "held_by": "Volodymyr Zelensky"
+            },
+            {
+              "viewpoint": "Trump has been tough on Russia while also working to end the war, and suggestions otherwise are wrong.",
+              "held_by": "Mike Waltz, incoming White House press secretary"
+            }
+          ],
+          "framing_note": "The South China Morning Post emphasized that Zelensky's remarks risk angering Trump; The Hill described Trump's 'historic coziness with Moscow' when reporting Waltz's comments; HuffPost highlighted Ratcliffe's praise of Trump's 'strategic patience' on Iran, while the WSJ framed his comments against 'Trump hopes' for peace.",
+          "unknowns": [
+            "Why Ukraine was not invited; the White House reasoning was not reported.",
+            "How the dispute will affect US-brokered peace efforts."
+          ],
+          "why_it_matters": "Friction between Kyiv and Washington comes as US envoys try to broker talks on a war that affects European security and energy markets.",
+          "narration": "Ukraine's President Volodymyr Zelensky has questioned why his country was left out of the Group of Twenty summit being held in Florida. Writing online on Sunday, he asked who is the boss, President Trump or Russia's President Vladimir Putin. Incoming White House press secretary Mike Waltz said the idea that Trump has not been tough on Russia is, in his words, kind of ridiculous. Separately, CIA Director John Ratcliffe said Putin does not want peace for now, and that Russia is unlikely to end the war this winter. The exchange comes as American envoys try to broker peace talks.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Ukraine",
+          "photo_query": "conference table with flags",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26295629448407-e1792787522580.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/06df631c-1953-4389-9f45-08680aeefa66_87cc9314.jpg?itok=ecvCO9fu&v=1796592436",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-70581711?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26295629448407-e1792787522580.jpg?w=1440",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
+              "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
+              "published": "2026-12-06T21:23:32+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+              "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+              "published": "2026-12-06T21:30:07+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Waltz: Idea that Trump hasn't been tough on Russia 'kind of ridiculous'",
+              "url": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
+              "published": "2026-12-06T16:44:45+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+              "url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
+              "published": "2026-12-06T20:13:00+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "CIA Chief Says Russia Won't End Ukraine War This Winter, Touts Trump’s ‘Strategic Patience’ On Iran",
+              "url": "https://www.huffpost.com/entry/trump-ratcliffe-cia-interview_n_6b14cfdde4b0a5ac15fa1c6b",
+              "published": "2026-12-06T03:10:53+00:00"
             }
           ]
         },
         {
           "id": "world-4",
-          "headline": "US investigates possible friendly fire in F-16 loss as Iran says it seized rescue drone boat",
-          "summary": "The US military is investigating whether friendly fire brought down an American F-16 near the Strait of Hormuz. Iran says it has seized the US-made drone boat that rescued the pilot and released video it says shows the vessel. President Donald Trump said the pilot is \"in great shape\" and that \"nobody knows exactly what happened to the plane.\"",
+          "headline": "Brazil Supreme Court majority backs law that could cut Bolsonaro's sentence",
+          "summary": "A majority of Brazil's Supreme Court justices voted on Sunday to uphold the constitutionality of the Dosimetry Law, passed in 2025, which reduces sentences and speeds the move to lighter prison regimes for people convicted over the 2022 coup attempt. The ruling could shorten the 27-year sentence of former president Jair Bolsonaro. President Lula opposed the law.",
           "key_facts": [
-            "A US F-16 went down near the Strait of Hormuz and the pilot was rescued.",
-            "The US is investigating whether friendly fire was responsible.",
-            "Iran says it recovered the drone boat used in the rescue and released video."
+            "A majority of Supreme Court justices voted to uphold the Dosimetry Law.",
+            "The law was passed in 2025.",
+            "It could reduce sentences for those convicted over the 2022 coup attempt, including Bolsonaro.",
+            "Bolsonaro was sentenced to 27 years."
           ],
           "perspectives": [
             {
-              "viewpoint": "The cause of the crash is not yet known and is under investigation; the pilot is safe.",
-              "held_by": "US military and President Donald Trump"
+              "viewpoint": "The law is constitutional and can be applied to reduce the sentences.",
+              "held_by": "A majority of Brazil's Supreme Court justices"
             },
             {
-              "viewpoint": "Iranian officials first said Iranian air defenses hit the jet, then said American friendly fire was responsible, and now say Iran captured the rescue drone boat.",
-              "held_by": "Iranian officials and state media"
+              "viewpoint": "The law should not reduce sentences for those convicted over the coup attempt.",
+              "held_by": "President Lula"
             }
           ],
-          "framing_note": "The Wall Street Journal and France 24 lead with the US friendly-fire investigation, Al Jazeera leads with Iran's claim to have seized the drone boat, and the New York Post emphasizes Iran's shifting accounts of the incident.",
+          "framing_note": "Al Jazeera described the convictions as crimes against Brazil's democracy and noted Lula's opposition, while the South China Morning Post said the court 'moved closer' to upholding the law and described those convicted as having sought to prevent a left-wing government. The story was covered only by centrist and lean-left outlets in this set.",
           "unknowns": [
-            "What brought down the F-16",
-            "Whether Iran's claim to have seized the drone boat is accurate"
+            "How much Bolsonaro's sentence would be reduced.",
+            "Whether the court's ruling is final."
           ],
-          "why_it_matters": "The incident adds to tensions in the ongoing conflict between the United States and Iran.",
-          "narration": "The United States is investigating whether friendly fire brought down an American F-sixteen fighter jet near the Strait of Hormuz. The pilot was rescued. President Donald Trump said he is in great shape, and added that nobody knows exactly what happened to the plane. Iran has given changing accounts. Officials first said Iranian air defenses hit the jet, then blamed American friendly fire. Now Iran says it has seized the American drone boat used in the rescue, and has released video it says shows it. The incident adds to tensions in the conflict between the United States and Iran.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Strait of Hormuz",
-          "photo_query": "fighter jet over sea",
+          "why_it_matters": "The decision affects how long people convicted of plotting against Brazil's 2022 election result stay in prison, ahead of future elections in Latin America's largest country.",
+          "narration": "A majority of justices on Brazil's Supreme Court voted on Sunday to uphold a law that could shorten prison sentences for former President Jair Bolsonaro and others convicted over the twenty twenty-two coup attempt. Bolsonaro was sentenced to twenty-seven years. The measure, known as the Dosimetry Law, was passed in twenty twenty-five. It reduces some sentences and speeds the move to lighter prison conditions. President Lula opposed the law. The ruling could change how long people convicted of crimes against Brazil's democracy remain behind bars, in Latin America's largest country.",
+          "key_figure": "27 years",
+          "key_figure_label": "Bolsonaro's prison sentence",
+          "location": "Brasília",
+          "photo_query": "courthouse columns and gavel",
           "images": [
             {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-              "credit": "BBC World",
-              "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/a9eec6dd-9dd3-437e-a3df-63dcd17160f6_b9a9113e.jpg?itok=vr1Mo6lU&v=1796580796",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
               "kind": "news"
             },
             {
-              "url": "https://images.wsj.net/im-37745699?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
-              "kind": "news"
-            },
-            {
-              "url": "https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1280/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/a9eec6dd-9dd3-437e-a3df-63dcd17160f6_b9a9113e.jpg?itok=vr1Mo6lU&v=1796580796",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
             "kind": "news"
           },
           "coverage": {
             "left": 1,
-            "center": 3,
-            "right": 1
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+              "published": "2026-12-06T21:07:38+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+              "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+              "published": "2026-12-06T18:14:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Attacks on villages in Nigeria's Plateau region kill dozens",
+          "summary": "Attacks on communities across Nigeria's central Plateau region have killed at least 80 people, according to several NGOs cited by France 24 on Sunday. The BBC, citing a local group, reported dozens killed and violence spreading across at least 11 villages, with homes destroyed and residents fleeing. The region has seen recurring clashes linked to disputes over land, ethnicity and religion.",
+          "key_facts": [
+            "Violence has hit at least 11 villages in Nigeria's Plateau region.",
+            "Houses have been destroyed and residents have fled.",
+            "NGOs put the death toll at at least 80."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC cited a local group and reported 'dozens' killed, while France 24 cited several NGOs giving a toll of at least 80 and added context on land, ethnic and religious tensions; coverage is otherwise consistent.",
+          "unknowns": [
+            "The final death toll, which differs between 'dozens' and at least 80 depending on the source.",
+            "Who carried out the attacks."
+          ],
+          "why_it_matters": "Repeated violence in central Nigeria displaces families and disrupts farming communities in Africa's most populous country.",
+          "narration": "Attacks on villages in Nigeria's Plateau region have killed scores of people. Several aid groups working in the area put the death toll at no fewer than eighty on Sunday, according to France twenty-four. The BBC, citing a local group, reports violence across at least eleven villages, with houses destroyed and residents fleeing their homes. The central region has seen repeated clashes fuelled by disputes over land, ethnicity and religion. The reports did not identify who carried out the attacks. The violence is displacing families in Africa's most populous country.",
+          "key_figure": "80+",
+          "key_figure_label": "people killed, NGOs say",
+          "location": "Plateau State, Nigeria",
+          "photo_query": "rural village in Nigeria",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/2c8b92a4-f17c-11f1-96e5-39135063a4e7/w:1280/p:16x9/AP26089583023980.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
           },
           "blindspot": null,
           "sources": [
@@ -820,344 +966,234 @@
               "name": "BBC World",
               "lean": "center",
               "region": "UK",
-              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T19:04:15+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
-              "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
-              "published": "2026-12-05T23:17:00+00:00"
+              "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+              "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-06T17:18:08+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-              "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-              "published": "2026-12-06T06:15:29+00:00"
-            },
-            {
-              "name": "Al Jazeera",
-              "lean": "lean_left",
-              "region": "Middle East",
-              "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-              "published": "2026-12-06T10:23:58+00:00"
-            },
-            {
-              "name": "New York Post World",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
-              "url": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
-              "published": "2026-12-05T15:00:16+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-5",
-          "headline": "Iran's foreign minister and MI6 chief warn of volatile conflicts at Doha Forum",
-          "summary": "At the Doha Forum in Qatar, Iran's Foreign Minister Abbas Araghchi said that in the war with the US \"at any moment things can go out of control,\" as regional and international leaders voiced concern about the lack of a clear exit strategy. Araghchi also said Iran would crack down hard if protesters rise up again, weeks before the first anniversary of last year's demonstrations. The head of Britain's MI6, Blaise Metreweli, told the forum that global conflicts are merging and harder to end, named Russia and Iran as the most acute threats, and urged action on AI-enabled weapons and cyber disruption.",
-          "key_facts": [
-            "Leaders at the Doha Forum voiced concern over the lack of a clear exit strategy for the US-Iran war.",
-            "Araghchi warned the situation could go out of control at any moment.",
-            "Araghchi said Iran would crack down hard on any renewed protests.",
-            "MI6 chief Blaise Metreweli warned of a period of broad, complex cyber disruption ahead."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "The war with the US remains volatile, and Iran will respond firmly to any renewed unrest at home.",
-              "held_by": "Iranian Foreign Minister Abbas Araghchi"
-            },
-            {
-              "viewpoint": "Russia and Iran are the most acute threats to peace, conflicts are merging, and AI is being used to accelerate conflict even as it offers life-enhancing potential.",
-              "held_by": "MI6 chief Blaise Metreweli"
-            },
-            {
-              "viewpoint": "There is no clear exit strategy for the US-Iran war.",
-              "held_by": "Regional and international leaders at the forum"
-            }
-          ],
-          "framing_note": "France 24 focuses on Iran's warning about the war, the Wall Street Journal on Araghchi's threat against protesters, DW and the New York Post on the MI6 chief's AI and cyber warnings, and the New York Times on her view that conflicts are merging.",
-          "unknowns": [
-            "Whether any diplomatic initiative toward ending the US-Iran war emerged from the forum"
-          ],
-          "why_it_matters": "Warnings from senior officials signal continued risk of escalation in the Gulf and of cyber disruption that could affect governments, businesses and the public.",
-          "narration": "At the Doha Forum in Qatar, officials warned that current conflicts could spiral. Iran's foreign minister, Abbas Araghchi, said the war with the United States remains volatile, and that things could go out of control at any moment. Regional and international leaders voiced concern about the lack of a clear exit strategy. Araghchi also said Iran would crack down hard if protesters rise up again. Britain's spy chief, Blaise Metreweli of MI6, said conflicts are merging and harder to end. She named Russia and Iran as the most acute threats, and urged action on AI-driven weapons and cyber disruption.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Doha",
-          "photo_query": "conference hall delegates",
-          "images": [
-            {
-              "url": "https://images.wsj.net/im-08833118?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
-              "kind": "news"
-            },
-            {
-              "url": "https://s.france24.com/media/display/66be1b48-f156-11f1-9c65-6f4f4903fd92/w:1280/p:16x9/EN-20261206-080739-080922-CS.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-              "kind": "news"
-            },
-            {
-              "url": "https://static.dw.com/image/80149608_6.jpg",
-              "credit": "DW World",
-              "article_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.wsj.net/im-08833118?width=1280",
-            "credit": "WSJ World",
-            "article_url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 3,
-            "right": 1
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says",
-              "url": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
-              "published": "2026-12-05T16:22:00+00:00"
-            },
-            {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
-              "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-              "published": "2026-12-06T09:47:29+00:00"
-            },
-            {
-              "name": "DW World",
-              "lean": "center",
-              "region": "EU",
-              "title": "'Act now' on AI weapons threat, warns UK spy chief",
-              "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
-              "published": "2026-12-05T13:45:00+00:00"
-            },
-            {
-              "name": "NYT World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-              "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-              "published": "2026-12-05T23:31:49+00:00"
-            },
-            {
-              "name": "New York Post World",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "British spy chief warns of AI’s ‘catastrophic risks’ and widespread cyber disruption ahead",
-              "url": "https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/",
-              "published": "2026-12-05T18:22:57+00:00"
+              "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+              "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+              "published": "2026-12-06T14:16:23+00:00"
             }
           ]
         },
         {
           "id": "world-6",
-          "headline": "Marine Le Pen meets Giorgia Meloni in Rome to discuss European alliances",
-          "summary": "French presidential candidate Marine Le Pen is meeting Italian Prime Minister Giorgia Meloni in Rome on Sunday and is due to address the annual gathering of Meloni's Brothers of Italy party. France 24 describes Le Pen as the frontrunner in France's presidential election and says she is seeking alliances in Europe in case she wins. The two leaders have key differences over the EU, NATO and the war in Ukraine.",
+          "headline": "Gambia's Adama Barrow wins third presidential term",
+          "summary": "Gambia's electoral commission declared President Adama Barrow the winner of the presidential election, giving him a third term. Al Jazeera reports he won 39 percent of the vote, narrowly defeating main rival and former vice-president Ousainou Darboe. Barrow first took office in 2017, ending Yahya Jammeh's 22-year rule, and the vote took place amid concerns over prices, unemployment, electricity supply and irregular migration.",
           "key_facts": [
-            "Le Pen meets Meloni in Rome on Sunday.",
-            "Le Pen is due to address the Brothers of Italy party gathering.",
-            "The two leaders differ on the EU, NATO and the war in Ukraine."
+            "Barrow won a third term, according to the electoral commission.",
+            "He received 39 percent of the vote, per Al Jazeera.",
+            "His main rival was former vice-president Ousainou Darboe.",
+            "Barrow first took office in 2017, ending Yahya Jammeh's 22-year rule."
           ],
           "perspectives": [],
-          "framing_note": "France 24 describes Le Pen as both the election frontrunner and far-right and emphasizes the policy differences between the two, while Al Jazeera frames the meeting as a significant thaw in relations.",
+          "framing_note": "The NYT highlighted that Barrow once pledged to be a transitional leader; DW and France 24 emphasized economic concerns such as inflation, unemployment and electricity; the BBC stressed the narrow margin. Outlets spell the rival's name differently, as Ousainu or Ousainou.",
           "unknowns": [
-            "Whether the meeting produces any formal agreement or joint position",
-            "How the two will address their differences on Ukraine and NATO"
+            "Whether the opposition will accept the result.",
+            "The exact margin of victory over Darboe."
           ],
-          "why_it_matters": "Closer ties between Le Pen and Meloni could shape cooperation among like-minded parties in the EU ahead of France's presidential election.",
-          "narration": "French presidential candidate Marine Le Pen is in Rome on Sunday to meet Italian Prime Minister Giorgia Meloni. Le Pen is due to address the annual gathering of Meloni's party, Brothers of Italy. France twenty-four describes Le Pen as the frontrunner in France's presidential race, and says she is looking for allies in Europe in case she wins. The two leaders still differ on the European Union, NATO and the war in Ukraine. Al Jazeera calls the meeting a significant thaw between them. Closer ties could shape how like-minded parties cooperate inside the European Union.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Rome",
-          "photo_query": "Rome Colosseum skyline",
+          "why_it_matters": "The outcome determines who leads the response to rising prices, unemployment and power shortages in the small West African country.",
+          "narration": "Gambian President Adama Barrow has won a third term, according to the country's electoral commission. Al Jazeera reports he took thirty-nine percent of the vote, narrowly defeating his main rival and former vice-president, Ousainou Darboe. Barrow first took office in twenty seventeen, ending Yahya Jammeh's twenty-two-year rule. The New York Times notes he once said he would be a transitional leader. The vote took place amid voter concern over rising prices, unemployment, unreliable electricity and irregular migration. Results came after a count of marbles, the method Gambians use to vote.",
+          "key_figure": "39%",
+          "key_figure_label": "Barrow's vote share",
+          "location": "Gambia",
+          "photo_query": "ballot box at polling station",
           "images": [
             {
-              "url": "https://s.france24.com/media/display/28d5d034-f159-11f1-9a52-bb901a9e300d/w:1280/p:16x9/EN-20261206-090708-091537-CS.jpg",
-              "credit": "France 24",
-              "article_url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
               "kind": "news"
             },
             {
-              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440",
-              "credit": "Al Jazeera",
-              "article_url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+              "url": "https://static.dw.com/image/80150888_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1280/p:16x9/AP26339484694677.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://s.france24.com/media/display/28d5d034-f159-11f1-9a52-bb901a9e300d/w:1280/p:16x9/EN-20261206-090708-091537-CS.jpg",
-            "credit": "France 24",
-            "article_url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
+            "left": 2,
             "center": 3,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "France 24",
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gambian president wins third term in tight election",
+              "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-06T18:53:33+00:00"
+            },
+            {
+              "name": "DW World",
               "lean": "center",
               "region": "EU",
-              "title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
-              "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
-              "published": "2026-12-06T10:35:23+00:00"
+              "title": "Barrow seeking third term in Gambia's presidential election",
+              "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-06T05:56:00+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "France's Le Pen meets Meloni with eye on new European alliances",
-              "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-              "published": "2026-12-06T10:16:44+00:00"
+              "title": "Incumbent Gambian President Barrow secures third term after marble count",
+              "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+              "published": "2026-12-06T16:07:15+00:00"
             },
             {
-              "name": "France 24",
-              "lean": "center",
-              "region": "EU",
-              "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
-              "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
-              "published": "2026-12-06T06:23:21+00:00"
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+              "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+              "published": "2026-12-06T21:15:58+00:00"
             },
             {
               "name": "Al Jazeera",
               "lean": "lean_left",
               "region": "Middle East",
-              "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-              "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-              "published": "2026-12-06T10:52:20+00:00"
+              "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+              "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+              "published": "2026-12-06T21:19:03+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-        "credit": "BBC World",
-        "article_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "url": "https://images.wsj.net/im-69849222?width=1280",
+        "credit": "WSJ World",
+        "article_url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
         "kind": "news"
       }
     },
     {
       "id": "tech",
       "title": "Tech & Science",
-      "overview": "New since the earlier edition: President Trump has signed a permitting reform law expected to reshape US energy and infrastructure building, and researchers report that one in four videos TikTok recommended broke its own safety rules. Nvidia chief executive Jensen Huang now faces a House Intelligence Committee hearing, used booksellers suspect unusual orders are feeding AI training, the UK records an unusually warm year and an AI chatbot modelled on a real person draws tens of millions of views.",
-      "intro_narration": "In tech and science: a new US permitting law, research on what TikTok shows teenagers, a fresh hearing for Nvidia's chief, AI and used books, Britain's unusual weather year, and a viral chatbot.",
+      "overview": "Artificial intelligence and security dominate the day, with OpenAI and Anthropic saying they found weaknesses in internet cryptography, Britain's MI6 chief warning about AI and weapons, and DoorDash saying hackers used AI tools in a data breach. A US official said China tested a new type of space weapon, YouTube moved to stop paying out on AI-generated music, and researchers reported a mechanism behind mutations found in about one in five cancers.",
+      "intro_narration": "In tech and science: AI firms report flaws in internet encryption, a US official says China tested a new space weapon, MI6 warns on AI, plus DoorDash, YouTube and cancer research.",
       "stories": [
         {
           "id": "tech-1",
-          "headline": "Trump signs permitting reform law aimed at speeding US energy and infrastructure projects",
-          "summary": "President Trump has signed into law the Bipartisan American Affordability and Jobs Act, a permitting reform bill intended to speed up the buildout of US infrastructure. According to The Hill, the law is expected over the next several years to increase infrastructure investment, reduce electricity bills and lower US emissions, while also loosening environmental protections.",
+          "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography and told US government",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underpins internet security. The companies said they immediately disclosed the flaws to the US government, with the BBC reporting the disclosure went to the National Security Agency. The firms acknowledged they were the 'frontier SI companies' referred to in a recent US encryption warning.",
           "key_facts": [
-            "President Trump signed the permitting reform bill into law.",
-            "The law is called the Bipartisan American Affordability and Jobs Act.",
-            "It seeks to speed up the buildout of US infrastructure.",
-            "It loosens some environmental protections."
+            "OpenAI and Anthropic issued a joint statement.",
+            "Each company says it separately identified weaknesses in cryptographic systems.",
+            "The companies say they disclosed the weaknesses to the US government.",
+            "The firms say their findings prompted a US encryption warning."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Faster permitting will increase infrastructure investment, lower electricity bills and reduce emissions by allowing projects to be built more quickly.",
-              "held_by": "Backers of the law, as described in The Hill's coverage"
-            },
-            {
-              "viewpoint": "The gains come with a loosening of environmental protections, which is a cost that needs to be weighed against faster construction.",
-              "held_by": "Those focused on environmental safeguards, as reflected in The Hill's coverage"
-            }
-          ],
-          "framing_note": "Only The Hill covered the law in this set; its headline quotes the description 'potentially revolutionary' while the excerpt also notes the loosening of environmental protections.",
+          "perspectives": [],
+          "framing_note": "The BBC emphasized that the discovery prompted a US encryption warning and named the National Security Agency as the recipient, while The Verge stressed that the flaws are 'baked into the mathematics' of current cryptographic systems.",
           "unknowns": [
-            "How large the effects on electricity bills and emissions will be, and over what timeframe.",
-            "Which specific environmental protections are loosened and by how much."
+            "The specific nature of the weaknesses has not been made public.",
+            "Whether the weaknesses have been exploited or patched is not stated.",
+            "What steps the US government is taking in response is not detailed."
           ],
-          "why_it_matters": "The law could change how quickly power lines, plants and other projects are approved, with possible effects on household energy bills and environmental oversight.",
-          "narration": "President Trump has signed a permitting reform law that could change how energy and infrastructure projects get built in the United States. It is called the Bipartisan American Affordability and Jobs Act. According to reporting by The Hill, the law aims to speed up the buildout of the nation's infrastructure. The Hill reports it is expected, over several years, to raise investment, cut electricity bills and lower emissions. It also loosens some environmental protections, a trade-off at the center of the debate. How quickly the effects arrive, and how large they turn out to be, remains to be seen.",
+          "why_it_matters": "Cryptography protects online banking, messaging and commerce, so weaknesses in it could affect the security of services used by most people and businesses.",
+          "narration": "Two of the biggest artificial intelligence companies say they found flaws in the math that protects the internet. OpenAI and Anthropic said in a joint statement that each had separately identified weaknesses in the cryptography behind online security. They say they disclosed the problems right away to the United States government, and the BBC reports that included the National Security Agency. The firms also confirmed they were the companies referred to in a recent US warning about encryption. Details of the weaknesses have not been made public. Encryption protects banking, messaging and shopping online, so any flaw could affect nearly everyone.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "United States",
-          "photo_query": "electricity transmission lines landscape",
+          "location": "Global",
+          "photo_query": "padlock on computer keyboard",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_120326ap01_w.jpg?w=1280",
-              "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_120326ap01_w.jpg?w=1280",
-            "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
+            "left": 1,
             "center": 1,
             "right": 0
           },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "The Hill Technology",
+              "name": "BBC Technology",
               "lean": "center",
+              "region": "UK",
+              "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+              "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-05T20:56:26+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
               "region": "US",
-              "title": "'Potentially revolutionary': New permitting reform law could reshape US energy landscape",
-              "url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
-              "published": "2026-12-06T11:00:00+00:00"
+              "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+              "published": "2026-12-05T19:49:32+00:00"
             }
           ]
         },
         {
           "id": "tech-2",
-          "headline": "Researchers say one in four videos TikTok recommended broke its own safety policies",
-          "summary": "Researchers examining TikTok's recommendation system say one in four recommended videos violated the platform's own safety policies, Ars Technica reports. The coverage describes how the algorithm can draw teenagers with insecurities into an increasingly narrow stream of related content.",
+          "headline": "US official says China tested a new type of space weapon",
+          "summary": "A US official said China has tested a new kind of space weapon that no other country, including the United States, has, according to Ars Technica. The official was quoted as saying 'China appears to have done something the United States has not done.' The available excerpt does not describe the weapon or when the test occurred.",
           "key_facts": [
-            "Researchers studied videos recommended by TikTok.",
-            "They say one in four recommended videos violated TikTok's own safety policies.",
-            "The research focuses on how recommendations interact with teenage insecurity."
+            "A US official made the claim about a Chinese space weapon test.",
+            "The official said the capability is one the United States does not have.",
+            "The report was carried by Ars Technica."
           ],
           "perspectives": [],
-          "framing_note": "Only Ars Technica covered the research in this set; its headline describes an 'algorithmic rabbit hole'. No response from TikTok appears in the excerpt.",
+          "framing_note": "Only Ars Technica, a lean-left outlet, covered this story among the supplied articles; its headline frames the weapon as something 'nobody else has.'",
           "unknowns": [
-            "TikTok's response to the findings.",
-            "The study's methods, sample size and who conducted it."
+            "What the weapon is and what it does.",
+            "When and where the test took place.",
+            "The identity of the US official.",
+            "Whether China has responded to the claim."
           ],
-          "why_it_matters": "The findings feed into ongoing debate among parents, platforms and regulators over how social media recommendations affect young users.",
-          "narration": "New research looks at what TikTok recommends to teenagers. Researchers say that one in four videos the app recommended broke TikTok's own safety policies. According to Ars Technica's report on the study, the recommendations can draw young users who are struggling with insecurities into a narrowing stream of similar content, often described as a rabbit hole. The coverage does not include a response from TikTok, and details of how the study was carried out were not in the reporting. The findings add to a wider debate over how social media platforms protect younger users, and what regulators may ask of them.",
-          "key_figure": "1 in 4",
-          "key_figure_label": "recommended videos breaching policy",
-          "location": null,
-          "photo_query": "teenager scrolling smartphone",
+          "why_it_matters": "Satellites support navigation, communications and weather services, so new weapons capabilities in orbit could affect military planning and international arms control discussions.",
+          "narration": "A United States official says China has tested a new kind of space weapon that no other country has. Quoted by Ars Technica, the official said, China appears to have done something the United States has not done. The report did not make clear what the weapon does, when the test took place, or how it was detected. The available report does not include a response from Beijing, and other outlets have not yet reported the claim. Satellites support navigation, communications and weather forecasting, so new weapons in orbit could shape military planning and arms control talks.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "China",
+          "photo_query": "satellite orbiting Earth",
           "images": [
             {
-              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
               "credit": "Ars Technica",
-              "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+              "article_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
             "credit": "Ars Technica",
-            "article_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+            "article_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
             "kind": "news"
           },
           "coverage": {
@@ -1171,137 +1207,151 @@
               "name": "Ars Technica",
               "lean": "lean_left",
               "region": "US",
-              "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-              "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-              "published": "2026-12-05T12:00:40+00:00"
+              "title": "US official: China tested a new kind of space weapon nobody else has",
+              "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+              "published": "2026-12-05T20:24:32+00:00"
             }
           ]
         },
         {
           "id": "tech-3",
-          "headline": "Nvidia's Jensen Huang to testify before House Intelligence Committee after closed-door testimony released",
-          "summary": "New since the earlier edition: Nvidia chief executive Jensen Huang is set to testify before the House Intelligence Committee next week, with chair Rick Crawford saying the American people deserve transparency. The announcement follows the release of Huang's earlier closed-door testimony to a House panel, in which, according to The New York Times, he said he met a woman linked to Chinese intelligence after joining President Trump on a trip to China in May. The Hill reports that the questioning drew sharply different reactions from lawmakers and the tech community.",
+          "headline": "MI6 chief warns AI could speed access to weapons, calls for crisis hotlines with China",
+          "summary": "Blaise Metreweli, chief of the UK's MI6 intelligence service, warned of 'potentially catastrophic risks' from artificial intelligence. Metreweli said AI 'might accelerate access to the development of chemical, biological or autonomous weapons' and called for crisis hotlines with China.",
           "key_facts": [
-            "Jensen Huang is scheduled to testify before the House Intelligence Committee next week.",
-            "Committee chair Rick Crawford said the American people deserve transparency.",
-            "Huang's earlier closed-door testimony before a House panel has been released.",
-            "Huang told lawmakers he met a woman linked to Chinese intelligence after a May trip to China with President Trump."
+            "MI6 chief Blaise Metreweli warned of 'potentially catastrophic risks' from AI.",
+            "Metreweli said AI might accelerate access to chemical, biological or autonomous weapons development.",
+            "Metreweli called for crisis hotlines with China."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "The matter raises national security questions and lawmakers are owed full answers; the earlier session left more questions than answers.",
-              "held_by": "Committee chair Rick Crawford and other House lawmakers"
-            },
-            {
-              "viewpoint": "Huang retains strong backing, and the congressional grilling has only reinforced his support.",
-              "held_by": "Members of the Silicon Valley tech community, according to The Hill"
-            }
-          ],
-          "framing_note": "The Hill describes Huang as 'embattled' and refers to 'a suspected Chinese spy' and a 'scandal surrounding his extramarital affairs', while The New York Times uses 'a woman linked to Chinese intelligence' and focuses on the timing of their meeting relative to the May trip.",
+          "perspectives": [],
+          "framing_note": "Only Fox News, a right-leaning outlet, covered this among the supplied articles, leading with the weapons warning and the call for hotlines with China.",
           "unknowns": [
-            "What new questions the Intelligence Committee will raise at next week's hearing.",
-            "The full nature and extent of the woman's links to Chinese intelligence."
+            "Whether the UK government has adopted or will pursue the hotline proposal.",
+            "Whether China has responded."
           ],
-          "why_it_matters": "The hearings could influence how Congress approaches national security oversight of leading technology companies and their executives.",
-          "narration": "Nvidia's chief executive, Jensen Huang, is due to testify before the House Intelligence Committee next week. Committee chair Rick Crawford said the American people deserve transparency. The hearing follows the release of Huang's earlier closed-door testimony, in which, The New York Times reports, he told lawmakers he met a woman linked to Chinese intelligence after joining President Trump on a trip to China in May. Lawmakers say that session left more questions than answers. The Hill reports that many in Silicon Valley have rallied behind him. The outcome could shape how Congress handles national security questions around major tech firms.",
+          "why_it_matters": "A senior intelligence official calling for crisis channels with China on AI could inform how governments approach AI safety rules and international coordination.",
+          "narration": "The head of Britain's foreign intelligence service has warned of what were described as potentially catastrophic risks from artificial intelligence. Blaise Metreweli, chief of MI six, said A I might accelerate access to the development of chemical, biological or autonomous weapons. Metreweli also called for crisis hotlines with China to manage those dangers. The remarks were reported by Fox News. It is not yet clear whether the British government will formally pursue the idea, or how China might respond. The warning adds to a wider debate among governments about how to limit the risks of advanced A I.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "Washington",
-          "photo_query": "US Capitol building exterior",
+          "location": "United Kingdom",
+          "photo_query": "London skyline at dusk",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=1280",
-              "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
-              "kind": "news"
-            },
-            {
-              "url": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg",
-              "credit": "NYT Technology",
-              "article_url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blaise-metreweli-mi6-doha-forum.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=1280",
-            "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blaise-metreweli-mi6-doha-forum.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 3,
-            "right": 0
+            "left": 0,
+            "center": 0,
+            "right": 1
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
             {
-              "name": "The Hill Technology",
-              "lean": "center",
+              "name": "Fox News Tech",
+              "lean": "right",
               "region": "US",
-              "title": "Huang set to appear before House Intelligence Committee",
-              "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
-              "published": "2026-12-05T17:29:15+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "5 new details from Huang's closed-door House hearing",
-              "url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
-              "published": "2026-12-05T14:27:55+00:00"
-            },
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Jensen Huang divides Silicon Valley from Congress",
-              "url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
-              "published": "2026-12-05T11:00:00+00:00"
-            },
-            {
-              "name": "NYT Technology",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-              "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-              "published": "2026-12-05T13:08:28+00:00"
+              "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+              "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+              "published": "2026-12-05T19:53:09+00:00"
             }
           ]
         },
         {
           "id": "tech-4",
-          "headline": "Used booksellers see unusual bulk orders, with some suspecting AI training use",
-          "summary": "Used booksellers are receiving unusual orders that have helped some stay in business, The New York Times reports. Some sellers suspect the books are being bought to train artificial intelligence models, which they regard as a threat to their livelihoods.",
+          "headline": "DoorDash says hackers used AI tools to access customer contact information",
+          "summary": "DoorDash says hackers used artificial intelligence tools to access customer contact information, Fox News reported. Security experts quoted in the coverage warned the stolen data could be used in convincing phishing scams targeting DoorDash users.",
           "key_facts": [
-            "Used booksellers are receiving unusual orders.",
-            "The orders have been a financial windfall for some sellers.",
-            "Some sellers suspect the books are being used to train AI models."
+            "DoorDash disclosed a data breach.",
+            "The company says hackers used AI tools in the attack.",
+            "Customer contact information was accessed.",
+            "Experts warn of phishing scams using the data."
           ],
           "perspectives": [],
-          "framing_note": "Only The New York Times covered this in the set; it presents the suspicion about AI training as a question raised by sellers rather than a confirmed fact.",
+          "framing_note": "Only Fox News, a right-leaning outlet, covered the breach among the supplied articles, emphasizing the role of AI and the risk of follow-on phishing.",
           "unknowns": [
-            "Who is placing the orders.",
-            "Whether the books are in fact being used for AI training."
+            "How many customers were affected.",
+            "Exactly which data fields were exposed.",
+            "How the AI tools were used in the attack."
           ],
-          "why_it_matters": "The story touches on how AI developers obtain training material and whether those who supply or create it share in the benefits.",
-          "narration": "Used booksellers are receiving unusual orders that are helping some of them stay afloat. The New York Times reports that the orders have been a windfall for sellers. But some of those sellers suspect the books are being bought to train artificial intelligence models, technology they see as a threat to their own livelihoods. Who is placing the orders, and for what purpose, has not been confirmed in the reporting. The story touches a wider question about how artificial intelligence companies gather the material their systems learn from, and who benefits along the way.",
+          "why_it_matters": "Customers whose contact details were exposed may face more targeted scam attempts, and the case adds to concern about AI being used in cyberattacks.",
+          "narration": "DoorDash says hackers used artificial intelligence tools to break into its systems and access customer contact information. Security experts warn the stolen details could be used to craft convincing phishing scams. Those are messages that pretend to come from trusted sources to trick people into handing over passwords or money. It is not yet known how many customers were affected or exactly which data was taken. The breach was reported by Fox News. The case adds to concerns that A I is making cyberattacks easier, and DoorDash users may face more targeted scam attempts in the weeks ahead.",
           "key_figure": null,
           "key_figure_label": null,
           "location": null,
-          "photo_query": "used bookstore shelves",
+          "photo_query": "smartphone with phishing email",
           "images": [
             {
-              "url": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
-              "credit": "NYT Technology",
-              "article_url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
-            "credit": "NYT Technology",
-            "article_url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "DoorDash data breach exposes personal info in AI attack",
+              "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+              "published": "2026-12-06T15:09:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "YouTube stops paying out on AI-generated music and adds voice imitation detection",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms, according to The Verge. The move follows steps by streaming services Tidal and Deezer to remove most fully AI-generated music from their royalty pools. YouTube is also launching a likeness detection tool to flag AI imitations of artists' voices, extending detection it already offered for videos.",
+          "key_facts": [
+            "YouTube is demonetizing AI-generated music across its platforms.",
+            "Tidal and Deezer have previously removed most fully AI-generated music from royalty pools.",
+            "YouTube is launching a tool to detect AI imitations of artists' voices."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Verge, a lean-left outlet, covered this among the supplied articles, placing it in the context of similar moves by other streaming services.",
+          "unknowns": [
+            "How YouTube will define AI-generated music, including tracks mixing human and AI work.",
+            "When the change takes full effect."
+          ],
+          "why_it_matters": "The change affects how revenue flows to musicians and creators who use or compete with AI-generated music.",
+          "narration": "YouTube is cutting off advertising income for music generated by artificial intelligence across its platforms. The move follows similar steps by the streaming services Tidal and Deezer, which have removed most fully A I generated music from their royalty pools. YouTube is also launching a tool to detect A I imitations of artists' voices, expanding the likeness detection it already offers for videos. The available reporting does not explain how YouTube will define A I music or treat tracks that mix human and machine work. The change affects how money flows to musicians and creators who post music on the platform.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "music producer studio headphones",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
             "kind": "news"
           },
           "coverage": {
@@ -1312,107 +1362,49 @@
           "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
             {
-              "name": "NYT Technology",
+              "name": "The Verge",
               "lean": "lean_left",
               "region": "US",
-              "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-              "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-              "published": "2026-12-05T13:49:59+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-5",
-          "headline": "UK records an unusually warm year despite colder-than-average November",
-          "summary": "The BBC reports that 2026 has been an extraordinary year for UK weather, with temperatures for most of the year much higher than normal. November was the first colder-than-average month since January. Separately, the BBC reports that the strongest El Niño on record is helping drive weather extremes around the world.",
-          "key_facts": [
-            "Temperatures in the UK were much higher than normal for most of 2026.",
-            "November was the first colder-than-average month since January.",
-            "The BBC reports the strongest El Niño on record is contributing to global weather extremes."
-          ],
-          "perspectives": [],
-          "framing_note": "Only the BBC covered the UK weather year in this set; coverage is descriptive and consistent across its two related reports.",
-          "unknowns": [
-            "Whether 2026 will set an annual temperature record for the UK once December is counted."
-          ],
-          "why_it_matters": "A persistently warm year can affect energy demand, farming and wildlife across the UK.",
-          "narration": "Twenty twenty-six has been described by the BBC as an extraordinary year for weather in the United Kingdom. November was colder than average, the first month to be so since January. But for most of the year, temperatures ran much higher than normal. The figures come as the BBC also reports that the strongest El Niño on record is helping to drive extremes of weather around the world, from floods to wildfires. Whether the full year sets a record will depend on December. Unusual warmth can affect energy demand, farming and wildlife.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "United Kingdom",
-          "photo_query": "British countryside sunny field",
-          "images": [
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
-              "credit": "BBC Science",
-              "article_url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
-            "credit": "BBC Science",
-            "article_url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "BBC Science",
-              "lean": "center",
-              "region": "UK",
-              "title": "'An extraordinary year' for UK weather",
-              "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-06T06:25:01+00:00"
-            },
-            {
-              "name": "BBC Science",
-              "lean": "center",
-              "region": "UK",
-              "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-              "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T10:09:33+00:00"
+              "title": "YouTube is demonetizing AI music",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+              "published": "2026-12-06T16:21:15+00:00"
             }
           ]
         },
         {
           "id": "tech-6",
-          "headline": "AI chatbot modelled on a real person draws more than 70 million views",
-          "summary": "An AI chatbot modelled on a real person has gone viral, with some clips of its interactions viewed more than 70 million times, the BBC reports. The broadcaster profiled the person on whom the chatbot is based.",
+          "headline": "Researchers identify mechanism behind mutations found in about one in five cancers",
+          "summary": "Researchers have identified a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers, ScienceDaily reported. The mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these effects in animal models.",
           "key_facts": [
-            "An AI chatbot modelled on a real person has gone viral.",
-            "Some clips of its interactions have been viewed more than 70 million times.",
-            "The BBC spoke to the person behind the chatbot."
+            "The mutations are found in roughly one in five human cancers.",
+            "They allow a protein to reorganize DNA's physical structure.",
+            "Removing the protein reversed harmful effects in animal models."
           ],
           "perspectives": [],
-          "framing_note": "Only the BBC covered this in the set, framing it as a profile of the person behind the chatbot.",
+          "framing_note": "Only ScienceDaily covered this among the supplied articles; its headline describes the mechanism as a shared 'hidden weakness.'",
           "unknowns": [
-            "Who built the chatbot and on which platform it runs.",
-            "Whether the person consented to or controls the chatbot."
+            "Whether the findings will hold in humans.",
+            "Which cancer types are most affected.",
+            "Whether a treatment targeting the protein can be developed."
           ],
-          "why_it_matters": "The case shows how quickly AI imitations of real people can reach very large audiences.",
-          "narration": "An artificial intelligence chatbot built to imitate a real person has gone viral online. The BBC reports that some clips of people interacting with it have been viewed more than seventy million times. The broadcaster spoke to the person the chatbot is modelled on. Details such as who built it and which platform hosts it were not included in the summary of the coverage. The case shows how quickly artificial intelligence versions of real people can reach huge audiences, and it adds to an ongoing discussion about how a person's likeness is used in the technology.",
-          "key_figure": "70m+",
-          "key_figure_label": "views of chatbot clips",
+          "why_it_matters": "Because the mutations are common across cancers, the mechanism could become a target for future treatments, though results so far come from animal models.",
+          "narration": "Researchers say they have found a hidden mechanism behind genetic mutations seen in roughly one in five human cancers. According to ScienceDaily, the mutations allow a protein to reorganize the physical structure of DNA. That changes which genes are active and speeds up the growth of cancer cells. When the protein was removed in animal models, the harmful effects were reversed. The approach has not been tested in people, and any treatment would require further research. Because the mutations are so common, the finding could point researchers toward new therapies for many kinds of cancer.",
+          "key_figure": "1 in 5",
+          "key_figure_label": "cancers with these mutations",
           "location": null,
-          "photo_query": "chat app on phone screen",
+          "photo_query": "laboratory researcher with microscope",
           "images": [
             {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
-              "credit": "BBC Technology",
-              "article_url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
-            "credit": "BBC Technology",
-            "article_url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
             "kind": "news"
           },
           "coverage": {
@@ -1423,26 +1415,26 @@
           "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
             {
-              "name": "BBC Technology",
+              "name": "ScienceDaily",
               "lean": "center",
-              "region": "UK",
-              "title": "Meet the face behind a viral AI chatbot",
-              "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-05T07:48:33+00:00"
+              "region": "US",
+              "title": "One in five cancers may share the same hidden weakness",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+              "published": "2026-12-06T12:31:54+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_120326ap01_w.jpg?w=1280",
-        "credit": "The Hill Technology",
-        "article_url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+        "credit": "BBC Technology",
+        "article_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
         "kind": "news"
       }
     }
   ],
   "diagnostics": {
-    "articles_considered": 204,
+    "articles_considered": 220,
     "failed_sources": {},
     "skipped_topics": {}
   }
