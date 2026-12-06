@@ -1,4 +1,4 @@
-"""Keep the audio of recent editions on the website.
+"""Keep the audio and illustrations of recent editions on the website.
 
 Each deploy replaces the whole site, and audio is never committed to the repository,
 so older editions would lose their voice-over. Before deploying, this copies the
@@ -28,11 +28,19 @@ def default_base_url() -> str | None:
     return f"https://{owner.lower()}.github.io/{name}"
 
 
-def audio_paths(edition: dict) -> list[str]:
+def asset_paths(edition: dict) -> list[str]:
+    """Audio clips and our own images (AI illustrations) that live on this website."""
     clips = [t.get("intro_audio") for t in edition.get("topics", [])]
     clips += [s.get("audio") for t in edition.get("topics", []) for s in t.get("stories", [])]
     clips.append(edition.get("outro_audio"))
-    return [c["url"] for c in clips if c and c.get("url")]
+    paths = [c["url"] for c in clips if c and c.get("url")]
+    for topic in edition.get("topics", []):
+        for story in topic.get("stories", []):
+            for image in story.get("images") or []:
+                url = image.get("url", "")
+                if url and not url.startswith(("http://", "https://")) and url not in paths:
+                    paths.append(url)
+    return paths
 
 
 def carry_over(site: Path, base_url: str, keep: int, get=httpx.get) -> list[str]:
@@ -50,7 +58,7 @@ def carry_over(site: Path, base_url: str, keep: int, get=httpx.get) -> list[str]
                 continue
             edition = resp.json()
             files = {}
-            for path in audio_paths(edition):
+            for path in asset_paths(edition):
                 audio = get(f"{base_url}/{path}", timeout=30)
                 if audio.status_code != 200:
                     raise ValueError(f"missing {path}")

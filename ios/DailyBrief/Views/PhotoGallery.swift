@@ -81,7 +81,7 @@ struct StoryGallery: View {
 
     private func run() async {
         for photo in photos where loaded[photo.url] == nil {
-            guard let url = URL(string: photo.url) else { continue }
+            guard let url = photo.resolvedURL else { continue }
             if let image = ImageLoader.shared.cached(url) {
                 loaded[photo.url] = image
             } else if let image = await ImageLoader.shared.load(url) {

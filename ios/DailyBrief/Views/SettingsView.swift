@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 
 /// Reader settings: listening, captions, photos, topics, saved stories and app info.
@@ -5,6 +6,7 @@ struct SettingsView: View {
     let topics: [Topic]
 
     @Environment(SavedStore.self) private var saved
+    @Environment(SubscriptionStore.self) private var subscriptions
     @Environment(\.dismiss) private var dismiss
 
     @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
@@ -15,10 +17,41 @@ struct SettingsView: View {
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
 
     @State private var confirmingClear = false
+    @State private var showingPaywall = false
+    @State private var showingManage = false
+    @State private var restoring = false
 
     var body: some View {
         NavigationStack {
             Form {
+                Section {
+                    if subscriptions.isPremium {
+                        Label("Premium is active", systemImage: "checkmark.seal.fill")
+                            .foregroundStyle(.green)
+                        Button("Manage subscription") { showingManage = true }
+                    } else {
+                        Button {
+                            showingPaywall = true
+                        } label: {
+                            Label("Get Daily Brief Premium", systemImage: "sparkles")
+                        }
+                        Button(restoring ? "Restoring…" : "Restore purchases") {
+                            restoring = true
+                            Task {
+                                await subscriptions.restore()
+                                restoring = false
+                            }
+                        }
+                        .disabled(restoring)
+                    }
+                } header: {
+                    Text("Daily Brief Premium")
+                } footer: {
+                    if !subscriptions.isPremium {
+                        Text("Earlier editions, unlimited saved stories and choosing your topics.")
+                    }
+                }
+
                 Section {
                     Picker("Reading speed", selection: $speed) {
                         ForEach(ReaderSettings.speeds, id: \.self) { value in
@@ -55,7 +88,10 @@ struct SettingsView: View {
                     Section {
                         ForEach(topics) { topic in
                             Toggle(topic.title, isOn: topicBinding(topic.id))
-                                .disabled(isLastVisible(topic.id))
+                                .disabled(!subscriptions.isPremium || isLastVisible(topic.id))
+                        }
+                        if !subscriptions.isPremium {
+                            Button("Choose topics with Premium") { showingPaywall = true }
                         }
                     } header: {
                         Text("Topics")
@@ -72,7 +108,8 @@ struct SettingsView: View {
 
                 Section("About") {
                     LabeledContent("Version", value: Self.version)
-                    Link("Privacy policy", destination: URL(string: "https://jamiejilisen-jpg.github.io/daily-brief/privacy.html")!)
+                    Link("Privacy policy", destination: AppConfig.privacyURL)
+                    Link("Terms of Use", destination: AppConfig.termsURL)
                     Text("Send feedback through the TestFlight app: open Daily Brief there and tap Send Beta Feedback.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
@@ -85,6 +122,11 @@ struct SettingsView: View {
                     Button("Done") { dismiss() }
                 }
             }
+            .sheet(isPresented: $showingPaywall) {
+                PaywallView()
+                    .environment(subscriptions)
+            }
+            .manageSubscriptionsSheet(isPresented: $showingManage)
             .confirmationDialog("Remove all \(saved.items.count) saved stories?",
                                 isPresented: $confirmingClear, titleVisibility: .visible) {
                 Button("Remove all", role: .destructive) { saved.removeAll() }

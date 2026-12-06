@@ -47,7 +47,7 @@ private struct SavedRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            if let photo = item.story.photos.first, let url = URL(string: photo.url) {
+            if let photo = item.story.photos.first, let url = photo.resolvedURL {
                 AsyncImage(url: url) { phase in
                     if case .success(let image) = phase {
                         image.resizable().scaledToFill()

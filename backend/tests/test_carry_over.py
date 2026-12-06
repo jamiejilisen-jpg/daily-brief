@@ -26,7 +26,9 @@ def make_site(tmp_path):
 
 def remote(edition_id):
     return {"edition_id": edition_id, "topics": [{"intro_audio": {"url": f"audio/{edition_id}/intro.mp3"},
-            "stories": [{"audio": {"url": f"audio/{edition_id}/s1.mp3"}}, {"id": "no-audio"}]}],
+            "stories": [{"audio": {"url": f"audio/{edition_id}/s1.mp3"},
+                         "images": [{"url": f"images/{edition_id}/s1.jpg"}, {"url": "https://news/x.jpg"}]},
+                        {"id": "no-audio"}]}],
             "outro_audio": {"url": f"audio/{edition_id}/outro.mp3"}}
 
 
@@ -42,13 +44,15 @@ def test_copies_json_and_audio_of_recent_editions(tmp_path):
             return Resp(200, data=remote("e1"))
         if "/audio/e1/s1.mp3" in url:
             return Resp(404)  # one file missing: e1 keeps its text-only copy
-        if "/audio/" in url:
+        if "/audio/" in url or "/images/" in url:
             return Resp(200, body=b"mp3:" + url.encode())
         return Resp(404)
 
     carried = carry_over.carry_over(site, "https://x.github.io/r", keep=2, get=get)
     assert carried == ["e2"]
     assert (site / "audio/e2/s1.mp3").read_bytes() == b"mp3:https://x.github.io/r/audio/e2/s1.mp3"
+    assert (site / "images/e2/s1.jpg").exists()  # our own illustrations come along
+    assert not any("news/x.jpg" in c for c in calls)  # outside images are not copied
     assert json.loads((site / "editions/e2.json").read_text())["topics"][0]["intro_audio"]["url"] == "audio/e2/intro.mp3"
     assert json.loads((site / "editions/e1.json").read_text()) == {"edition_id": "e1", "text_only": True}
     assert not any("e0" in c for c in calls)  # keep=2 stops after two earlier editions

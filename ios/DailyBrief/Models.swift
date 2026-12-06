@@ -104,7 +104,17 @@ struct StoryImage: Codable, Hashable {
     let kind: String?
 
     var isIllustrative: Bool { kind == "stock" }
-    var creditLine: String { isIllustrative ? "Illustrative photo · \(credit)" : "Photo: \(credit)" }
+    var isAIIllustration: Bool { kind == "ai" }
+
+    var creditLine: String {
+        if isAIIllustration { return "AI illustration" }
+        return isIllustrative ? "Illustrative photo · \(credit)" : "Photo: \(credit)"
+    }
+
+    /// Full address: news photos are absolute, our own illustrations are relative to the website.
+    var resolvedURL: URL? {
+        url.hasPrefix("http") ? URL(string: url) : AppConfig.resolve(url)
+    }
 }
 
 struct Perspective: Codable, Hashable, Identifiable {

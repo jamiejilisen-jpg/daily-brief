@@ -16,6 +16,10 @@ on:
         description: "Only re-record the voices and publish the latest edition (no new news, no Claude cost)"
         type: boolean
         default: false
+      only_if_stale:
+        description: "Skip if an edition was made in the last 100 minutes (used by the external timer)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # to commit the new edition text
@@ -39,12 +43,13 @@ jobs:
         id: fresh
         env:
           EVENT: ${{ github.event_name }}
+          ONLY_IF_STALE: ${{ inputs.only_if_stale }}
         run: |
           python3 - <<'PY'
           import json, os
           from datetime import datetime, timezone
           skip = False
-          if os.environ["EVENT"] == "schedule":
+          if os.environ["EVENT"] == "schedule" or os.environ.get("ONLY_IF_STALE") == "true":
               try:
                   made = json.load(open("docs/edition.json"))["generated_at"]
                   age = (datetime.now(timezone.utc) - datetime.fromisoformat(made)).total_seconds() / 60
@@ -93,7 +98,7 @@ jobs:
           git push
 
       # Audio is published with the site but never committed, so the repo stays small.
-      - name: Generate voice-over
+      - name: Illustrations, voice-over and older editions
         if: ${{ steps.fresh.outputs.skip != 'true' }}
         working-directory: backend
         env:
@@ -104,8 +109,14 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GOOGLE_TTS_CREDENTIALS: ${{ secrets.GOOGLE_TTS_CREDENTIALS }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
         run: |
           rm -rf ../site && cp -r ../docs ../site
+          # Fill in the public contact address on the support, privacy and terms pages.
+          EMAIL="${CONTACT_EMAIL:-the address on our App Store page}"
+          sed -i "s|mailto:CONTACT_EMAIL|mailto:${CONTACT_EMAIL}|g; s|CONTACT_EMAIL|${EMAIL}|g" ../site/*.html
+          python illustrate.py --site ../site
           python tts.py --site ../site
           python carry_over.py --site ../site --keep 8
 

@@ -40,8 +40,10 @@ enum FeedItem: Identifiable, Hashable {
     case story(StoryContext)
     /// Placeholder at the bottom that loads the next earlier edition when reached.
     case loadMore
-    /// Shown when there are no earlier editions left (or the limit is reached).
+    /// Shown when there are no earlier editions left.
     case end
+    /// Shown instead of earlier editions for readers without Premium.
+    case premiumTeaser
 
     static let loadMoreID = "load-more"
 
@@ -50,6 +52,7 @@ enum FeedItem: Identifiable, Hashable {
         case .story(let context): "\(context.editionKey)/\(context.story.id)"
         case .loadMore: Self.loadMoreID
         case .end: "end"
+        case .premiumTeaser: "premium"
         }
     }
 
@@ -64,7 +67,9 @@ enum FeedItem: Identifiable, Hashable {
     var spokenText: String { context?.story.spokenText ?? "" }
 
     /// The newest edition's stories, then each earlier edition's, without intro pages.
-    static func feed(for editions: [Edition], canLoadMore: Bool, hiddenTopics: Set<String> = []) -> [FeedItem] {
+    /// `locked`: more editions exist but need Premium, so the feed ends with the Premium page.
+    static func feed(for editions: [Edition], canLoadMore: Bool, hiddenTopics: Set<String> = [],
+                     locked: Bool = false) -> [FeedItem] {
         var items: [FeedItem] = []
         for (position, edition) in editions.enumerated() {
             for topic in edition.topics where !hiddenTopics.contains(topic.id) {
@@ -78,7 +83,7 @@ enum FeedItem: Identifiable, Hashable {
                 }
             }
         }
-        items.append(canLoadMore ? .loadMore : .end)
+        items.append(locked ? .premiumTeaser : canLoadMore ? .loadMore : .end)
         return items
     }
 }

@@ -1,0 +1,176 @@
+"""Give every story an AI illustration instead of a news photo.
+
+    python illustrate.py --site ../site      # updates site/edition.json, writes site/images/...
+
+Runs only when GEMINI_API_KEY is set (a key from Google AI Studio); otherwise the edition
+keeps its photos. Illustrations replace photos from news websites, which avoids using
+publishers' copyrighted images.
+
+Rules for every image: an editorial illustration (clearly not a photo) of the story's
+subject, with no text, no real or recognizable people, no flags and no political symbols,
+so an image can never pass for a picture of the actual event or take a side. The app
+labels them "AI illustration".
+
+Settings (environment):
+    GEMINI_API_KEY        secret; turns illustrations on
+    ILLUSTRATION_MODEL    default gemini-3.1-flash-lite-image (cheapest current image model)
+    ILLUSTRATION_ASPECT   default 9:16 (portrait); falls back to 1:1 if the model refuses it
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import io
+import json
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import httpx
+
+ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
+API_REVISION = "2026-05-20"
+DEFAULT_MODEL = "gemini-3.1-flash-lite-image"
+MAX_WIDTH = 1080
+
+STYLE = (
+    "Editorial illustration for a news app, in a modern flat vector style with soft gradients "
+    "and subtle paper grain. Calm, serious mood. Limited palette of deep blues, teals and slate "
+    "with one warm accent color. Clean simple shapes and generous empty space in the lower third "
+    "of the image. It must look like an illustration, never like a photograph. "
+    "Strictly no text, letters, numbers or logos. No real people, no recognizable faces, no "
+    "identifiable public figures; any people are small, faceless silhouettes. No national flags, "
+    "no party colors and no political or religious symbols. Do not depict violence or injury."
+)
+
+
+def prompt_for(story: dict) -> str:
+    subject = story.get("photo_query") or story.get("key_figure_label") or "world news"
+    place = story.get("location")
+    where = f" Setting: {place}." if place and place.lower() != "global" else ""
+    return f"{STYLE}\n\nSubject: {subject}.{where}"
+
+
+def find_image_data(payload) -> str | None:
+    """The base64 image in an Interactions API response (output_image.data, or nested)."""
+    if isinstance(payload, dict):
+        output = payload.get("output_image")
+        if isinstance(output, dict) and output.get("data"):
+            return output["data"]
+        if payload.get("type") == "image" and isinstance(payload.get("data"), str):
+            return payload["data"]
+        for value in payload.values():
+            found = find_image_data(value)
+            if found:
+                return found
+    elif isinstance(payload, list):
+        for item in payload:
+            found = find_image_data(item)
+            if found:
+                return found
+    return None
+
+
+class Gemini:
+    def __init__(self, api_key: str, model: str, aspect: str):
+        self.api_key, self.model, self.aspect = api_key, model, aspect
+
+    def generate(self, prompt: str) -> bytes:
+        for attempt in range(4):
+            resp = httpx.post(
+                ENDPOINT,
+                headers={"x-goog-api-key": self.api_key, "Content-Type": "application/json",
+                         "Api-Revision": API_REVISION},
+                json={
+                    "model": self.model,
+                    "input": prompt,
+                    "response_format": {"type": "image", "mime_type": "image/jpeg",
+                                        "aspect_ratio": self.aspect, "image_size": "1K"},
+                },
+                timeout=180,
+            )
+            if resp.status_code == 400 and self.aspect != "1:1" and "aspect" in resp.text.lower():
+                print(f"  Aspect ratio {self.aspect} not accepted; using 1:1.", file=sys.stderr)
+                self.aspect = "1:1"
+                continue
+            if resp.status_code == 429 or resp.status_code >= 500:
+                time.sleep(5 * (attempt + 1))
+                continue
+            resp.raise_for_status()
+            data = find_image_data(resp.json())
+            if not data:
+                raise ValueError("no image in response")
+            return base64.b64decode(data)
+        resp.raise_for_status()
+        raise ValueError("image generation kept failing")
+
+
+def to_jpeg(data: bytes) -> bytes:
+    """Phone-sized JPEG, so illustrations load quickly."""
+    from PIL import Image
+
+    image = Image.open(io.BytesIO(data)).convert("RGB")
+    if image.width > MAX_WIDTH:
+        image = image.resize((MAX_WIDTH, round(image.height * MAX_WIDTH / image.width)), Image.LANCZOS)
+    out = io.BytesIO()
+    image.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+    return out.getvalue()
+
+
+def illustrate(edition: dict, site: Path, generator) -> dict:
+    folder = Path("images") / edition.get("edition_id", edition["date"])
+    (site / folder).mkdir(parents=True, exist_ok=True)
+    stories = [s for t in edition["topics"] for s in t["stories"]]
+
+    def render(story):
+        try:
+            jpeg = to_jpeg(generator.generate(prompt_for(story)))
+        except Exception as exc:
+            return story["id"], f"{type(exc).__name__}: {exc}"[:200]
+        rel = (folder / f"{story['id']}.jpg").as_posix()
+        (site / rel).write_bytes(jpeg)
+        illustration = {"url": rel, "credit": "AI illustration", "article_url": "", "kind": "ai"}
+        story["images"] = [illustration]
+        story["image"] = illustration
+        return story["id"], None
+
+    failed = {}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for story_id, error in pool.map(render, stories):
+            if error:
+                failed[story_id] = error
+                print(f"  ! {story_id}: {error}", file=sys.stderr)
+    for topic in edition["topics"]:  # topic image follows its first story
+        topic["image"] = next((s["image"] for s in topic["stories"] if s.get("image")), None)
+    edition.setdefault("diagnostics", {})["failed_illustrations"] = failed
+    print(f"Illustrations: {len(stories) - len(failed)}/{len(stories)}")
+    return edition
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--site", default="../site")
+    args = parser.parse_args()
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        print("GEMINI_API_KEY not set: keeping photos.")
+        return 0
+    generator = Gemini(key, os.environ.get("ILLUSTRATION_MODEL", "").strip() or DEFAULT_MODEL,
+                       os.environ.get("ILLUSTRATION_ASPECT", "").strip() or "9:16")
+    site = Path(args.site)
+    path = site / "edition.json"
+    edition = json.loads(path.read_text(encoding="utf-8"))
+    illustrate(edition, site, generator)
+    payload = json.dumps(edition, ensure_ascii=False, indent=2)
+    path.write_text(payload, encoding="utf-8")
+    archived = site / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
+    if archived.parent.is_dir():
+        archived.write_text(payload, encoding="utf-8")
+    return 0  # never fail the edition over illustrations
+
+
+if __name__ == "__main__":
+    sys.exit(main())

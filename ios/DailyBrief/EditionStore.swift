@@ -27,10 +27,9 @@ final class EditionStore {
     /// The latest edition followed by the earlier ones loaded so far.
     var editions: [Edition] { [edition].compactMap { $0 } + older }
 
-    /// Whether scrolling further down can load another earlier edition.
+    /// Whether the archive has another earlier edition to load (Premium decides who may).
     var canLoadOlder: Bool {
-        let withinLimit = AppConfig.maxEditionsInFeed.map { editions.count < $0 } ?? true
-        return withinLimit && nextOlderIndex < olderIDs.count
+        nextOlderIndex < olderIDs.count
     }
 
     func refresh() async {

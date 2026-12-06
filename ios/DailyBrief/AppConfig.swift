@@ -11,9 +11,19 @@ enum AppConfig {
         editionURLString.contains("YOUR-GITHUB-USERNAME") ? nil : URL(string: editionURLString)
     }
 
-    /// How many editions someone can scroll through (the latest plus earlier ones).
-    /// nil means no limit. Set a number later to keep older news for paying users.
-    static let maxEditionsInFeed: Int? = nil
+    // MARK: Daily Brief Premium
+    // Product IDs must match the subscriptions in App Store Connect (store/listing.md).
+    static let premiumProductIDs = [
+        "com.jamiejilisen.dailybrief.premium.monthly",
+        "com.jamiejilisen.dailybrief.premium.yearly",
+    ]
+    /// Without Premium: how many editions can be read (the latest only).
+    static let freeEditions = 1
+    /// Without Premium: how many stories can be saved.
+    static let freeSavedLimit = 5
+
+    static let privacyURL = URL(string: "https://jamiejilisen-jpg.github.io/daily-brief/privacy.html")!
+    static let termsURL = URL(string: "https://jamiejilisen-jpg.github.io/daily-brief/terms.html")!
 
     /// Turns a path from the edition (e.g. "audio/2026-12-01/markets-1.mp3") into a full URL.
     static func resolve(_ path: String) -> URL? {

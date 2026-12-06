@@ -6,6 +6,7 @@ import SwiftUI
 struct FeedView: View {
     @Environment(EditionStore.self) private var store
     @Environment(SavedStore.self) private var saved
+    @Environment(SubscriptionStore.self) private var subscriptions
     @Environment(\.scenePhase) private var scenePhase
     @State private var narrator = Narrator()
     @State private var currentID: String?
@@ -14,15 +15,23 @@ struct FeedView: View {
     @State private var showingAbout = false
     @State private var showingSaved = false
     @State private var showingSettings = false
+    @State private var showingPaywall = false
 
     @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
     @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
 
-    private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
+    /// Choosing topics is a Premium feature; without it every topic shows.
+    private var hiddenTopics: Set<String> {
+        subscriptions.isPremium ? ReaderSettings.hiddenTopics(hiddenTopicsStored) : []
+    }
 
     private var items: [FeedItem] {
-        FeedItem.feed(for: store.editions, canLoadMore: store.canLoadOlder, hiddenTopics: hiddenTopics)
+        let premium = subscriptions.isPremium
+        let editions = premium ? store.editions : Array(store.editions.prefix(AppConfig.freeEditions))
+        let moreExist = store.canLoadOlder || store.editions.count > editions.count
+        return FeedItem.feed(for: editions, canLoadMore: premium && store.canLoadOlder,
+                             hiddenTopics: hiddenTopics, locked: !premium && moreExist)
     }
 
     private var currentItem: FeedItem? {
@@ -72,6 +81,7 @@ struct FeedView: View {
             narrator.onFinish = { finishedID in advance(after: finishedID) }
             UIApplication.shared.isIdleTimerDisabled = true
             if currentID == nil { currentID = items.first?.id }
+            openScreenForScreenshots()
         }
         .onDisappear {
             narrator.stop()
@@ -135,6 +145,12 @@ struct FeedView: View {
         .sheet(isPresented: $showingSettings, onDismiss: { narrator.resume() }) {
             SettingsView(topics: store.edition?.topics ?? [])
                 .environment(saved)
+                .environment(subscriptions)
+                .onAppear { narrator.pause() }
+        }
+        .sheet(isPresented: $showingPaywall, onDismiss: { narrator.resume() }) {
+            PaywallView()
+                .environment(subscriptions)
                 .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingAbout, onDismiss: { narrator.resume() }) {
@@ -169,6 +185,8 @@ struct FeedView: View {
                 .task { await loadOlder() }
         case .end:
             EndPage(onRestart: { jump(to: items.first?.id) })
+        case .premiumTeaser:
+            PremiumTeaserPage(onUnlock: { showingPaywall = true })
         }
     }
 
@@ -186,7 +204,7 @@ struct FeedView: View {
               let index = items.firstIndex(where: { $0.id == finishedID }),
               index + 1 < items.count,
               autoAdvance,
-              detail == nil, !showingList, !showingAbout, !showingSaved, !showingSettings
+              detail == nil, !showingList, !showingAbout, !showingSaved, !showingSettings, !showingPaywall
         else { return }
         jump(to: items[index + 1].id)
     }
@@ -215,6 +233,11 @@ struct FeedView: View {
     }
 
     private func toggleSave(_ context: StoryContext) {
+        // Without Premium, saving is limited; removing a saved story is always allowed.
+        if !subscriptions.isPremium, !isSaved(context), saved.items.count >= AppConfig.freeSavedLimit {
+            showingPaywall = true
+            return
+        }
         saved.toggle(context.story, topicTitle: context.topicTitle,
                      date: context.editionDate, editionKey: context.editionKey)
     }
@@ -224,8 +247,27 @@ struct FeedView: View {
         guard let index = items.firstIndex(where: { $0.id == currentID }) else { return }
         let urls = items.dropFirst(index + 1).prefix(3)
             .compactMap(\.context)
-            .flatMap { $0.story.photos.compactMap { URL(string: $0.url) } }
+            .flatMap { $0.story.photos.compactMap(\.resolvedURL) }
         ImageLoader.shared.prefetch(urls)
+    }
+
+    /// For App Store screenshots (tools/screenshots.sh): launch with
+    /// `-screenshot feed|world|tech|details|settings|paywall`.
+    private func openScreenForScreenshots() {
+        #if DEBUG
+        let args = ProcessInfo.processInfo.arguments
+        guard let index = args.firstIndex(of: "-screenshot"), index + 1 < args.count else { return }
+        let mode = args[index + 1]
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
+            switch mode {
+            case "world", "tech": jumpToTopic(mode)
+            case "details": detail = currentItem?.context
+            case "settings": showingSettings = true
+            case "paywall": showingPaywall = true
+            default: break
+            }
+        }
+        #endif
     }
 
     private func jump(to id: String?) {
