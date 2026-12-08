@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
-  "edition_id": "2026-12-07-1704",
-  "edition_label": "Evening edition",
-  "generated_at": "2026-12-07T16:09:02+00:00",
+  "date": "2026-12-08",
+  "edition_id": "2026-12-08-0622",
+  "edition_label": "Morning edition",
+  "generated_at": "2026-12-08T05:27:54+00:00",
   "model": "claude-opus-5-5",
   "is_sample": false,
   "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
@@ -10,40 +10,41 @@
     {
       "id": "markets",
       "title": "Markets & Economy",
-      "overview": "Tesla and SpaceX ended merger talks, weighing on technology shares, while Nvidia fell after delaying its quarterly filing and bitcoin swung after a record two-day loss. Investors are also preparing for an expected Federal Reserve rate increase this week as the New York Stock Exchange and Nasdaq began trading 23 hours a day.",
-      "intro_narration": "On markets today: Tesla and SpaceX call off merger talks, Nvidia delays a key filing, bitcoin swings, the Fed prepares to raise rates, and Wall Street starts near round-the-clock trading.",
+      "overview": "Tesla and SpaceX ended merger talks, and Nvidia disclosed internal control weaknesses tied to its chief executive's affair, adding to a continuing retreat from U.S. technology stocks. Elsewhere, the Federal Reserve is preparing another rate increase, a New York Fed survey showed lower inflation expectations but higher job-loss worries, an Indiana bank failed over apartment loans, and Wall Street began 23-hour trading.",
+      "intro_narration": "Markets and the economy today: Tesla and SpaceX end merger talks, Nvidia misses a filing deadline, the Fed weighs its next moves, a bank fails in Indiana, and Wall Street trades nearly around the clock.",
       "stories": [
         {
           "id": "markets-1",
-          "headline": "Tesla and SpaceX end merger talks after failing to agree on terms",
-          "summary": "Tesla and SpaceX, both founded by Elon Musk, have ended discussions on combining the two companies, according to company filings. Special committees failed to reach agreement on valuation and deal terms. Tesla shares fell on Monday, December 7, and U.S. technology stocks declined. Reports had suggested the two sides were aiming to announce a deal by Christmas.",
+          "headline": "Tesla and SpaceX end merger talks after failing to agree on valuation",
+          "summary": "Tesla and SpaceX, two of Elon Musk's main companies, ended discussions about combining on December 7, 2026, after special committees could not agree on valuation and deal terms, according to filings. The deal would have ranked among the largest mergers in history, and reports had suggested the sides aimed to announce it by Christmas. Tesla shares fell, the Nasdaq dropped and U.S. stocks extended a retreat from technology, while Asian stocks were mixed on Tuesday.",
           "key_facts": [
-            "Tesla and SpaceX have terminated merger discussions.",
-            "Special committees could not agree on valuation and deal terms, according to filings.",
-            "Tesla shares fell after the announcement.",
-            "The combination would have been one of the largest mergers on record."
+            "Tesla and SpaceX terminated talks on a potential business combination.",
+            "Special committees failed to agree on valuation and deal terms.",
+            "Tesla shares fell and U.S. technology stocks declined on Monday.",
+            "Asian stocks were mixed on Tuesday after the news."
           ],
           "perspectives": [
             {
-              "viewpoint": "The end of talks is a setback for Elon Musk's plan to bring his companies together.",
-              "held_by": "Sky News coverage"
+              "viewpoint": "Ending the talks may benefit Tesla investors, because the board and shareholders likely believe the stock is worth a significant premium and would not accept terms that undervalued it.",
+              "held_by": "An analyst quoted by MarketWatch"
             },
             {
-              "viewpoint": "There is a silver lining for Tesla investors, as the board and shareholders likely judged that the proposed terms undervalued Tesla's stock.",
-              "held_by": "An analyst quoted by MarketWatch"
+              "viewpoint": "The collapse is a setback for Musk's plans to combine his companies and leaves SpaceX to finance a large AI build-out on its own.",
+              "held_by": "Coverage in Sky News and The Wall Street Journal"
             }
           ],
-          "framing_note": "Sky News and the New York Post framed the outcome around Musk personally, calling it a setback and a scrapped 'biggest merger in history', while Fox Business and the New York Times focused on the valuation disagreement; MarketWatch highlighted an analyst's positive reading and the New York Times questioned whether talks are truly over.",
+          "framing_note": "Sky News framed the outcome as a setback for Musk, the New York Post stressed the scale of what would have been the biggest merger in history, and MarketWatch highlighted an analyst's 'silver lining'. The New York Times and WSJ focused on whether talks could resume and on SpaceX's financing.",
           "unknowns": [
-            "Whether the companies could revive talks later.",
-            "The specific valuations each side proposed."
+            "Whether merger talks could resume in the future.",
+            "How SpaceX will finance its AI build-out without Tesla.",
+            "The specific valuation gap between the two sides."
           ],
-          "why_it_matters": "The decision affects Tesla shareholders and was a factor in Monday's decline in technology stocks.",
-          "narration": "Tesla and SpaceX, the two companies founded by Elon Musk, have ended talks on combining. According to filings, special committees at the companies could not agree on valuation and deal terms. Reports had suggested a deal might be announced by Christmas, and the BBC said it would have been one of the largest mergers in history. Tesla shares fell on Monday, and the Nasdaq dropped at the open. Sky News called it a setback for Mr Musk. One analyst saw a silver lining, saying Tesla's board likely felt the terms undervalued its stock. The New York Times asked whether talks could return.",
+          "why_it_matters": "Tesla is widely held by investors and funds, so the end of the talks may affect portfolios and sentiment toward technology stocks.",
+          "narration": "Elon Musk's two biggest companies will not be joining forces. Tesla and SpaceX have ended talks on a combination after special committees could not agree on valuation and deal terms, according to filings. The deal would have been one of the largest mergers in history. Tesla shares fell, and the wider Nasdaq dropped as investors kept moving away from technology stocks. One analyst told MarketWatch that Tesla's board likely refused terms that undervalued its stock. The Wall Street Journal notes SpaceX must now fund a large artificial intelligence build-out alone. The decision affects two of the market's most watched companies.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "United States",
-          "photo_query": "electric car charging station",
+          "photo_query": "rocket launch pad at dusk",
           "images": [
             {
               "url": "https://images.wsj.net/im-925349?width=1280",
@@ -72,7 +73,7 @@
           },
           "coverage": {
             "left": 2,
-            "center": 5,
+            "center": 9,
             "right": 2
           },
           "blindspot": null,
@@ -81,7 +82,7 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+              "title": "Stock Market News Dec. 7, 2026: Tesla Shares Slide After SpaceX Merger Talks End",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
               "published": "2026-12-07T10:08:32+00:00"
             },
@@ -89,9 +90,41 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-              "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-              "published": "2026-12-07T14:50:00+00:00"
+              "title": "SpaceX-Tesla Merger Fails to Launch",
+              "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+              "published": "2026-12-07T21:28:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Without Tesla, SpaceX Is on Its Own Dime",
+              "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+              "published": "2026-12-07T18:13:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall as Flight From Tech Continues",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
+              "published": "2026-12-07T23:01:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Auto & Transport Roundup: Market Talk",
+              "url": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-5eb393c0?mod=rss_markets_main",
+              "published": "2026-12-07T21:57:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Asian Stocks Mixed After Tesla-SpaceX Merger Talks Collapse",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+              "published": "2026-12-08T03:15:00+00:00"
             },
             {
               "name": "MarketWatch",
@@ -99,7 +132,7 @@
               "region": "US",
               "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
               "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-              "published": "2026-12-07T14:40:00+00:00"
+              "published": "2026-12-07T21:20:00+00:00"
             },
             {
               "name": "Fox Business",
@@ -131,7 +164,7 @@
               "region": "US",
               "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
               "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-              "published": "2026-12-07T15:09:32+00:00"
+              "published": "2026-12-07T23:32:55+00:00"
             },
             {
               "name": "Sky News Business",
@@ -153,25 +186,35 @@
         },
         {
           "id": "markets-2",
-          "headline": "Nvidia shares fall after company delays quarterly filing",
-          "summary": "Nvidia's stock dropped on Monday after the chip maker delayed its quarterly 10-Q filing, with an extended deadline of Wednesday. The Wall Street Journal reported that investors are seeking assurances that the company's historical figures remain sound and that its auditor stands behind them, linking the issue to an affair involving chief executive Jensen Huang. Micron shares also fell as artificial-intelligence stocks came under pressure.",
+          "headline": "Nvidia shares fall after delayed filing and disclosure of internal control weaknesses",
+          "summary": "Nvidia missed a Friday deadline to file its quarterly results and said it had found 'material weaknesses' in internal controls over financial reporting related to chief executive Jensen Huang's affair. Its shares fell on Monday, December 7; the New York Post reported a 6% drop. The company also acknowledged that its 'Speak Up' ethics tip line failed and faces a Wednesday deadline. A 183-page transcript released by two House committees shows Nvidia's top lawyer, Tim Teter, said a firm called Megaspeed, linked to the woman described as an alleged spy, raised no 'red flags'.",
           "key_facts": [
-            "Nvidia delayed its quarterly 10-Q filing.",
-            "The extended filing deadline is Wednesday.",
+            "Nvidia missed a deadline to file its quarterly results.",
+            "The company disclosed material weaknesses in internal controls over financial reporting tied to Huang's affair.",
             "Nvidia shares fell on Monday.",
-            "Micron shares also fell amid pressure on AI-related stocks."
+            "House committees released a transcript of their interview with general counsel Tim Teter."
           ],
-          "perspectives": [],
-          "framing_note": "The Wall Street Journal and MarketWatch focused on accounting and disclosure questions for investors, while a MarketWatch column commented on Huang's Senate appearance and the New York Times reported separately on how Huang has sheltered Nvidia shares from estate taxes.",
+          "perspectives": [
+            {
+              "viewpoint": "The company's vetting did not identify problems with Megaspeed, which raised no red flags, according to its top lawyer.",
+              "held_by": "Nvidia general counsel Tim Teter"
+            },
+            {
+              "viewpoint": "Lawmakers are examining how the chip maker vets potential customers, including firms with links to China.",
+              "held_by": "House China Committee and House Foreign Affairs Committee"
+            }
+          ],
+          "framing_note": "The New York Post used stronger language such as 'plunge', 'scandal' and 'spy' in quotation marks, while the BBC said shares 'fall further' and referred to an 'alleged spy'. WSJ treated it mainly as a market story about the delayed filing.",
           "unknowns": [
-            "What additional risk factors or disclosures the filing will contain.",
-            "Whether the auditor will raise any concerns about past financial statements."
+            "When Nvidia will file its delayed quarterly results.",
+            "The full extent of the control weaknesses.",
+            "Whether the woman linked to Megaspeed is confirmed to be a spy; she is described as alleged."
           ],
-          "why_it_matters": "Nvidia is among the most heavily weighted stocks in major indexes, so questions about its finances can affect many investors' portfolios.",
-          "narration": "Nvidia shares fell on Monday after the chip maker delayed its quarterly financial filing. MarketWatch reports the extended deadline is Wednesday, and analysts will be watching for new risk factors and disclosures. The Wall Street Journal says investors want assurances that Nvidia's past figures remain sound and that its auditor stands behind them, after reports of an affair involving chief executive Jensen Huang. Mr Huang recently appeared before the Senate. Separately, the New York Times reported on how he has sheltered shares from estate taxes. Memory chip maker Micron also fell as pressure on artificial intelligence stocks grew.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "United States",
+          "why_it_matters": "Nvidia is among the largest companies in major stock indexes, so problems with its financial reporting can affect retirement accounts and the wider technology sector.",
+          "narration": "Nvidia shares fell again on Monday after the chipmaker missed a deadline to file its quarterly results. The company said it found material weaknesses in its controls over financial reporting, linked to chief executive Jensen Huang's affair. The New York Post put the drop at six percent. Nvidia also admitted its ethics tip line failed. A congressional transcript shows its top lawyer, Tim Teter, told lawmakers a firm linked to an alleged spy raised no red flags. House committees say they are examining how Nvidia vets customers. Because Nvidia is so large, its troubles ripple across technology stocks.",
+          "key_figure": "-6%",
+          "key_figure_label": "Nvidia share move",
+          "location": "Santa Clara",
           "photo_query": "computer chip close up",
           "images": [
             {
@@ -181,15 +224,15 @@
               "kind": "news"
             },
             {
-              "url": "https://images.mktw.net/im-19675710?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
               "kind": "news"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/nvidia-jensen-huang-tim-teter.jpg?quality=75&strip=all&1796666969&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/07/business/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review/",
               "kind": "news"
             }
           ],
@@ -200,17 +243,17 @@
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 5,
-            "right": 0
+            "left": 0,
+            "center": 4,
+            "right": 3
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
           "sources": [
             {
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+              "title": "Stock Market News Dec. 7, 2026: Tesla Shares Slide After SpaceX Merger Talks End",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
               "published": "2026-12-07T10:08:32+00:00"
             },
@@ -218,194 +261,75 @@
               "name": "WSJ Markets",
               "lean": "center",
               "region": "US",
-              "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
-              "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-              "published": "2026-12-06T10:30:00+00:00"
+              "title": "SpaceX-Tesla Merger Fails to Launch",
+              "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+              "published": "2026-12-07T21:28:00+00:00"
             },
             {
-              "name": "MarketWatch",
-              "lean": "center",
+              "name": "New York Post Business",
+              "lean": "lean_right",
               "region": "US",
-              "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-              "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-              "published": "2026-12-07T16:00:00+00:00"
+              "title": "Nvidia lawyer says Megaspeed — firm linked to Chinese ‘spy’ who had affair with Jensen Huang — raised no ‘red flags’",
+              "url": "https://nypost.com/2026/12/07/business/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review/",
+              "published": "2026-12-08T00:32:39+00:00"
             },
             {
-              "name": "MarketWatch",
-              "lean": "center",
+              "name": "New York Post Business",
+              "lean": "lean_right",
               "region": "US",
-              "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-              "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-              "published": "2026-12-07T15:39:00+00:00"
+              "title": "Nvidia admits ethics hotline failed as Huang scandal widens",
+              "url": "https://nypost.com/2026/12/07/business/nvidia-admits-ethics-hotline-tips-were-buried-amid-jensen-huang-probe/",
+              "published": "2026-12-07T17:15:27+00:00"
             },
             {
-              "name": "MarketWatch",
-              "lean": "center",
+              "name": "New York Post Business",
+              "lean": "lean_right",
               "region": "US",
-              "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-              "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-              "published": "2026-12-07T15:02:00+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-              "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-              "published": "2026-12-07T15:18:30+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-3",
-          "headline": "Bitcoin swings after record two-day loss as AI security concerns persist",
-          "summary": "Bitcoin suffered its worst two-day loss on record and hit a fresh two-year low over the weekend, according to MarketWatch. On Monday it recovered some losses before paring gains, as OpenAI and Anthropic sought to ease concerns, the Wall Street Journal reported. The two AI companies had said their models found flaws in security systems, and bitcoin's backers are working to reinforce the cryptocurrency's defenses against possible AI-powered attacks.",
-          "key_facts": [
-            "Bitcoin recorded its worst two-day loss on record, according to MarketWatch.",
-            "Bitcoin hit a two-year low over the weekend.",
-            "OpenAI and Anthropic said their AI models found flaws in security systems.",
-            "OpenAI's chief said the U.S. government wants closer ties with AI firms over security risks."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Recent AI advances create an urgent need to strengthen bitcoin and similar digital currencies before they can be exploited.",
-              "held_by": "Bitcoin backers, as reported by the Wall Street Journal"
-            },
-            {
-              "viewpoint": "Concerns raised by the AI security findings can be eased, and governments and AI firms should work more closely on security.",
-              "held_by": "OpenAI and Anthropic"
-            }
-          ],
-          "framing_note": "The Wall Street Journal tied bitcoin's moves directly to AI security fears, MarketWatch focused on the market implications for the S&P 500, and the BBC covered the AI security findings from the government-relations angle without focusing on crypto prices.",
-          "unknowns": [
-            "Which specific security systems the AI models found flaws in.",
-            "Whether bitcoin's underlying technology is materially vulnerable."
-          ],
-          "why_it_matters": "Sharp losses and security questions affect millions of cryptocurrency holders and may shape how governments approach AI and digital asset security.",
-          "narration": "Bitcoin has suffered its worst two-day loss on record, according to MarketWatch, touching a fresh two-year low over the weekend. The cryptocurrency recovered some ground on Monday before paring those gains. The Wall Street Journal linked the recovery attempt to efforts by the artificial intelligence companies OpenAI and Anthropic to ease concerns. Both firms had said their models found flaws in security systems, and the Journal reports bitcoin's backers are racing to reinforce its defences against possible attacks powered by artificial intelligence. The BBC says OpenAI's chief believes Washington wants closer ties with AI firms over security.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Global",
-          "photo_query": "physical bitcoin coin",
-          "images": [
-            {
-              "url": "https://images.wsj.net/im-46667776?width=1280",
-              "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.mktw.net/im-99656145?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-              "kind": "news"
-            },
-            {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
-              "credit": "BBC Business",
-              "article_url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.wsj.net/im-46667776?width=1280",
-            "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 5,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
-              "url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-              "published": "2026-12-07T11:22:00+00:00"
-            },
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-              "url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
-              "published": "2026-12-07T00:00:00+00:00"
-            },
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
-              "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
-              "published": "2026-12-07T14:05:00+00:00"
-            },
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
-              "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-              "published": "2026-12-07T15:01:00+00:00"
+              "title": "Nvidia shares plunge 6% after disclosing ‘material weaknesses’ in wake of Jensen Huang affairs",
+              "url": "https://nypost.com/2026/12/07/business/nvidia-shares-plunge-6-after-disclosing-material-weaknesses-in-wake-of-jensen-huang-affairs/",
+              "published": "2026-12-07T16:29:04+00:00"
             },
             {
               "name": "BBC Business",
               "lean": "center",
               "region": "UK",
-              "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-              "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-07T10:47:52+00:00"
+              "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T01:09:29+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-07T21:16:30+00:00"
             }
           ]
         },
         {
-          "id": "markets-4",
-          "headline": "Markets prepare for expected Federal Reserve rate increase this week",
-          "summary": "U.S. Treasury yields turned lower on Monday as the dollar pulled back ahead of a Federal Reserve interest-rate increase that markets have fully priced in for this week, the Wall Street Journal reported. Eurozone government bond yields also fell. The New York Times reported a deepening debate over the pace of rate rises in 2027, noting that Fed chair Kevin Warsh has been reluctant to share his policy preferences.",
+          "id": "markets-3",
+          "headline": "Federal Reserve prepares another rate increase as debate grows over 2027 pace",
+          "summary": "The Federal Reserve is preparing to raise interest rates again, and debate is deepening over how quickly it should move in 2027, The New York Times reported on December 7. Chairman Kevin M. Warsh has been averse to sharing his policy preferences, which the report said has stoked uncertainty about the central bank's strategy to tame inflation.",
           "key_facts": [
-            "Markets fully expect the Federal Reserve to raise interest rates this week.",
-            "U.S. Treasury yields and eurozone government bond yields fell on Monday.",
-            "The dollar pulled back ahead of the decision.",
-            "Kevin Warsh chairs the Federal Reserve."
+            "The Fed is preparing to raise rates again.",
+            "Debate is growing over the pace of rate moves in 2027.",
+            "Chairman Kevin Warsh has not shared his policy preferences publicly."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Financial conditions have already tightened before the meeting, so markets have done much of the Fed's work and any dip afterward could be bought.",
-              "held_by": "Morgan Stanley, as reported by MarketWatch"
-            },
-            {
-              "viewpoint": "Warsh's reluctance to signal his preferences is creating uncertainty about the Fed's strategy for tackling inflation in 2027.",
-              "held_by": "Debate reported by the New York Times"
-            }
-          ],
-          "framing_note": "The Wall Street Journal focused on bond and currency moves, MarketWatch on an investment-strategy view from Morgan Stanley, and the New York Times on uncertainty about the Fed's longer-term path and its chair's communication.",
+          "perspectives": [],
+          "framing_note": "Only The New York Times covered this in the supplied articles; its excerpt focuses on uncertainty created by the chairman's reticence and does not detail the competing positions.",
           "unknowns": [
-            "The size of this week's rate increase.",
-            "How quickly the Fed will raise rates in 2027."
+            "The size and exact timing of the next rate increase.",
+            "Which policymakers favor a faster or slower pace in 2027.",
+            "Chairman Warsh's own policy preferences."
           ],
-          "why_it_matters": "Higher interest rates affect borrowing costs for mortgages, credit cards and business loans.",
-          "narration": "Markets are preparing for another interest rate increase from the Federal Reserve this week. The Wall Street Journal reported that investors have fully priced in the hike. United States Treasury yields turned lower on Monday as the dollar pulled back, and eurozone government bond yields also fell. Analysts at Morgan Stanley argue financial conditions have already tightened, and say any dip after the decision could be bought. The New York Times reports a deepening debate over the pace of rises in twenty twenty-seven, with Fed chair Kevin Warsh reluctant to signal his preferences. Rates shape borrowing costs for everyone.",
+          "why_it_matters": "Higher interest rates could raise borrowing costs on mortgages, credit cards and business loans.",
+          "narration": "The Federal Reserve is getting ready to raise interest rates again, and there is growing debate over how fast it should move next year. The New York Times reports that the Fed chairman, Kevin Warsh, has been reluctant to share his own policy preferences. That, the paper says, has added to uncertainty over how the central bank plans to bring inflation down. The report does not lay out the specific positions in the debate, and the size of the next move is not confirmed. Rate decisions shape what households and businesses pay to borrow, from home loans to credit cards.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Washington",
-          "photo_query": "government bond trading screen",
+          "photo_query": "central bank building columns",
           "images": [
-            {
-              "url": "https://images.wsj.net/im-93706676?width=1280",
-              "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.mktw.net/im-90010541?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-              "kind": "news"
-            },
             {
               "url": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
               "credit": "NYT Business",
@@ -414,79 +338,187 @@
             }
           ],
           "image": {
-            "url": "https://images.wsj.net/im-93706676?width=1280",
-            "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
+            "url": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
             "kind": "news"
           },
           "coverage": {
             "left": 1,
-            "center": 2,
+            "center": 0,
             "right": 0
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
-            {
-              "name": "WSJ Markets",
-              "lean": "center",
-              "region": "US",
-              "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
-              "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
-              "published": "2026-12-07T13:00:00+00:00"
-            },
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-              "url": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-              "published": "2026-12-07T15:51:00+00:00"
-            },
             {
               "name": "NYT Business",
               "lean": "lean_left",
               "region": "US",
               "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
               "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-              "published": "2026-12-07T10:03:01+00:00"
+              "published": "2026-12-07T10:03:02+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "New York Fed survey shows lower inflation expectations and higher job-loss worries",
+          "summary": "A Federal Reserve Bank of New York consumer survey showed expected inflation over the next year falling to 3.5%, while the perceived probability of losing a job rose to 15.4%, Fox Business reported on December 7. Separately, New York Fed data cited by the New York Post put total U.S. household debt at $19.1 trillion in the third quarter of 2026, including $1.29 trillion in credit card balances.",
+          "key_facts": [
+            "One-year inflation expectations fell to 3.5% in the New York Fed survey.",
+            "Perceived odds of job loss rose to 15.4%.",
+            "U.S. household debt reached $19.1 trillion in the third quarter of 2026, according to the New York Fed.",
+            "Credit card balances stood at $1.29 trillion."
+          ],
+          "perspectives": [],
+          "framing_note": "Fox Business framed the survey around easing inflation alongside a growing job concern; the New York Post focused its debt coverage on pressure on retirees and household budgets. Only right-leaning outlets in this set reported these figures.",
+          "unknowns": [
+            "Whether the rise in job-loss worries reflects actual changes in layoffs."
+          ],
+          "why_it_matters": "Consumer expectations about prices and jobs can influence spending and are watched by the Federal Reserve as it sets interest rates.",
+          "narration": "American consumers expect inflation to cool, but they are more worried about their jobs. A survey by the Federal Reserve Bank of New York shows expected inflation over the next year fell to three point five percent. At the same time, the perceived chance of losing a job rose to fifteen point four percent, as reported by Fox Business. Separately, New York Fed data show household debt reached nineteen point one trillion dollars in the third quarter, including more than one point two trillion on credit cards. These readings help shape spending decisions and the Fed's view of the economy.",
+          "key_figure": "15.4%",
+          "key_figure_label": "perceived job-loss odds",
+          "location": "United States",
+          "photo_query": "shopping cart in supermarket aisle",
+          "images": [
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/07/0/0/grocery-shop-costco-va.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/ADR7-.png?w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/business/how-to-reduce-debt-without-draining-retirement-funds/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/07/0/0/grocery-shop-costco-va.jpg?ve=1&tl=1",
+            "credit": "Fox Business Economy",
+            "article_url": "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Consumers expect inflation to ease, but another concern is growing",
+              "url": "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing",
+              "published": "2026-12-07T21:04:35+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Debt is forcing some Baby Boomers to scale back their retirement",
+              "url": "https://nypost.com/business/how-to-reduce-debt-without-draining-retirement-funds/",
+              "published": "2026-12-07T15:59:28+00:00"
             }
           ]
         },
         {
           "id": "markets-5",
-          "headline": "New York Stock Exchange and Nasdaq begin 23-hour trading",
-          "summary": "The New York Stock Exchange and the Nasdaq have enabled investors to trade for 23 hours a day, five days a week, a change the New York Times described as a momentous shift in how the venues operate. The BBC reported that investors in key Asian financial hubs can now more easily trade U.S. shares during their own working day.",
+          "headline": "Indiana bank with nearly $6 billion in assets fails over apartment loans",
+          "summary": "An Indiana bank with nearly $6 billion in assets collapsed because of heavy exposure to troubled loans on apartment buildings, The Wall Street Journal reported on December 7. The paper described it as the first banking casualty of a $1.8 trillion apartment-debt problem.",
           "key_facts": [
-            "The NYSE and Nasdaq now offer trading 23 hours a day.",
-            "Extended trading runs five days a week.",
-            "Investors in Asian financial hubs can trade U.S. shares during their local working hours."
+            "The failed bank was based in Indiana.",
+            "It held nearly $6 billion in assets.",
+            "Its collapse was tied to troubled apartment-building loans."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Wall Street Journal reported the collapse among the supplied articles; its coverage frames it as the first bank failure linked to broader apartment-debt stress.",
+          "unknowns": [
+            "The bank's name and what happens to its customers and deposits, which were not in the excerpt.",
+            "Whether other lenders with similar loan exposure face strain."
+          ],
+          "why_it_matters": "The failure may draw attention from regulators and investors to other banks holding large amounts of apartment-building debt.",
+          "narration": "A bank in Indiana with nearly six billion dollars in assets has collapsed. The Wall Street Journal reports the failure was caused by heavy exposure to troubled loans on apartment buildings. The paper describes it as the first banking casualty of a one point eight trillion dollar problem in apartment debt. The available report did not name the bank or describe what happens to its depositors. No other outlet in this set covered the story. Regulators and investors may now look more closely at other lenders carrying large amounts of apartment loans on their books.",
+          "key_figure": "$1.8tn",
+          "key_figure_label": "apartment debt at issue",
+          "location": "Indiana",
+          "photo_query": "apartment building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-81014033?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-81014033?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
+              "url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
+              "published": "2026-12-07T16:04:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Nasdaq and NYSE Arca begin 23-hour weekday stock trading",
+          "summary": "Nasdaq and NYSE Arca launched overnight trading hours, allowing U.S. shares to trade 23 hours a day, five days a week, starting the week of December 7. The BBC reported that investors in key Asian financial hubs can now more easily trade U.S. shares during their own working day. The launch came during a difficult start to December, with U.S. stocks falling again on Monday.",
+          "key_facts": [
+            "Nasdaq and NYSE Arca launched overnight trading hours.",
+            "Trading now runs 23 hours a day on weekdays.",
+            "Investors in Asian hubs can trade U.S. shares during their working day."
           ],
           "perspectives": [
             {
-              "viewpoint": "Extended hours widen access to U.S. markets, especially for investors in Asia.",
-              "held_by": "Coverage by the BBC and the New York Times"
+              "viewpoint": "Longer hours make it easier for investors in other time zones, including Asia, to trade U.S. shares.",
+              "held_by": "Coverage by the BBC of the launch"
             },
             {
-              "viewpoint": "Nonstop trading can be hazardous to investors' wealth.",
-              "held_by": "A Wall Street Journal column"
+              "viewpoint": "Nonstop trading can harm investors' wealth, and automated strategies, leverage and options are already magnifying market swings.",
+              "held_by": "Wall Street Journal columns and analysis"
             }
           ],
-          "framing_note": "The New York Times and BBC reported the launch as a structural change and highlighted international access, while the Wall Street Journal ran commentary cautioning about risks to investors and framed it as part of an always-on economy.",
+          "framing_note": "The BBC emphasized wider access for Asian investors, MarketWatch looked at early trading conditions, and The Wall Street Journal ran commentary skeptical of round-the-clock trading.",
           "unknowns": [
-            "How much trading volume will occur in the new overnight hours.",
-            "How liquidity and price stability will hold up outside normal hours."
+            "How much volume the overnight sessions will attract.",
+            "Whether extended hours will affect volatility."
           ],
-          "why_it_matters": "The change alters when individual and international investors can buy and sell U.S. shares.",
-          "narration": "The New York Stock Exchange and the Nasdaq now let investors trade for twenty-three hours a day, five days a week. The New York Times called it a momentous shift in how the two venues work. The BBC noted that investors in major Asian financial centres can now trade United States shares more easily during their own working day. Not everyone is enthusiastic. A Wall Street Journal column argued that nonstop trading can be hazardous to investors' wealth. The change could alter when and how ordinary savers and professional traders buy and sell shares around the world.",
+          "why_it_matters": "Extended hours change when investors worldwide can buy and sell U.S. stocks, which may affect liquidity and price swings.",
+          "narration": "Wall Street now trades for twenty-three hours a day on weekdays. Nasdaq and a New York Stock Exchange platform called Arca have launched overnight sessions. The BBC reports that investors in major Asian financial centers can now trade American shares more easily during their own working day. The launch came during a rough start to December, with American stocks falling again on Monday. Supporters point to wider access. A Wall Street Journal column argues nonstop trading is hazardous to investors' wealth, and the paper reports automated strategies and leverage are magnifying swings. The change reshapes when millions can trade.",
           "key_figure": "23 hours",
           "key_figure_label": "daily trading window",
           "location": "New York",
           "photo_query": "stock exchange trading screen",
           "images": [
             {
-              "url": "https://images.wsj.net/im-46667776?width=1280",
+              "url": "https://images.wsj.net/im-32226489?width=1280",
               "credit": "WSJ Markets",
-              "article_url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+              "article_url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-25628055?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
               "kind": "news"
             },
             {
@@ -494,27 +526,29 @@
               "credit": "BBC Business",
               "article_url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
               "kind": "news"
-            },
-            {
-              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-mediumSquareAt3X.jpg",
-              "credit": "NYT Business",
-              "article_url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-              "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.wsj.net/im-46667776?width=1280",
+            "url": "https://images.wsj.net/im-32226489?width=1280",
             "credit": "WSJ Markets",
-            "article_url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+            "article_url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 3,
+            "left": 0,
+            "center": 4,
             "right": 0
           },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+              "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+              "published": "2026-12-08T00:00:00+00:00"
+            },
             {
               "name": "WSJ Markets",
               "lean": "center",
@@ -524,20 +558,12 @@
               "published": "2026-12-07T11:22:00+00:00"
             },
             {
-              "name": "WSJ Markets",
+              "name": "MarketWatch",
               "lean": "center",
               "region": "US",
-              "title": "Technology Is Enabling an Always-On Economy",
-              "url": "https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069?mod=rss_markets_main",
-              "published": "2026-12-07T13:30:00+00:00"
-            },
-            {
-              "name": "NYT Business",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-              "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-              "published": "2026-12-07T09:19:20+00:00"
+              "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+              "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+              "published": "2026-12-08T00:27:00+00:00"
             },
             {
               "name": "BBC Business",
@@ -546,72 +572,6 @@
               "title": "New 23-hour-a-day Wall Street trading kicks off",
               "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
               "published": "2026-12-07T11:56:44+00:00"
-            }
-          ]
-        },
-        {
-          "id": "markets-6",
-          "headline": "Eli Lilly's retatrutide beats Zepbound on weight loss in late-stage trial",
-          "summary": "Eli Lilly said its next-generation obesity drug, retatrutide, helped patients lose more weight than its existing drug Zepbound in a direct late-stage trial, results reported on December 7. CNBC said it is the first drug to beat Zepbound on weight loss in such a head-to-head trial. Lilly plans to file for U.S. Food and Drug Administration approval for obesity in the first quarter of 2027.",
-          "key_facts": [
-            "Retatrutide produced more weight loss than Zepbound in a direct late-stage trial.",
-            "Both drugs are made by Eli Lilly.",
-            "Lilly plans to seek FDA approval in the first quarter of 2027."
-          ],
-          "perspectives": [],
-          "framing_note": "Coverage by CNBC and MarketWatch was consistent, with CNBC emphasizing that it is the first drug to beat Zepbound head-to-head.",
-          "unknowns": [
-            "Detailed trial results and side-effect data were not included in the reports.",
-            "Whether and when the FDA will approve the drug."
-          ],
-          "why_it_matters": "A more effective obesity treatment could affect patients' options and the competitive landscape among drug makers.",
-          "narration": "Eli Lilly says its next-generation obesity drug, retatrutide, helped patients lose more weight than its existing treatment Zepbound. According to CNBC, it is the first drug to beat Zepbound on weight loss in a direct late-stage trial. Lilly plans to ask the Food and Drug Administration to approve the drug for obesity in the first quarter of twenty twenty-seven. The reports did not include detailed results or side effect data. Approval is not guaranteed. The outcome could matter for patients seeking treatment, for health insurers, and for investors following the drug industry.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "United States",
-          "photo_query": "medical injection pen",
-          "images": [
-            {
-              "url": "https://images.mktw.net/im-38580764?width=1280",
-              "credit": "MarketWatch",
-              "article_url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-              "kind": "news"
-            },
-            {
-              "url": "https://image.cnbcfm.com/api/v1/image/108230176-1764603822722-108230176-17637559702025-11-21t201158z_1546648356_rc261iafo6zz_rtrmadp_0_lilly-stocks.jpg?v=1793999866&w=1920&h=1080",
-              "credit": "CNBC",
-              "article_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.mktw.net/im-38580764?width=1280",
-            "credit": "MarketWatch",
-            "article_url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "MarketWatch",
-              "lean": "center",
-              "region": "US",
-              "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-              "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-              "published": "2026-12-07T14:38:00+00:00"
-            },
-            {
-              "name": "CNBC",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-              "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-              "published": "2026-12-07T11:30:01+00:00"
             }
           ]
         }
@@ -626,45 +586,45 @@
     {
       "id": "world",
       "title": "Geopolitics & World",
-      "overview": "Israel's opposition leader Gadi Eisenkot says he has formed a coalition to replace Prime Minister Benjamin Netanyahu, pending a parliamentary vote within a week, while US forces reported a friendly-fire jet loss and the disabling of a tanker near the Strait of Hormuz. Elsewhere, Yemen's Houthis hit another Riyadh office tower, Ukraine's president objected to his exclusion from the G20 summit, Israel said it killed Hamas's military chief, and Pakistan blamed India for a deadly attack on a mine.",
-      "intro_narration": "Ahead: Israel's opposition moves to unseat Netanyahu, US forces report incidents near Hormuz, the Houthis strike Riyadh again, Zelensky protests his G twenty exclusion, and Pakistan blames India for a deadly mine attack.",
+      "overview": "Israel's opposition leader Gadi Eisenkot is seeking parliamentary approval for a coalition that would replace Benjamin Netanyahu, while President Trump tied Ukraine aid and US troop deployments to a budget fight and attacks on shipping rose in the Strait of Hormuz. In Europe, Germany's far-right AfD could lead a state government for the first time, and Lebanon and Pakistan face separate security strains.",
+      "intro_narration": "Today in world news: Israel heads for a confidence vote, Trump threatens Ukraine aid in a budget fight, and attacks on ships rise in the Strait of Hormuz.",
       "stories": [
         {
           "id": "world-1",
-          "headline": "Eisenkot says he has formed coalition to replace Netanyahu, faces Knesset vote within a week",
-          "summary": "Israeli opposition leader Gadi Eisenkot, a 66-year-old former army chief, told President Isaac Herzog over the weekend that he has formed a government and is ready to seek parliamentary approval. The Knesset must vote on the coalition within seven days; if approved, Eisenkot would become Israel's 15th prime minister and replace Benjamin Netanyahu. Reports describe a diverse coalition of right-wing, left-wing, ultra-Orthodox and Arab parties that may lack an outright majority, and its members have not yet been named. Eisenkot is seeking to widen support before the vote, while far-right politicians criticize him for working with Arab lawmakers.",
+          "headline": "Eisenkot seeks parliamentary approval for coalition that would replace Netanyahu",
+          "summary": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a governing coalition, setting up a confidence vote in parliament that must be held within the next seven days. He has spent weeks negotiating with former coalition partners of Prime Minister Benjamin Netanyahu, and the Wall Street Journal describes his coalition as a minority one. Ultra-Orthodox parties' demands to preserve military service exemptions have complicated his position, and the New York Post reports that expected concessions are angering members of his own party.",
           "key_facts": [
-            "Gadi Eisenkot told President Herzog he has formed a coalition after about four weeks of negotiations.",
-            "The Knesset must vote to approve the government within the next week.",
-            "If approved, Eisenkot would replace Benjamin Netanyahu as prime minister.",
-            "The coalition's ministers have not been publicly named."
+            "Gadi Eisenkot says he has enough support to form a government.",
+            "Parliament must hold a confidence vote on his coalition within about a week.",
+            "Eisenkot negotiated for weeks with former Netanyahu coalition partners.",
+            "Ultra-Orthodox parties are seeking to preserve military service exemptions."
           ],
           "perspectives": [
             {
-              "viewpoint": "The coalition has enough support to win parliamentary approval and end Netanyahu's tenure, and is working to broaden its backing before the vote.",
-              "held_by": "Gadi Eisenkot and his coalition partners"
+              "viewpoint": "Eisenkot has assembled the support needed to form a new government and replace Netanyahu.",
+              "held_by": "Gadi Eisenkot"
             },
             {
-              "viewpoint": "Eisenkot's reliance on Arab lawmakers makes the proposed government unacceptable.",
-              "held_by": "Far-right Israeli politicians, as reported by France 24"
+              "viewpoint": "Concessions to ultra-Orthodox parties on military exemptions go too far and threaten the party's cohesion.",
+              "held_by": "Some members of Eisenkot's party, according to New York Post reports"
             },
             {
-              "viewpoint": "A change of government could improve relations between Israel and the UN agency for Palestinian refugees.",
-              "held_by": "UNRWA"
+              "viewpoint": "Preserving the special status and service exemptions of religious students is the overriding priority in coalition talks.",
+              "held_by": "Ultra-Orthodox parties and their rabbinical leaders, as described by France 24"
             }
           ],
-          "framing_note": "Fox News and the New York Post framed the news as Netanyahu's tenure ending, with the Post saying he could be out as early as Monday, while the BBC and NYT stressed the vote's risks and the coalition's fragility. Al Jazeera focused on the unnamed cabinet and reactions in Iran and at UNRWA.",
+          "framing_note": "BBC, WSJ and NYT stress the fragility of the coalition and call the plan a gamble, while NPR says Eisenkot is 'set to become' prime minister. The New York Post focuses on concessions to ultra-Orthodox parties and internal anger and calls Netanyahu 'caretaker' prime minister; France 24 centers on the military exemptions dispute.",
           "unknowns": [
-            "Whether the coalition will secure enough votes in the Knesset.",
-            "The exact date of the confidence vote; the New York Post said a handover could come as early as Monday, while other outlets said the vote must take place within a week.",
-            "Who will hold cabinet posts in the proposed government."
+            "Whether the coalition will win the confidence vote.",
+            "The exact date of the vote.",
+            "The final terms of any concessions to ultra-Orthodox parties."
           ],
-          "why_it_matters": "A change of leadership in Israel could affect policy on Gaza, relations with UN agencies and regional tensions involving Iran.",
-          "narration": "Israel may be days away from a new leader. Former army chief Gadi Eisenkot says he has formed a coalition to replace Prime Minister Benjamin Netanyahu, and he has told President Herzog he is ready to seek parliament's approval. That vote must happen within seven days. Reports say the alliance spans right-wing, left-wing, ultra-Orthodox and Arab parties, but it may lack an outright majority, and its members have not been named. Far-right politicians have criticized Eisenkot for working with Arab lawmakers. The UN agency for Palestinian refugees says it hopes relations improve under him.",
+          "why_it_matters": "The vote could change Israel's leadership and its policy on military conscription at a time of regional conflict.",
+          "narration": "Israel's opposition leader, Gadi Eisenkot, says he has enough support to form a new government and replace Benjamin Netanyahu. Parliament must now hold a confidence vote within seven days. Eisenkot spent weeks courting Netanyahu's former coalition partners. Ultra-Orthodox parties want to keep military service exemptions for their community, a long-running dispute. The New York Post reports that expected concessions on that issue are angering members of Eisenkot's own party. Eisenkot says the numbers are there, while several outlets describe the plan as a gamble. The outcome will decide who leads Israel at a time of regional conflict.",
           "key_figure": "7 days",
-          "key_figure_label": "deadline for Knesset vote",
+          "key_figure_label": "deadline for confidence vote",
           "location": "Israel",
-          "photo_query": "parliament chamber empty seats",
+          "photo_query": "Israeli parliament building Jerusalem",
           "images": [
             {
               "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
@@ -673,15 +633,15 @@
               "kind": "news"
             },
             {
-              "url": "https://images.wsj.net/im-69849222?width=1280",
+              "url": "https://images.wsj.net/im-37618949?width=1280",
               "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
+              "article_url": "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245?mod=rss_worldnews",
               "kind": "news"
             },
             {
-              "url": "https://s.france24.com/media/display/42eb968a-f243-11f1-becd-39135063a4e7/w:1280/p:16x9/EN-20261207-130417-130902-CS.jpg",
+              "url": "https://s.france24.com/media/display/dc662e48-f288-11f1-9a00-6f4f4903fd92/w:1280/p:16x9/EN-20261207-223111-224356-CS.jpg",
               "credit": "France 24",
-              "article_url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
+              "article_url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
               "kind": "news"
             }
           ],
@@ -692,9 +652,9 @@
             "kind": "news"
           },
           "coverage": {
-            "left": 11,
+            "left": 4,
             "center": 4,
-            "right": 3
+            "right": 1
           },
           "blindspot": null,
           "sources": [
@@ -718,17 +678,17 @@
               "name": "WSJ World",
               "lean": "center",
               "region": "US",
-              "title": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
-              "url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
-              "published": "2026-12-06T20:42:00+00:00"
+              "title": "Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu",
+              "url": "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245?mod=rss_worldnews",
+              "published": "2026-12-07T16:24:00+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
-              "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
-              "published": "2026-12-07T14:10:13+00:00"
+              "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
+              "url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+              "published": "2026-12-07T22:07:32+00:00"
             },
             {
               "name": "NPR World",
@@ -739,28 +699,12 @@
               "published": "2026-12-07T12:09:08+00:00"
             },
             {
-              "name": "NPR World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Israel's Gadi Eisenkot announces formation of government",
-              "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-              "published": "2026-12-06T22:49:07+00:00"
-            },
-            {
-              "name": "NPR World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
-              "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-              "published": "2026-12-06T20:46:57+00:00"
-            },
-            {
               "name": "NYT World",
               "lean": "lean_left",
               "region": "US",
               "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
               "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-              "published": "2026-12-07T14:27:55+00:00"
+              "published": "2026-12-07T16:01:51+00:00"
             },
             {
               "name": "NYT World",
@@ -768,7 +712,7 @@
               "region": "US",
               "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
               "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-              "published": "2026-12-07T11:57:37+00:00"
+              "published": "2026-12-07T16:31:24+00:00"
             },
             {
               "name": "NYT World",
@@ -779,366 +723,139 @@
               "published": "2026-12-06T23:34:57+00:00"
             },
             {
-              "name": "NYT World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-              "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-              "published": "2026-12-07T14:52:34+00:00"
-            },
-            {
-              "name": "HuffPost World",
-              "lean": "left",
-              "region": "US",
-              "title": "Israeli Opposition Leader Gadi Eisenkot Says He Has Formed A New Government For Parliament Approval",
-              "url": "https://www.huffpost.com/entry/ap-ml-israel-politics-gadi-eisenkot-netanyahu_n_6b156746e4b0a5ac15fa31f0",
-              "published": "2026-12-06T13:51:20+00:00"
-            },
-            {
-              "name": "Al Jazeera",
-              "lean": "lean_left",
-              "region": "Middle East",
-              "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss",
-              "published": "2026-12-07T14:53:56+00:00"
-            },
-            {
-              "name": "Al Jazeera",
-              "lean": "lean_left",
-              "region": "Middle East",
-              "title": "Why has Israel’s Eisenkot not named members of his government?",
-              "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
-              "published": "2026-12-07T14:06:26+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
-              "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
-              "published": "2026-12-06T19:59:12+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
-              "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
-              "published": "2026-12-06T12:39:16+00:00"
-            },
-            {
               "name": "New York Post World",
               "lean": "lean_right",
               "region": "US",
-              "title": "Israeli opposition leader Gadi Eisenkot says he has formed government, will oust Netanyahu as prime minister",
-              "url": "https://nypost.com/2026/12/06/world-news/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-government-will-oust-netanyahu-as-prime-minister/",
-              "published": "2026-12-06T20:09:23+00:00"
-            },
-            {
-              "name": "Al Jazeera",
-              "lean": "lean_left",
-              "region": "Middle East",
-              "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
-              "published": "2026-12-07T14:24:12+00:00"
+              "title": "Israeli opposition leader Eisenkot set to make concessions to oust Netanyahu — and even his own party is angry: reports",
+              "url": "https://nypost.com/2026/12/07/world-news/eisenkot-set-to-make-a-party-shaking-concessions-to-oust-netanyahu-reports/",
+              "published": "2026-12-07T23:46:10+00:00"
             }
           ]
         },
         {
           "id": "world-2",
-          "headline": "US says friendly fire downed F-16 near Hormuz; US forces disable tanker in Gulf of Oman",
-          "summary": "The US military said an F-16 fighter jet lost near the Strait of Hormuz on Friday was brought down by incorrect targeting from another US aircraft; the pilot ejected and was rescued by a drone boat. On Sunday, US Central Command said it disabled the commercial tanker M/T Fogas in the Gulf of Oman after its crew repeatedly disregarded directions while trying to break the US naval blockade of Iran. Iran has warned that civilian aircraft could be misidentified near the strait amid electronic interference, issuing an aviation notice running to January 10, 2027. Oil prices pared earlier gains as traders weighed threats to Middle East exports against signs of improving supply.",
+          "headline": "Trump threatens Ukraine aid cuts and troop withdrawals over shutdown fight as Zelensky seeks support in London",
+          "summary": "President Donald Trump threatened on Monday to pull US troops from Asia and Europe and further cut funding to Ukraine if Congress fails to avert a government shutdown over Christmas; Al Jazeera reports Democrats have suggested withholding funding for the Iran war in budget talks. Speaking at the Crimea Platform meeting in London, Ukrainian President Volodymyr Zelensky said the US 'can stop this war' by pressuring Russia and that Russia is 'at its weakest on the battlefield in years', as UK Prime Minister Andy Burnham announced Storm Shadow missile deliveries from January. Zelensky, excluded from next week's G20 summit in Florida, told The Telegraph he was 'not sure' Trump is his friend.",
           "key_facts": [
-            "The Pentagon attributed the F-16 loss to incorrect targeting by another US aircraft.",
-            "The F-16 pilot ejected and was rescued.",
-            "Central Command said it disabled a tanker in the Gulf of Oman after its crew ignored repeated directions.",
-            "The tanker incident is tied to the US naval blockade of Iran."
+            "Trump linked Ukraine funding and US troop deployments in Asia and Europe to averting a shutdown.",
+            "Zelensky urged the US to put pressure on Russia to end the war.",
+            "The UK will deliver Storm Shadow missiles to Ukraine from January.",
+            "Ukraine was left off the guest list for next week's G20 summit in Florida."
           ],
           "perspectives": [
             {
-              "viewpoint": "The tanker was disabled only after its crew repeatedly disregarded directions from US forces enforcing the blockade.",
-              "held_by": "US Central Command"
+              "viewpoint": "Congress must avert a shutdown, and failure could mean withdrawing troops from Asia and Europe and cutting more Ukraine funding.",
+              "held_by": "President Donald Trump"
             },
             {
-              "viewpoint": "Civilian aircraft flying near the Strait of Hormuz risk being mistaken for military aircraft amid electronic warfare and GPS interference.",
-              "held_by": "Iranian authorities, as reported by Fox News"
+              "viewpoint": "Funding for the Iran war should be on the table in budget negotiations.",
+              "held_by": "Congressional Democrats, according to Al Jazeera"
+            },
+            {
+              "viewpoint": "The US administration is more favorable to Russia than Ukraine and should pressure Moscow to end the war.",
+              "held_by": "President Volodymyr Zelensky"
             }
           ],
-          "framing_note": "Fox News described the tanker as 'Iran-linked' and said US forces 'struck' it, while The Hill used Central Command's word 'disabled'. The New York Post linked the F-16 incident to prior Revolutionary Guard drone and missile threats, while the BBC and WSJ focused on the friendly-fire finding.",
+          "framing_note": "France 24 and Al Jazeera tie the aid threat to the budget dispute with Democrats, while Fox News highlights Zelensky challenging Putin to meet and the G20 snub. The Hill leads on Zelensky's remark about Trump's friendship, and the New York Post on his call for US pressure on Moscow.",
           "unknowns": [
-            "What caused the targeting error that downed the F-16.",
-            "The condition of the tanker's crew and cargo.",
-            "Iran's response to the tanker incident."
+            "Whether a shutdown will be averted before the funding deadline.",
+            "Whether the threatened troop withdrawals or aid cuts would be carried out.",
+            "How Ukraine will be represented in US-Russia negotiations."
           ],
-          "why_it_matters": "Military incidents around the Strait of Hormuz affect shipping, air travel and oil prices that feed into fuel costs worldwide.",
-          "narration": "The United States military says one of its own aircraft shot down an American F sixteen fighter jet near the Strait of Hormuz on Friday. The Pentagon blamed incorrect targeting. The pilot ejected and was rescued by a drone boat. On Sunday, US Central Command said it disabled a commercial tanker in the Gulf of Oman after its crew repeatedly ignored directions while trying to break the US blockade of Iran. Iran, meanwhile, has warned that civilian planes could be mistaken for military aircraft near the strait. Oil prices rose, then pared gains as traders weighed supply risks.",
+          "why_it_matters": "The dispute could affect military support for Ukraine and US troop presence in Europe and Asia.",
+          "narration": "President Donald Trump threatened on Monday to pull American troops from Asia and Europe, and to cut more funding for Ukraine, if Congress fails to prevent a government shutdown over Christmas. Al Jazeera reports Democrats have suggested withholding money for the Iran war in budget talks. In London, Ukraine's President Volodymyr Zelensky said America can stop the war if it pressures Russia, which he says is at its weakest on the battlefield in years. Britain pledged more Storm Shadow missiles from January. Zelensky, left off next week's G20 guest list, says he is unsure Trump is his friend.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "Strait of Hormuz",
-          "photo_query": "fighter jet over sea",
+          "location": "Ukraine",
+          "photo_query": "Ukrainian flag waving",
           "images": [
             {
-              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-              "credit": "BBC World",
-              "article_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.wsj.net/im-37745699?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
-              "kind": "news"
-            },
-            {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP26167495359337-e1782996511212.jpg?w=1280",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Memo-Trump-Ukraine_101726_AP_Julia-Demaree-Nikhinson-and-Olivier-Hoslet.png?w=1280",
               "credit": "The Hill International",
-              "article_url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+              "article_url": "https://thehill.com/policy/international/6264101-zelensky-denies-trump-friendship/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1280/p:16x9/AP26341731115617.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26315810673254.jpg?resize=1200,683",
+              "credit": "Washington Examiner",
+              "article_url": "https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-            "credit": "BBC World",
-            "article_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Memo-Trump-Ukraine_101726_AP_Julia-Demaree-Nikhinson-and-Olivier-Hoslet.png?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/6264101-zelensky-denies-trump-friendship/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 5,
-            "right": 3
+            "left": 1,
+            "center": 4,
+            "right": 4
           },
-          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "blindspot": null,
           "sources": [
-            {
-              "name": "BBC World",
-              "lean": "center",
-              "region": "UK",
-              "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-              "published": "2026-12-07T10:49:32+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
-              "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
-              "published": "2026-12-06T22:25:00+00:00"
-            },
-            {
-              "name": "New York Post World",
-              "lean": "lean_right",
-              "region": "US",
-              "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
-              "url": "https://nypost.com/2026/12/06/world-news/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
-              "published": "2026-12-07T04:28:42+00:00"
-            },
             {
               "name": "The Hill International",
               "lean": "center",
               "region": "US",
-              "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
-              "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
-              "published": "2026-12-06T23:22:19+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
-              "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
-              "published": "2026-12-06T23:17:39+00:00"
-            },
-            {
-              "name": "Fox News World",
-              "lean": "right",
-              "region": "US",
-              "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
-              "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
-              "published": "2026-12-06T21:36:41+00:00"
-            },
-            {
-              "name": "WSJ World",
-              "lean": "center",
-              "region": "US",
-              "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
-              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews",
-              "published": "2026-12-07T12:56:00+00:00"
+              "title": "Zelensky: ‘I’m not sure’ Trump is my friend",
+              "url": "https://thehill.com/policy/international/6264101-zelensky-denies-trump-friendship/",
+              "published": "2026-12-07T20:07:19+00:00"
             },
             {
               "name": "France 24",
               "lean": "center",
               "region": "EU",
-              "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
-              "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
-              "published": "2026-12-07T13:08:27+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-3",
-          "headline": "Houthi drone strike damages office tower in Riyadh",
-          "summary": "A skyscraper in Riyadh, Saudi Arabia's capital, was hit on Sunday in an attack claimed by Yemen's Iran-backed Houthis. The New York Post identified the building as the Faisaliah Tower and said a drone struck it hours after the Houthis told employees to evacuate. Authorities reported no injuries, and the New York Times said it was the fifth Houthi attack in the past month to damage an office tower in the city.",
-          "key_facts": [
-            "A Riyadh skyscraper was hit on Sunday.",
-            "Yemen's Houthis, who are backed by Iran, claimed the attack.",
-            "Authorities reported no injuries.",
-            "It was the fifth attack in about a month to damage an office tower in Riyadh, according to the NYT."
-          ],
-          "perspectives": [],
-          "framing_note": "Coverage was broadly consistent across outlets; the NYT called the Houthis a 'militia', HuffPost and NPR used 'rebels', and NPR described Saudi Arabia as the most recent front in the Iran war. The New York Post alone named the building and reported the evacuation warning.",
-          "unknowns": [
-            "The extent of damage to the building.",
-            "How the drone evaded air defenses."
-          ],
-          "why_it_matters": "Repeated strikes on Riyadh extend the regional conflict to a major Gulf capital, raising security concerns for residents and businesses.",
-          "narration": "Yemen's Houthis have claimed another strike on Saudi Arabia's capital. A skyscraper in Riyadh was hit on Sunday. The New York Post identified it as the landmark Faisaliah Tower and said a drone struck hours after the Houthis told employees to leave. Authorities reported no injuries. According to the New York Times, it is the fifth attack in the past month to damage an office tower in the city. Outlets describe the Iran-backed group as rebels or a militia. The attacks bring the wider conflict to the heart of a major Gulf capital.",
-          "key_figure": "5th",
-          "key_figure_label": "Riyadh tower hit this month",
-          "location": "Riyadh",
-          "photo_query": "Riyadh skyline at night",
-          "images": [
-            {
-              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
-              "credit": "NPR World",
-              "article_url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-              "kind": "news"
+              "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+              "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+              "published": "2026-12-08T04:23:41+00:00"
             },
             {
-              "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
-              "credit": "NYT World",
-              "article_url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-              "kind": "news"
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+              "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+              "published": "2026-12-08T03:12:40+00:00"
             },
             {
-              "url": "https://img.huffingtonpost.com/asset/6b1584e7180000cdebd9a55d.jpeg?cache=lgDXlFXfBX&ops=1200_630",
-              "credit": "HuffPost World",
-              "article_url": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
-            "credit": "NPR World",
-            "article_url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 3,
-            "center": 0,
-            "right": 1
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NPR World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-              "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-              "published": "2026-12-06T17:13:38+00:00"
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+              "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+              "published": "2026-12-07T21:44:09+00:00"
             },
             {
-              "name": "NYT World",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-              "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-              "published": "2026-12-06T23:01:32+00:00"
-            },
-            {
-              "name": "HuffPost World",
-              "lean": "left",
-              "region": "US",
-              "title": "A Skyscraper In Saudi Arabia’s Capital Hit By Yemen's Houthi Rebels",
-              "url": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed",
-              "published": "2026-12-06T15:54:52+00:00"
-            },
-            {
-              "name": "New York Post World",
+              "name": "Washington Examiner",
               "lean": "lean_right",
               "region": "US",
-              "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
-              "url": "https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/",
-              "published": "2026-12-06T17:11:19+00:00"
-            }
-          ]
-        },
-        {
-          "id": "world-4",
-          "headline": "Zelensky questions Ukraine's exclusion from G20 summit in Florida",
-          "summary": "Ukrainian President Volodymyr Zelensky on Sunday questioned his country's exclusion from next week's G20 summit in Florida, asking, 'Who is the boss, Trump or Putin?' He challenged Russian President Vladimir Putin to attend and offered to meet him if invited; the New York Post reported that Putin was invited. Mike Waltz, the incoming White House press secretary, called the idea that President Trump has not been tough on Russia 'kind of ridiculous', while CIA Director John Ratcliffe said Putin does not want peace for now. Ukraine's newly appointed Lt. Gen. Mykhailo Drapatyi said the front had stabilized and there was 'absolutely no reason' for talks.",
-          "key_facts": [
-            "Ukraine is not on the guest list for next week's G20 summit in Florida.",
-            "Zelensky offered to meet Putin at the summit if invited.",
-            "CIA Director John Ratcliffe said Putin does not want peace in Ukraine for now.",
-            "Mike Waltz rejected the view that Trump has not been tough on Russia."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Leaving Ukraine out of the G20 while Russia's leader may attend raises questions about who is shaping the agenda.",
-              "held_by": "Volodymyr Zelensky"
+              "title": "Farm bill agreement threatens government funding talks ahead of Friday deadline",
+              "url": "https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/",
+              "published": "2026-12-08T01:29:30+00:00"
             },
             {
-              "viewpoint": "President Trump has been tough on Russia while also trying to end the war.",
-              "held_by": "Mike Waltz, incoming White House press secretary"
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+              "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+              "published": "2026-12-07T22:59:50+00:00"
             },
             {
-              "viewpoint": "With the front stabilized, there is no reason for talks with Russia.",
-              "held_by": "Lt. Gen. Mykhailo Drapatyi"
-            }
-          ],
-          "framing_note": "Fox News and the New York Post used 'snub' and said Zelensky 'dared' Putin, while The Hill referred to Trump's 'historic coziness with Moscow' in reporting Waltz's remarks. The WSJ framed Ratcliffe's assessment as running against Trump's hopes for peace.",
-          "unknowns": [
-            "Whether Putin will attend the G20 summit.",
-            "The administration's stated reason for not inviting Ukraine."
-          ],
-          "why_it_matters": "The guest list and US stance at the G20 could shape the diplomatic path on the war in Ukraine and Western support for Kyiv.",
-          "narration": "President Volodymyr Zelensky is questioning why Ukraine was left off the guest list for next week's G twenty summit in Florida. Who is the boss, Trump or Putin, he asked, offering to meet Russia's leader there if invited. The New York Post reports Putin was invited. Incoming White House press secretary Mike Waltz called the idea that President Trump has not been tough on Russia kind of ridiculous. CIA Director John Ratcliffe said Putin does not want peace for now, and a newly appointed Ukrainian general said there is no reason for talks.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Florida",
-          "photo_query": "Ukrainian flag waving",
-          "images": [
-            {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26295629448407-e1792787522580.jpg?w=1280",
-              "credit": "The Hill International",
-              "article_url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.wsj.net/im-70581711?width=1280",
-              "credit": "WSJ World",
-              "article_url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
-              "kind": "news"
-            },
-            {
-              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/zelenskyy-putin-ukraine-russia.jpg",
-              "credit": "Fox News World",
-              "article_url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26295629448407-e1792787522580.jpg?w=1280",
-            "credit": "The Hill International",
-            "article_url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 3,
-            "right": 2
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "The Hill International",
-              "lean": "center",
+              "name": "Fox News World",
+              "lean": "right",
               "region": "US",
-              "title": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
-              "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-              "published": "2026-12-06T21:23:32+00:00"
+              "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+              "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+              "published": "2026-12-07T21:11:43+00:00"
             },
             {
               "name": "Fox News World",
@@ -1152,139 +869,370 @@
               "name": "New York Post World",
               "lean": "lean_right",
               "region": "US",
-              "title": "‘Who is the boss, Trump or Putin?’ Zelensky dares Russian leader to meet him after G20 snub",
-              "url": "https://nypost.com/2026/12/07/world-news/volodymyr-zelensky-dares-russian-leader-vladimir-putin-to-meet-him-after-g20-snub/",
-              "published": "2026-12-07T07:53:07+00:00"
+              "title": "Zelensky says US ‘can stop’ Ukraine war if it puts ‘pressure’ on Putin",
+              "url": "https://nypost.com/2026/12/07/us-news/zelensky-says-us-can-stop-ukraine-war-if-it-puts-pressure-on-putin/",
+              "published": "2026-12-07T18:22:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Attacks on shipping rise in Strait of Hormuz as US maintains naval blockade of Iran",
+          "summary": "The head of the CIA said President Trump is practicing 'strategic patience' to wear down Iran's economy rather than renew the war, despite an uptick in attacks on ships in the Strait of Hormuz, the New York Post reports. Trump said the US 'doesn't need to deal with' Tehran anymore, while Iran urged a deal ensuring 'real peace' and warned it is prepared to fight back, according to Al Jazeera. The US military said an F-16 downed near Hormuz was hit by another US aircraft in a friendly fire incident, and a US amphibious group and Marine unit arrived in the region on Sunday. Senate Democrats led by Adam Schiff called for an independent commission to investigate the war.",
+          "key_facts": [
+            "Attacks on ships in the Strait of Hormuz have increased.",
+            "The US military says an F-16 lost near Hormuz was a friendly fire incident; the pilot was rescued.",
+            "A US amphibious group and Marine unit arrived in the Middle East as the naval blockade of Iran continues.",
+            "Oil prices pared earlier gains as traders weighed Middle East supply threats."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The US can wait out Iran's struggling economy and does not need to negotiate with Tehran.",
+              "held_by": "President Trump and the CIA director"
             },
             {
-              "name": "The Hill International",
+              "viewpoint": "Iran seeks a settlement that ensures real peace but is ready to fight back hard if attacked.",
+              "held_by": "Iranian government"
+            },
+            {
+              "viewpoint": "An independent commission, modeled on the post-September 11 panel, is needed to investigate the war.",
+              "held_by": "A group of Senate Democrats led by Sen. Adam Schiff"
+            }
+          ],
+          "framing_note": "The New York Post emphasizes Iranian attacks and the administration's patience strategy, while Al Jazeera gives equal billing to Trump's and Iran's statements. WSJ focuses on oil markets and shipping, Fox News highlights clerics' endorsement of Mojtaba Khamenei with authority to declare jihad, and the Washington Examiner reports 14 sailor suicides since the war began.",
+          "unknowns": [
+            "Who is responsible for each of the recent ship attacks.",
+            "Whether talks toward a settlement will take place.",
+            "How long the naval blockade will continue."
+          ],
+          "why_it_matters": "Disruption in the Strait of Hormuz affects global oil supply, shipping costs and energy prices.",
+          "narration": "Tension around the Strait of Hormuz is rising again. The head of the CIA said attacks on ships there have picked up, but that President Trump is practicing strategic patience, aiming to wear down Iran's economy rather than renew the war. Trump said the United States does not need to deal with Tehran anymore. Iran says it wants a deal that brings real peace, and warns it is ready to fight back hard. The US military says an F-16 lost near the strait was hit by friendly fire. Senate Democrats want an independent inquiry. Oil traders are watching closely.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Strait of Hormuz",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-03489040?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/schiffadam_080426gn01_w.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/senate/6263836-iran-war-independent-commission-schiff-senate-democrats/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 6,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
               "lean": "center",
-              "region": "US",
-              "title": "Waltz: Idea that Trump hasn't been tough on Russia 'kind of ridiculous'",
-              "url": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
-              "published": "2026-12-06T16:44:45+00:00"
+              "region": "UK",
+              "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-07T10:49:32+00:00"
             },
             {
               "name": "WSJ World",
               "lean": "center",
               "region": "US",
-              "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
-              "url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
-              "published": "2026-12-06T20:13:00+00:00"
+              "title": "A Wartime Middle East Is Learning the Limits of American Power",
+              "url": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews",
+              "published": "2026-12-07T00:00:00+00:00"
             },
             {
-              "name": "NYT World",
-              "lean": "lean_left",
+              "name": "WSJ World",
+              "lean": "center",
               "region": "US",
-              "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-              "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-              "published": "2026-12-06T23:09:18+00:00"
+              "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
+              "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews",
+              "published": "2026-12-08T03:00:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews",
+              "published": "2026-12-07T12:56:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate Democrats call for independent Iran war investigation",
+              "url": "https://thehill.com/homenews/senate/6263836-iran-war-independent-commission-schiff-senate-democrats/",
+              "published": "2026-12-07T20:20:55+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Carlson speaks with Iran's Araghchi about war, nuclear program",
+              "url": "https://thehill.com/homenews/media/6263877-tucker-carlson-iran-war-araghchi-nuclear-deal-israel-netanyahu/",
+              "published": "2026-12-07T19:06:10+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Fourteen sailors have died by suicide across Navy’s nine carrier strike groups since Iran war began",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4825592/fourteen-sailors-suicide-navy-carrier-strike-groups-iran-31-attempts-in-one-carrier-group-alone/",
+              "published": "2026-12-07T22:42:20+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+              "published": "2026-12-08T00:00:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
+              "url": "https://www.foxnews.com/world/death-america-iran-cements-mojtaba-khamenei-religious-authority-declare-jihad",
+              "published": "2026-12-07T22:38:20+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
+              "url": "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/",
+              "published": "2026-12-07T23:21:44+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US amphibious group, Marine unit arrive in Middle East as naval blockade on Iran continues",
+              "url": "https://nypost.com/2026/12/07/world-news/us-amphibious-group-marine-unit-arrive-in-the-middle-east/",
+              "published": "2026-12-07T20:22:21+00:00"
             }
           ]
         },
         {
-          "id": "world-5",
-          "headline": "Israel says it killed Hamas military wing commander in Gaza City strike",
-          "summary": "The Israeli military said it killed Nafez Sabih, commander of Hamas's military wing, in an overnight air strike in Gaza City announced on Sunday. In a statement, the military said Hamas under his leadership had continued efforts to restore its capabilities and obstruct disarmament in violation of the ceasefire agreement. The strike came as the Trump administration's Board of Peace seeks to advance a plan for Hamas to disarm and Israeli forces to withdraw from Gaza.",
+          "id": "world-4",
+          "headline": "Alternative for Germany candidate could become first AfD state premier in eastern German vote",
+          "summary": "Lawmakers in a state in eastern Germany are expected to choose a premier from the Alternative for Germany party, which the cited outlets describe as far-right, unless mainstream parties block him. NPR reports the AfD's Ulrich Siegmund is poised to become the party's first state leader this week. Al Jazeera reports Germany's mainstream parties have backed a unified candidate to keep the AfD out of power, in line with their long-standing political 'firewall', while NPR says immigrants, churches and others are mobilizing in opposition.",
           "key_facts": [
-            "The Israeli military said it killed Nafez Sabih in an overnight air strike in Gaza City.",
-            "Sabih was described as commander of Hamas's military wing.",
-            "The strike occurred during a ceasefire.",
-            "A US-backed Board of Peace is pursuing a plan for Hamas disarmament and Israeli withdrawal."
+            "The AfD's Ulrich Siegmund is in line to become a state premier.",
+            "It would be the first time the AfD leads a German state government.",
+            "Mainstream parties have backed a single rival candidate."
           ],
           "perspectives": [
             {
-              "viewpoint": "The strike was justified because Hamas, under Sabih's leadership, was rebuilding its capabilities and obstructing disarmament in violation of the ceasefire.",
-              "held_by": "Israeli military"
+              "viewpoint": "Siegmund should become premier, giving the AfD its first state leadership.",
+              "held_by": "Alternative for Germany"
+            },
+            {
+              "viewpoint": "A unified candidate is needed to maintain the 'firewall' that keeps the far right out of government.",
+              "held_by": "Germany's mainstream parties"
+            },
+            {
+              "viewpoint": "An AfD-led state government threatens communities they represent, prompting public mobilization.",
+              "held_by": "Immigrant groups, churches and other opponents, according to NPR"
             }
           ],
-          "framing_note": "The Hill led with the Israeli military's statement, while NPR placed the strike in the context of the Board of Peace disarmament and withdrawal plan. Only center and lean-left outlets in this set reported it, and neither excerpt included a Hamas response.",
+          "framing_note": "NPR, NYT and Al Jazeera all describe the AfD as far-right; NPR emphasizes growing resistance, Al Jazeera the mainstream parties' blocking effort, and NYT the mechanics of the vote. The AfD's own arguments are not presented in the supplied excerpts, and no right-leaning outlet in this set covered the story.",
           "unknowns": [
-            "Hamas's response to the strike.",
-            "Whether there were other casualties.",
-            "How the strike will affect the ceasefire and disarmament talks."
+            "Whether the unified mainstream candidate will gather enough votes to block Siegmund.",
+            "The final outcome and timing of the vote."
           ],
-          "why_it_matters": "The strike could bear on the ceasefire and on international efforts to carry out a Gaza disarmament and withdrawal plan.",
-          "narration": "The Israeli military says it killed Nafez Sabih, the commander of Hamas's military wing, in an overnight air strike on Gaza City. In a statement, the military said Hamas under his leadership had kept trying to rebuild its capabilities and block disarmament, which it called a violation of the ceasefire agreement. The strike comes as the Trump administration's Board of Peace tries to advance a plan for Hamas to disarm and for Israeli forces to withdraw. A response from Hamas was not included in initial reports. The strike could bear on efforts to carry out that plan.",
+          "why_it_matters": "The result could test the mainstream parties' firewall and influence how far-right parties are treated in German and European politics.",
+          "narration": "In eastern Germany, state lawmakers are set to choose a new premier, and the Alternative for Germany party could lead a state government for the first time. Outlets covering the vote describe the party as far-right. Its candidate, Ulrich Siegmund, is described as poised to win unless mainstream parties stop him. Those parties have rallied behind a single rival candidate, citing a long-standing firewall against the far right. Immigrants, churches and other groups are mobilizing in opposition. The vote is a test of whether that firewall holds, with possible effects on politics across Germany.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "Gaza City",
-          "photo_query": "Middle East city rooftops",
+          "location": "Eastern Germany",
+          "photo_query": "German flag on government building",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab726a2decc98.76712791-e1796594876212.jpeg?w=1280",
-              "credit": "The Hill International",
-              "article_url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5970x3980+0+0/resize/5970x3980!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F80%2F63e8a293488693c46bb06f0f2fee%2Fgettyimages-2303174284.jpg",
+              "credit": "NPR World",
+              "article_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
               "kind": "news"
             },
             {
-              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
-              "credit": "NPR World",
-              "article_url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+              "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Germany-AfD-WTK-02-zgfl/08int-Germany-AfD-WTK-02-zgfl-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b17390aae-1796684042.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab726a2decc98.76712791-e1796594876212.jpeg?w=1280",
-            "credit": "The Hill International",
-            "article_url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5970x3980+0+0/resize/5970x3980!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F80%2F63e8a293488693c46bb06f0f2fee%2Fgettyimages-2303174284.jpg",
+            "credit": "NPR World",
+            "article_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 1,
+            "left": 3,
+            "center": 0,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
-              "name": "The Hill International",
-              "lean": "center",
-              "region": "US",
-              "title": "Israel says it killed Hamas commander in Gaza strike",
-              "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
-              "published": "2026-12-06T22:19:02+00:00"
-            },
-            {
               "name": "NPR World",
               "lean": "lean_left",
               "region": "US",
-              "title": "Israeli strike kills Hamas military chief in Gaza",
-              "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-              "published": "2026-12-06T14:55:35+00:00"
+              "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+              "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+              "published": "2026-12-07T15:38:13+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Far Right Could Take Power in a German State Today: What to Know",
+              "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+              "published": "2026-12-08T05:01:07+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "German parties back unified candidate in state vote to block far-right AfD",
+              "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+              "published": "2026-12-08T01:27:35+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Hezbollah supporters protest in Lebanon over referral of explosives case to Judicial Council",
+          "summary": "Hezbollah supporters have blocked roads in Beirut during a week of protests against the referral of Hezbollah members in an explosives case to Lebanon's Judicial Council. Fox News reports 115 soldiers and police have been injured and says the country fears a return to civil war. University of Bristol lecturer Filippo Dionigi told France 24 the situation is 'an open political confrontation between Hezbollah and the Lebanese government'.",
+          "key_facts": [
+            "Protests followed the referral of Hezbollah members in an explosives case to the Judicial Council.",
+            "Hezbollah supporters have blocked roads in Beirut.",
+            "Fox News reports 115 soldiers and police injured in a week of unrest."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The explosives case should be handled by the Judicial Council.",
+              "held_by": "Lebanese government"
+            },
+            {
+              "viewpoint": "The referral of Hezbollah members is unacceptable and warrants street protest.",
+              "held_by": "Hezbollah supporters"
+            }
+          ],
+          "framing_note": "Fox News describes Hezbollah as 'Iran-backed', uses the word 'chaos' and stresses civil war fears, while France 24 frames the events as a political confrontation through an academic interview. Both cite the Judicial Council referral as the trigger.",
+          "unknowns": [
+            "The details of the explosives case and the charges involved.",
+            "Independent confirmation of injury figures.",
+            "How the government and Hezbollah intend to resolve the standoff."
+          ],
+          "why_it_matters": "Prolonged unrest could affect Lebanon's stability, security and its fragile economy.",
+          "narration": "Lebanon has seen a week of unrest. Supporters of Hezbollah have blocked roads in Beirut to protest the decision to refer members of the group to the Judicial Council over an explosives case. Fox News reports that one hundred and fifteen soldiers and police officers have been hurt, and says some fear a return to civil war. Speaking to France twenty four, analyst Filippo Dionigi called it an open political confrontation between Hezbollah and the government. The government wants the case handled by the council, while protesters reject the referral. The standoff tests the authority of Lebanon's courts and government.",
+          "key_figure": "115",
+          "key_figure_label": "soldiers and police injured",
+          "location": "Beirut",
+          "photo_query": "Beirut city street",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/b097359c-f25f-11f1-ac2f-dbc46eed09f8/w:1280/p:16x9/EN-20261207-151105-152015-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/hezbollah-supporters-protest.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/b097359c-f25f-11f1-ac2f-dbc46eed09f8/w:1280/p:16x9/EN-20261207-151105-152015-CS.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "'Open political confrontation between Hezbollah and the Lebanese government'",
+              "url": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
+              "published": "2026-12-07T18:46:23+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+              "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
+              "published": "2026-12-07T18:00:11+00:00"
             }
           ]
         },
         {
           "id": "world-6",
-          "headline": "Pakistan accuses India over deadly attack on Balochistan mine; India denies involvement",
-          "summary": "Separatist militants attacked Barrick Mining's Reko Diq copper-gold mine project in Pakistan's Balochistan province, killing eight people, including two South Africans and an Australian. Pakistan accused India's spy agency of masterminding the attack, which India rejected as 'baseless'. On Monday Pakistan said the foreigners' bodies had been flown to Karachi, as the separatists behind the assault threatened further violence. The attack comes as Pakistan seeks foreign investment in mining and infrastructure.",
+          "headline": "Pakistan accuses Indian intelligence of directing copper mine attack; India rejects claim",
+          "summary": "Pakistan has accused India's spy agency of masterminding an attack on a copper mine in which eight people were killed, the BBC reports. India rejected the claim of involvement as 'baseless'. Deutsche Welle reports that the attack comes as Pakistani authorities seek investors for mining and infrastructure projects, and has highlighted security risks linked to militancy in Balochistan.",
           "key_facts": [
-            "Eight people were killed in the attack on the Reko Diq mine project.",
-            "Three of the dead were foreigners: two South Africans and an Australian.",
-            "Pakistan accused India's intelligence agency of masterminding the attack.",
-            "India called the accusation baseless."
+            "Eight people were killed in the attack on a copper mine.",
+            "Pakistan blames India's spy agency.",
+            "India calls the accusation baseless.",
+            "Pakistan is seeking foreign investment in mining and infrastructure."
           ],
           "perspectives": [
             {
-              "viewpoint": "India's spy agency masterminded the attack.",
+              "viewpoint": "India's intelligence agency masterminded the attack on the mine.",
               "held_by": "Pakistani authorities"
             },
             {
-              "viewpoint": "The accusation of Indian involvement is baseless.",
+              "viewpoint": "Claims of Indian involvement are baseless.",
               "held_by": "Indian government"
             }
           ],
-          "framing_note": "The BBC focused on the India-Pakistan dispute, the South China Morning Post on the foreign victims and the separatists' threats, and DW on risks to Pakistan's investment drive. The story was carried only by center outlets in this set.",
+          "framing_note": "The BBC focuses on the accusation and India's denial, while DW examines the impact on Pakistan's foreign investment push in Balochistan. Coverage in this set comes only from centrist European outlets.",
           "unknowns": [
-            "Evidence for Pakistan's claim of Indian involvement has not been detailed in the reports.",
-            "Whether operations at the mine project will be affected."
+            "Who carried out the attack.",
+            "What evidence Pakistan has for its accusation."
           ],
-          "why_it_matters": "The attack adds to India-Pakistan tensions and raises security concerns for foreign investment in Pakistan's mining sector.",
-          "narration": "Pakistan has accused India's intelligence agency of masterminding an attack on a major copper and gold mine in Balochistan province. Eight people were killed when separatist militants struck the Reko Diq project run by Barrick Mining. Three of the dead were foreigners, two South Africans and an Australian, and their bodies have been flown to Karachi. India rejected the accusation as baseless. The separatists behind the attack have threatened more violence. Pakistan is trying to attract foreign investment in mining and infrastructure, and the attack has renewed questions about security risks for those projects.",
+          "why_it_matters": "The accusation adds to India-Pakistan tensions and security concerns could affect foreign investment in Pakistan's mining sector.",
+          "narration": "Pakistan has accused India's spy agency of masterminding an attack on a copper mine that killed eight people. India rejects the accusation as baseless. The claims have not been independently verified in the available reports. The attack comes as Pakistani authorities try to attract foreign investors to mining and infrastructure projects. Deutsche Welle reports the violence is a reminder of the security risks linked to militancy in Balochistan. The dispute adds to tension between the two neighbours, and the security concerns could weigh on investment decisions in Pakistan's mining sector.",
           "key_figure": "8",
-          "key_figure_label": "people killed in attack",
-          "location": "Balochistan",
+          "key_figure_label": "killed in mine attack",
+          "location": "Pakistan",
           "photo_query": "open pit copper mine",
           "images": [
             {
@@ -1298,12 +1246,6 @@
               "credit": "DW World",
               "article_url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
               "kind": "news"
-            },
-            {
-              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/452e5afe-27d0-44c5-b67c-82947c51bfd8_5f98a072.jpg?itok=zRVXjPl8&v=1796652895",
-              "credit": "South China Morning Post",
-              "article_url": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
-              "kind": "news"
             }
           ],
           "image": {
@@ -1314,7 +1256,7 @@
           },
           "coverage": {
             "left": 0,
-            "center": 3,
+            "center": 2,
             "right": 0
           },
           "blindspot": null,
@@ -1334,14 +1276,6 @@
               "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
               "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
               "published": "2026-12-07T15:54:00+00:00"
-            },
-            {
-              "name": "South China Morning Post",
-              "lean": "center",
-              "region": "Asia",
-              "title": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
-              "published": "2026-12-07T14:14:57+00:00"
             }
           ]
         }
@@ -1356,139 +1290,55 @@
     {
       "id": "tech",
       "title": "Tech & Science",
-      "overview": "Tesla and SpaceX ended talks on a merger that would have been among the largest on record, while scrutiny of how Nvidia chips may have reached China drew sharp comments from a Republican senator, the attorney general and an industry chief executive. In science and policy, a new US permitting law was described as potentially reshaping energy infrastructure, and early research raised questions about long-term melatonin use and showed promise for a drug targeting hard-to-treat cancers.",
-      "intro_narration": "In tech and science: Tesla and SpaceX call off merger talks, scrutiny grows over Nvidia chips and China, a new permitting law, a melatonin study, a cancer drug, and a DoorDash breach.",
+      "overview": "Washington's scrutiny of Nvidia and its chief executive Jensen Huang widened, as lawmakers released testimony from the company's top lawyer and pressed for tighter controls on chip exports. Elsewhere, NASA released the first images from its Roman Space Telescope, Tesla and SpaceX ended merger talks, a new obesity drug outperformed a rival in a direct comparison, a financial data breach was reported to affect 3.3 million people, and a report said TikTok settlement money would fund construction in Washington.",
+      "intro_narration": "In tech and science: lawmakers step up scrutiny of Nvidia, NASA's newest telescope sends back its first pictures, Tesla and SpaceX call off merger talks, and a new obesity drug posts strong results.",
       "stories": [
         {
           "id": "tech-1",
-          "headline": "Tesla and SpaceX end merger talks after failing to agree on terms",
-          "summary": "Tesla and SpaceX have ended talks on combining the two Elon Musk-led companies, according to a filing with the Securities and Exchange Commission on December 7. Special committees at both companies said they could not agree on terms. The Verge described the potential deal as a $3.5 trillion combination, and The Hill said it had been expected to be one of the largest mergers on record.",
+          "headline": "Lawmakers release Nvidia lawyer's testimony as chip export scrutiny widens",
+          "summary": "On Monday, House lawmakers released a 183-page transcript of a closed-door briefing given on Wednesday by Nvidia general counsel Tim Teter to leaders of the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party. The New York Times reported that Teter said he was no longer sure of chief executive Jensen Huang's motivations after Huang admitted to an affair with a woman linked to Chinese intelligence. The inquiry centers on whether advanced Nvidia chips were diverted to China via Megaspeed, a Singapore-based company, and on the Commerce Department's handling of the matter. Lawmakers are now backing three chip export control measures in the annual defense bill, while a New York Times analysis found dozens of Southeast Asian data center projects with deep ties to China, many backed by billions in American investment.",
           "key_facts": [
-            "Tesla and SpaceX have formally ended merger talks.",
-            "Special committees of both companies could not agree on terms.",
-            "The end of talks was confirmed in a Securities and Exchange Commission filing.",
-            "Elon Musk, CEO of both companies, had called a merger a good idea but said shareholder approval was a high hurdle."
-          ],
-          "perspectives": [],
-          "framing_note": "The Verge emphasized the deal's scale, calling it a $3.5 trillion megamerger and the largest in history; Ars Technica focused on disagreement over Tesla's valuation and possible shareholder resistance; The Hill quoted the committees' statement. Coverage came from center and lean-left outlets and was consistent on the core facts.",
-          "unknowns": [
-            "Which specific terms, beyond valuation, the committees could not agree on.",
-            "Whether talks could resume in the future."
-          ],
-          "why_it_matters": "The decision keeps two of the most valuable Musk-led companies separate, affecting shareholders and the structure of major players in electric vehicles and spaceflight.",
-          "narration": "Elon Musk's two biggest companies will stay separate. Tesla and SpaceX said in a filing with the Securities and Exchange Commission that special committees at both firms could not agree on terms, and talks are over. The Verge described the deal as a three point five trillion dollar combination, which would have been among the largest mergers on record. Ars Technica reported the sticking point was how much Tesla is worth. Musk, who runs both companies, had called a merger a good idea, but admitted that winning shareholder approval was a high hurdle. That leaves shareholders of both firms with separate companies for now.",
-          "key_figure": "$3.5tn",
-          "key_figure_label": "reported combined deal value",
-          "location": "United States",
-          "photo_query": "rocket on launch pad",
-          "images": [
-            {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4666d11d7776.46312062-e1796649902728.jpeg?w=1280",
-              "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
-              "kind": "news"
-            },
-            {
-              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
-              "credit": "Ars Technica",
-              "article_url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-              "kind": "news"
-            },
-            {
-              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&strip=all&crop=0%2C10.749311534652%2C100%2C78.501376930696&w=1200",
-              "credit": "The Verge",
-              "article_url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4666d11d7776.46312062-e1796649902728.jpeg?w=1280",
-            "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 3,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
-          "sources": [
-            {
-              "name": "The Hill Technology",
-              "lean": "center",
-              "region": "US",
-              "title": "Tesla, SpaceX ending merger talks",
-              "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
-              "published": "2026-12-07T13:27:09+00:00"
-            },
-            {
-              "name": "Ars Technica",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-              "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-              "published": "2026-12-07T13:20:40+00:00"
-            },
-            {
-              "name": "The Verge",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-              "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-              "published": "2026-12-07T15:44:09+00:00"
-            },
-            {
-              "name": "The Verge",
-              "lean": "lean_left",
-              "region": "US",
-              "title": "Tesla and SpaceX give up on their mega merger",
-              "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
-              "published": "2026-12-07T12:14:03+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-2",
-          "headline": "Officials and executives clash over handling of Nvidia chip sales to Singapore-based Megaspeed",
-          "summary": "Senate Intelligence Committee Chairman Tom Cotton said on December 7 that \"something went badly wrong\" at the Commerce Department under Secretary Howard Lutnick in allowing Megaspeed, a Singapore-based company suspected of diverting Nvidia's advanced chips to China, to keep buying them. Attorney General Todd Blanche denied the Justice Department is investigating Lutnick or his department and defended the administration's handling. Hugging Face CEO Clement Delangue called the scandal surrounding Nvidia CEO Jensen Huang a \"trial by headlines,\" while a New York Times analysis found dozens of Southeast Asian data center projects with deep ties to China, many backed by American investment.",
-          "key_facts": [
-            "Megaspeed is a Singapore-based company suspected of diverting Nvidia advanced chips to China.",
-            "Sen. Tom Cotton criticized the Commerce Department's delay in acting against Megaspeed.",
-            "Attorney General Todd Blanche said the Justice Department is not investigating Lutnick or his department.",
-            "A New York Times analysis found dozens of Southeast Asian data center projects with deep ties to China."
+            "House lawmakers released a 183-page transcript of testimony by Nvidia general counsel Tim Teter.",
+            "Huang, Nvidia's reinstated CEO, faced about three hours of questioning from lawmakers.",
+            "Megaspeed, a Singapore-based company, is suspected of diverting Nvidia's advanced chips to China.",
+            "Attorney General Todd Blanche denied that the Justice Department is investigating Commerce Secretary Howard Lutnick.",
+            "Lawmakers are backing three chip export control measures in the annual defense bill."
           ],
           "perspectives": [
             {
-              "viewpoint": "The Commerce Department should have acted sooner, since concerns about Megaspeed were clear more than a year ago.",
-              "held_by": "Sen. Tom Cotton (R-Ark.), Senate Intelligence Committee chairman"
+              "viewpoint": "The Commerce Department failed to act in time against Megaspeed, and stronger export controls and oversight are needed.",
+              "held_by": "Sen. Tom Cotton (R-Ark.), Sen. Chris Van Hollen (D-Md.) and lawmakers backing new chip export measures"
             },
             {
-              "viewpoint": "The administration handled Megaspeed appropriately and no Justice Department investigation of Lutnick is under way.",
+              "viewpoint": "Political attacks on Huang are excessive, not based on facts, and harmful to U.S. interests.",
+              "held_by": "Sen. Ted Cruz (R-Texas) and Hugging Face CEO Clement Delangue"
+            },
+            {
+              "viewpoint": "The administration handled Megaspeed appropriately and there is no Justice Department investigation of Lutnick.",
               "held_by": "Attorney General Todd Blanche"
             },
             {
-              "viewpoint": "The scandal around Nvidia and Jensen Huang is driven by headlines rather than established facts.",
-              "held_by": "Hugging Face CEO Clement Delangue"
+              "viewpoint": "The U.S. should continue to sell some advanced chips abroad.",
+              "held_by": "Nvidia CEO Jensen Huang"
             }
           ],
-          "framing_note": "The Hill (center) centered its coverage on statements made on Sunday political talk shows, while the NYT (lean-left) focused on its own investigation into how China-linked data center projects in Southeast Asia accessed Nvidia chips and American money. No right-leaning outlet in this set covered the story.",
+          "framing_note": "The Hill covered the story from many angles, quoting critics and defenders across both parties and describing Huang as an 'embattled CEO' in a 'scandal'; the New York Times emphasized Teter's comments about the affair and its own analysis of Chinese-linked data centers. No right-leaning outlet in this set covered the story.",
           "unknowns": [
-            "Whether Nvidia chips bought by Megaspeed were in fact diverted to China.",
-            "Why blacklisting Megaspeed was delayed.",
-            "Whether any formal investigation will be opened."
+            "Whether Nvidia chips were in fact diverted to China through Megaspeed.",
+            "Whether Huang's personal relationship influenced company decisions, which Teter said he could not rule out.",
+            "Whether the three export control measures will survive in the final defense bill."
           ],
-          "why_it_matters": "How the US enforces limits on advanced chip sales affects national security policy, Nvidia's business and investment in overseas data centers.",
-          "narration": "Scrutiny is growing over whether Nvidia chips reached China. Senate Intelligence Committee chairman Tom Cotton, a Republican, said something went badly wrong under Commerce Secretary Howard Lutnick, allowing Megaspeed, a Singapore based company suspected of diverting the chips, to keep buying them. Attorney General Todd Blanche denied the Justice Department is investigating Lutnick, and defended the administration's handling. Hugging Face chief executive Clement Delangue called the scandal around Nvidia trial by headlines, not really based on facts. A New York Times analysis found dozens of Southeast Asian data center projects with deep ties to China. The dispute could shape how chip export rules are enforced.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Singapore",
+          "why_it_matters": "The outcome could change which countries and companies can buy advanced American AI chips, affecting Nvidia's business and U.S. technology policy toward China.",
+          "narration": "Pressure on Nvidia and its chief executive, Jensen Huang, grew on Monday. House lawmakers released a one hundred eighty three page transcript of testimony from Nvidia's top lawyer. The New York Times reports he said he was no longer sure of Huang's motivations, after Huang admitted an affair with a woman linked to Chinese intelligence. Lawmakers are examining whether advanced chips reached China through Megaspeed, a Singapore company. Republican Senator Tom Cotton said something went badly wrong at the Commerce Department. Senator Ted Cruz said politicians attacking Huang are doing harm. Lawmakers now back three chip export measures in the annual defense bill.",
+          "key_figure": "183",
+          "key_figure_label": "pages of released testimony",
+          "location": "Washington",
           "photo_query": "computer chip close up",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/cottontom_062326nk01_w.jpg?w=1280",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn05_w.jpg?w=1280",
               "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/",
+              "article_url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
               "kind": "news"
             },
             {
@@ -1499,18 +1349,50 @@
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/cottontom_062326nk01_w.jpg?w=1280",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn05_w.jpg?w=1280",
             "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/",
+            "article_url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 3,
+            "left": 3,
+            "center": 7,
             "right": 0
           },
           "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House lawmakers release closed-door testimony from Nvidia's general counsel",
+              "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+              "published": "2026-12-08T00:43:42+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Cruz says politicians 'beating up on' Jensen Huang are doing a lot of harm",
+              "url": "https://thehill.com/homenews/senate/6264471-cruz-defends-nvidia-ceo/",
+              "published": "2026-12-07T22:59:04+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Chip export controls gain momentum after tough week for Nvidia's Huang",
+              "url": "https://thehill.com/policy/technology/6260692-congress-ai-chip-export-controls/",
+              "published": "2026-12-07T20:00:00+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Van Hollen ‘absolutely’ prepared to withhold Commerce funding over Nvidia",
+              "url": "https://thehill.com/homenews/senate/6263482-van-hollen-commerce-funding-nvidia/",
+              "published": "2026-12-07T17:37:03+00:00"
+            },
             {
               "name": "The Hill Technology",
               "lean": "center",
@@ -1539,214 +1421,272 @@
               "name": "NYT Technology",
               "lean": "lean_left",
               "region": "US",
-              "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+              "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
               "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-              "published": "2026-12-07T15:50:54+00:00"
+              "published": "2026-12-08T00:29:11+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+              "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+              "published": "2026-12-08T01:53:29+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Public Interrogation of Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+              "published": "2026-12-07T18:44:32+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "NASA releases first images from Nancy Grace Roman Space Telescope",
+          "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union annual meeting. The telescope launched in August to study exoplanets, dark matter and dark energy. The images include a 10-gigapixel view of the center of the Milky Way, a billion-pixel image of the Carina Nebula Complex and a high-resolution panoramic view of Fornax A.",
+          "key_facts": [
+            "NASA released seven first images from the Roman Space Telescope.",
+            "The telescope launched in August.",
+            "Its mission includes searching for exoplanets and studying dark matter and dark energy.",
+            "One image is a 10-gigapixel view of the Milky Way's center."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage was consistent across BBC, Ars Technica, The Verge, NPR and Fox News; Fox News placed Roman in the lineage of Hubble and James Webb, The Verge detailed image specifications, and Ars Technica led with a quote about a 'state of wonder.'",
+          "unknowns": [],
+          "why_it_matters": "The telescope's data is expected to inform research on planets beyond the solar system and on the forces shaping the universe's expansion.",
+          "narration": "NASA has released the first seven images from its Nancy Grace Roman Space Telescope, which launched in August. The pictures were unveiled on Monday at the American Geophysical Union's annual meeting. They include a ten gigapixel image of the center of the Milky Way, a billion pixel view of the Carina Nebula, and a wide panoramic view of a galaxy known as Fornax A. The telescope follows Hubble and James Webb. Its main jobs are to search for planets beyond our solar system and to study dark matter and dark energy, which shape how the universe grows.",
+          "key_figure": "10 gigapixels",
+          "key_figure_label": "Milky Way center image",
+          "location": "Space",
+          "photo_query": "starry night sky galaxy",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
+              "credit": "BBC Science",
+              "article_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0%2C2.547352578574%2C100%2C94.905294842852&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
+            "credit": "BBC Science",
+            "article_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nasa publishes first images of the Universe from new space telescope",
+              "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-07T21:42:06+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+              "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+              "published": "2026-12-08T02:25:21+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+              "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+              "published": "2026-12-07T23:46:01+00:00"
+            },
+            {
+              "name": "NPR Science",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+              "published": "2026-12-07T21:57:52+00:00"
+            },
+            {
+              "name": "Fox News Science",
+              "lean": "right",
+              "region": "US",
+              "title": "NASA releases first deep-space photos from 'extraordinary' new Roman telescope",
+              "url": "https://www.foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope",
+              "published": "2026-12-07T22:15:30+00:00"
             }
           ]
         },
         {
           "id": "tech-3",
-          "headline": "Trump signs permitting reform law aimed at speeding US infrastructure build-out",
-          "summary": "President Trump has signed the Bipartisan American Affordability and Jobs Act, a permitting reform law intended to speed up construction of infrastructure in the United States, The Hill reported on December 6. According to the report, the law is expected over several years to increase infrastructure investment, reduce electricity bills and lower US emissions, while also loosening environmental protections.",
+          "headline": "Tesla and SpaceX end merger talks",
+          "summary": "Tesla and SpaceX, both led by Elon Musk, are ending talks on a merger that was expected to be one of the largest on record, according to reports on Monday. Special committees at both companies said they had negotiated the terms of a potential combination but could not reach agreement. Ars Technica reported that the companies could not agree on how much Tesla is worth.",
           "key_facts": [
-            "The law is called the Bipartisan American Affordability and Jobs Act.",
-            "President Trump has signed it into law.",
-            "It aims to speed up the build-out of US infrastructure by reforming permitting.",
-            "It loosens some environmental protections."
+            "Tesla and SpaceX have ended merger talks.",
+            "Special committees of both companies were unable to agree on terms.",
+            "The deal had been expected to be one of the largest mergers on record."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Faster permitting will increase infrastructure investment, lower electricity bills and reduce emissions.",
-              "held_by": "Supporters of the law, as described in The Hill's coverage"
-            },
-            {
-              "viewpoint": "The law comes at the cost of weaker environmental protections.",
-              "held_by": "Concern noted in The Hill's coverage; specific critics are not named in the excerpt"
-            }
-          ],
-          "framing_note": "Only The Hill (center) covered the law in this set; its headline quoted the law as \"potentially revolutionary\" while the excerpt also noted the loosening of environmental protections.",
+          "perspectives": [],
+          "framing_note": "The Hill emphasized the deal's scale and the committees' statement, while Ars Technica focused on the dispute over Tesla's valuation and noted Musk still thinks a merger 'would be a good idea' while Tesla shareholders might not agree.",
           "unknowns": [
-            "Which specific environmental protections are loosened.",
-            "How large any reductions in electricity bills or emissions will be."
+            "Whether talks could resume in the future.",
+            "The specific valuation figures each side proposed."
           ],
-          "why_it_matters": "Changes to permitting rules could affect how quickly energy projects are built, household electricity costs and environmental oversight.",
-          "narration": "President Trump has signed a permitting reform law that aims to speed up infrastructure construction in the United States. It is called the Bipartisan American Affordability and Jobs Act. According to coverage in The Hill, the law is expected over the next several years to increase infrastructure investment, reduce electricity bills and lower emissions. The same reporting notes that it also loosens environmental protections. Supporters see faster approvals as a way to build more and cut costs, while the easing of environmental rules is the main trade off raised. How much bills fall will depend on how quickly projects get built.",
+          "why_it_matters": "The decision keeps two of Musk's largest companies separate, which matters to Tesla's public shareholders and to investors watching SpaceX.",
+          "narration": "Tesla and SpaceX, two companies led by Elon Musk, are ending talks on a merger. The deal had been expected to rank among the largest on record. Special committees at both companies said they had negotiated the terms of a possible combination but could not reach agreement. Ars Technica reports the sticking point was how much Tesla is worth. Musk has said he thinks a merger would be a good idea, while Ars Technica notes Tesla's shareholders may see it differently. For now, the decision keeps the two companies separate, which matters to investors holding Tesla stock.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "United States",
-          "photo_query": "power transmission lines",
+          "location": null,
+          "photo_query": "rocket launch pad",
           "images": [
             {
-              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_120326ap01_w.jpg?w=1280",
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4666d11d7776.46312062-e1796649902728.jpeg?w=1280",
               "credit": "The Hill Technology",
-              "article_url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+              "article_url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_120326ap01_w.jpg?w=1280",
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4666d11d7776.46312062-e1796649902728.jpeg?w=1280",
             "credit": "The Hill Technology",
-            "article_url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+            "article_url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
+            "left": 1,
             "center": 1,
             "right": 0
           },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
           "sources": [
             {
               "name": "The Hill Technology",
               "lean": "center",
               "region": "US",
-              "title": "'Potentially revolutionary': New permitting reform law could reshape US energy landscape",
-              "url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
-              "published": "2026-12-06T11:00:00+00:00"
+              "title": "Tesla, SpaceX ending merger talks",
+              "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+              "published": "2026-12-07T13:27:09+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+              "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+              "published": "2026-12-07T13:20:40+00:00"
             }
           ]
         },
         {
           "id": "tech-4",
-          "headline": "Preliminary study links long-term melatonin use to higher heart failure risk",
-          "summary": "A large preliminary study of adults with chronic insomnia linked long-term melatonin use to a roughly 90% higher risk of heart failure, as well as higher risks of hospitalization and death, ScienceDaily reported on December 6. Melatonin is one of the world's most popular sleep supplements. A direct causal link has not been proven.",
+          "headline": "Retatrutide outperforms tirzepatide in head-to-head obesity drug comparison",
+          "summary": "An experimental obesity drug, retatrutide, produced greater weight loss than tirzepatide in a head-to-head comparison, Ars Technica reported on Monday. People taking retatrutide lost up to 29% of their weight, compared with up to 23.5% for those taking tirzepatide. Ars Technica described it as confirmation that retatrutide is the most powerful obesity drug yet.",
           "key_facts": [
-            "The study involved adults with chronic insomnia.",
-            "Long-term melatonin use was associated with about a 90% higher risk of heart failure.",
-            "Higher risks of hospitalization and death were also reported.",
-            "The findings are preliminary and do not prove causation."
+            "Retatrutide was compared directly with tirzepatide.",
+            "People on retatrutide lost up to 29% of their weight.",
+            "People on tirzepatide lost up to 23.5% of their weight."
           ],
           "perspectives": [],
-          "framing_note": "Only ScienceDaily covered this study; its headline highlights the 90% figure while the text stresses that the study is preliminary and causation is unproven.",
+          "framing_note": "Only Ars Technica, a lean-left outlet, covered this story in the supplied articles.",
           "unknowns": [
-            "Whether melatonin itself causes the increased risk or other factors explain the association.",
-            "Whether the findings apply to people without chronic insomnia or to short-term use."
+            "Side effects, cost and regulatory approval timeline were not described in the supplied report."
           ],
-          "why_it_matters": "Melatonin is widely used, so the findings may prompt further research and questions from regulators, doctors and consumers about long-term safety.",
-          "narration": "A large preliminary study has linked long term use of melatonin, one of the world's most popular sleep supplements, to a higher risk of heart failure. Researchers looked at adults with chronic insomnia. Those who used melatonin over the long term had about a ninety percent higher risk of heart failure, along with higher risks of hospitalization and death. The study has not shown that melatonin causes these problems, and a direct causal link remains unproven. Still, the results raise questions about long term safety for the many people who take it regularly to help them sleep.",
-          "key_figure": "90%",
-          "key_figure_label": "higher heart failure risk",
+          "why_it_matters": "The results could affect treatment options for people with obesity and competition in the market for weight-loss drugs.",
+          "narration": "An experimental obesity drug called retatrutide has outperformed an existing treatment in a direct comparison, according to Ars Technica. People taking retatrutide lost up to twenty nine percent of their body weight. Those taking tirzepatide, an existing weight-loss drug, lost up to twenty three and a half percent. Ars Technica describes retatrutide as the most powerful obesity drug yet confirmed in a head-to-head test. The report did not include details on side effects, cost or when the drug might be approved. The result could matter for people weighing treatment options for obesity, and for drugmakers competing in a fast-growing market.",
+          "key_figure": "29%",
+          "key_figure_label": "maximum weight loss",
           "location": null,
-          "photo_query": "pills on bedside table",
+          "photo_query": "medicine injection pen",
           "images": [
             {
-              "url": "https://www.sciencedaily.com/images/1920/hands-pouring-white-round-pills-from-plastic-bottle-medicine-vitamins-melatonin-supplements.webp",
-              "credit": "ScienceDaily",
-              "article_url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://www.sciencedaily.com/images/1920/hands-pouring-white-round-pills-from-plastic-bottle-medicine-vitamins-melatonin-supplements.webp",
-            "credit": "ScienceDaily",
-            "article_url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 1,
+            "left": 1,
+            "center": 0,
             "right": 0
           },
           "blindspot": "Reported by a single outlet in our feeds so far.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "lean": "center",
+              "name": "Ars Technica",
+              "lean": "lean_left",
               "region": "US",
-              "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-              "published": "2026-12-06T17:27:17+00:00"
+              "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+              "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+              "published": "2026-12-07T22:07:54+00:00"
             }
           ]
         },
         {
           "id": "tech-5",
-          "headline": "Experimental drug shrinks tumors in early trial targeting hard-to-treat cancer mutations",
-          "summary": "An experimental drug targeting mutations once considered nearly impossible to treat shrank tumors in a substantial proportion of previously treated patients with pancreatic and lung cancers, ScienceDaily reported on December 6. The drug was generally well tolerated. Researchers said larger clinical trials are needed.",
+          "headline": "Osaic Wealth data breach affects 3.3 million people",
+          "summary": "A data breach at financial firm Osaic Wealth hit 3.3 million people, Fox News reported on Monday. The breach may have exposed Social Security numbers and financial account numbers. Fox News reported that credit monitoring alone may not stop identity theft for those affected.",
           "key_facts": [
-            "The drug targets cancer mutations previously considered \"undruggable.\"",
-            "It shrank tumors in a substantial proportion of previously treated pancreatic and lung cancer patients.",
-            "It was generally well tolerated.",
-            "Larger clinical trials are needed."
+            "The breach affected about 3.3 million people.",
+            "Social Security and financial account numbers may have been exposed.",
+            "The affected firm is Osaic Wealth."
           ],
           "perspectives": [],
-          "framing_note": "Only ScienceDaily covered this finding; it describes the early results as remarkable while noting the need for larger trials.",
+          "framing_note": "Only Fox News, a right-leaning outlet, covered this story in the supplied articles, framing it around consumer identity-theft risk.",
           "unknowns": [
-            "How the drug performs in larger trials.",
-            "How long tumor shrinkage lasts and whether it extends survival."
+            "How the breach occurred.",
+            "Whether exposed data has been misused."
           ],
-          "why_it_matters": "If confirmed in larger trials, the approach could offer new options for patients with pancreatic and lung cancers that have few effective treatments.",
-          "narration": "An experimental cancer drug has shown early promise against tumors driven by mutations long considered almost impossible to target with medicine. In an early study, the drug shrank tumors in a substantial share of patients with pancreatic and lung cancers who had already been treated. Researchers said it was generally well tolerated. Both cancers are considered hard to treat, so new options draw close attention. But the results are early, and larger clinical trials are needed to confirm whether the drug works and is safe in wider groups of patients.",
-          "key_figure": null,
-          "key_figure_label": null,
+          "why_it_matters": "Exposure of Social Security and account numbers raises the risk of identity theft and fraud for millions of people.",
+          "narration": "A data breach at the financial firm Osaic Wealth affected about three point three million people, Fox News reports. The breach may have exposed Social Security numbers and financial account numbers. Those are the kinds of details that can be used to open accounts or commit fraud in someone else's name. Fox News reports that credit monitoring alone may not be enough to stop identity theft after a breach like this. It is not yet clear how the breach happened, or whether any of the exposed data has been misused. For those affected, identity theft is the main concern.",
+          "key_figure": "3.3M",
+          "key_figure_label": "people affected",
           "location": null,
-          "photo_query": "laboratory test tubes",
+          "photo_query": "padlock on laptop keyboard",
           "images": [
             {
-              "url": "https://www.sciencedaily.com/images/1920/precision-targeting-cancer-cells.webp",
-              "credit": "ScienceDaily",
-              "article_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://www.sciencedaily.com/images/1920/precision-targeting-cancer-cells.webp",
-            "credit": "ScienceDaily",
-            "article_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Reported by a single outlet in our feeds so far.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "lean": "center",
-              "region": "US",
-              "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-              "published": "2026-12-06T18:04:33+00:00"
-            }
-          ]
-        },
-        {
-          "id": "tech-6",
-          "headline": "DoorDash says hackers used AI tools to access customer contact data",
-          "summary": "DoorDash has said hackers used artificial intelligence tools to access customer contact information, Fox News reported on December 6. Security experts quoted in the report warned the exposed data could be used in convincing phishing scams targeting users.",
-          "key_facts": [
-            "DoorDash disclosed a data breach involving customer contact information.",
-            "The company said attackers used AI tools.",
-            "Experts warned the data could be used for phishing scams."
-          ],
-          "perspectives": [],
-          "framing_note": "Only Fox News (right) covered the breach in this set; its coverage emphasized the role of AI in the attack and the risk of phishing.",
-          "unknowns": [
-            "How many customers were affected.",
-            "Exactly which types of personal information were exposed.",
-            "How the AI tools were used in the attack."
-          ],
-          "why_it_matters": "DoorDash customers could face targeted phishing attempts using their exposed contact details.",
-          "narration": "DoorDash says hackers used artificial intelligence tools to get into customer contact information. The food delivery company disclosed the breach, which exposed personal details of users, according to a report from Fox News. The number of customers affected was not stated in that report. Security experts warn that stolen contact details can be used to write convincing phishing messages. Those are scams that pose as trusted companies to trick people into handing over passwords or payment details. For users, the main risk experts point to is fraudulent emails or texts that appear to come from the company.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": null,
-          "photo_query": "laptop with padlock icon",
-          "images": [
-            {
-              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg",
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/couple-calculating-monthly-finances.jpg",
               "credit": "Fox News Tech",
-              "article_url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+              "article_url": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg",
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/couple-calculating-monthly-finances.jpg",
             "credit": "Fox News Tech",
-            "article_url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+            "article_url": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people",
             "kind": "news"
           },
           "coverage": {
@@ -1760,23 +1700,88 @@
               "name": "Fox News Tech",
               "lean": "right",
               "region": "US",
-              "title": "DoorDash data breach exposes personal info in AI attack",
-              "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
-              "published": "2026-12-06T15:09:38+00:00"
+              "title": "Major financial data breach hits 3.3M people",
+              "url": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people",
+              "published": "2026-12-07T20:00:10+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Administration plans to use TikTok settlement funds for Washington arch",
+          "summary": "The Trump administration plans to use funds from the Justice Department's $300 million settlement with TikTok to pay for President Trump's triumphal arch and other construction projects in Washington, D.C., the Washington Post reported on Sunday. On Monday, Vice President Vance defended the plan, citing the benefits of the president's beautification projects and efforts to make the capital safe.",
+          "key_facts": [
+            "TikTok reached a $300 million settlement with the Justice Department.",
+            "The Washington Post reported the funds would go toward a triumphal arch and other D.C. projects.",
+            "Vice President Vance defended the plan on Monday."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The beautification projects, alongside investments in safety, benefit Washington, D.C., and are an appropriate use of the funds.",
+              "held_by": "Vice President Vance and the Trump administration"
+            }
+          ],
+          "framing_note": "Only The Hill, a center outlet, covered the story in the supplied articles, citing the Washington Post's report; the excerpts do not include statements from critics of the plan.",
+          "unknowns": [
+            "How much of the $300 million would go to the arch.",
+            "Whether the plan faces legal or congressional challenges."
+          ],
+          "why_it_matters": "The plan bears on how money from federal legal settlements is spent and who decides its use.",
+          "narration": "The Trump administration plans to use money from a three hundred million dollar settlement between TikTok and the Justice Department to help pay for President Trump's triumphal arch and other construction in Washington. That is according to a Washington Post report published on Sunday. On Monday, Vice President Vance defended the plan. He pointed to the benefits of the president's beautification projects and to efforts to make the capital a safe place. The reports did not say how much of the settlement would go to the arch. The plan bears on how money from federal legal settlements is spent.",
+          "key_figure": "$300M",
+          "key_figure_label": "TikTok settlement amount",
+          "location": "Washington, D.C.",
+          "photo_query": "stone triumphal arch",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Vance_fraudpresser_gn_12726.jpeg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Vance_fraudpresser_gn_12726.jpeg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Vance defends use of TikTok settlement funds for arch",
+              "url": "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/",
+              "published": "2026-12-07T19:34:57+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+              "url": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+              "published": "2026-12-07T03:03:05+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4666d11d7776.46312062-e1796649902728.jpeg?w=1280",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn05_w.jpg?w=1280",
         "credit": "The Hill Technology",
-        "article_url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+        "article_url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
         "kind": "news"
       }
     }
   ],
   "diagnostics": {
-    "articles_considered": 268,
+    "articles_considered": 283,
     "failed_sources": {},
     "skipped_topics": {}
   }
