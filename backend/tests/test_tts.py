@@ -169,3 +169,21 @@ def test_add_audio_saves_segments_for_sentence_providers(tmp_path):
     clip = e["topics"][0]["stories"][0]["audio"]
     assert clip["presenter"] == "B" and clip["segments"][0]["start"] == 0 and clip["duration"] > 0
     assert (tmp_path / clip["url"]).stat().st_size > 0
+
+
+def test_rate_limit_is_retried_with_retry_after(monkeypatch):
+    calls, sleeps = [], []
+
+    class R:
+        def __init__(self, status, headers=None):
+            self.status_code, self.headers = status, headers or {}
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise RuntimeError(self.status_code)
+
+    responses = [R(429, {"retry-after": "3"}), R(429), R(200)]
+    monkeypatch.setattr(tts.httpx, "post", lambda url, timeout, **kw: calls.append(url) or responses.pop(0))
+    monkeypatch.setattr(tts.time, "sleep", sleeps.append)
+    assert tts._post_with_retry("https://x").status_code == 200
+    assert sleeps == [3.0, 4]

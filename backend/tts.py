@@ -68,12 +68,15 @@ MAX_TAKES = 3
 
 # ---------- Providers ----------
 
-def _post_with_retry(url: str, **kwargs) -> httpx.Response:
-    """POST, retrying rate limits and server errors with backoff."""
-    for attempt in range(4):
+def _post_with_retry(url: str, attempts: int = 7, **kwargs) -> httpx.Response:
+    """POST, retrying rate limits and server errors with growing waits (2, 4, 8 … 60 s),
+    or as long as the service asks (Retry-After)."""
+    for attempt in range(attempts):
         resp = httpx.post(url, timeout=120, **kwargs)
         if resp.status_code == 429 or resp.status_code >= 500:
-            time.sleep(2 * (attempt + 1))
+            retry_after = resp.headers.get("retry-after", "")
+            wait = float(retry_after) if retry_after.replace(".", "", 1).isdigit() else min(60, 2 ** (attempt + 1))
+            time.sleep(wait)
             continue
         resp.raise_for_status()
         return resp
@@ -306,7 +309,9 @@ def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> d
 
     failed = {}
     total = 0
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    # Google limits requests per minute and records sentence by sentence, so fewer at once.
+    workers = 2 if hasattr(provider, "synthesize_pcm") else 4
+    with ThreadPoolExecutor(max_workers=workers) as pool:
         for clip_id, size, error in pool.map(render, enumerate(clips)):
             if error:
                 failed[clip_id] = error
