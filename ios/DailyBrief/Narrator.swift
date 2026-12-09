@@ -31,6 +31,7 @@ final class Narrator {
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
     @ObservationIgnored private var wordStarts: [NSRange] = []
     @ObservationIgnored private var clip: AudioClip?
+    @ObservationIgnored private var language = "en"
 
     init() {
         synthesizer.delegate = delegate
@@ -45,9 +46,10 @@ final class Narrator {
         }
     }
 
-    func play(_ text: String, id: String, audio: AudioClip?) {
+    func play(_ text: String, id: String, audio: AudioClip?, language: String = "en") {
         stopEngines()
         clip = audio
+        self.language = language
         currentID = id
         self.text = text
         spokenRange = nil
@@ -213,7 +215,7 @@ final class Narrator {
         guard location < full.length else { return }
         offset = location
         let utterance = AVSpeechUtterance(string: full.substring(from: location))
-        utterance.voice = Self.voice
+        utterance.voice = Self.voice(for: language)
         utterance.rate = min(AVSpeechUtteranceDefaultSpeechRate * rate, AVSpeechUtteranceMaximumSpeechRate)
         utterance.postUtteranceDelay = 0.6
         utteranceID = ObjectIdentifier(utterance)
@@ -231,21 +233,27 @@ final class Narrator {
         onFinish?(finished)
     }
 
-    /// The best English voice installed: Premium > Enhanced > default, US English first.
-    static let voice: AVSpeechSynthesisVoice? = {
-        let english = AVSpeechSynthesisVoice.speechVoices().filter {
-            $0.language.hasPrefix("en")
+    /// The best installed voice for a language: Premium > Enhanced > default,
+    /// US English and Netherlands Dutch first.
+    static func voice(for language: String) -> AVSpeechSynthesisVoice? {
+        if let cached = voices[language] { return cached }
+        let preferred = language == "nl" ? "nl-NL" : "en-US"
+        let candidates = AVSpeechSynthesisVoice.speechVoices().filter {
+            $0.language.hasPrefix(language)
                 && !$0.voiceTraits.contains(.isNoveltyVoice)
                 && !$0.voiceTraits.contains(.isPersonalVoice)
         }
-        let best = english.max { a, b in
-            (a.quality.rawValue, a.language == "en-US" ? 1 : 0) < (b.quality.rawValue, b.language == "en-US" ? 1 : 0)
-        }
-        return best ?? AVSpeechSynthesisVoice(language: "en-US")
-    }()
+        let best = candidates.max { a, b in
+            (a.quality.rawValue, a.language == preferred ? 1 : 0) < (b.quality.rawValue, b.language == preferred ? 1 : 0)
+        } ?? AVSpeechSynthesisVoice(language: preferred)
+        voices[language] = best
+        return best
+    }
+
+    private static var voices: [String: AVSpeechSynthesisVoice?] = [:]
 
     static var voiceDescription: String {
-        guard let voice else { return "System default" }
+        guard let voice = voice(for: "en") else { return "System default" }
         let quality: String
         switch voice.quality {
         case .premium: quality = "Premium"

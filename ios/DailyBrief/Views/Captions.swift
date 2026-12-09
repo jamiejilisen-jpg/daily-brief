@@ -11,13 +11,15 @@ enum CaptionStyle: String, CaseIterable, Identifiable {
     var id: String { rawValue }
 
     var title: String {
+        let title: String
         switch self {
-        case .outline: "Bold outline"
-        case .bursts: "Short bursts"
-        case .subtitle: "Subtitle strip"
-        case .pill: "Word highlight"
-        case .readAlong: "Read-along"
+        case .outline: title = "Bold outline"
+        case .bursts: title = "Short bursts"
+        case .subtitle: title = "Subtitle strip"
+        case .pill: title = "Word highlight"
+        case .readAlong: title = "Read-along"
         }
+        return NSLocalizedString(title, comment: "caption style")
     }
 }
 

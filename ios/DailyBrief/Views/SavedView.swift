@@ -28,7 +28,7 @@ struct SavedView: View {
             }
             .navigationTitle("Saved")
             .navigationDestination(for: SavedStory.self) { item in
-                StoryDetailView(story: item.story)
+                StoryDetailView(story: item.story, topicTitle: item.topicTitle)
             }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {

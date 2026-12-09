@@ -7,6 +7,36 @@ enum ReaderSettings {
     static let showCaptionsKey = "showCaptions"
     static let photoMotionKey = "photoMotion"
     static let hiddenTopicsKey = "hiddenTopics"
+    static let newsLanguageKey = "newsLanguage"
+    static let newsRegionsKey = "newsRegions"
+
+    /// News languages and regions the app offers.
+    static let languages: [(code: String, name: String)] = [("en", "English"), ("nl", "Nederlands")]
+    static let regions: [(id: String, name: String)] = [("intl", "International"), ("nl", "Netherlands")]
+
+    /// First launch: Dutch iPhones get Dutch news in Dutch plus international news;
+    /// everyone else gets international news in English.
+    static var deviceIsDutch: Bool { Locale.current.language.languageCode?.identifier == "nl" }
+
+    static func registerDefaults() {
+        UserDefaults.standard.register(defaults: [
+            newsLanguageKey: deviceIsDutch ? "nl" : "en",
+            newsRegionsKey: deviceIsDutch ? "nl,intl" : "intl",
+        ])
+    }
+
+    /// Enabled regions, home region first (Netherlands first when reading in Dutch).
+    static func orderedRegions(_ stored: String, language: String) -> [String] {
+        let enabled = Set(stored.split(separator: ",").map(String.init)).intersection(regions.map(\.id))
+        let home = language == "nl" ? "nl" : "intl"
+        let ordered = regions.map(\.id).filter(enabled.contains).sorted { $0 == home && $1 != home }
+        return ordered.isEmpty ? ["intl"] : ordered
+    }
+
+    /// Channel folders on the website, e.g. ["nl/nl", "intl/nl"].
+    static func channels(regions stored: String, language: String) -> [String] {
+        orderedRegions(stored, language: language).map { "\($0)/\(language)" }
+    }
 
     /// Speeds offered in Settings; the speed button on a story cycles through `quickSpeeds`.
     static let speeds: [Double] = [0.75, 0.9, 1.0, 1.1, 1.25, 1.5]

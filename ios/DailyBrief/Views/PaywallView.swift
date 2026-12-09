@@ -47,7 +47,7 @@ private struct Feature: View {
         HStack(spacing: 12) {
             Image(systemName: symbol)
                 .frame(width: 24)
-            Text(text)
+            Text(LocalizedStringKey(text))
                 .font(.headline)
         }
     }

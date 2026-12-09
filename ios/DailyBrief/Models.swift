@@ -6,8 +6,12 @@ struct Edition: Codable, Hashable {
     let date: String
     /// Unique per edition, e.g. "2026-12-02-0531" (older editions: none).
     let editionId: String?
-    /// "Morning edition", "Midday edition" or "Evening edition".
+    /// "Morning edition", "Midday edition" or "Evening edition" (or the Dutch labels).
     let editionLabel: String?
+    /// "intl" or "nl"; "en" or "nl"; "intl-en"... (absent in editions from before regions).
+    let region: String?
+    let language: String?
+    let channel: String?
     let generatedAt: String
     let model: String
     let isSample: Bool
@@ -57,15 +61,16 @@ extension AudioClip {
 struct Topic: Codable, Hashable, Identifiable {
     let id: String
     let title: String
+    let shortTitle: String?
     let overview: String
     let introNarration: String?
     let introAudio: AudioClip?
     let image: StoryImage?
     let stories: [Story]
 
-    /// "Markets & Economy" -> "Markets", for the topic picker.
-    var shortTitle: String {
-        title.components(separatedBy: " ").first ?? title
+    /// The tab label: "Markets", "Sport NL"... (older editions: the first word of the title).
+    var tabTitle: String {
+        shortTitle ?? title.components(separatedBy: " ").first ?? title
     }
 }
 
@@ -94,6 +99,13 @@ struct Story: Codable, Hashable, Identifiable {
     var spokenText: String { narration ?? "\(headline). \(summary)" }
 
     var photos: [StoryImage] { images ?? (image.map { [$0] } ?? []) }
+
+    /// Story ids are "<topic>-<number>" ("markets-1", "nl-sport-3"), so the topic is
+    /// everything before the last dash.
+    var topicID: String {
+        guard let dash = id.lastIndex(of: "-") else { return id }
+        return String(id[..<dash])
+    }
 }
 
 struct StoryImage: Codable, Hashable {
@@ -107,8 +119,10 @@ struct StoryImage: Codable, Hashable {
     var isAIIllustration: Bool { kind == "ai" }
 
     var creditLine: String {
-        if isAIIllustration { return "AI illustration" }
-        return isIllustrative ? "Illustrative photo · \(credit)" : "Photo: \(credit)"
+        if isAIIllustration { return NSLocalizedString("AI illustration", comment: "image label") }
+        let format = isIllustrative ? NSLocalizedString("Illustrative photo · %@", comment: "stock photo credit")
+                                    : NSLocalizedString("Photo: %@", comment: "news photo credit")
+        return String(format: format, credit)
     }
 
     /// Full address: news photos are absolute, our own illustrations are relative to the website.
@@ -140,14 +154,16 @@ struct NewsSource: Codable, Hashable, Identifiable {
     var id: String { url }
 
     var leanLabel: String {
+        let label: String
         switch lean {
-        case "left": "Left"
-        case "lean_left": "Leans left"
-        case "center": "Center"
-        case "lean_right": "Leans right"
-        case "right": "Right"
-        default: lean.capitalized
+        case "left": label = "Left"
+        case "lean_left": label = "Leans left"
+        case "center": label = "Center"
+        case "lean_right": label = "Leans right"
+        case "right": label = "Right"
+        default: return lean.capitalized
         }
+        return NSLocalizedString(label, comment: "outlet lean")
     }
 
     /// left / center / right, matching Coverage.
@@ -169,8 +185,11 @@ extension JSONDecoder {
 }
 
 extension Edition {
-    /// Identifies this edition for saved stories; there can be several editions a day.
-    var key: String { editionId ?? date }
+    /// Identifies this edition for saved stories and feed pages: the channel plus the
+    /// edition, because every region and language has its own editions.
+    var key: String { "\(channel ?? "intl-en")/\(editionId ?? date)" }
+
+    var languageCode: String { language ?? "en" }
 
     /// When this edition was made.
     var generatedDate: Date? { ISO8601DateFormatter().date(from: generatedAt) }

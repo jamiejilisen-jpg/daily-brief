@@ -4,11 +4,10 @@ import SwiftUI
 /// framing, open questions, why it matters, coverage balance and sources.
 struct StoryDetailView: View {
     let story: Story
+    /// The topic's name in the story's language ("Sport NL", "Markets & Economy"...).
+    var topicTitle: String? = nil
 
-    /// Story ids look like "markets-1", so the topic is the part before the dash.
-    private var topicID: String? {
-        story.id.split(separator: "-").first.map(String.init)
-    }
+    private var topicID: String? { story.topicID }
 
     var body: some View {
         let accent = TopicStyle.accent(topicID)
@@ -16,7 +15,7 @@ struct StoryDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 10) {
-                    if let title = TopicStyle.title(topicID) {
+                    if let title = topicTitle ?? TopicStyle.title(topicID) {
                         Text(title.uppercased())
                             .font(.caption.weight(.bold))
                             .tracking(0.8)
@@ -69,9 +68,9 @@ struct StoryDetailView: View {
                     VStack(alignment: .leading, spacing: 10) {
                         CoverageBar(coverage: story.coverage)
                         HStack(spacing: 14) {
-                            LegendItem(label: "Left", count: story.coverage.left, color: LeanColor.left)
-                            LegendItem(label: "Center", count: story.coverage.center, color: LeanColor.center)
-                            LegendItem(label: "Right", count: story.coverage.right, color: LeanColor.right)
+                            LegendItem(label: NSLocalizedString("Left", comment: ""), count: story.coverage.left, color: LeanColor.left)
+                            LegendItem(label: NSLocalizedString("Center", comment: ""), count: story.coverage.center, color: LeanColor.center)
+                            LegendItem(label: NSLocalizedString("Right", comment: ""), count: story.coverage.right, color: LeanColor.right)
                         }
                         .font(.caption)
                         if let blindspot = story.blindspot {
@@ -119,7 +118,7 @@ private struct DetailCard<Content: View>: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(title.uppercased())
+            Text(NSLocalizedString(title, comment: "details section").uppercased())
                 .font(.caption.weight(.bold))
                 .tracking(0.8)
                 .foregroundStyle(accent)

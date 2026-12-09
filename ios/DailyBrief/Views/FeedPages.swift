@@ -3,39 +3,59 @@ import SwiftUI
 // MARK: - Topic look
 
 enum TopicStyle {
+    /// Topics share a look by kind: "nl-sport" looks like "sport", "nl-economy" like "markets".
+    static func kind(_ topicID: String?) -> String? {
+        guard let id = topicID else { return nil }
+        if id.contains("sport") { return "sport" }
+        if id.contains("economy") || id == "markets" { return "markets" }
+        if id == "nl-news" { return "nl" }
+        return id
+    }
+
     static func colors(_ topicID: String?) -> [Color] {
-        switch topicID {
+        switch kind(topicID) {
         case "markets": [Color(red: 0.02, green: 0.30, blue: 0.27), Color(red: 0.05, green: 0.12, blue: 0.20)]
         case "world": [Color(red: 0.10, green: 0.16, blue: 0.45), Color(red: 0.04, green: 0.06, blue: 0.18)]
         case "tech": [Color(red: 0.33, green: 0.10, blue: 0.45), Color(red: 0.08, green: 0.05, blue: 0.20)]
+        case "sport": [Color(red: 0.50, green: 0.12, blue: 0.12), Color(red: 0.14, green: 0.04, blue: 0.06)]
+        case "nl": [Color(red: 0.55, green: 0.28, blue: 0.04), Color(red: 0.14, green: 0.07, blue: 0.03)]
         default: [Color(white: 0.2), Color(white: 0.05)]
         }
     }
 
     static func symbol(_ topicID: String?) -> String {
-        switch topicID {
+        switch kind(topicID) {
         case "markets": "chart.line.uptrend.xyaxis"
         case "world": "globe.europe.africa.fill"
         case "tech": "cpu"
+        case "sport": "sportscourt"
+        case "nl": "building.columns"
         default: "newspaper"
         }
     }
 
     /// A light tint of the topic color, for labels on the topic background.
     static func accent(_ topicID: String?) -> Color {
-        switch topicID {
+        switch kind(topicID) {
         case "markets": Color(red: 0.55, green: 0.92, blue: 0.82)
         case "world": Color(red: 0.70, green: 0.76, blue: 1.0)
         case "tech": Color(red: 0.86, green: 0.72, blue: 1.0)
+        case "sport": Color(red: 1.0, green: 0.68, blue: 0.62)
+        case "nl": Color(red: 1.0, green: 0.78, blue: 0.48)
         default: Color.white.opacity(0.75)
         }
     }
 
+    /// English fallback titles, for saved stories from before topics carried their own.
     static func title(_ topicID: String?) -> String? {
         switch topicID {
         case "markets": "Markets & Economy"
         case "world": "Geopolitics & World"
         case "tech": "Tech & Science"
+        case "sport": "World Sport"
+        case "nl-news": "The Netherlands"
+        case "nl-economy": "Dutch Economy"
+        case "nl-sport": "Dutch Sport"
         default: nil
         }
     }
@@ -352,7 +372,7 @@ private struct RailIcon: View {
                 .font(.title3)
                 .frame(width: 46, height: 46)
                 .background(.white.opacity(0.18), in: Circle())
-            Text(label)
+            Text(LocalizedStringKey(label))
                 .font(.caption2.weight(.semibold))
         }
         .foregroundStyle(.white)

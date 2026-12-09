@@ -10,6 +10,8 @@ struct StoryContext: Hashable {
     let editionKey: String
     let editionDate: String
     let editionLabel: String?
+    /// "en" or "nl": which voice reads it when there is no recording.
+    let language: String
     /// False for stories from earlier editions, which show an edition badge.
     let isLatest: Bool
 
@@ -22,7 +24,7 @@ struct StoryContext: Hashable {
         parser.timeZone = TimeZone(identifier: "UTC")
         let day = parser.date(from: editionDate).map { date -> String in
             let out = DateFormatter()
-            out.locale = Locale(identifier: "en_GB")
+            out.locale = Locale(identifier: language == "nl" ? "nl_NL" : "en_GB")
             out.timeZone = TimeZone(identifier: "UTC")
             out.dateFormat = "d MMM"
             return out.string(from: date)
@@ -67,9 +69,10 @@ enum FeedItem: Identifiable, Hashable {
     var spokenText: String { context?.story.spokenText ?? "" }
 
     /// The newest edition's stories, then each earlier edition's, without intro pages.
+    /// `latestCount`: how many of `editions` are the newest (one per region followed).
     /// `locked`: more editions exist but need Premium, so the feed ends with the Premium page.
-    static func feed(for editions: [Edition], canLoadMore: Bool, hiddenTopics: Set<String> = [],
-                     locked: Bool = false) -> [FeedItem] {
+    static func feed(for editions: [Edition], latestCount: Int = 1, canLoadMore: Bool,
+                     hiddenTopics: Set<String> = [], locked: Bool = false) -> [FeedItem] {
         var items: [FeedItem] = []
         for (position, edition) in editions.enumerated() {
             for topic in edition.topics where !hiddenTopics.contains(topic.id) {
@@ -78,7 +81,8 @@ enum FeedItem: Identifiable, Hashable {
                         story: story, topicID: topic.id, topicTitle: topic.title,
                         index: index + 1, count: topic.stories.count,
                         editionKey: edition.key, editionDate: edition.date,
-                        editionLabel: edition.editionLabel, isLatest: position == 0
+                        editionLabel: edition.editionLabel, language: edition.languageCode,
+                        isLatest: position < latestCount
                     )))
                 }
             }

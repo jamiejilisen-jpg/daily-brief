@@ -60,7 +60,7 @@ struct EditionView: View {
                     }
                 }
                 Picker("Topic", selection: $selectedTopicID) {
-                    ForEach(edition.topics) { Text($0.shortTitle).tag($0.id) }
+                    ForEach(edition.topics) { Text($0.tabTitle).tag($0.id) }
                 }
                 .pickerStyle(.segmented)
             }
@@ -96,7 +96,7 @@ struct StoryRow: View {
             HStack(spacing: 8) {
                 CoverageBar(coverage: story.coverage)
                     .frame(width: 64)
-                Text("\(story.sources.count) source\(story.sources.count == 1 ? "" : "s")")
+                Text(story.sources.count == 1 ? "1 source" : "\(story.sources.count) sources")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 if story.blindspot != nil {

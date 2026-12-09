@@ -20,6 +20,8 @@ struct FeedView: View {
     @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
     @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
+    @AppStorage(ReaderSettings.newsLanguageKey) private var newsLanguage = "en"
+    @AppStorage(ReaderSettings.newsRegionsKey) private var newsRegions = "intl"
 
     /// Choosing topics is a Premium feature; without it every topic shows.
     private var hiddenTopics: Set<String> {
@@ -28,11 +30,16 @@ struct FeedView: View {
 
     private var items: [FeedItem] {
         let premium = subscriptions.isPremium
-        let editions = premium ? store.editions : Array(store.editions.prefix(AppConfig.freeEditions))
+        let latestCount = store.latestEditions.count
+        // Without Premium: the latest edition of every region you follow.
+        let editions = premium ? store.editions : Array(store.editions.prefix(latestCount * AppConfig.freeEditions))
         let moreExist = store.canLoadOlder || store.editions.count > editions.count
-        return FeedItem.feed(for: editions, canLoadMore: premium && store.canLoadOlder,
+        return FeedItem.feed(for: editions, latestCount: latestCount, canLoadMore: premium && store.canLoadOlder,
                              hiddenTopics: hiddenTopics, locked: !premium && moreExist)
     }
+
+    /// Topic tabs: the topics of every region you follow, in feed order.
+    private var allTopics: [Topic] { store.latestEditions.flatMap(\.topics) }
 
     private var currentItem: FeedItem? {
         items.first { $0.id == currentID }
@@ -63,7 +70,7 @@ struct FeedView: View {
                 .ignoresSafeArea()
 
                 TopBar(
-                    topics: (store.edition?.topics ?? []).filter { !hiddenTopics.contains($0.id) },
+                    topics: allTopics.filter { !hiddenTopics.contains($0.id) },
                     currentTopicID: currentItem?.topicID,
                     isSample: store.edition?.isSample ?? false,
                     updatedAt: store.edition?.generatedDate,
@@ -91,12 +98,6 @@ struct FeedView: View {
             playCurrent()
             prefetchUpcomingPhotos()
         }
-        .onChange(of: store.edition?.generatedAt) { _, _ in
-            // A new edition arrived: start again from the top.
-            narrator.stop()
-            currentID = items.first?.id
-            playCurrent()
-        }
         .onChange(of: scenePhase) { _, phase in
             switch phase {
             case .active: Task { await store.refresh() }
@@ -105,6 +106,16 @@ struct FeedView: View {
             }
         }
         .onChange(of: speed) { _, newSpeed in narrator.setRate(Float(newSpeed)) }
+        .onChange(of: newsLanguage) { _, _ in applyNewsChoice() }
+        .onChange(of: newsRegions) { _, _ in applyNewsChoice() }
+        .onChange(of: store.latestEditions.map(\.key)) { _, _ in
+            // New editions arrived or the regions changed: start again from the top.
+            if currentItem == nil || currentItem?.context?.isLatest == true {
+                narrator.stop()
+                currentID = items.first?.id
+                playCurrent()
+            }
+        }
         .onChange(of: hiddenTopicsStored) { _, _ in
             // The story being read may have been hidden: continue with the first visible one.
             if currentItem == nil { currentID = items.first?.id }
@@ -115,7 +126,7 @@ struct FeedView: View {
         .task { await store.refresh() }
         .sheet(item: $detail) { context in
             NavigationStack {
-                StoryDetailView(story: context.story)
+                StoryDetailView(story: context.story, topicTitle: context.topicTitle)
                     .toolbar {
                         ToolbarItem(placement: .topBarLeading) {
                             let alreadySaved = isSaved(context)
@@ -143,7 +154,7 @@ struct FeedView: View {
                 .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingSettings, onDismiss: { narrator.resume() }) {
-            SettingsView(topics: store.edition?.topics ?? [])
+            SettingsView(topics: allTopics)
                 .environment(saved)
                 .environment(subscriptions)
                 .onAppear { narrator.pause() }
@@ -167,7 +178,8 @@ struct FeedView: View {
             StoryPage(
                 story: context.story,
                 topicID: context.topicID,
-                position: "\(context.index) of \(context.count)",
+                position: String(format: NSLocalizedString("%lld of %lld", comment: "story position"),
+                                 context.index, context.count),
                 editionBadge: context.editionBadge,
                 caption: CaptionLine.current(in: item.spokenText,
                                              spokenRange: isCurrent ? narrator.spokenRange : nil),
@@ -196,7 +208,7 @@ struct FeedView: View {
             return
         }
         guard narrator.currentID != item.id else { return }
-        narrator.play(item.spokenText, id: item.id, audio: item.audio)
+        narrator.play(item.spokenText, id: item.id, audio: item.audio, language: item.context?.language ?? "en")
     }
 
     private func advance(after finishedID: String) {
@@ -226,6 +238,11 @@ struct FeedView: View {
         let target = items.first { $0.context?.editionKey == editionKey && $0.topicID == topicID }
             ?? items.first { $0.topicID == topicID }
         jump(to: target?.id)
+    }
+
+    /// Language or regions changed in Settings: load the matching news.
+    private func applyNewsChoice() {
+        store.configure(language: newsLanguage, regions: newsRegions)
     }
 
     private func isSaved(_ context: StoryContext) -> Bool {
@@ -300,19 +317,32 @@ private struct TopBar: View {
 
                 Spacer(minLength: 4)
 
-                HStack(spacing: 18) {
-                    ForEach(topics) { topic in
-                        let selected = topic.id == currentTopicID
-                        Button { onSelectTopic(topic.id) } label: {
-                            VStack(spacing: 4) {
-                                Text(topic.shortTitle)
-                                    .font(.subheadline.weight(selected ? .bold : .medium))
-                                    .foregroundStyle(selected ? .white : .white.opacity(0.65))
-                                Capsule()
-                                    .fill(selected ? Color.white : Color.clear)
-                                    .frame(width: 22, height: 3)
+                // Scrolls sideways when you follow more topics than fit.
+                ScrollViewReader { proxy in
+                    ScrollView(.horizontal) {
+                        HStack(spacing: 18) {
+                            ForEach(topics) { topic in
+                                let selected = topic.id == currentTopicID
+                                Button { onSelectTopic(topic.id) } label: {
+                                    VStack(spacing: 4) {
+                                        Text(topic.tabTitle)
+                                            .font(.subheadline.weight(selected ? .bold : .medium))
+                                            .foregroundStyle(selected ? .white : .white.opacity(0.65))
+                                            .fixedSize()
+                                        Capsule()
+                                            .fill(selected ? Color.white : Color.clear)
+                                            .frame(width: 22, height: 3)
+                                    }
+                                }
+                                .id(topic.id)
                             }
                         }
+                        .padding(.horizontal, 6)
+                    }
+                    .scrollIndicators(.hidden)
+                    .onChange(of: currentTopicID) { _, id in
+                        guard let id else { return }
+                        withAnimation(.easeInOut(duration: 0.3)) { proxy.scrollTo(id, anchor: .center) }
                     }
                 }
 

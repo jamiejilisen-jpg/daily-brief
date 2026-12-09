@@ -15,6 +15,8 @@ struct SettingsView: View {
     @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
     @AppStorage(ReaderSettings.photoMotionKey) private var photoMotion = true
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
+    @AppStorage(ReaderSettings.newsLanguageKey) private var newsLanguage = "en"
+    @AppStorage(ReaderSettings.newsRegionsKey) private var newsRegions = "intl"
 
     @State private var confirmingClear = false
     @State private var showingPaywall = false
@@ -50,6 +52,22 @@ struct SettingsView: View {
                     if !subscriptions.isPremium {
                         Text("Earlier editions, unlimited saved stories and choosing your topics.")
                     }
+                }
+
+                Section {
+                    Picker("Language", selection: $newsLanguage) {
+                        ForEach(ReaderSettings.languages, id: \.code) { language in
+                            Text(language.name).tag(language.code)
+                        }
+                    }
+                    ForEach(ReaderSettings.regions, id: \.id) { region in
+                        Toggle(regionLabel(region.id, region.name), isOn: regionBinding(region.id))
+                            .disabled(isOnlyRegion(region.id))
+                    }
+                } header: {
+                    Text("News")
+                } footer: {
+                    Text("Read the news you follow in the language you choose: Dutch news in English, international news in Dutch, or both regions together.")
                 }
 
                 Section {
@@ -135,6 +153,29 @@ struct SettingsView: View {
     }
 
     private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
+
+    private var enabledRegions: Set<String> { Set(newsRegions.split(separator: ",").map(String.init)) }
+
+    private func regionLabel(_ id: String, _ name: String) -> String {
+        let localized = NSLocalizedString(name, comment: "news region")
+        return id == "nl" ? "🇳🇱 \(localized)" : "🌍 \(localized)"
+    }
+
+    private func regionBinding(_ id: String) -> Binding<Bool> {
+        Binding(
+            get: { enabledRegions.contains(id) },
+            set: { on in
+                var regions = enabledRegions
+                if on { regions.insert(id) } else { regions.remove(id) }
+                newsRegions = ReaderSettings.regions.map(\.id).filter(regions.contains).joined(separator: ",")
+            }
+        )
+    }
+
+    /// At least one region stays on.
+    private func isOnlyRegion(_ id: String) -> Bool {
+        enabledRegions == [id]
+    }
 
     private func topicBinding(_ id: String) -> Binding<Bool> {
         Binding(
