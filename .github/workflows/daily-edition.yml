@@ -112,7 +112,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           # Channels that get natural voices; the others are read by the iPhone voice.
-          # Add "intl/nl nl/en" to voice the translations too (roughly doubles voice costs).
+          # Add "intl/nl" to voice the Dutch translation of the international news too.
           TTS_CHANNELS: ${{ vars.TTS_CHANNELS || 'intl/en nl/nl' }}
         run: |
           rm -rf ../site && cp -r ../docs ../site
@@ -121,9 +121,9 @@ jobs:
           sed -i "s|mailto:CONTACT_EMAIL|mailto:${CONTACT_EMAIL}|g; s|CONTACT_EMAIL|${EMAIL}|g" ../site/*.html
           # Illustrations are made once per region and shared with its translation.
           python illustrate.py --site ../site --channel intl/en --also intl/nl
-          python illustrate.py --site ../site --channel nl/nl --also nl/en
+          python illustrate.py --site ../site --channel nl/nl
           for channel in $TTS_CHANNELS; do python tts.py --site ../site --channel "$channel"; done
-          for channel in intl/en intl/nl nl/nl nl/en; do
+          for channel in intl/en intl/nl nl/nl; do
             python carry_over.py --site ../site --channel "$channel" --keep 8
           done
           # Older app versions read the site root: give them the International English channel.

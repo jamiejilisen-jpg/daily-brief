@@ -7,10 +7,9 @@ Pipeline: fetch RSS from outlets across the spectrum -> per topic, Claude groups
 articles about the same event and writes a neutral briefing for the most
 significant stories -> attach real source links + coverage balance -> write JSON.
 
-Each news region (sources.REGIONS) is written in its own language, then translated into
-the other languages, giving one "channel" per region and language:
-    docs/intl/en/edition.json   docs/intl/nl/edition.json
-    docs/nl/nl/edition.json     docs/nl/en/edition.json
+Each news region (sources.REGIONS) is written in its own language and, where configured,
+translated, giving one "channel" per region and language:
+    docs/intl/en/edition.json   docs/intl/nl/edition.json   docs/nl/nl/edition.json
 docs/edition.json stays a copy of intl/en for older app versions.
 """
 
@@ -554,7 +553,7 @@ def main() -> int:
                 },
             }
             editions = [edition] + [
-                translate_edition(client, edition, target, pool) for target in LANGUAGES if target != language
+                translate_edition(client, edition, target, pool) for target in REGIONS[region]["translate_to"]
             ]
             for e in editions:
                 write_edition(e, channel_dir(out, region, e["language"]))

@@ -25,9 +25,16 @@ enum ReaderSettings {
         ])
     }
 
+    /// Dutch news is only published in Dutch.
+    static func isAvailable(region: String, language: String) -> Bool {
+        region != "nl" || language == "nl"
+    }
+
     /// Enabled regions, home region first (Netherlands first when reading in Dutch).
     static func orderedRegions(_ stored: String, language: String) -> [String] {
-        let enabled = Set(stored.split(separator: ",").map(String.init)).intersection(regions.map(\.id))
+        let enabled = Set(stored.split(separator: ",").map(String.init))
+            .intersection(regions.map(\.id))
+            .filter { isAvailable(region: $0, language: language) }
         let home = language == "nl" ? "nl" : "intl"
         let ordered = regions.map(\.id).filter(enabled.contains).sorted { $0 == home && $1 != home }
         return ordered.isEmpty ? ["intl"] : ordered

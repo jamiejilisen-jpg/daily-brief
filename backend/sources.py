@@ -27,9 +27,10 @@ class Source:
 # so readers choose the language and the countries separately.
 LANGUAGES = {"en": "English", "nl": "Dutch"}
 
+# "translate_to": extra languages the region is published in. Dutch news is Dutch-only.
 REGIONS = {
-    "intl": {"language": "en", "topics": ["markets", "world", "tech", "sport"]},
-    "nl": {"language": "nl", "topics": ["nl-news", "nl-economy", "nl-sport"]},
+    "intl": {"language": "en", "topics": ["markets", "world", "tech", "sport"], "translate_to": ["nl"]},
+    "nl": {"language": "nl", "topics": ["nl-news", "nl-economy", "nl-sport"], "translate_to": []},
 }
 
 # Full and short (tab) titles per language.

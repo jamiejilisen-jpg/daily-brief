@@ -169,3 +169,8 @@ def test_dutch_feeds_cover_left_center_and_right():
     for topic in ("nl-news", "nl-economy"):
         buckets = {lean_bucket(s.lean) for s in SOURCES if s.topic == topic}
         assert buckets == {"left", "center", "right"}, topic
+
+
+def test_dutch_news_is_published_in_dutch_only():
+    assert REGIONS["nl"]["translate_to"] == []
+    assert REGIONS["intl"]["translate_to"] == ["nl"]

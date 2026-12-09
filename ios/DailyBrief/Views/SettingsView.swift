@@ -60,14 +60,15 @@ struct SettingsView: View {
                             Text(language.name).tag(language.code)
                         }
                     }
-                    ForEach(ReaderSettings.regions, id: \.id) { region in
+                    ForEach(ReaderSettings.regions.filter { ReaderSettings.isAvailable(region: $0.id, language: newsLanguage) },
+                            id: \.id) { region in
                         Toggle(regionLabel(region.id, region.name), isOn: regionBinding(region.id))
                             .disabled(isOnlyRegion(region.id))
                     }
                 } header: {
                     Text("News")
                 } footer: {
-                    Text("Read the news you follow in the language you choose: Dutch news in English, international news in Dutch, or both regions together.")
+                    Text("International news is available in English and Dutch. Dutch news is available in Dutch: choose Nederlands to add it.")
                 }
 
                 Section {
@@ -174,7 +175,7 @@ struct SettingsView: View {
 
     /// At least one region stays on.
     private func isOnlyRegion(_ id: String) -> Bool {
-        enabledRegions == [id]
+        ReaderSettings.orderedRegions(newsRegions, language: newsLanguage) == [id]
     }
 
     private func topicBinding(_ id: String) -> Binding<Bool> {
