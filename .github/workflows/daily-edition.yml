@@ -33,7 +33,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     outputs:
       skip: ${{ steps.fresh.outputs.skip }}
     steps:
@@ -111,14 +111,26 @@ jobs:
           GOOGLE_TTS_CREDENTIALS: ${{ secrets.GOOGLE_TTS_CREDENTIALS }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          # Channels that get natural voices; the others are read by the iPhone voice.
+          # Add "intl/nl nl/en" to voice the translations too (roughly doubles voice costs).
+          TTS_CHANNELS: ${{ vars.TTS_CHANNELS || 'intl/en nl/nl' }}
         run: |
           rm -rf ../site && cp -r ../docs ../site
           # Fill in the public contact address on the support, privacy and terms pages.
           EMAIL="${CONTACT_EMAIL:-the address on our App Store page}"
           sed -i "s|mailto:CONTACT_EMAIL|mailto:${CONTACT_EMAIL}|g; s|CONTACT_EMAIL|${EMAIL}|g" ../site/*.html
-          python illustrate.py --site ../site
-          python tts.py --site ../site
-          python carry_over.py --site ../site --keep 8
+          # Illustrations are made once per region and shared with its translation.
+          python illustrate.py --site ../site --channel intl/en --also intl/nl
+          python illustrate.py --site ../site --channel nl/nl --also nl/en
+          for channel in $TTS_CHANNELS; do python tts.py --site ../site --channel "$channel"; done
+          for channel in intl/en intl/nl nl/nl nl/en; do
+            python carry_over.py --site ../site --channel "$channel" --keep 8
+          done
+          # Older app versions read the site root: give them the International English channel.
+          if [ -f ../site/intl/en/edition.json ]; then
+            cp ../site/intl/en/edition.json ../site/edition.json
+            mkdir -p ../site/editions && cp ../site/intl/en/editions/*.json ../site/editions/
+          fi
 
       - uses: actions/configure-pages@v5
         if: ${{ steps.fresh.outputs.skip != 'true' }}

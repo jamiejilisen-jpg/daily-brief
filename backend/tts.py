@@ -42,6 +42,23 @@ import httpx
 OUTRO = "That's your Daily Brief for today. Check the sources on each story for the full reporting."
 
 GOOGLE_DEFAULT_VOICES = ("en-US-Chirp3-HD-Kore", "en-US-Chirp3-HD-Charon")  # female, male
+LOCALES = {"en": "en-US", "nl": "nl-NL"}
+
+
+def voices_for_language(provider, voices: tuple[str, str], language: str) -> tuple[str, str]:
+    """The presenters' voices for an edition's language. Google voice names start with a
+    locale ("en-US-Chirp3-HD-Kore"), so the same presenter in Dutch is "nl-NL-Chirp3-HD-Kore".
+    TTS_VOICE_A_NL / TTS_VOICE_B_NL (etc.) override this. ElevenLabs voices are multilingual."""
+    suffix = language.upper()
+    override = (os.environ.get(f"TTS_VOICE_A_{suffix}", "").strip(), os.environ.get(f"TTS_VOICE_B_{suffix}", "").strip())
+    if all(override):
+        return override
+    if isinstance(provider, Google) and language in LOCALES:
+        def localize(name: str) -> str:
+            parts = name.split("-")
+            return "-".join([*LOCALES[language].split("-"), *parts[2:]]) if len(parts) > 2 else name
+        return localize(voices[0]), localize(voices[1])
+    return voices
 
 SENTENCE_GAP_SECONDS = 0.32  # pause inserted between sentences
 SILENCE_THRESHOLD = 400  # 16-bit amplitude treated as silence when trimming
@@ -263,7 +280,9 @@ def clips_in_feed_order(edition: dict) -> list[tuple[str, dict, str, str]]:
 
 def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> dict:
     # Each edition gets its own folder, so a phone never mixes up morning and evening audio.
-    folder = Path("audio") / edition.get("edition_id", edition["date"])
+    edition_id = edition.get("edition_id", edition["date"])
+    # One folder per channel (region-language) and edition.
+    folder = Path("audio") / edition["channel"] / edition_id if edition.get("channel") else Path("audio") / edition_id
     (site / folder).mkdir(parents=True, exist_ok=True)
     clips = clips_in_feed_order(edition)
 
@@ -301,20 +320,27 @@ def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> d
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--site", default="../site", help="folder holding edition.json (default ../site)")
+    parser.add_argument("--site", default="../site", help="the website folder (default ../site)")
+    parser.add_argument("--channel", default="", help="e.g. intl/en; empty means the site root edition")
     args = parser.parse_args()
     provider, voices = make_provider()
     if provider is None:
         print("TTS_PROVIDER not set: skipping audio (the app uses the iPhone voice).")
         return 0
     site = Path(args.site)
-    path = site / "edition.json"
+    folder = site / args.channel if args.channel else site
+    path = folder / "edition.json"
+    if not path.exists():
+        print(f"No edition at {path}; skipping.")
+        return 0
     edition = json.loads(path.read_text(encoding="utf-8"))
+    voices = voices_for_language(provider, voices, edition.get("language", "en"))
+    print(f"Voices for {args.channel or 'root'}: {voices[0]}, {voices[1]}")
     add_audio(edition, site, provider, voices)
     payload = json.dumps(edition, ensure_ascii=False, indent=2)
     path.write_text(payload, encoding="utf-8")
     # The archived copy gets the audio too, so the app can play older editions.
-    archived = site / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
+    archived = folder / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
     if archived.parent.is_dir():
         archived.write_text(payload, encoding="utf-8")
     return 0

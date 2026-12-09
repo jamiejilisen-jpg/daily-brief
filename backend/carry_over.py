@@ -43,17 +43,20 @@ def asset_paths(edition: dict) -> list[str]:
     return paths
 
 
-def carry_over(site: Path, base_url: str, keep: int, get=httpx.get) -> list[str]:
-    """Returns the edition ids whose audio was carried over."""
+def carry_over(site: Path, base_url: str, keep: int, get=httpx.get, channel: str = "") -> list[str]:
+    """Returns the edition ids whose audio was carried over. `channel` is e.g. "intl/en";
+    empty means the editions at the site root."""
+    folder = site / channel if channel else site
+    remote = f"{base_url}/{channel}" if channel else base_url
     try:
-        ids = json.loads((site / "editions" / "index.json").read_text())["editions"]
-        current = json.loads((site / "edition.json").read_text()).get("edition_id")
+        ids = json.loads((folder / "editions" / "index.json").read_text())["editions"]
+        current = json.loads((folder / "edition.json").read_text()).get("edition_id")
     except (OSError, ValueError, KeyError):
         return []
     carried = []
     for edition_id in [i for i in ids if i != current][:keep]:
         try:
-            resp = get(f"{base_url}/editions/{edition_id}.json", timeout=20)
+            resp = get(f"{remote}/editions/{edition_id}.json", timeout=20)
             if resp.status_code != 200:
                 continue
             edition = resp.json()
@@ -72,9 +75,9 @@ def carry_over(site: Path, base_url: str, keep: int, get=httpx.get) -> list[str]
             target = site / path
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
-        (site / "editions" / f"{edition_id}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=2))
+        (folder / "editions" / f"{edition_id}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=2))
         carried.append(edition_id)
-    print(f"Carried over audio for {len(carried)} earlier edition(s): {', '.join(carried) or 'none'}")
+    print(f"Carried over {channel or 'root'}: {len(carried)} earlier edition(s): {', '.join(carried) or 'none'}")
     return carried
 
 
@@ -82,12 +85,13 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", default="../site")
     parser.add_argument("--keep", type=int, default=8, help="how many earlier editions keep their audio")
+    parser.add_argument("--channel", default="", help="e.g. intl/en (empty: the site root)")
     parser.add_argument("--base-url", default=default_base_url())
     args = parser.parse_args()
     if not args.base_url:
         print("No base URL (set --base-url or GITHUB_REPOSITORY); skipping.")
         return 0
-    carry_over(Path(args.site), args.base_url.rstrip("/"), args.keep)
+    carry_over(Path(args.site), args.base_url.rstrip("/"), args.keep, channel=args.channel)
     return 0  # never fail the deploy over older audio
 
 

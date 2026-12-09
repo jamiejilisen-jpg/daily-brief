@@ -121,7 +121,8 @@ def to_jpeg(data: bytes) -> bytes:
 
 
 def illustrate(edition: dict, site: Path, generator) -> dict:
-    folder = Path("images") / edition.get("edition_id", edition["date"])
+    edition_id = edition.get("edition_id", edition["date"])
+    folder = Path("images") / edition["region"] / edition_id if edition.get("region") else Path("images") / edition_id
     (site / folder).mkdir(parents=True, exist_ok=True)
     stories = [s for t in edition["topics"] for s in t["stories"]]
 
@@ -153,6 +154,9 @@ def illustrate(edition: dict, site: Path, generator) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", default="../site")
+    parser.add_argument("--channel", default="", help="edition to illustrate, e.g. intl/en (empty: site root)")
+    parser.add_argument("--also", nargs="*", default=[],
+                        help="translated channels of the same region that get the same illustrations")
     args = parser.parse_args()
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
@@ -161,15 +165,36 @@ def main() -> int:
     generator = Gemini(key, os.environ.get("ILLUSTRATION_MODEL", "").strip() or DEFAULT_MODEL,
                        os.environ.get("ILLUSTRATION_ASPECT", "").strip() or "9:16")
     site = Path(args.site)
-    path = site / "edition.json"
+    path = (site / args.channel if args.channel else site) / "edition.json"
+    if not path.exists():
+        print(f"No edition at {path}; skipping.")
+        return 0
     edition = json.loads(path.read_text(encoding="utf-8"))
     illustrate(edition, site, generator)
+    save(edition, path)
+    # The same story in another language gets the same picture (story ids match).
+    pictures = {s["id"]: s.get("images") for t in edition["topics"] for s in t["stories"]}
+    for channel in args.also:
+        other_path = site / channel / "edition.json"
+        if not other_path.exists():
+            continue
+        other = json.loads(other_path.read_text(encoding="utf-8"))
+        for topic in other["topics"]:
+            for story in topic["stories"]:
+                if pictures.get(story["id"]):
+                    story["images"] = pictures[story["id"]]
+                    story["image"] = pictures[story["id"]][0]
+            topic["image"] = next((s["image"] for s in topic["stories"] if s.get("image")), None)
+        save(other, other_path)
+    return 0  # never fail the edition over illustrations
+
+
+def save(edition: dict, path: Path) -> None:
     payload = json.dumps(edition, ensure_ascii=False, indent=2)
     path.write_text(payload, encoding="utf-8")
-    archived = site / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
+    archived = path.parent / "editions" / f"{edition.get('edition_id', edition['date'])}.json"
     if archived.parent.is_dir():
         archived.write_text(payload, encoding="utf-8")
-    return 0  # never fail the edition over illustrations
 
 
 if __name__ == "__main__":

@@ -18,16 +18,41 @@ from dataclasses import dataclass
 class Source:
     name: str
     url: str
-    topic: str  # "markets" | "world" | "tech"
+    topic: str  # a key of TOPICS, e.g. "markets" or "nl-sport"
     lean: str  # left | lean_left | center | lean_right | right
     region: str  # US | UK | EU | Middle East | Asia ...
 
 
-TOPICS = {
-    "markets": "Markets & Economy",
-    "world": "Geopolitics & World",
-    "tech": "Tech & Science",
+# News regions. Each is written in its own language and then translated into the others,
+# so readers choose the language and the countries separately.
+LANGUAGES = {"en": "English", "nl": "Dutch"}
+
+REGIONS = {
+    "intl": {"language": "en", "topics": ["markets", "world", "tech", "sport"]},
+    "nl": {"language": "nl", "topics": ["nl-news", "nl-economy", "nl-sport"]},
 }
+
+# Full and short (tab) titles per language.
+TOPIC_TITLES = {
+    "markets": {"en": ("Markets & Economy", "Markets"), "nl": ("Markten & Economie", "Markten")},
+    "world": {"en": ("Geopolitics & World", "World"), "nl": ("Geopolitiek & Wereld", "Wereld")},
+    "tech": {"en": ("Tech & Science", "Tech"), "nl": ("Tech & Wetenschap", "Tech")},
+    "sport": {"en": ("World Sport", "Sport"), "nl": ("Sport wereldwijd", "Sport")},
+    "nl-news": {"en": ("The Netherlands", "Netherlands"), "nl": ("Nederland", "Nederland")},
+    "nl-economy": {"en": ("Dutch Economy", "NL Economy"), "nl": ("Economie", "Economie")},
+    "nl-sport": {"en": ("Dutch Sport", "NL Sport"), "nl": ("Sport in Nederland", "Sport NL")},
+}
+
+# Title of each topic in its region's own language (used when writing the briefing).
+TOPICS = {
+    topic: TOPIC_TITLES[topic][region["language"]][0]
+    for region in REGIONS.values()
+    for topic in region["topics"]
+}
+
+
+def region_of(topic: str) -> str:
+    return next(r for r, cfg in REGIONS.items() if topic in cfg["topics"])
 
 SOURCES: list[Source] = [
     # --- Markets & economy ---
@@ -71,6 +96,46 @@ SOURCES: list[Source] = [
     Source("Fox News Tech", "https://moxie.foxnews.com/google-publisher/tech.xml", "tech", "right", "US"),
     Source("Fox News Science", "https://moxie.foxnews.com/google-publisher/science.xml", "tech", "right", "US"),
     Source("The Telegraph Technology", "https://www.telegraph.co.uk/technology/rss.xml", "tech", "lean_right", "UK"),
+    # --- World sport ---
+    Source("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml", "sport", "center", "UK"),
+    Source("Sky Sports", "https://www.skysports.com/rss/12040", "sport", "center", "UK"),
+    Source("CBS Sports", "https://www.cbssports.com/rss/headlines/", "sport", "center", "US"),
+    Source("Yahoo Sports", "https://sports.yahoo.com/rss/", "sport", "center", "US"),
+    Source("The Athletic", "https://www.nytimes.com/athletic/rss/news/", "sport", "lean_left", "US"),
+    Source("CNN Sport", "http://rss.cnn.com/rss/edition_sport.rss", "sport", "lean_left", "US"),
+    Source("New York Post Sports", "https://nypost.com/sports/feed/", "sport", "lean_right", "US"),
+    Source("DW Sports", "https://rss.dw.com/rdf/rss-en-sports", "sport", "center", "EU"),
+    Source("France 24 Sport", "https://www.france24.com/en/sport/rss", "sport", "center", "EU"),
+    # --- Netherlands (Dutch-language). Lean labels are approximate: there is no AllSides
+    # equivalent for Dutch media, so these follow common Dutch media-landscape descriptions.
+    Source("NOS Binnenland", "https://feeds.nos.nl/nosnieuwsbinnenland", "nl-news", "center", "NL"),
+    Source("NOS Politiek", "https://feeds.nos.nl/nosnieuwspolitiek", "nl-news", "center", "NL"),
+    Source("NU.nl", "https://www.nu.nl/rss/Algemeen", "nl-news", "center", "NL"),
+    Source("RTL Nieuws", "https://www.rtlnieuws.nl/rss.xml", "nl-news", "center", "NL"),
+    Source("AD Binnenland", "https://www.ad.nl/binnenland/rss.xml", "nl-news", "center", "NL"),
+    Source("De Telegraaf", "https://www.telegraaf.nl/nieuws/rss", "nl-news", "lean_right", "NL"),
+    Source("EW", "https://www.ewmagazine.nl/feed/", "nl-news", "right", "NL"),
+    Source("de Volkskrant", "https://www.volkskrant.nl/nieuws-achtergrond/rss.xml", "nl-news", "lean_left", "NL"),
+    Source("Trouw", "https://www.trouw.nl/politiek/rss.xml", "nl-news", "lean_left", "NL"),
+    Source("NRC", "https://www.nrc.nl/rss/", "nl-news", "lean_left", "NL"),
+    Source("Het Parool", "https://www.parool.nl/voorpagina/rss.xml", "nl-news", "left", "NL"),
+    # --- Dutch economy ---
+    Source("NOS Economie", "https://feeds.nos.nl/nosnieuwseconomie", "nl-economy", "center", "NL"),
+    Source("NU.nl Economie", "https://www.nu.nl/rss/Economie", "nl-economy", "center", "NL"),
+    Source("FD", "https://fd.nl/?rss", "nl-economy", "center", "NL"),
+    Source("AD Geld", "https://www.ad.nl/geld/rss.xml", "nl-economy", "center", "NL"),
+    Source("De Telegraaf Financieel", "https://www.telegraaf.nl/financieel/rss", "nl-economy", "lean_right", "NL"),
+    Source("de Volkskrant Economie", "https://www.volkskrant.nl/economie/rss.xml", "nl-economy", "lean_left", "NL"),
+    Source("NRC Economie", "https://www.nrc.nl/sectie/economie/rss/", "nl-economy", "lean_left", "NL"),
+    Source("Trouw Economie", "https://www.trouw.nl/economie/rss.xml", "nl-economy", "lean_left", "NL"),
+    # --- Dutch sport ---
+    Source("NOS Sport", "https://feeds.nos.nl/nossportalgemeen", "nl-sport", "center", "NL"),
+    Source("NOS Voetbal", "https://feeds.nos.nl/nosvoetbal", "nl-sport", "center", "NL"),
+    Source("NU.nl Sport", "https://www.nu.nl/rss/Sport", "nl-sport", "center", "NL"),
+    Source("AD Sport", "https://www.ad.nl/sport/rss.xml", "nl-sport", "center", "NL"),
+    Source("Voetbal International", "https://www.vi.nl/rss", "nl-sport", "center", "NL"),
+    Source("De Telegraaf Sport", "https://www.telegraaf.nl/sport/rss", "nl-sport", "lean_right", "NL"),
+    Source("de Volkskrant Sport", "https://www.volkskrant.nl/sport/rss.xml", "nl-sport", "lean_left", "NL"),
 ]
 
 
