@@ -111,9 +111,8 @@ jobs:
           GOOGLE_TTS_CREDENTIALS: ${{ secrets.GOOGLE_TTS_CREDENTIALS }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
-          # Channels that get natural voices; the others are read by the iPhone voice.
-          # Add "intl/nl" to voice the Dutch translation of the international news too.
-          TTS_CHANNELS: ${{ vars.TTS_CHANNELS || 'intl/en nl/nl' }}
+          # Channels that get natural voices (all three). A TTS_CHANNELS variable overrides this.
+          TTS_CHANNELS: ${{ vars.TTS_CHANNELS || 'intl/en nl/nl intl/nl' }}
         run: |
           rm -rf ../site && cp -r ../docs ../site
           # Fill in the public contact address on the support, privacy and terms pages.
