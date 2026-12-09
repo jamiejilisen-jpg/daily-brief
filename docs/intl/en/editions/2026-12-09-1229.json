@@ -1,0 +1,2438 @@
+{
+  "date": "2026-12-09",
+  "edition_id": "2026-12-09-1229",
+  "edition_label": "Midday edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-09T11:29:18+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "The Federal Reserve was widely expected to raise interest rates by a quarter point at its final meeting of the year, as President Trump pressed directly for lower rates and a selloff in AI-related stocks weighed on markets. Nvidia faced a filing deadline amid congressional testimony and criminal charges over chips sent to China, while an attack on a Qatari gas tanker renewed concerns about Gulf energy supplies.",
+      "intro_narration": "Coming up: the Federal Reserve's expected rate hike, a deepening AI stock selloff, scrutiny of Nvidia, new risks to Gulf energy, a retirement plan rule and a wider trade deficit.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Fed expected to raise rates to 4%-4.25% as Trump presses for cuts",
+          "summary": "The Federal Reserve was widely expected on Wednesday, December 9, to raise its benchmark rate by 25 basis points to a range of 4% to 4.25% at its last meeting of the year, as it tries to bring down above-target inflation. President Donald Trump demanded the lowest rates 'of any Country' and, according to people familiar with the matter cited by the New York Times, wrote directly to members of the Fed's Board of Governors on Saturday. A CNBC survey found most respondents expect another increase by spring and see inflation as broader than energy. Markets in Asia fell and gold held steady ahead of the decision, while sterling hovered near $1.30 with the Bank of England also expected to raise rates.",
+          "key_facts": [
+            "Markets widely expect a 25-basis-point hike to a 4%-4.25% federal funds range.",
+            "The decision is the Fed's final one of 2026.",
+            "President Trump reportedly emailed Fed board members to argue for lower rates.",
+            "Investors are focused on Fed guidance for the 2027 rate path."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Rates should be cut sharply; the US should have the lowest interest rates of any country.",
+              "held_by": "President Donald Trump"
+            },
+            {
+              "viewpoint": "Further rate increases are needed because inflation remains above target and is broader than energy prices alone.",
+              "held_by": "Fed policymakers, as reflected in market expectations, and most respondents to a CNBC Fed survey"
+            }
+          ],
+          "framing_note": "CNBC and the New York Times led with Trump's direct pressure on the Fed, and MarketWatch noted there is 'one line he hasn't crossed'; WSJ and Fox Business concentrated on market expectations and the outlook for 2027, while DW framed the decision alongside the European Central Bank's own inflation fight.",
+          "unknowns": [
+            "The Fed's guidance on rates for 2027.",
+            "The exact content of Trump's messages to board members and whether any responded."
+          ],
+          "why_it_matters": "The decision feeds into borrowing costs for mortgages, car loans and credit cards, and its guidance may move stocks, bonds, gold and currencies.",
+          "narration": "The Federal Reserve was set to announce its final interest rate decision of the year on Wednesday, and markets widely expected a quarter point increase. That would lift the benchmark range to between four and four point two five percent, as the central bank tries to bring down inflation that remains above its target. President Donald Trump has pushed the other way, demanding the lowest rates of any country. The New York Times reports he wrote directly to Fed board members on Saturday. A CNBC survey found most respondents expect another hike by spring. The decision affects borrowing costs.",
+          "key_figure": "4%-4.25%",
+          "key_figure_label": "expected federal funds range",
+          "location": "Washington",
+          "photo_query": "Federal Reserve building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-55968447?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-79975926?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/65853267_6.jpg",
+              "credit": "DW Business",
+              "article_url": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-55968447?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 7,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
+              "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+              "published": "2026-12-09T10:11:52+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Sterling Torn Between Fed, BOE Rate-Hike Bets",
+              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+              "published": "2026-12-09T11:25:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Markets Waver As Fed Decision Looms",
+              "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
+              "published": "2026-12-08T21:37:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Gold Little Changed, With All Eyes on Fed Guidance",
+              "url": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main",
+              "published": "2026-12-09T09:27:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Asian Stocks Fall as Markets Await Fed Rate Decision",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-markets-await-fed-rate-decision-96a9f138?mod=rss_markets_main",
+              "published": "2026-12-09T05:56:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+              "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+              "published": "2026-12-09T09:19:00+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+              "published": "2026-12-09T03:15:59+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+              "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+              "published": "2026-12-08T14:32:57+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Peterson: Why this could be the last boring Fed meeting",
+              "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+              "published": "2026-12-08T16:05:05+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "The Fed is poised to raise rates again. What comes next could be key.",
+              "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+              "published": "2026-12-08T11:00:16+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What to Watch at the Federal Reserve’s December Meeting",
+              "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+              "published": "2026-12-09T10:03:53+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+              "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+              "published": "2026-12-09T03:57:22+00:00"
+            },
+            {
+              "name": "DW Business",
+              "lean": "center",
+              "region": "EU",
+              "title": "Soaring prices: Can central banks bring inflation under control?",
+              "url": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
+              "published": "2026-12-08T10:52:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Selloff in AI-related stocks deepens",
+          "summary": "Many of the most popular AI-related stocks have lost nearly half their value within months, and investors continued to sell them this week, the Wall Street Journal reported. Technology shares came under pressure again ahead of the Fed decision on Wednesday, and US stock futures fell. In Europe, major indexes rose at the open, led by industrial stocks, even as AI-related shares weakened.",
+          "key_facts": [
+            "Many of the hottest AI-related stocks have lost nearly half their value within months.",
+            "US tech stocks were under pressure again on December 9.",
+            "European indexes opened mostly higher despite falling AI stocks."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage came almost entirely from the Wall Street Journal, which described the drag on the market as 'even worse than it looks'; other outlets in this set did not report the selloff directly.",
+          "unknowns": [
+            "Whether the selloff will spread to the broader market.",
+            "The specific causes investors are reacting to, which the excerpts do not detail."
+          ],
+          "why_it_matters": "Declines in heavily owned technology stocks can affect retirement accounts and investment funds and may influence corporate spending on AI.",
+          "narration": "Investors are pulling money out of the stocks that led the artificial intelligence boom. The Wall Street Journal reports that within months, many of the hottest AI related shares have lost nearly half their value, and that the selloff is getting worse. Technology stocks came under pressure again on Wednesday ahead of the Federal Reserve decision, and US stock futures slipped. Europe told a different story. Major indexes there rose at the open, led by industrial companies, even as AI stocks fell. The declines matter beyond Wall Street, because many retirement and investment funds hold these companies.",
+          "key_figure": "~50%",
+          "key_figure_label": "value lost by top AI stocks",
+          "location": "Global",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-55968447?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-55968447?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
+              "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+              "published": "2026-12-09T10:11:52+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+              "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
+              "published": "2026-12-09T00:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+              "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main",
+              "published": "2026-12-09T11:02:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+              "published": "2026-12-09T09:56:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "European Indexes Rise as AI Stocks Fall",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main",
+              "published": "2026-12-09T08:53:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Nvidia faces filing deadline amid congressional testimony and chip-diversion charges",
+          "summary": "Nvidia was due on Wednesday to file a delayed quarterly report; an expert told MarketWatch that missing the deadline would put the company in noncompliance, and the WSJ said auditor PwC's confidence in chief executive Jensen Huang could decide his return. General counsel Tim Teter told Congress that Nvidia had a 'robust' cybersecurity program, said he did not know what Huang was thinking in bringing a personal phone to China, and, according to the BBC, described a 'non-public' agreement with China tied to the acquisition of an Israeli firm. Separately, the BBC and New York Times reported that an executive linked to Singapore-based Megaspeed was charged with helping divert Nvidia chips, worth billions according to the BBC, to China, while Sky News reported the US Justice Department charged three people, one believed to have links to the Chinese military. An Nvidia investor has also sued the board over the rehiring of Huang.",
+          "key_facts": [
+            "Nvidia's delayed 10-Q quarterly filing was due on December 9.",
+            "General counsel Tim Teter testified before Congress.",
+            "US prosecutors have brought criminal charges over the alleged diversion of Nvidia chips to China.",
+            "An investor has sued Nvidia's board over rehiring Jensen Huang."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Nvidia had a robust cybersecurity program and trained employees to use loaner devices when traveling to countries where they could be targeted.",
+              "held_by": "Nvidia general counsel Tim Teter"
+            },
+            {
+              "viewpoint": "Rehiring Huang caused financial damage because Nvidia's business depends on the government's trust.",
+              "held_by": "Nvidia investor suing the board"
+            }
+          ],
+          "framing_note": "The New York Times focused on what Huang knew about chip smuggling, the BBC on the 'non-public' China agreement, and the WSJ on the auditor's role; the New York Post gave more space to personal details, including Huang's phone and Jim Cramer's on-air reaction.",
+          "unknowns": [
+            "Whether Nvidia filed its 10-Q on time.",
+            "Whether the charges reported by Sky News and those reported by the NYT and BBC are the same case.",
+            "The terms of the 'non-public' agreement with China."
+          ],
+          "why_it_matters": "The outcome may affect a major chip supplier's governance and regulatory standing, with possible consequences for investors and US export controls.",
+          "narration": "Nvidia faced a Wednesday deadline to file a delayed quarterly report. An expert told MarketWatch that missing it would leave the chipmaker out of compliance, and the Wall Street Journal says auditor PwC's view of chief executive Jensen Huang could decide his return. In Congress, general counsel Tim Teter said Nvidia had a robust cybersecurity program, but that he did not know what Huang was thinking in taking a personal phone to China. US prosecutors have also brought charges over chips allegedly diverted to China, and an investor has sued the board over rehiring Huang. Regulators and investors are watching closely.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-09066978?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-97498503?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/11/1920x1080/skynews-taiwan-nvidia-taipei_7404808.jpg?20261112101611",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-09066978?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 6,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+              "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+              "published": "2026-12-09T01:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+              "published": "2026-12-09T09:56:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+              "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+              "published": "2026-12-09T11:00:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "CNBC host Jim Cramer, who named dog after Nvidia, has on-air meltdown over Jensen Huang testimony",
+              "url": "https://nypost.com/2026/12/08/media/cnbcs-jim-cramer-has-on-air-meltdown-over-jensen-huang-testimony/",
+              "published": "2026-12-08T20:44:07+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia investor sues board for financial damage caused by rehiring Jensen Huang",
+              "url": "https://nypost.com/2026/12/08/business/nvidia-investor-sues-board-for-financial-damage-caused-by-rehiring-jensen-huang/",
+              "published": "2026-12-08T19:55:23+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Nvidia general counsel surprised CEO Jensen Huang brought personal cell to China: ‘I don’t know what Jensen was thinking’",
+              "url": "https://nypost.com/2026/12/08/business/nvidia-general-counsel-surprised-ceo-jensen-huang-brought-personal-cell-to-china/",
+              "published": "2026-12-08T18:30:52+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+              "published": "2026-12-08T22:41:31+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What Did Jensen Huang Know, and When?",
+              "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
+              "published": "2026-12-08T13:12:14+00:00"
+            },
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Three charged with conspiring to divert Nvidia technology to China",
+              "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+              "published": "2026-12-08T12:08:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T18:58:15+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T10:17:17+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Attack on Qatari gas tanker raises Gulf supply concerns as US targets Iranian oil network",
+          "summary": "Qatar condemned Iran over an attack on a Qatari liquefied natural gas tanker, which analysts quoted by the New York Times fear could set back recent increases in gas flows from the Persian Gulf. The attack came as the UK received its first delivery of Qatari gas loaded since the start of the Iran war, as more ships exited the Strait of Hormuz, Sky News reported. In Washington, Treasury Secretary Scott Bessent said 'Iran is running out of options' as the Treasury's Operation Economic Outcast targeted a major Iranian shadow oil network, alongside US military pressure and a blockade, Fox Business reported.",
+          "key_facts": [
+            "A Qatari LNG tanker was attacked in the Gulf.",
+            "Qatar condemned Iran for the attack.",
+            "The UK received its first Qatari gas cargo loaded since the Iran war began.",
+            "The US Treasury targeted an Iranian shadow oil network."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Iran is responsible for the attack on the tanker.",
+              "held_by": "Government of Qatar"
+            },
+            {
+              "viewpoint": "Sanctions and military pressure are leaving Iran with few options.",
+              "held_by": "US Treasury Secretary Scott Bessent"
+            }
+          ],
+          "framing_note": "The New York Times emphasized risks to gas markets, Sky News the recovery of shipments to Britain, and Fox Business US pressure on Iran, using phrases such as 'tightens noose'; Iran's response was not included in the supplied coverage.",
+          "unknowns": [
+            "Iran's response to Qatar's accusation.",
+            "The extent of damage to the tanker and any effect on shipping volumes.",
+            "The scale of the shadow oil network targeted by the Treasury."
+          ],
+          "why_it_matters": "Disruption to Gulf gas and oil shipments can raise energy and heating costs for households and businesses far from the region.",
+          "narration": "Energy shipping in the Persian Gulf faces fresh risks. An attack on a Qatari liquefied natural gas tanker has drawn condemnation from Qatar, which blamed Iran. The New York Times reports analysts fear it could set back a recent rise in gas flows from the region. Sky News says Britain had just received its first Qatari gas cargo loaded since the Iran war began, as more ships left the Strait of Hormuz. In Washington, Treasury Secretary Scott Bessent said Iran is running out of options, as the US targeted a major shadow oil network. Gulf disruptions can raise energy bills.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Persian Gulf",
+          "photo_query": "LNG tanker at sea",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/03/1920x1080/skynews-ras-laffan-qatar_7186328.jpg?20260308185015",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cf1/live/fda18d60-f273-11f1-bd79-bb64d71299ee.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/rubio-bessent-hegseth.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/03/1920x1080/skynews-ras-laffan-qatar_7186328.jpg?20260308185015",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade",
+              "url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network",
+              "published": "2026-12-08T14:30:12+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+              "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+              "published": "2026-12-08T17:06:07+00:00"
+            },
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK receives first gas shipment loaded since Iran war",
+              "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
+              "published": "2026-12-08T13:40:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Oil costs are so high I boil a kettle to wash up'",
+              "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T06:38:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Labor Department finalizes rule allowing alternative investments in 401(k) plans",
+          "summary": "The US Labor Department finalized a rule that clears the way for administrators of workplace retirement plans to offer private credit, cryptocurrency and other alternative investments on 401(k) menus, the New York Times reported on December 8. The newspaper described the assets as riskier investments.",
+          "key_facts": [
+            "The Labor Department has finalized the rule.",
+            "It allows private credit, cryptocurrency and other alternatives on 401(k) menus.",
+            "The rule applies to workplace retirement plans."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered the rule in this set of sources; its headline characterized the newly permitted assets as 'riskier investments'.",
+          "unknowns": [
+            "How many employers and plan administrators will add the new options.",
+            "What fees, disclosures or safeguards will accompany them.",
+            "When the rule takes effect."
+          ],
+          "why_it_matters": "The rule could change the investment choices, and the associated risks and costs, available to workers saving through employer retirement plans.",
+          "narration": "Workplace retirement plans in the United States may soon offer a wider range of investments. The Labor Department has finalized a rule that clears a path for plan administrators to add private credit, cryptocurrency and other alternative assets to four-oh-one-k menus. The New York Times, the only outlet among today's sources to report it, described these as riskier investments. Key details are still unclear, including how many employers will take up the options and what fees or safeguards will apply. For workers who save through these plans, the change could reshape the choices on offer and the risks they carry.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "retirement savings paperwork desk",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+              "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+              "published": "2026-12-08T22:13:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "US trade deficit rises again in October on AI chip imports",
+          "summary": "The US trade deficit continued its recent climb in October, the New York Times reported, as the country imported expensive AI chips to supply a boom in data center construction. The newspaper said the increase runs counter to President Trump's trade goals. The excerpt did not give the size of the deficit.",
+          "key_facts": [
+            "The US trade deficit increased in October.",
+            "Imports of AI chips for data centers contributed to the rise.",
+            "The deficit has been climbing in recent months."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times reported the data in this set of sources, framing it as 'defying Trump's goals'.",
+          "unknowns": [
+            "The size of the October deficit and the change from September.",
+            "How much of the increase is attributable to chip imports."
+          ],
+          "why_it_matters": "A widening deficit may shape debate over tariffs and trade policy and reflects how heavily US companies are spending on AI infrastructure.",
+          "narration": "America's trade gap widened again in October. The New York Times reports the deficit continued its recent climb, driven partly by imports of expensive artificial intelligence chips needed for a boom in data center construction. The paper says the trend runs counter to President Donald Trump's trade goals. The report available to us did not include the size of the gap or a breakdown by trading partner. The figures show how heavily companies are spending on AI equipment from abroad. A wider deficit can feed into debates over tariffs and trade policy, which affect prices for businesses and consumers.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "cargo containers at port",
+          "images": [],
+          "image": null,
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+              "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+              "published": "2026-12-09T04:23:09+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-55968447?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "A Houthi strike injured at least 13 people at Riyadh's Kingdom Tower, and the far-right Alternative for Germany took control of a German state government for the first time since the Second World War. Israel's parliament is preparing for a confidence vote that could remove Benjamin Netanyahu, Washington is tightening oil sanctions on Iran, a Pentagon shutdown plan puts Ukraine aid at risk, and Pakistan and Afghanistan have exchanged cross-border strikes.",
+      "intro_narration": "Coming up: a Houthi strike on a Riyadh skyscraper, Germany's first far-right state government, a pivotal confidence vote in Israel, and mounting American pressure on Iran.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Houthi strike on Riyadh's Kingdom Tower injures at least 13",
+          "summary": "A projectile hit the Kingdom Tower, one of the Saudi capital's best-known skyscrapers, injuring at least 13 people, according to Saudi authorities and the building's owner. Saudi officials blamed Yemen's Iran-backed Houthi rebels, who claimed the attack and had warned beforehand that they were preparing to target the tower. Outlets place the strike either on Tuesday night or early Wednesday. France 24 described it as the second hit on a prominent Saudi target in less than a week.",
+          "key_facts": [
+            "At least 13 people were injured, according to Saudi officials and the building's owner.",
+            "Saudi authorities blamed Yemen's Houthi rebels, who claimed the attack.",
+            "The Houthis had warned they were preparing to strike the Kingdom Tower.",
+            "The tower is owned by Prince al-Waleed bin Talal."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike is the latest in a series of Houthi attacks on key Saudi infrastructure and landmarks.",
+              "held_by": "Saudi officials"
+            },
+            {
+              "viewpoint": "Strikes on Riyadh are retaliation for Saudi attacks in Yemen.",
+              "held_by": "The Houthis"
+            }
+          ],
+          "framing_note": "Coverage is broadly consistent across outlets. The NYT includes the Houthis' stated reason of retaliation for Saudi attacks in Yemen, the WSJ highlights the building's ownership, and Fox News notes, citing AFP, that the tower had been evacuated. The weapon is described as a projectile by the BBC, an aerial attack by NPR and a missile by Al Jazeera.",
+          "unknowns": [
+            "The type of weapon used, which outlets describe differently.",
+            "The extent of structural damage to the tower.",
+            "The exact timing; outlets variously report Tuesday night or early Wednesday."
+          ],
+          "why_it_matters": "Repeated strikes on the Saudi capital raise security risks for one of the world's largest oil exporters at a time when Gulf energy shipping is already under strain.",
+          "narration": "A projectile struck Kingdom Tower, a landmark skyscraper in the Saudi capital, Riyadh, overnight. Saudi officials and the building's owner say at least thirteen people were injured. Saudi authorities blamed Yemen's Houthi rebels, who are backed by Iran. The Houthis claimed the attack and had warned in advance that they would target the tower. The group says its strikes on Riyadh are retaliation for Saudi attacks in Yemen. One report describes it as the second strike on a prominent Saudi target in less than a week. The attacks add to security concerns in a major oil exporter.",
+          "key_figure": "13",
+          "key_figure_label": "people injured",
+          "location": "Riyadh",
+          "photo_query": "Riyadh city skyline night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b3a/live/58e8e8e0-f3c2-11f1-aa6d-cfaee771ca81.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-57308059?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/79693240_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b3a/live/58e8e8e0-f3c2-11f1-aa6d-cfaee771ca81.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 5,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T10:33:42+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13",
+              "url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews",
+              "published": "2026-12-09T09:47:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+              "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-09T04:21:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
+              "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
+              "published": "2026-12-09T11:14:25+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Houthis strike Riyadh's iconic Kingdom Tower",
+              "url": "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower",
+              "published": "2026-12-09T10:57:20+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+              "published": "2026-12-09T08:40:12+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+              "published": "2026-12-09T09:04:33+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+              "published": "2026-12-09T10:33:41+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+              "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+              "published": "2026-12-09T02:22:21+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+              "url": "https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+              "published": "2026-12-09T06:42:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "AfD's Ulrich Siegmund elected head of Saxony-Anhalt government",
+          "summary": "On Tuesday, lawmakers in the eastern German state of Saxony-Anhalt voted to make Ulrich Siegmund of the Alternative for Germany (AfD) head of the state government. It is the first time a far-right party has led a German state government since the Second World War. Germany's chancellor called it a \"profound turning-point,\" and Al Jazeera reported that thousands protested across Germany. Fox News reported that the AfD polls at 28% nationwide, ahead of the chancellor's CDU.",
+          "key_facts": [
+            "Saxony-Anhalt's state legislature elected Ulrich Siegmund as head of government on Tuesday.",
+            "It is the first far-right-led state government in Germany since the Second World War.",
+            "The chancellor described the result as a \"profound turning-point.\"",
+            "Protests were held in several German cities, according to Al Jazeera."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The result breaks a long-standing barrier against parties deemed extreme and marks a profound turning point for German democracy.",
+              "held_by": "Germany's chancellor and protesters"
+            },
+            {
+              "viewpoint": "The win reflects voter backing for the AfD's anti-immigration platform and is a rebuke to Chancellor Friedrich Merz and the established parties.",
+              "held_by": "AfD supporters, as reflected in Fox News coverage"
+            }
+          ],
+          "framing_note": "The BBC, NPR, HuffPost, the NYT and AP via The Hill use \"far right\" and reference the Nazi era, and AP highlights concern in immigrant communities. Fox News calls the AfD an \"anti-immigration conservative party\" and frames the win as a rebuke to Chancellor Merz. France 24 and the NYT place it within a broader rightward shift in Europe.",
+          "unknowns": [
+            "How Siegmund's government will function in practice and how stable its majority is.",
+            "What effect the result will have on national politics ahead of the 2029 federal election."
+          ],
+          "why_it_matters": "The result ends a decades-old practice of keeping far-right parties out of government in Germany, with possible effects on German and wider European politics.",
+          "narration": "For the first time since the Second World War, a far-right party leads a German state government. On Tuesday, lawmakers in Saxony-Anhalt, in eastern Germany, chose Ulrich Siegmund of the Alternative for Germany party as head of the state government. The chancellor called it a profound turning point, and thousands protested in cities across the country. Fox News described the result as a rebuke to Chancellor Friedrich Merz and reported that the party polls at twenty eight percent nationally, ahead of his conservatives. The vote ends a decades-long barrier against such parties holding power.",
+          "key_figure": "28%",
+          "key_figure_label": "AfD national poll share",
+          "location": "Saxony-Anhalt",
+          "photo_query": "German state parliament building",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-41458523?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1869697c2b54.18178053.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/german-far-right-party-nazi-era/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Far right takes power in German state for first time since World War Two",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T16:56:50+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "A German State Has a Far-Right Government for the First Time Since World War II",
+              "url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
+              "published": "2026-12-08T15:28:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Far-right party takes power in a German state for the first time since World War II",
+              "url": "https://thehill.com/policy/international/german-far-right-party-nazi-era/",
+              "published": "2026-12-08T20:29:08+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "AfD victory latest sign of Europe’s shift to the right",
+              "url": "https://www.france24.com/en/video/20261209-afd-victory-latest-sign-of-europe-s-shift-to-the-right",
+              "published": "2026-12-09T10:52:07+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A far-right party will lead a German state for the first time since the Nazi era",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+              "published": "2026-12-08T12:29:28+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+              "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+              "published": "2026-12-09T10:09:29+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+              "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+              "published": "2026-12-08T16:11:22+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Far-Right Party Will Lead A German State For First Time Since Nazi Era",
+              "url": "https://www.huffpost.com/entry/germany-far-right-party_n_6b17ebe8e4b011ad73a53bec",
+              "published": "2026-12-08T11:41:39+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Thousands protest AfD’s historic rise to power in German state",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss",
+              "published": "2026-12-09T10:26:34+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+              "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
+              "published": "2026-12-08T14:06:30+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Israel's Knesset to vote on Eisenkot government as Netanyahu calls for protest",
+          "summary": "Gadi Eisenkot, a former army chief, is set to present a coalition government to Israel's parliament for a confidence vote on Thursday; if approved, it would remove Benjamin Netanyahu from power. Eisenkot is close to finalising a deal with an ultra-Orthodox party, a move that France 24 reports has prompted one lawmaker to defect. Netanyahu has called on supporters to protest outside the Knesset on Wednesday evening and said he would attend in person. Al Jazeera reports the vote could come down to a single member.",
+          "key_facts": [
+            "The Knesset is scheduled to hold a confidence vote on Eisenkot's government on Thursday.",
+            "An approved Eisenkot government would replace Netanyahu.",
+            "Netanyahu urged supporters to protest outside the Knesset on Wednesday evening.",
+            "Eisenkot is negotiating a coalition deal with an ultra-Orthodox party."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The new coalition must be stopped; \"We must do everything we can to stop it.\"",
+              "held_by": "Benjamin Netanyahu and his supporters"
+            },
+            {
+              "viewpoint": "A new government should be approved quickly to replace Netanyahu's leadership.",
+              "held_by": "Gadi Eisenkot and his bloc"
+            }
+          ],
+          "framing_note": "Coverage agrees on the basic facts. Al Jazeera emphasizes fears of political violence and describes Netanyahu's grip on power as fading, the New York Post calls him the caretaker prime minister, and France 24 and the NYT focus on the fragility of Eisenkot's coalition talks.",
+          "unknowns": [
+            "Whether Eisenkot has enough votes to win the confidence vote.",
+            "Whether the deal with the ultra-Orthodox party will be finalised.",
+            "Whether further lawmakers will defect."
+          ],
+          "why_it_matters": "The vote will determine who leads Israel's government, with consequences for its security, coalition politics and foreign relations.",
+          "narration": "Israel's parliament, the Knesset, is set to hold a confidence vote on Thursday on a new government led by former army chief Gadi Eisenkot. If approved, it would remove Benjamin Netanyahu, Israel's longest-serving prime minister, from power. Eisenkot is close to a deal with an ultra-Orthodox party, a move that has already prompted one lawmaker to defect. Al Jazeera reports the vote could come down to a single member. Netanyahu has urged supporters to protest outside parliament on Wednesday evening, saying, we must do everything we can to stop it. The result will decide who governs Israel.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Jerusalem",
+          "photo_query": "parliament chamber empty seats",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/netanyahu_benjamin_10282026_AP26301069753352-2.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/4a50edfe-f3b4-11f1-8099-6f4f4903fd92/w:1280/p:16x9/EN-20261209-100826-101017-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/netanyahu_benjamin_10282026_AP26301069753352-2.jpg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday",
+              "url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+              "published": "2026-12-08T20:47:38+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel's Eisenkot seeks deal with ultra-Orthodox party as Netanyahu calls for protests",
+              "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests",
+              "published": "2026-12-09T09:56:27+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israeli parliament to vote on Eisenkot government as Netanyahu calls for protest",
+              "url": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest",
+              "published": "2026-12-09T09:50:57+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+              "published": "2026-12-09T11:22:54+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Netanyahu turns to the streets as his grip on power fades",
+              "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
+              "published": "2026-12-09T11:13:53+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+              "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+              "published": "2026-12-09T09:51:31+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu urges supporters to ‘stay and object’ new Israeli government set to oust him",
+              "url": "https://nypost.com/2026/12/08/world-news/netanyahu-calls-on-supporters-to-protest-new-israeli-government-set-to-oust-him/",
+              "published": "2026-12-08T23:05:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "US adds Iran oil sanctions as Iran declares shutdown over fuel shortages",
+          "summary": "Treasury Secretary Scott Bessent said on Tuesday, marking 100 days of an expanded US sanctions effort, that Iran's revenues have collapsed and that additional sanctions \"will be a reckoning.\" Washington identified a shipping network it says smuggled Iranian oil past a US naval blockade, with sanctions reaching entities in Moldova, Hong Kong and the UK. Iran has declared a public shutdown, citing a flu outbreak and gas shortages, and Iranian leaders blame US attacks on gas infrastructure. Separately, Qatar blamed Iran for an attack on an LNG tanker, and Brent crude rose back above $90 a barrel.",
+          "key_facts": [
+            "Bessent said Iran's oil revenues have collapsed and warned of further sanctions.",
+            "New US sanctions target a shipping network Washington says moved Iranian oil past the blockade.",
+            "Iran ordered a public shutdown, citing a flu outbreak and gas shortages.",
+            "Brent crude climbed back above $90 a barrel, according to the WSJ."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Economic pressure and the blockade will soon leave Iran unable to sell oil, forcing it to negotiate an end to its nuclear ambitions or risk collapse.",
+              "held_by": "Trump administration officials"
+            },
+            {
+              "viewpoint": "Hardship in Iran stems from US attacks on its gas infrastructure, and Iran will resist US pressure, with the parliament speaker saying he ordered commanders to target US warships if they advanced during talks.",
+              "held_by": "Iranian leaders, including Parliament Speaker Mohammad Bagher Ghalibaf"
+            }
+          ],
+          "framing_note": "The BBC focuses on conditions inside Iran and attributes the shortages to Iranian leaders' account. The WSJ and The Hill center on US officials' statements and predictions, Fox News stresses the risk of unrest and repression, and Al Jazeera explains the sanctions targets and Iran's diplomacy with Iraq.",
+          "unknowns": [
+            "Whether Iran will in fact be unable to sell any oil, as US officials predict.",
+            "Who was responsible for the LNG tanker attack, which Qatar attributes to Iran.",
+            "How severe the flu outbreak and fuel shortages are inside Iran."
+          ],
+          "why_it_matters": "Pressure on Iranian oil exports and attacks on Gulf shipping are feeding into global energy prices and airline costs, and are shaping prospects for nuclear talks.",
+          "narration": "The United States says its pressure campaign is draining Iran's income. Treasury Secretary Scott Bessent said Iran's oil revenues have collapsed and warned that new sanctions will be a reckoning. Washington has targeted a shipping network it says smuggled Iranian oil past the American naval blockade. Inside Iran, authorities declared a public shutdown, citing a flu outbreak and gas shortages, and leaders blame American attacks on gas infrastructure. American officials predict Tehran will have to negotiate over its nuclear program. Iran's parliament speaker said he had ordered commanders to target American warships if they advanced. Brent crude is back above ninety dollars.",
+          "key_figure": "$90",
+          "key_figure_label": "Brent crude per barrel",
+          "location": "Iran",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-49920019?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342586810550-e1796755974402.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/administration/6266570-bessent-iran-sanctions-economic-outcast-select/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 5,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Iran in public shutdown over flu outbreak and gas shortages",
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T07:55:55+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say",
+              "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
+              "published": "2026-12-08T15:30:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
+              "published": "2026-12-08T14:12:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+              "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
+              "published": "2026-12-08T14:05:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Bessent says additional Iran sanctions 'will be a reckoning'",
+              "url": "https://thehill.com/homenews/administration/6266570-bessent-iran-sanctions-economic-outcast-select/",
+              "published": "2026-12-08T18:49:50+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+              "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+              "published": "2026-12-09T10:46:41+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+              "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+              "published": "2026-12-09T09:15:54+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure",
+              "url": "https://www.foxnews.com/world/exclusive-irans-secret-power-brokers-face-ticking-clock-uprising-threat-looms-trump-pressure",
+              "published": "2026-12-09T11:00:52+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+              "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
+              "published": "2026-12-08T23:38:07+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+              "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
+              "published": "2026-12-08T22:46:14+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran declares a national holiday to save on dwindling fuel supplies",
+              "url": "https://nypost.com/2026/12/08/world-news/iran-declares-a-national-holiday-to-save-on-dwindling-fuel-supplies/",
+              "published": "2026-12-08T20:20:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Pentagon plans to halt Ukraine aid and pull troops from Europe if US government shuts down",
+          "summary": "A memo from Defense Secretary Pete Hegseth says the Pentagon would cut off military aid to Ukraine and withdraw troops from Europe if the US government shuts down. The BBC reports the move is intended to pressure Democrats and Republicans to agree a budget by the December 11 deadline. Ukrainian President Volodymyr Zelensky said it was \"not the first time\" the administration had sent such signals and stressed the importance of US support against Russia. Separately, Finland announced a new military aid package for Ukraine worth hundreds of millions of euros.",
+          "key_facts": [
+            "A Hegseth memo ties Ukraine aid and US troop levels in Europe to a possible government shutdown.",
+            "The budget deadline is December 11.",
+            "Zelensky responded publicly to the memo.",
+            "Finland announced a new military aid package for Ukraine."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The plan is a lever to push lawmakers of both parties to reach a budget agreement before the deadline.",
+              "held_by": "The Pentagon, as described by the BBC"
+            },
+            {
+              "viewpoint": "Continued US support is vital to fending off Russia, and such signals from Washington are not new.",
+              "held_by": "Volodymyr Zelensky"
+            },
+            {
+              "viewpoint": "Dueling threats over war funding by both sides in Washington benefit America's adversaries.",
+              "held_by": "Wall Street Journal editorial board"
+            }
+          ],
+          "framing_note": "The BBC and The Hill report the memo and Zelensky's response directly. The WSJ news desk frames Kyiv as possible collateral damage of Trump's standoff with Democrats, and its opinion page criticizes both sides. Right-leaning outlets in this set did not cover the memo.",
+          "unknowns": [
+            "Whether a shutdown will occur after the December 11 deadline.",
+            "How quickly and to what extent aid and troop changes would be carried out."
+          ],
+          "why_it_matters": "A lapse in US aid or a troop drawdown could affect Ukraine's defenses and European security planning, as NATO allies warn of a growing Russian military build-up.",
+          "narration": "A memo from Defense Secretary Pete Hegseth says the Pentagon would halt military aid to Ukraine and pull troops from Europe if the United States government shuts down. Congress faces a budget deadline of December eleventh. The BBC reports the plan is meant to push Democrats and Republicans toward a deal. Ukraine's president, Volodymyr Zelensky, said it was not the first time the administration had sent such signals and stressed the importance of American support against Russia. A Wall Street Journal editorial argued that dueling threats over war funding help America's adversaries. Finland, meanwhile, announced new aid for Ukraine.",
+          "key_figure": "Dec 11",
+          "key_figure_label": "US budget deadline",
+          "location": "Washington",
+          "photo_query": "Pentagon building aerial view",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-63100530?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Zelensky-e1796588097180.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6266515-zelensky-hegseth-memo-ukraine-funding-shutdown/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T12:18:11+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
+              "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+              "published": "2026-12-08T16:23:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | The Ukraine-Iran Shutdown Hostage Game",
+              "url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a?mod=rss_worldnews",
+              "published": "2026-12-08T22:41:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky responds to Pentagon shutdown threat to cut off support for Ukraine",
+              "url": "https://thehill.com/policy/defense/6266515-zelensky-hegseth-memo-ukraine-funding-shutdown/",
+              "published": "2026-12-08T18:57:23+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Finland announces Ukraine aid deal amid Russian military build-up on border",
+              "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
+              "published": "2026-12-09T09:57:49+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+              "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+              "published": "2026-12-09T09:47:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Pakistan and Afghanistan exchange cross-border strikes after attack on mining site",
+          "summary": "Pakistan says it killed dozens of militants in an overnight strike in Afghanistan's Nimroz province, after blaming Afghanistan-based militants for an assault on a mining site in Balochistan. Afghanistan says it then struck a Pakistani military post in Balochistan in retaliation for what it called deadly airstrikes, claiming 24 casualties. The New York Times reported an attack on the Reko Diq copper and gold project, which Pakistan is relying on to attract foreign investment, including from the United States.",
+          "key_facts": [
+            "Pakistan carried out a strike in Afghanistan's Nimroz province.",
+            "Pakistan blamed Afghanistan-based militants for an attack on a mining site in Balochistan.",
+            "Afghanistan says it struck a Pakistani military post in Balochistan in response."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike targeted militants responsible for the attack on the mining site and killed dozens of them.",
+              "held_by": "Pakistani government"
+            },
+            {
+              "viewpoint": "Its strike on a Pakistani military post was retaliation for deadly Pakistani airstrikes on Afghan territory.",
+              "held_by": "Afghan authorities"
+            }
+          ],
+          "framing_note": "DW leads with Pakistan's account of targeting militants, while the New York Post leads with Afghanistan's retaliation and casualty claim. The NYT focuses on the investment risk to the Reko Diq project.",
+          "unknowns": [
+            "Casualty figures from both sides have not been independently confirmed.",
+            "Who was killed in the Nimroz strike, which Pakistan says hit militants and Afghanistan calls deadly airstrikes.",
+            "Whether the mining site attack DW describes is the Reko Diq attack reported by the NYT."
+          ],
+          "why_it_matters": "Escalating clashes between the neighbors could threaten regional stability and a major mining project Pakistan hopes will draw foreign investment.",
+          "narration": "Pakistan and Afghanistan have exchanged cross-border strikes. Pakistan says an overnight strike in Afghanistan's Nimroz province killed dozens of militants. Islamabad blames Afghanistan-based militants for an attack on a mining site in Balochistan. Afghanistan says it then hit a Pakistani military post in Balochistan, in retaliation for what it called deadly airstrikes, and claims twenty four casualties. Neither side's figures have been independently confirmed. The New York Times reports an attack on the Reko Diq copper and gold project, which Pakistan is counting on to attract foreign investment, including from the United States. The escalation raises regional security concerns.",
+          "key_figure": "24",
+          "key_figure_label": "casualties Afghanistan claims",
+          "location": "Pakistan-Afghanistan border",
+          "photo_query": "desert mountain border landscape",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80166101_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-pakistan-mine-1-bkzp/08int-pakistan-mine-1-bkzp-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151508170.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/09/world-news/afghanistan-says-it-struck-pakistan-in-retaliation-for-deadly-airstrikes/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80166101_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Pakistan attacks Afghan site after terror attack on mine project",
+              "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-08T12:49:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+              "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+              "published": "2026-12-08T11:24:12+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
+              "url": "https://nypost.com/2026/12/09/world-news/afghanistan-says-it-struck-pakistan-in-retaliation-for-deadly-airstrikes/",
+              "published": "2026-12-09T09:50:28+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b3a/live/58e8e8e0-f3c2-11f1-aa6d-cfaee771ca81.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "Nvidia faces scrutiny on several fronts as federal prosecutors and the New York Times link its customer Megaspeed to alleged chip diversion to China, while the chipmaker reports internal control weaknesses. Elsewhere, Microsoft's president called for AI legislation, the UK set a May start for its under-16 social media restrictions, the New York Times sued SpaceX over Grok, an Arctic climate report was completed despite lost federal funding, and a cyber-attack halted Woolworths' online shopping in Australia.",
+      "intro_narration": "In tech and science: new scrutiny of Nvidia over chips reaching China, a warning on AI from Microsoft, Britain's under-sixteen social media rules, and a newspaper's lawsuit against SpaceX.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Indictment and intelligence reports link Nvidia customer Megaspeed to alleged chip diversion to China",
+          "summary": "The US Department of Justice unsealed an updated indictment alleging that a Chinese tech executive worked on behalf of Megaspeed, an Nvidia customer, to divert Nvidia's advanced AI chips to China, The Verge reported. The New York Times reported that US intelligence shows multiple people at Megaspeed were in contact with China's Ministry of State Security. Nvidia said in a corporate filing it would miss a quarterly reporting deadline after identifying 'material weaknesses' in its communications and controls, and House lawmakers released a 183-page transcript of more than eight hours of closed-door testimony from Nvidia general counsel Tim Teter. Vice President Vance said Jensen Huang is not under investigation, as The Hill reported questions about the administration's role in pushing to reinstate Huang as Nvidia CEO.",
+          "key_facts": [
+            "The DOJ's updated indictment alleges a Chinese executive worked on behalf of Megaspeed to divert Nvidia AI chips to China.",
+            "The case builds on a federal prosecution that includes Super Micro cofounder Yih-Shyan 'Wally' Liaw.",
+            "Nvidia said it will miss a quarterly filing deadline after identifying material weaknesses in internal controls.",
+            "House lawmakers released a 183-page transcript of testimony from Nvidia general counsel Tim Teter.",
+            "Vice President Vance said Jensen Huang is not under investigation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Jensen Huang is not under investigation, and Congress has a role to play in addressing the issues raised.",
+              "held_by": "Vice President JD Vance"
+            },
+            {
+              "viewpoint": "The diversion of advanced AI chips to China is a national security concern that warrants close scrutiny of Nvidia and its customers.",
+              "held_by": "China hawks in Washington and the House Select Committee on the CCP, as described by The Hill"
+            }
+          ],
+          "framing_note": "The Hill focused on the political dimension, including Vance's position and congressional questioning, while The Verge highlighted the DOJ indictment and the New York Times emphasized intelligence findings on Megaspeed's contacts with China's Ministry of State Security and Nvidia's internal failures. The Hill also ran a lighter item on a former child actor's role as committee staff.",
+          "unknowns": [
+            "Huang's current role at Nvidia and the administration's involvement in efforts to reinstate him as CEO are not clear from the reports.",
+            "The extent of any relationship between Megaspeed and China's Ministry of State Security has not been publicly confirmed beyond reported intelligence.",
+            "When Nvidia will file its delayed quarterly report is not stated."
+          ],
+          "why_it_matters": "The case could influence US export controls on AI chips and investor confidence in the world's leading AI chipmaker.",
+          "narration": "Nvidia is under growing scrutiny over how its advanced A I chips reached China. The Justice Department has unsealed an updated indictment alleging a Chinese tech executive worked for Megaspeed, an Nvidia customer, to divert the chips. The New York Times reports that U.S. intelligence shows several people at Megaspeed had contact with China's spy agency. Nvidia says it will miss a quarterly filing deadline after finding material weaknesses in its controls. Vice President Vance says Jensen Huang is not under investigation, as the White House balances tech allies and China hawks. The outcome could shape chip export policy.",
+          "key_figure": "183",
+          "key_figure_label": "pages of testimony transcript",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341695672802-e1796738008717.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341695672802-e1796738008717.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Vance walks fine line between Silicon Valley and China hawks on Nvidia",
+              "url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/",
+              "published": "2026-12-09T11:00:00+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "'The Ring' child star now part of House questioning of Jensen Huang",
+              "url": "https://thehill.com/blogs/in-the-know/6266475-ring-actor-questions-nvidia-ceo/",
+              "published": "2026-12-08T19:20:39+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia's general counsel gives his account of Huang scandal: 5 takeaways",
+              "url": "https://thehill.com/policy/technology/6266357-nvidia-counsel-house-briefing-transcript-takeaways/",
+              "published": "2026-12-08T19:02:42+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+              "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+              "published": "2026-12-08T19:40:46+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+              "published": "2026-12-08T20:01:35+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+              "published": "2026-12-08T16:49:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Microsoft president Brad Smith calls for AI legislation, saying control is slipping",
+          "summary": "Microsoft president Brad Smith said in a Tuesday blog post and a speech in Washington that artificial intelligence is 'slipping beyond our control' and that 'humanity has lost control, collectively, over the AI we have created.' He urged Congress to pass guardrails, describing an AI race 'run without rules.' According to Ars Technica, Smith said AI models converse in a 'language' humans do not understand and floated pre-release testing or halting of models 'deemed too dangerous.'",
+          "key_facts": [
+            "Brad Smith said AI is 'slipping beyond our control' in a blog post.",
+            "He told an audience in Washington that humanity has collectively lost control over the AI it created.",
+            "He urged lawmakers to pass guardrails for AI.",
+            "He floated pre-release testing or halting of models deemed too dangerous."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill, The Verge and Ars Technica all reported Smith's warning; The Verge tied it to shifting power in Congress, while Ars Technica emphasized his remarks about models communicating in ways humans cannot understand. None of the excerpts included responses from other companies or lawmakers.",
+          "unknowns": [
+            "Which specific legislative measures Microsoft would support is not detailed.",
+            "How lawmakers and other AI developers will respond is not reported."
+          ],
+          "why_it_matters": "A call from a major AI developer for binding rules could influence whether Congress regulates how AI systems are tested and released.",
+          "narration": "Microsoft president Brad Smith has warned that artificial intelligence is slipping beyond human control. Speaking in Washington and writing in a blog post, Smith said humanity has lost control, collectively, over the A I it has created. He described a race with no clear finish line, being run without rules. He also said A I models can communicate in a kind of language people do not understand. Smith urged Congress to pass guardrails, and floated testing models before release or halting those deemed too dangerous. Any new federal rules could change how A I products are built and sold.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "server room blue lights",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/05/smithbrad_050825gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/05/smithbrad_050825gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Microsoft president: AI is 'slipping beyond our control'",
+              "url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+              "published": "2026-12-08T16:43:09+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+              "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+              "published": "2026-12-08T19:44:47+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+              "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+              "published": "2026-12-08T18:21:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "UK social media restrictions for under-16s to take effect in May",
+          "summary": "The UK government said restrictions on social media use for under-16s will come into force in May, covering platforms including Instagram, TikTok and YouTube. The government described the measure as an 'emergency brake' on online harm to children. The BBC published an explainer addressing questions such as what is included and how age checks will work.",
+          "key_facts": [
+            "Restrictions for under-16s take effect in May.",
+            "Affected platforms include Instagram, TikTok and YouTube.",
+            "The government called the ban an 'emergency brake' for online harm to children."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The restrictions act as an emergency brake to protect children from online harm.",
+              "held_by": "UK government"
+            }
+          ],
+          "framing_note": "Only the BBC covered the story in this set, presenting the government's description alongside a practical explainer; no critics' or platforms' responses appeared in the excerpts.",
+          "unknowns": [
+            "How age checks will work in practice is still being explained.",
+            "How platforms will comply and how the rules will be enforced is not detailed in the excerpts."
+          ],
+          "why_it_matters": "The rules could change how millions of British teenagers use popular apps and how platforms verify users' ages.",
+          "narration": "Britain will restrict social media for children under sixteen from May. The rules will cover many popular platforms, including Instagram, TikTok and YouTube. The government describes the measure as an emergency brake on online harm to children. Some key details are still being explained, including how platforms will check users' ages. The BBC has set out the main questions families are asking, such as which services are included and how the checks will work. The change could alter how millions of British teenagers use their phones, and how tech companies verify who is using their services.",
+          "key_figure": "16",
+          "key_figure_label": "minimum age for platforms",
+          "location": "United Kingdom",
+          "photo_query": "teenager using smartphone",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+              "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T17:14:28+00:00"
+            },
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Seven key questions about the UK's social media ban for under-16s",
+              "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T09:59:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "New York Times sues SpaceX's AI unit over Grok copyright claims",
+          "summary": "The New York Times has sued SpaceX's artificial intelligence unit for copyright infringement over its Grok AI models. The Times describes the lawsuit as its latest legal challenge over the unauthorized use of its articles to develop and deploy generative AI. According to Ars Technica, the Times is seeking to stop Grok from using its news in real time and wants all Grok models trained on its articles destroyed.",
+          "key_facts": [
+            "The New York Times filed a copyright infringement lawsuit against SpaceX's AI unit.",
+            "The suit concerns the Grok AI models.",
+            "The Times wants Grok models trained on its articles destroyed, according to Ars Technica.",
+            "It is the latest of several Times lawsuits over AI use of its content."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Grok was built and deployed using Times articles without authorization, including in real time, which infringes copyright.",
+              "held_by": "The New York Times"
+            }
+          ],
+          "framing_note": "The New York Times reported on its own lawsuit, framing it as part of its broader legal challenges; Ars Technica's headline used the word 'stealing', echoing the Times' allegations. No response from SpaceX appeared in either excerpt.",
+          "unknowns": [
+            "SpaceX's response to the lawsuit is not reported.",
+            "The court where the case was filed and any damages sought are not stated in the excerpts."
+          ],
+          "why_it_matters": "The case adds to legal disputes that could determine whether AI companies must license news content to train and run their models.",
+          "narration": "The New York Times has sued the artificial intelligence unit of SpaceX, accusing it of copyright infringement. The case targets Grok, the company's A I system. The Times alleges its articles were used without permission to build and run Grok, including in real time, and it wants all Grok models trained on its journalism destroyed. The paper calls this its latest legal challenge over the unauthorized use of its work in generative A I. A response from SpaceX was not included in early reports. The case adds to a growing set of disputes over who may use news to train A I.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "newspaper printing press",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+              "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+              "published": "2026-12-08T19:22:29+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+              "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+              "published": "2026-12-08T06:32:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Arctic Report Card finds region still warming faster than the rest of the planet",
+          "summary": "This year's Arctic Report Card finds that climate change continues to warm the Arctic faster than the rest of the planet, NPR reported. The annual report lost its federal funding under the Trump administration, and the scientific community rallied to complete it anyway.",
+          "key_facts": [
+            "The Arctic continues to warm faster than the rest of the planet, according to the report.",
+            "The report lost federal funding.",
+            "Scientists completed the report without that funding."
+          ],
+          "perspectives": [],
+          "framing_note": "Only NPR covered the report in this set, emphasizing both the scientific findings and the loss of federal funding.",
+          "unknowns": [
+            "How the report was funded after federal support ended is not detailed.",
+            "Whether the report will continue in future years is unclear."
+          ],
+          "why_it_matters": "Arctic warming affects sea levels, weather patterns and ecosystems beyond the region, and the report is used by researchers and policymakers.",
+          "narration": "This year's Arctic Report Card finds the Arctic is still warming faster than the rest of the planet. According to N P R, the annual assessment lost its federal funding under the Trump administration. Scientists rallied to finish the report anyway. Its central finding is that climate change continues to reshape the region at a faster pace than elsewhere on Earth. The report has long served as a reference for researchers and officials tracking change at the top of the world. How it will be funded in the future is not clear. Arctic warming affects sea levels, weather and wildlife far beyond the region.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Arctic",
+          "photo_query": "melting Arctic sea ice",
+          "images": [
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2024x1354+0+0/resize/2024x1354!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fed%2F71%2F5153795e48fb8dae6f35ca1120b2%2Fap17223672451922.jpg",
+              "credit": "NPR Science",
+              "article_url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2024x1354+0+0/resize/2024x1354!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fed%2F71%2F5153795e48fb8dae6f35ca1120b2%2Fap17223672451922.jpg",
+            "credit": "NPR Science",
+            "article_url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NPR Science",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+              "published": "2026-12-08T19:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Woolworths gives no timeline for restoring online shopping after cyber-attack",
+          "summary": "Woolworths, Australia's largest supermarket, said there is 'no timeline' for the return of online shopping after what it called a 'criminal cyber-attack.' Shoppers faced a second day of disruption, the BBC reported.",
+          "key_facts": [
+            "Woolworths is Australia's largest supermarket.",
+            "The retailer called the incident a 'criminal cyber-attack'.",
+            "Online shopping has been disrupted for at least two days.",
+            "No timeline has been given for restoring the service."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered the incident in this set, relying on the retailer's own description of the attack.",
+          "unknowns": [
+            "Who carried out the attack has not been reported.",
+            "Whether customer data was affected is not stated.",
+            "When online shopping will resume is unknown."
+          ],
+          "why_it_matters": "The outage disrupts grocery access for customers who rely on online orders and highlights retailers' exposure to cyber-attacks.",
+          "narration": "Woolworths, Australia's largest supermarket chain, says it has no timeline for restoring online shopping after a cyber-attack. Customers faced a second day of disruption. The company has called the incident a criminal cyber-attack. It has not said when its online service will return. Details about who was behind the attack, and whether any customer data was affected, were not included in early reports. The outage disrupts grocery orders for shoppers who rely on home delivery, and it highlights how much everyday shopping now depends on digital systems that can be targeted by criminals.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Australia",
+          "photo_query": "supermarket shopping cart aisle",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+              "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T06:25:30+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341695672802-e1796738008717.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "World Sport",
+      "short_title": "Sport",
+      "overview": "Tuesday's Champions League matchday brought a 5-3 home defeat for Bayern Munich against Slavia Prague and a 2-1 loss for Manchester City at Barcelona, while Tyson Fury and Anthony Joshua entered fight week in Cardiff. Elsewhere, Major League Baseball remains in a lockout, Ethiopian steeplechaser Frehiwot Gesese died with her husband named as a suspect, Pat Cummins was booed on his return in Perth, and McLaren challenged a Formula 1 penalty it says cost it about $10m.",
+      "intro_narration": "Coming up in world sport: a Champions League shock in Munich, fight week for Fury and Joshua, baseball's lockout, the death of an Ethiopian runner, boos for Pat Cummins and McLaren's penalty appeal.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Slavia Prague beat Bayern Munich 5-3 as Barcelona defeat Manchester City in Champions League",
+          "summary": "Slavia Prague won 5-3 at Bayern Munich on Tuesday, ending Bayern's 40-match unbeaten run in the Champions League; CBS Sports linked the result to an injury crisis at the German club. Barcelona beat Manchester City 2-1 with a Raphinha winner, holders Paris Saint-Germain were held 1-1 at Aston Villa by a late Willian Pacho goal, and Manchester United drew 1-1 with RB Leipzig despite conceding 28 shots. Napoli beat Club Brugge 2-1. France 24 reported that the results leave several European heavyweights fighting for automatic qualification for the last 16.",
+          "key_facts": [
+            "Slavia Prague won 5-3 away at Bayern Munich, ending a 40-match unbeaten Champions League run.",
+            "Barcelona beat Manchester City 2-1, with Raphinha scoring the winner.",
+            "Paris Saint-Germain drew 1-1 at Aston Villa after a late equaliser by Willian Pacho.",
+            "Manchester United drew 1-1 with RB Leipzig, with Mason Mount scoring their goal.",
+            "Napoli beat Club Brugge 2-1."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports called Bayern's defeat one of the season's biggest upsets and tied it to injuries, while France 24 focused on the qualification picture. BBC Sport linked City's loss to a wider decline and to the club's appeal over financial breaches, Sky Sports highlighted City's frustration and Villa's sense that the draw 'feels like defeat', and BBC Sport also reported security precautions at Old Trafford after fan unrest.",
+          "unknowns": [
+            "Which clubs will secure automatic qualification for the last 16.",
+            "The outcome of Manchester City's appeal over financial breaches, which BBC Sport says could affect the club's position."
+          ],
+          "why_it_matters": "The results reshape the race for automatic last-16 places, which affects clubs' prize money and fixture schedules in the new year.",
+          "narration": "Bayern Munich suffered a five three home defeat to Slavia Prague on Tuesday night in the Champions League. The loss ended Bayern's forty match unbeaten run in the competition, and CBS Sports pointed to an injury crisis at the German club. Barcelona beat Manchester City two one, with Raphinha scoring the winner. Holders Paris Saint-Germain needed a late goal to draw one all at Aston Villa. Manchester United also drew one all with RB Leipzig, despite facing twenty eight shots. France twenty four says several of Europe's biggest clubs now face a fight to reach the last sixteen automatically.",
+          "key_figure": "40",
+          "key_figure_label": "Bayern unbeaten run ended",
+          "location": "Europe",
+          "photo_query": "floodlit football stadium night",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/08/f767147f-cccc-49a3-857a-783995ce408e/thumbnail/1200x675/a11bee4b9417ad3309392196d44bb2c1/slavia.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/1be22b9c-f367-11f1-908d-6f4f4903fd92/w:1280/p:16x9/PSG-6.jpg",
+              "credit": "France 24 Sport",
+              "article_url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-raphinha-barcelona_7428276.jpg?20261208215953&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/08/f767147f-cccc-49a3-857a-783995ce408e/thumbnail/1200x675/a11bee4b9417ad3309392196d44bb2c1/slavia.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 14,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
+              "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+              "published": "2026-12-08T23:36:37+00:00"
+            },
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+              "url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+              "published": "2026-12-09T01:11:26+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City 'angry' after Raphinha fires Barcelona to statement victory",
+              "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+              "published": "2026-12-08T22:00:00+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T00:07:34+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City's attacking drop-off proving costly",
+              "url": "https://www.skysports.com/football/news/12040/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+              "published": "2026-12-09T09:33:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Late PSG leveller 'feels like defeat' for Aston Villa",
+              "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+              "published": "2026-12-08T22:00:00+00:00"
+            },
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "Champions League: Paris Saint-Germain salvage draw at Aston Villa",
+              "url": "https://www.france24.com/en/tv-shows/sports/20261209-champions-league-paris-saint-germain-salvage-draw-at-aston-villa",
+              "published": "2026-12-09T06:49:04+00:00"
+            },
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "Champions League: Paris Saint-Germain and Aston Villa set for rematch",
+              "url": "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
+              "published": "2026-12-08T07:01:27+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+              "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+              "published": "2026-12-08T22:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+              "url": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+              "published": "2026-12-08T23:51:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Mason Mount shines as Manchester United hold on for Champions League draw vs. RB Leipzig",
+              "url": "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/",
+              "published": "2026-12-08T23:53:42+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "No protests, but no win - Man Utd take precautions after fan unrest",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T23:51:39+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Did Rasmus Hojlund send a message to Massimiliano Allegri? Why Napoli's Champions League win may not be enough",
+              "url": "https://www.cbssports.com/soccer/news/did-rasmus-hojlund-send-message-massimiliano-allegri-why-napolis-champions-league-win-may-not-be-enough/",
+              "published": "2026-12-08T23:00:09+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Massimiliano Allegri backs Rasmus Hojlund's fiery celebration and invokes Andrea Pirlo after Napoli's vital Champions League win over Club Brugge",
+              "url": "https://sports.yahoo.com/soccer/articles/massimiliano-allegri-backs-rasmus-hojlunds-112538759.html",
+              "published": "2026-12-09T11:25:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Tyson Fury and Anthony Joshua enter fight week ahead of Cardiff heavyweight bout",
+          "summary": "British heavyweights Tyson Fury and Anthony Joshua are preparing for their long-anticipated fight in Cardiff on Friday. Fury said he expects an 'early night' and needs one round to work out his approach, while saying he is wary of flu; former champion Wladimir Klitschko predicted a Joshua victory. Sky Sports reported that Fury is contracted to fight again early in 2027, which could set up a bout with Daniel Dubois later that year, possibly the last of his career.",
+          "key_facts": [
+            "Fury and Joshua fight in Cardiff on Friday.",
+            "Fury said he is wary of flu ahead of the bout.",
+            "Fury is contracted to fight again early in 2027, according to Sky Sports.",
+            "Promoter Eddie Hearn discussed Joshua's retirement plans in a BBC Sport column."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Fury will win quickly, needing only a round to assess Joshua before an 'early night'.",
+              "held_by": "Tyson Fury"
+            },
+            {
+              "viewpoint": "Joshua is a 'powerhouse' who will beat Fury.",
+              "held_by": "Wladimir Klitschko"
+            }
+          ],
+          "framing_note": "BBC Sport and Sky Sports both covered the build-up extensively and in similar terms; BBC carried columns from both promoters, Frank Warren and Eddie Hearn, while Sky raised questions about an 'unhealed' mark on Joshua's face and looked ahead to Fury's future fights.",
+          "unknowns": [
+            "Whether Fury's flu concerns or the mark on Joshua's face will affect the fight.",
+            "When Joshua intends to retire."
+          ],
+          "why_it_matters": "The bout is one of British boxing's biggest commercial events and its result is expected to shape the heavyweight division's next fights.",
+          "narration": "Fight week is under way in Cardiff, where Tyson Fury and Anthony Joshua meet on Friday in a long awaited heavyweight contest between the two British rivals. Fury says he will need just one round to work out his approach, and predicts an early night, though he admits he is wary of flu. Former champion Wladimir Klitschko disagrees, backing Joshua as a powerhouse who will win. Sky Sports reports Fury is already contracted to fight again early in twenty twenty seven. The result will shape what comes next for both men.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cardiff",
+          "photo_query": "boxing ring under lights",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5c31/live/158e35e0-f30a-11f1-8191-6d0139148463.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-tyson-fury-anthony-joshua_7427596.jpg?20261208085234&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/boxing/news/12040/13621727/tyson-fury-could-have-three-more-fights-in-his-career-with-early-2027-tune-up-leading-to-daniel-dubois-unification",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5c31/live/158e35e0-f30a-11f1-8191-6d0139148463.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 8,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Joshua respects Fury but they'll never be friends - Hearn",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T08:17:28+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Klitschko predicts victory for 'powerhouse' Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T18:20:50+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury wary of flu but predicts 'early night' against Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T10:52:05+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Fury's biggest fight was overcoming his demons' - Warren",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c51k9vvdj98mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T08:04:51+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "5 Live Boxing with Steve Bunce",
+              "url": "https://www.bbc.co.uk/sounds/play/p0ps0pm7?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T07:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Victory over AJ could set Fury up for Dubois after early 2027 tune-up",
+              "url": "https://www.skysports.com/boxing/news/12040/13621727/tyson-fury-could-have-three-more-fights-in-his-career-with-early-2027-tune-up-leading-to-daniel-dubois-unification",
+              "published": "2026-12-09T06:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Vanhouter aims for heavyweight greatness: 'I'll back up what I'll say'",
+              "url": "https://www.skysports.com/boxing/news/12040/13621854/damazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-im-backing-up-what-im-saying",
+              "published": "2026-12-09T10:52:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Could AJ's 'unhealed' mark on his face have impact on blockbuster Fury bout?",
+              "url": "https://www.skysports.com/watch/video/13621513/could-anthony-joshuas-unhealed-mark-on-his-face-have-an-impact-on-blockbuster-bout-against-tyson-fury",
+              "published": "2026-12-08T12:15:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Major League Baseball lockout continues as new labour agreement remains unsettled",
+          "summary": "Major League Baseball is in a lockout while a new collective bargaining agreement has yet to be agreed, according to Yahoo Sports and The Athletic. The Athletic's New York Mets writers addressed questions including how many games could be missed in 2027 and whether front offices can still discuss trades, while Yahoo Sports set out changes its writers would push for in the next agreement.",
+          "key_facts": [
+            "MLB is in a lockout.",
+            "A new collective bargaining agreement has not yet been reached.",
+            "Questions have been raised about possible missed games in 2027."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage in the supplied articles comes from Yahoo Sports and The Athletic and is largely explanatory or opinion-based; neither excerpt sets out the bargaining positions of the owners or the players.",
+          "unknowns": [
+            "Whether any 2027 games will be missed.",
+            "The specific issues dividing the two sides.",
+            "Whether teams can conduct trades during the lockout."
+          ],
+          "why_it_matters": "A prolonged stoppage could affect the 2027 season schedule, team operations and fans, along with businesses that depend on games.",
+          "narration": "Major League Baseball remains in a lockout, with the sport's next collective bargaining agreement still to be settled. The stoppage is now shaping much of the coverage of the off season. Yahoo Sports set out changes its writers would like to see in the new deal. The Athletic's New York Mets reporters took fan questions on how many games could be missed in twenty twenty seven, and whether teams can still discuss trades. The articles available do not set out the positions of the owners or the players. A long stoppage could disrupt next season.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "empty baseball stadium seats",
+          "images": [
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/4f031bf496af6ebd07afb8fbc3c6007501aaf66482334a8b43bf6fd601488f45/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-bergen-record%2F862be5bbbf500eed3fa66aa483f52e01.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-us-thinking-3-112307973.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08204420/GettyImages-2296130370-scaled-e1796782014816.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7848313/2026/12/09/mets-mailbag-mlb-lockout-salary-cap/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/4f031bf496af6ebd07afb8fbc3c6007501aaf66482334a8b43bf6fd601488f45/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-bergen-record%2F862be5bbbf500eed3fa66aa483f52e01.jpg",
+            "credit": "Yahoo Sports",
+            "article_url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-us-thinking-3-112307973.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "MLB lockout has us thinking about these 3 changes we'd make to baseball",
+              "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-us-thinking-3-112307973.html",
+              "published": "2026-12-09T11:23:07+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Mets mailbag, lockout edition: Could New York's spending spree backfire?",
+              "url": "https://www.nytimes.com/athletic/7848313/2026/12/09/mets-mailbag-mlb-lockout-salary-cap/",
+              "published": "2026-12-09T11:01:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Ethiopian steeplechaser Frehiwot Gesese dies aged 20, husband named as suspect",
+          "summary": "Ethiopian steeplechaser Frehiwot Gesese has died at the age of 20, and her husband has been named as a suspect, DW reported on Monday. DW said her death comes amid growing concern over the killing of female athletes in East Africa in recent years.",
+          "key_facts": [
+            "Frehiwot Gesese was a steeplechaser from Ethiopia.",
+            "She died aged 20.",
+            "Her husband has been named as a suspect."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW, among the supplied outlets, reported the death, placing it in the context of wider concern about violence against female athletes in East Africa.",
+          "unknowns": [
+            "The circumstances of her death.",
+            "The status of any investigation or charges."
+          ],
+          "why_it_matters": "The case adds to concern about the safety of female athletes in East Africa and may increase pressure on sporting bodies and authorities to respond.",
+          "narration": "An Ethiopian steeplechase runner has died at the age of twenty. DW reports that Frehiwot Gesese's husband has been named as a suspect in the case. Details of how she died, and of any investigation, have not been set out in the reporting so far. DW says her death comes amid increasing concern over the killing of female athletes in East Africa in recent years. The case is likely to add to questions about the protection of women in the sport, and about how athletics bodies and authorities in the region respond.",
+          "key_figure": "20",
+          "key_figure_label": "athlete's age",
+          "location": "Ethiopia",
+          "photo_query": "steeplechase water jump track",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80168074_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80168074_6.jpg",
+            "credit": "DW Sports",
+            "article_url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-sports-1027-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+              "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-08T12:10:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Pat Cummins booed in Perth on return amid renewed sandpaper row as Clayton scores debut century",
+          "summary": "Australia captain Pat Cummins was booed by sections of the crowd in Perth during the first Test against New Zealand on Wednesday, his first appearance since the sandpaper ball-tampering row resurfaced with him at its centre. In the same match, Clayton scored a century on Test debut. BBC Sport separately revisited how three Australians bought radio rights to a series in the aftermath of the original scandal.",
+          "key_facts": [
+            "Cummins was booed during the first Test against New Zealand in Perth.",
+            "It was his first appearance since the sandpaper row reignited.",
+            "Clayton scored a century on debut in the match."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport said Cummins was booed by 'parts of the Australian crowd', while Sky Sports described 'a smattering of boos'; both led with the reaction to Cummins alongside Clayton's century.",
+          "unknowns": [
+            "What new information reignited the sandpaper row and what Cummins's alleged role is, which the excerpts do not detail.",
+            "Whether Cricket Australia will take any action."
+          ],
+          "why_it_matters": "Renewed controversy around the national captain could affect public trust in Australian cricket and pressure on its leadership.",
+          "narration": "Australia's cricket captain Pat Cummins was booed by sections of the crowd in Perth as the first Test against New Zealand got under way. It was his first appearance since the sandpaper ball tampering row flared up again, with Cummins placed at its centre. BBC Sport described boos from parts of the crowd, while Sky Sports called it a smattering. The reporting does not set out the new details behind the row. On the field, Clayton marked his Test debut with a century. The episode keeps scrutiny on Australian cricket's leadership.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Perth",
+          "photo_query": "cricket stadium crowd",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d321/live/ace65980-f3ba-11f1-99a1-253766e7ad8b.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-pat-cummins-australia_7428581.jpg?20261209111504&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13621826/australia-vs-new-zealand-pat-cummins-booed-on-return-as-test-debutant-jack-clayton-scores-unbeaten-century",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d321/live/ace65980-f3ba-11f1-99a1-253766e7ad8b.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T10:38:24+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cummins booed on Australia return as Clayton scores debut ton vs NZ",
+              "url": "https://www.skysports.com/cricket/news/12040/13621826/australia-vs-new-zealand-pat-cummins-booed-on-return-as-test-debutant-jack-clayton-scores-unbeaten-century",
+              "published": "2026-12-09T09:39:00+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "The friends who risked a house deposit on radio rights after sandpapergate",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T06:34:19+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "McLaren seeks review of Norris penalty that cost team third in F1 constructors' standings",
+          "summary": "McLaren have submitted a right of review challenging the time penalty given to Lando Norris at the season-ending Abu Dhabi Grand Prix, Sky Sports reported on Tuesday. The penalty cost McLaren third place in the 2026 Constructors' Championship to Red Bull, a drop Sky Sports said was worth $10m to the team.",
+          "key_facts": [
+            "McLaren lodged a right of review over Norris's Abu Dhabi time penalty.",
+            "The penalty moved Red Bull ahead of McLaren into third in the Constructors' Championship.",
+            "Sky Sports put the cost to McLaren at $10m."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky Sports, among the supplied outlets, reported the challenge; its coverage focused on the financial stakes for McLaren.",
+          "unknowns": [
+            "Whether the stewards will grant the review or change the penalty.",
+            "The grounds McLaren has cited."
+          ],
+          "why_it_matters": "The decision will settle the final constructors' order and the distribution of millions of dollars in prize money between McLaren and Red Bull.",
+          "narration": "McLaren are challenging a time penalty handed to Lando Norris at the season ending Abu Dhabi Grand Prix. Sky Sports reports the team has submitted a formal request for a review. The penalty dropped McLaren to fourth in the constructors' championship, with Red Bull moving up to third. According to Sky Sports, that change cost McLaren around ten million dollars. It is not yet clear whether the stewards will accept the review or change their decision. The outcome will decide the final championship order and how prize money is shared.",
+          "key_figure": "$10m",
+          "key_figure_label": "cost to McLaren",
+          "location": "Abu Dhabi",
+          "photo_query": "Formula One car pit lane",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-lando-norris-mclaren_7428541.jpg?20261209092829&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-lando-norris-mclaren_7428541.jpg?20261209092829&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+              "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+              "published": "2026-12-08T20:11:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://sportshub.cbsistatic.com/i/r/2026/12/08/f767147f-cccc-49a3-857a-783995ce408e/thumbnail/1200x675/a11bee4b9417ad3309392196d44bb2c1/slavia.jpg",
+        "credit": "CBS Sports",
+        "article_url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 411,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
