@@ -1,0 +1,2121 @@
+{
+  "date": "2026-12-09",
+  "edition_id": "2026-12-09-1919",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-09T18:19:36+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "Pressure on US housing deepened as home sales fell to their lowest level since 2010 and a luxury builder reported a sharp drop in contracts, while President Trump privately urged Federal Reserve officials to lower rates ahead of an expected increase. House Republicans scheduled a vote on a congressional stock trading ban, concern grew over AI and encryption security, a UK investment platform disclosed stolen client data, and Lululemon exited footwear.",
+      "intro_narration": "In markets and the economy: home sales sink to their lowest since twenty ten, Trump lobbies Fed officials, Congress votes on stock trading, encryption fears, a British data breach, and Lululemon quits footwear.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US home sales fall to lowest level since 2010 as Toll Brothers reports 15% drop in contracts",
+          "summary": "US home sales fell to their lowest point since 2010, the New York Times reported on Wednesday, as elevated inflation and high mortgage rates reduced buyers' purchasing power. Luxury homebuilder Toll Brothers reported a 15% drop in fourth-quarter contracts and issued a cautious delivery outlook for fiscal 2027, with Fox Business attributing the weakness to high rates keeping affluent buyers out of the market. The figures come as the Federal Reserve is expected to raise interest rates again.",
+          "key_facts": [
+            "Home sales fell to their lowest level since 2010.",
+            "Toll Brothers reported a 15% decline in fourth-quarter contracts.",
+            "Toll Brothers issued a cautious delivery outlook for fiscal 2027.",
+            "High mortgage rates and inflation are cited as main pressures on buyers."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Times focused on the broad market and on inflation and mortgage rates eroding purchasing power; Fox Business centered on Toll Brothers' results, describing them as a sobering warning and highlighting that even affluent buyers are being sidelined. The two accounts are consistent.",
+          "unknowns": [
+            "The excerpts do not specify which data series or month the home sales figure covers.",
+            "How the Fed's expected rate increase will affect mortgage rates in the coming months."
+          ],
+          "why_it_matters": "Weak sales and high borrowing costs affect affordability for buyers, prices for sellers and hiring and output in homebuilding.",
+          "narration": "America's housing market has hit a new low. Home sales fell to their weakest level since twenty ten, the New York Times reported, as elevated inflation and high mortgage rates ate away at buyers' purchasing power. The pressure is reaching wealthier buyers too. Luxury homebuilder Toll Brothers reported a fifteen percent drop in fourth quarter contracts and gave a cautious delivery outlook for its twenty twenty seven fiscal year. Fox Business said high rates are keeping affluent buyers on the sidelines. With the Federal Reserve expected to raise rates again, borrowing costs remain a central concern for buyers, sellers and builders.",
+          "key_figure": "-15%",
+          "key_figure_label": "Toll Brothers quarterly contracts",
+          "location": "United States",
+          "photo_query": "house for sale sign",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-99053453?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/11/0/0/home-construction-builders-getty.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-99053453?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+              "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+              "published": "2026-12-09T18:01:16+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Homebuilder delivers a sobering warning about the US housing market",
+              "url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market",
+              "published": "2026-12-09T16:56:39+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+              "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+              "published": "2026-12-09T17:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Trump contacted Fed governors seeking lower rates ahead of expected increase",
+          "summary": "President Trump reached out to members of the Federal Reserve's Board of Governors on Saturday evening to push for lower interest rates, the New York Times reported, citing people familiar with the matter. He has also publicly demanded the lowest rates 'of any Country' ahead of Wednesday's decision, at which the Fed is widely expected to raise its benchmark rate by 25 basis points to 4%-4.25%. The dollar index fell ahead of the decision.",
+          "key_facts": [
+            "Trump contacted Fed governors on Saturday evening, according to people familiar with the matter cited by the New York Times.",
+            "Trump publicly called for the lowest interest rates of any country.",
+            "The Fed is widely expected to raise rates by a quarter point to 4%-4.25%.",
+            "The DXY dollar index fell ahead of the decision."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Interest rates should be cut sharply, to the lowest level of any country.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "Inflation is broader than energy prices and justifies a December increase, with another possible by spring.",
+              "held_by": "Most respondents to the CNBC Fed Survey"
+            },
+            {
+              "viewpoint": "Concerns about political interference in US monetary policy should fade in the coming months, limiting the impact of Trump's calls on the dollar.",
+              "held_by": "Commerzbank analyst Norman Liebke"
+            }
+          ],
+          "framing_note": "The New York Times reported the private outreach to governors; CNBC framed the meeting around Chair Kevin Warsh's independence, saying he is set to defy Trump again; the WSJ emphasized currency market effects; the BBC explained consequences for borrowers. Coverage is broadly consistent on the facts.",
+          "unknowns": [
+            "The content of Trump's communication and how governors responded.",
+            "Whether the Fed will raise rates as expected and what path it signals for 2027."
+          ],
+          "why_it_matters": "The Fed's decision sets borrowing costs for mortgages, car loans and credit cards, and the dispute tests the central bank's independence from political pressure.",
+          "narration": "President Trump contacted members of the Federal Reserve's Board of Governors on Saturday evening to press for lower interest rates, the New York Times reported, citing people familiar with the matter. He has also publicly demanded the lowest rates of any country. The Fed is nonetheless widely expected to raise its benchmark rate by a quarter point today, to a range of four to four and a quarter percent. A CNBC analysis says Chair Kevin Warsh is set to defy the president again. A Commerzbank analyst wrote that concerns about political interference should fade. The decision affects mortgages, car loans and credit cards.",
+          "key_figure": "4%-4.25%",
+          "key_figure_label": "expected Fed target range",
+          "location": "Washington",
+          "photo_query": "Federal Reserve building exterior",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108565600-1796652139270-gettyimages-2307672935-AFP_D9K476Z.jpeg?v=1796652161&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+              "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+              "published": "2026-12-09T16:45:56+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+              "published": "2026-12-09T03:15:59+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+              "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+              "published": "2026-12-09T17:41:15+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump’s Calls For Rate Cuts Could Have Limited Impact on Dollar",
+              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+              "published": "2026-12-09T15:09:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+              "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T16:08:33+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+              "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+              "published": "2026-12-08T14:32:57+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path",
+              "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+              "published": "2026-12-09T10:11:52+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
+              "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+              "published": "2026-12-09T10:03:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "House sets vote on ban on stock trading by members of Congress",
+          "summary": "House Republicans are seeking to pass a ban on stock trading by lawmakers before Democrats take control of Congress in January, with a vote slated for Wednesday, the New York Post reported. The Stop Insider Trading Act would bar members of Congress and their spouses and children from buying individual stocks, cryptocurrency, commodities and futures.",
+          "key_facts": [
+            "A House vote on the Stop Insider Trading Act was slated for Wednesday.",
+            "The bill would cover members of Congress, their spouses and children.",
+            "It would bar buying individual stocks, crypto, commodities and futures.",
+            "Democrats take control of Congress in January."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post, a right-leaning outlet, covered the vote among the supplied articles; it described Republicans as 'scrambling' to pass the measure before the change in control.",
+          "unknowns": [
+            "The outcome of the vote.",
+            "The positions of Democrats and of any opponents of the bill.",
+            "Whether the measure could become law before the new Congress takes office."
+          ],
+          "why_it_matters": "The bill would change how lawmakers and their families can invest and how potential conflicts of interest in Congress are regulated.",
+          "narration": "House Republicans are pushing to pass a ban on stock trading by members of Congress before Democrats take control in January, with a vote slated for Wednesday, the New York Post reported. The bill, called the Stop Insider Trading Act, would bar lawmakers, along with their spouses and children, from buying individual stocks, cryptocurrency, commodities and futures. The Post described Republicans as scrambling to finish the measure before the change in control. Its report did not detail arguments against the bill or how Democrats plan to vote. If enacted, the measure would change how members of Congress and their families can invest.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "US Capitol dome",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151539939.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/09/business/republicans-try-to-pass-congressional-stock-trading-limits-before-democrats-take-over/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151539939.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/09/business/republicans-try-to-pass-congressional-stock-trading-limits-before-democrats-take-over/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Republicans scramble to pass limits on congressional stock trading before Democrats take over",
+              "url": "https://nypost.com/2026/12/09/business/republicans-try-to-pass-congressional-stock-trading-limits-before-democrats-take-over/",
+              "published": "2026-12-09T17:02:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Anthropic bars its Claude models from attempting to break cryptography",
+          "summary": "Anthropic announced on Tuesday that it is banning its Claude AI models from trying to break cryptography, amid fears that the safeguards protecting much of the internet could be vulnerable to AI-driven attacks. The New York Times reported that recent discoveries by Anthropic and OpenAI in a common encryption standard have caused alarm, and the BBC reported that tech companies have urged organisations to strengthen cyber-security.",
+          "key_facts": [
+            "Anthropic announced a ban on its models attempting to break cryptography.",
+            "Anthropic and OpenAI made recent discoveries concerning a common internet encryption standard.",
+            "Tech companies have urged organisations to strengthen cyber-security over fears of AI attacks."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post and BBC focused on Anthropic's restriction and cybersecurity fears, while the New York Times examined the broader alarm over the encryption discoveries themselves. Coverage is consistent across outlets.",
+          "unknowns": [
+            "How serious the weaknesses in the encryption standard are and whether they have been exploited.",
+            "How effectively the restriction can be enforced and whether other AI developers will adopt similar limits."
+          ],
+          "why_it_matters": "Encryption underpins online payments, banking and data protection, so weaknesses could raise security costs for businesses and risks for consumers.",
+          "narration": "Anthropic says it is banning its Claude artificial intelligence models from trying to break cryptography. The move follows alarm over recent discoveries by Anthropic and OpenAI in a common encryption standard, the New York Times reported. The New York Post said there are fears that the safeguards protecting virtually every corner of the internet could be vulnerable to attacks from AI bots. Technology companies have urged organizations to strengthen their cyber security, according to the BBC. It is not yet clear how serious the weaknesses are or how well the restrictions will work. That matters for online payments and personal data.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "padlock on computer keyboard",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151463541.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09daily-AI-encryption-tfqb/09daily-AI-encryption-tfqb-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Anthropic bans Claude bots from trying to break cryptography as cybersecurity fears mount",
+              "url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/",
+              "published": "2026-12-08T23:24:50+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T13:08:04+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Inside the Freakout Over Encryption",
+              "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+              "published": "2026-12-09T11:00:10+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Hargreaves Lansdown confirms client personal data stolen in cyber attack",
+          "summary": "UK investment firm Hargreaves Lansdown confirmed on Wednesday that personal information was stolen in a cyber attack. The BBC reported that National Insurance numbers, account information, names and dates of birth were compromised. The same day, the UK's National Cyber Security Centre told businesses to patch a separate vulnerability in Microsoft software.",
+          "key_facts": [
+            "Hargreaves Lansdown confirmed personal information was stolen in a cyber attack.",
+            "National Insurance numbers and account information were among the data taken, according to the BBC.",
+            "Names and dates of birth were also compromised."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky News and the BBC reported the breach consistently; the BBC gave more detail on the types of data taken.",
+          "unknowns": [
+            "How many clients are affected.",
+            "Who carried out the attack.",
+            "Whether any client funds or accounts were accessed beyond the data theft."
+          ],
+          "why_it_matters": "Stolen identity and account details can expose investors to fraud and may increase scrutiny of how financial firms protect customer data.",
+          "narration": "The British investment firm Hargreaves Lansdown has confirmed that clients' personal information was stolen in a cyber attack. The BBC reported that National Insurance numbers and account information were taken, along with names and dates of birth. Sky News also reported the firm's confirmation that client data had been obtained. The reports do not say how many clients are affected or who was behind the attack. Stolen identity details like these can be used for fraud, so the breach matters for customers. It comes the same day British authorities told businesses to patch a weakness in Microsoft software.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "laptop with security warning",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Client data obtained' in cyber attack on investment firm",
+              "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+              "published": "2026-12-09T15:56:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:56:54+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:57:17+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Lululemon exits footwear and lowers sales forecast",
+          "summary": "Lululemon announced on Tuesday that it is exiting the footwear category and laying off employees in that part of the business, and reported declining sales, CNBC reported. The New York Post reported that the company cut its sales forecast and that its shares fell 5% in extended trading, after losing more than half of their value so far this year.",
+          "key_facts": [
+            "Lululemon is exiting the footwear category.",
+            "Employees in the footwear segment are being laid off.",
+            "The company reported declining sales and cut its sales forecast.",
+            "Shares fell 5% in extended trading and have lost more than half their value this year."
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC led with the footwear exit and layoffs, while the New York Post emphasized the forecast cut and share price decline. The facts reported are consistent.",
+          "unknowns": [
+            "How many jobs are affected.",
+            "The size of the forecast reduction."
+          ],
+          "why_it_matters": "The decision affects workers in the footwear business and shareholders in a company whose stock has more than halved this year.",
+          "narration": "Lululemon is getting out of footwear. The company announced on Tuesday that it is exiting the shoe category and laying off employees in that part of the business, CNBC reported. It also reported declining sales and, according to the New York Post, cut its sales forecast. Shares fell five percent in extended trading, after losing more than half their value so far this year. The reports do not say how many jobs are affected. The decision affects staff in the footwear business and shareholders who have watched the stock slide through the year.",
+          "key_figure": "-5%",
+          "key_figure_label": "shares in extended trading",
+          "location": null,
+          "photo_query": "athletic shoes on store shelf",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108567132-1796820612671-gettyimages-2208352935-jr_14240_w3v2zcd4.jpeg?v=1796820640&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42447729.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/08/business/lululemon-slashes-sales-forecast-pulls-plug-on-footwear-business/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108567132-1796820612671-gettyimages-2208352935-jr_14240_w3v2zcd4.jpeg?v=1796820640&w=1920&h=1080",
+            "credit": "CNBC",
+            "article_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Lululemon says it will exit footwear category, reports declining sales",
+              "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+              "published": "2026-12-09T12:51:21+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Lululemon slashes sales forecast, pulls plug on footwear business",
+              "url": "https://nypost.com/2026/12/08/business/lululemon-slashes-sales-forecast-pulls-plug-on-footwear-business/",
+              "published": "2026-12-08T23:53:38+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.mktw.net/im-99053453?width=1280",
+        "credit": "MarketWatch",
+        "article_url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "Israeli opposition leader Gadi Eisenkot secured an ultra-Orthodox coalition partner ahead of Thursday's confidence vote, while Saudi-led and Yemeni government forces reportedly struck Houthi-held areas after an attack on Riyadh. The EU proposed faster trade defenses aimed at Chinese imports, US prosecutors charged a Chinese executive over Nvidia chip smuggling, the race for UN secretary-general remained deadlocked, and Ukraine's president questioned Washington's commitment to a Ukrainian victory.",
+      "intro_narration": "Israel's opposition strikes a deal that could unseat Netanyahu, Europe proposes trade defenses against China, and Saudi-led forces strike Houthi targets. Plus chip smuggling charges, the UN leadership race and Zelensky's doubts about Washington.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Eisenkot signs coalition deal with ultra-Orthodox party ahead of Thursday vote to replace Netanyahu",
+          "summary": "Israeli opposition leader and former military chief Gadi Eisenkot reached a coalition agreement on Wednesday with an ultra-Orthodox party, ahead of a parliamentary confidence vote scheduled for Thursday. He needs a simple majority to replace Prime Minister Benjamin Netanyahu. France 24 reported that parliament also repealed key parts of Netanyahu's judicial overhaul. Netanyahu called on supporters to protest outside the Knesset on Wednesday night.",
+          "key_facts": [
+            "Eisenkot agreed a coalition deal with an ultra-Orthodox party on Wednesday.",
+            "A confidence vote on his proposed government is scheduled for Thursday.",
+            "He needs a simple majority in parliament to replace Netanyahu.",
+            "Netanyahu urged supporters to protest outside the Knesset on Wednesday night."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The agreement brings the partners needed to form a new government and end Netanyahu's tenure through a parliamentary vote.",
+              "held_by": "Gadi Eisenkot and his coalition partners"
+            },
+            {
+              "viewpoint": "The new coalition must be opposed, and supporters should do everything they can to stop it, including protesting at the Knesset.",
+              "held_by": "Benjamin Netanyahu"
+            }
+          ],
+          "framing_note": "BBC stresses that Eisenkot still needs a simple majority, while France 24 says he 'appeared set to oust' Netanyahu and the South China Morning Post says the deal significantly increases his odds. The New York Post refers to Netanyahu as caretaker prime minister; among the supplied outlets, only France 24 reported the repeal of judicial overhaul measures.",
+          "unknowns": [
+            "Whether Eisenkot's coalition will secure a majority in Thursday's vote.",
+            "The full scope of the judicial overhaul repeal, reported only by France 24 in the supplied coverage.",
+            "The size and outcome of the protest called by Netanyahu."
+          ],
+          "why_it_matters": "The vote could change Israel's government and its approach to domestic legal reforms and regional conflicts.",
+          "narration": "Israel's opposition leader Gadi Eisenkot has signed a coalition deal with an ultra-Orthodox party, a step that could let him replace Benjamin Netanyahu as prime minister. The former military chief needs a simple majority in a parliamentary confidence vote set for Thursday. Several outlets say the deal significantly improves his chances. French broadcaster France Twenty Four reports that lawmakers also repealed key parts of Netanyahu's judicial overhaul. Netanyahu has urged supporters to protest outside parliament, saying they must do everything they can to stop the new coalition. The outcome will decide who leads Israel's government.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Israel",
+          "photo_query": "parliament chamber empty seats",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/e558923a-f3e0-11f1-85f1-79671445f994/w:1280/p:16x9/capture-9c38e400.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/09/dce3bbdb-8039-4b92-aa73-85413dd213ad_b7296f9c.jpg?itok=hgO_cnIO&v=1796822851",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T15:39:22+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+              "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+              "published": "2026-12-09T14:59:13+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+              "published": "2026-12-09T13:38:03+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israel’s Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+              "published": "2026-12-09T13:27:36+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel parliament repeals key parts of Netanyahu's judicial overhaul",
+              "url": "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
+              "published": "2026-12-09T14:57:23+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday",
+              "url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+              "published": "2026-12-08T20:47:38+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu urges supporters to ‘stay and object’ new Israeli government set to oust him",
+              "url": "https://nypost.com/2026/12/08/world-news/netanyahu-calls-on-supporters-to-protest-new-israeli-government-set-to-oust-him/",
+              "published": "2026-12-08T23:05:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "EU proposes rules to impose tariffs on Chinese imports more quickly",
+          "summary": "The European Union on Wednesday put forward proposals that would let it swiftly impose tariffs and other trade barriers, a tool the Wall Street Journal describes as a 'kill switch' aimed at Chinese imports. According to the South China Morning Post, retaliation previously required the support of 27 governments and a nine-month investigation, and EU officials concede past threats were not taken seriously. EU leaders are also seeking a meeting with Chinese President Xi Jinping at next week's G20 summit in Miami.",
+          "key_facts": [
+            "The proposed rules would allow the EU to impose tariffs and other trade barriers more quickly.",
+            "Previous retaliatory steps required a nine-month investigation and the support of 27 governments, according to the South China Morning Post.",
+            "Ursula von der Leyen and Antonio Costa aim to meet Xi Jinping on the sidelines of the G20 summit in Miami."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Europe needs faster trade tools because rivals did not take its slow, consensus-bound retaliation seriously.",
+              "held_by": "EU officials, as reported by the South China Morning Post"
+            },
+            {
+              "viewpoint": "China remains a critical trade and technology partner, so protecting markets must be balanced against not pushing Chinese partners too hard.",
+              "held_by": "Germany, as described by DW"
+            }
+          ],
+          "framing_note": "The Wall Street Journal frames the plan as a 'kill switch' against Chinese imports, the South China Morning Post presents it as Europe entering geoeconomic power politics, and DW focuses on German caution toward China. Coverage in the supplied articles came from centrist outlets only.",
+          "unknowns": [
+            "Whether EU member states and lawmakers will approve the proposals.",
+            "How China will respond.",
+            "Whether the planned meeting with Xi Jinping in Miami will take place."
+          ],
+          "why_it_matters": "Faster EU trade barriers could affect prices, supply chains and companies trading between Europe and China.",
+          "narration": "The European Union has unveiled proposals that would let it impose tariffs and other trade barriers quickly. The Wall Street Journal calls the tool a kill switch aimed at Chinese imports. According to the South China Morning Post, retaliation used to require backing from twenty-seven governments and a nine-month investigation, and officials admit past threats were not taken seriously. Germany is weighing market protection against its close trade ties with China. EU leaders also hope to meet President Xi Jinping at next week's G twenty summit in Miami. The plans could affect prices and supply chains for Chinese goods.",
+          "key_figure": "9 months",
+          "key_figure_label": "previous investigation timeline",
+          "location": "Brussels",
+          "photo_query": "shipping containers at port",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-17516250?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/09/10ebb819-c980-4a21-b130-c37aafe78219_bac51919.jpg?itok=vfbWhZLT&v=1796816864",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/china/diplomacy/article/3377460/after-years-sidelines-europe-eyes-big-leagues-economic-power-politics",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/73819201_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-17516250?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+              "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+              "published": "2026-12-09T17:21:00+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "After years on the sidelines, Europe eyes the big leagues of economic power politics",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377460/after-years-sidelines-europe-eyes-big-leagues-economic-power-politics",
+              "published": "2026-12-09T13:30:11+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "EU leaders aim to meet China’s Xi Jinping at G20 in Miami",
+              "url": "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami",
+              "published": "2026-12-09T16:09:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Germany treads carefully in 'de-risking' China partnership",
+              "url": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-08T15:29:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Saudi-led coalition and Yemeni forces strike Houthis after attack on Riyadh's Kingdom Tower",
+          "summary": "Saudi-led coalition and Yemeni government forces attacked Houthi positions after a strike on Riyadh's Kingdom Tower, with air strikes reportedly hitting Sanaa, Taiz and Saada, Al Jazeera reported on Wednesday. The projectile attack on the skyscraper injured at least 13 people, according to Saudi officials and the building's owner. The Iran-backed Houthis claimed responsibility and had warned in advance that they were preparing to strike the tower. Reports differ on timing, with BBC citing Tuesday night and AP early Wednesday.",
+          "key_facts": [
+            "At least 13 people were injured in the attack on Kingdom Tower in Riyadh.",
+            "Yemen's Houthis claimed responsibility for the strike.",
+            "Al Jazeera reported air strikes on Sanaa, Taiz and Saada following the attack.",
+            "The attack is one of a series of Houthi strikes on targets in Saudi Arabia."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Strikes on the Saudi capital are retaliation for Saudi attacks in Yemen.",
+              "held_by": "The Houthis, as reported by the New York Times"
+            },
+            {
+              "viewpoint": "The Houthis must be confronted militarily, with air strikes and intensified ground attacks on their positions.",
+              "held_by": "The Saudi-led coalition and Yemen's government, as reflected in actions reported by Al Jazeera"
+            }
+          ],
+          "framing_note": "Only Al Jazeera reported the coalition's retaliatory strikes in the supplied coverage. The Hill and NPR, carrying AP copy, describe it as the second Riyadh skyscraper hit; the WSJ highlights the tower's owner, Prince al-Waleed bin Talal; Fox News notes the building was evacuated; the NYT includes the Houthis' retaliation claim.",
+          "unknowns": [
+            "Casualties and damage from the coalition air strikes.",
+            "Whether the attack occurred late Tuesday or early Wednesday, as reports differ.",
+            "The type of projectile used."
+          ],
+          "why_it_matters": "Renewed fighting endangers civilians in Yemen and adds to security risks for Gulf shipping and energy markets.",
+          "narration": "Saudi-led coalition and Yemeni government forces have attacked Houthi positions after a strike on Riyadh's Kingdom Tower, Al Jazeera reports. Air strikes reportedly hit Sanaa, Taiz and Saada. The projectile that hit the landmark skyscraper injured at least thirteen people, Saudi officials said. The Iran-backed Houthis claimed responsibility and had warned they were preparing to target the tower. The group says its strikes on the Saudi capital are retaliation for Saudi attacks in Yemen. Casualties from the new air strikes have not been reported. The escalation adds to risks for civilians in Yemen and for Gulf shipping.",
+          "key_figure": "13",
+          "key_figure_label": "people injured in Riyadh",
+          "location": "Yemen",
+          "photo_query": "Riyadh skyline at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-84297064?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b197cc3089656.16182984.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/saudi-arabia-kingdom-tower-houthi-rebels-iran/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+              "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+              "published": "2026-12-09T17:40:01+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T10:33:42+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13",
+              "url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews",
+              "published": "2026-12-09T15:28:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Yemen's Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+              "url": "https://thehill.com/policy/international/saudi-arabia-kingdom-tower-houthi-rebels-iran/",
+              "published": "2026-12-09T16:06:40+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+              "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-09T04:21:00+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+              "published": "2026-12-09T08:40:12+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+              "published": "2026-12-09T15:40:42+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+              "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+              "published": "2026-12-09T02:22:21+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+              "url": "https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+              "published": "2026-12-09T06:42:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "US charges Chinese executive over alleged Nvidia chip smuggling; Megaspeed denies link",
+          "summary": "The US Justice Department on Tuesday charged Chinese executive Shuwei 'Sam' Shao in a superseding indictment with conspiring with two former Super Micro executives to smuggle Nvidia AI chips into China for Megaspeed. Singapore-based Megaspeed said on Wednesday that Shao was never an employee and was never authorized to act on its behalf, and that any activities he conducted under its name were unrelated to the firm.",
+          "key_facts": [
+            "Shuwei 'Sam' Shao was charged in a superseding indictment announced Tuesday.",
+            "Prosecutors allege he conspired with two former Super Micro executives to move Nvidia AI chips to China.",
+            "Megaspeed, based in Singapore, denies Shao ever worked for or represented it."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Shao helped divert Nvidia technology to China in violation of US law and should face prosecution.",
+              "held_by": "US Justice Department"
+            },
+            {
+              "viewpoint": "Shao was never an employee or authorized representative, and any activity under the Megaspeed name was entirely unrelated to the company.",
+              "held_by": "Megaspeed"
+            },
+            {
+              "viewpoint": "The case reflects a chaotic administration chip policy driven by the pursuit of detente with China.",
+              "held_by": "Wall Street Journal opinion page"
+            }
+          ],
+          "framing_note": "The WSJ and The Hill link the case to reports about Nvidia CEO Jensen Huang's personal life, while the Washington Examiner and South China Morning Post lead with Megaspeed's denial. NPR presents it as a straightforward indictment alongside other US news.",
+          "unknowns": [
+            "Whether Shao has responded to the charges.",
+            "How many chips were allegedly diverted.",
+            "Whether Megaspeed itself faces any liability."
+          ],
+          "why_it_matters": "The case shows how the US is enforcing limits on advanced chip exports, which affect tech companies, supply chains and US-China relations.",
+          "narration": "The United States Justice Department has charged a Chinese executive, Shuwei Shao, with conspiring to smuggle Nvidia artificial intelligence chips into China. Prosecutors say he worked with two former Super Micro executives on behalf of Megaspeed, a Singapore-based data center company. The charges came Tuesday in an expanded indictment. Megaspeed denies any link, saying Shao was never an employee and was never authorized to act for the firm. Critics, including the Wall Street Journal's opinion page, describe White House chip policy toward China as chaotic. The case tests how Washington enforces limits on advanced chip exports.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-94377173?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/GettyImages-2303986706-e1794406198818.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/10/bc7397bb-51e4-4b3e-b067-eb6a5b4c1e8b_df73ed1e.jpg?itok=vkGA_iEV&v=1796837044",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-94377173?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+              "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+              "published": "2026-12-08T22:46:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed",
+              "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/",
+              "published": "2026-12-08T17:08:08+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+              "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+              "published": "2026-12-09T12:10:33+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Megaspeed denies Chinese export scheme allegations after DOJ charges tech executive",
+              "url": "https://www.washingtonexaminer.com/news/business/4828301/megaspeed-denies-china-export-scheme-doj-charges/",
+              "published": "2026-12-09T17:55:52+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Nvidia scandal: Megaspeed denies authorising Chinese businessman to act on its behalf",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+              "published": "2026-12-09T17:24:13+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Trump’s Mystery Chip Policy",
+              "url": "https://www.wsj.com/opinion/trumps-mystery-chip-policy-d0759bf4?mod=rss_worldnews",
+              "published": "2026-12-08T22:14:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "UN Security Council holds eleventh informal poll in deadlocked race to succeed Guterres",
+          "summary": "The UN Security Council is holding an eleventh informal poll this week to choose the next secretary-general, after Emirati diplomat Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in a vote last week. Britain, one of five veto-holding members, has opposed Nusseibeh over concerns about the United Arab Emirates' role in Sudan's civil war. Nusseibeh denies a UN report concluding that the UAE sent weapons that fueled the conflict.",
+          "key_facts": [
+            "The Security Council is holding its eleventh informal poll this week.",
+            "Lana Nusseibeh of the UAE and Rebeca Grynspan of Costa Rica are leading contenders.",
+            "Britain, a veto-holding member, opposes Nusseibeh's candidacy.",
+            "A UN report concluded the UAE sent weapons to Sudan; Nusseibeh denies it."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Nusseibeh's candidacy raises concerns because of the UAE's role in the Sudan war.",
+              "held_by": "British government"
+            },
+            {
+              "viewpoint": "The UN report's conclusion that the UAE armed parties in Sudan is wrong.",
+              "held_by": "Lana Nusseibeh"
+            }
+          ],
+          "framing_note": "The WSJ centers its coverage on the Sudan allegations facing Nusseibeh, while France 24 frames the story as a Security Council stalemate shaped by Britain's opposition. Only centrist outlets covered it in the supplied articles.",
+          "unknowns": [
+            "Results of this week's informal poll.",
+            "Whether Britain or other veto holders will block a candidate.",
+            "When the Council will settle on a nominee."
+          ],
+          "why_it_matters": "The next secretary-general will lead UN diplomacy, peacekeeping and humanitarian work during several ongoing wars.",
+          "narration": "The United Nations Security Council is holding its eleventh informal poll this week as it tries to choose a successor to Secretary-General António Guterres. Emirati diplomat Lana Nusseibeh gained ground last week on Costa Rica's Rebeca Grynspan. But Britain, one of five members with a veto, has opposed Nusseibeh over concerns about the United Arab Emirates' role in Sudan's civil war. A United Nations report concluded the Emirates sent weapons that fueled that conflict. Nusseibeh denies the finding. The winner will lead the world body's diplomacy and humanitarian work.",
+          "key_figure": "11th",
+          "key_figure_label": "informal Security Council poll",
+          "location": "New York",
+          "photo_query": "United Nations flags row",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-25314035?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/shes-a-top-contender-to-lead-the-u-n-but-is-dogged-by-sudan-allegations-348a7372?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/89b52400-f3ec-11f1-9299-af8654021c81/w:1280/p:16x9/EN-20261209-171301-171502-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-25314035?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/shes-a-top-contender-to-lead-the-u-n-but-is-dogged-by-sudan-allegations-348a7372?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "She’s a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations",
+              "url": "https://www.wsj.com/world/middle-east/shes-a-top-contender-to-lead-the-u-n-but-is-dogged-by-sudan-allegations-348a7372?mod=rss_worldnews",
+              "published": "2026-12-09T18:07:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "UN at stalemate in race to replace Guterres",
+              "url": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+              "published": "2026-12-09T16:25:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Zelensky says Trump administration does not want Ukraine to win the war",
+          "summary": "Ukrainian President Volodymyr Zelensky said in a Politico interview that he does not believe the Trump administration wants Ukraine to win its war with Russia, saying 'if we will win, Russia will lose.' The remarks follow a memo from Defense Secretary Pete Hegseth threatening to cut off military aid to Ukraine if the US government shuts down. Republican Rep. Brian Fitzpatrick called the warnings 'incredibly irresponsible,' and Illinois Gov. JB Pritzker, a Democrat, renewed his call for Hegseth to resign. The New York Times reports that President Trump insists Vladimir Putin wants peace while European leaders plan for continued fighting.",
+          "key_facts": [
+            "Zelensky made the comments in a Politico Playbook interview.",
+            "A Hegseth memo warns military aid to Ukraine could be cut off during a government shutdown.",
+            "Rep. Brian Fitzpatrick, a Republican, criticized the administration's warnings.",
+            "Gov. JB Pritzker renewed his call for Hegseth to resign."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Washington does not want a Ukrainian victory because that would mean a Russian defeat.",
+              "held_by": "Volodymyr Zelensky"
+            },
+            {
+              "viewpoint": "Putin wants peace, and aid to Ukraine can be halted if Congress fails to avert a shutdown.",
+              "held_by": "President Trump and Defense Secretary Hegseth, as reported"
+            },
+            {
+              "viewpoint": "Threatening Ukraine aid over a shutdown is irresponsible, and supporting Ukraine serves US interests rather than being charity.",
+              "held_by": "Rep. Brian Fitzpatrick and Gov. JB Pritzker"
+            },
+            {
+              "viewpoint": "The war should end, but not on Moscow's terms, so Europe must prepare for continued fighting.",
+              "held_by": "European leaders, as reported by the New York Times"
+            }
+          ],
+          "framing_note": "The Hill reports Zelensky's remarks with his direct quote, while the New York Post describes them as a claim and paraphrases him as saying Trump prefers an inconclusive cease-fire. The NYT focuses on European skepticism of Trump's view of Putin, and a WSJ opinion piece calls the dueling war-funding threats a gift to America's enemies.",
+          "unknowns": [
+            "Whether the White House has responded to Zelensky's remarks.",
+            "Whether a government shutdown will occur and aid will actually be halted."
+          ],
+          "why_it_matters": "The dispute bears on the flow of US military aid to Ukraine and on the course of efforts to end the war.",
+          "narration": "Ukraine's President Volodymyr Zelensky says he does not believe the Trump administration wants Ukraine to win the war. Speaking to Politico, he said Washington understands that if Ukraine wins, Russia loses. His remarks follow a Pentagon memo warning that military aid to Ukraine could be cut off if the US government shuts down. Republican congressman Brian Fitzpatrick called that warning incredibly irresponsible, and Democratic governor JB Pritzker renewed calls for Defense Secretary Pete Hegseth to resign. President Trump insists Vladimir Putin wants peace, while European leaders are preparing for continued fighting. It bears on Western support for Kyiv.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Ukraine",
+          "photo_query": "Ukrainian flag on building",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/Zelensky-Trump_101725_AP_Julia-Demaree-Nikhinson-and-Alex-Brandon_868404.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+              "kind": "news"
+            },
+            {
+              "url": "https://opinion-images.wsj.net/im-55490030",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151533477.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/09/us-news/volodymyr-zelensky-says-of-course-trump-doesnt-want-ukraine-to-defeat-russia/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/Zelensky-Trump_101725_AP_Julia-Demaree-Nikhinson-and-Alex-Brandon_868404.jpg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump doesn't want Ukraine to win war against Russia, Zelensky says",
+              "url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+              "published": "2026-12-09T17:23:39+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Volodymyr Zelensky claims Trump admin doesn’t want Ukraine to defeat Putin: ‘if we will win, Russia will lose’",
+              "url": "https://nypost.com/2026/12/09/us-news/volodymyr-zelensky-says-of-course-trump-doesnt-want-ukraine-to-defeat-russia/",
+              "published": "2026-12-09T15:38:06+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "House Republican lists objections to Trump Ukraine aid threat: 'Take your pick'",
+              "url": "https://thehill.com/homenews/house/6268117-fitzpatrick-trump-administration-ukraine-aid-shutdown/",
+              "published": "2026-12-09T14:20:40+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Pritzker calls for Hegseth resignation over 'irresponsibility and negligence'",
+              "url": "https://thehill.com/homenews/administration/6268109-jb-pritzker-pete-hegseth-resignation-ukraine-aid-government-shutdown/",
+              "published": "2026-12-09T14:28:16+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky responds to Pentagon shutdown threat to cut off support for Ukraine",
+              "url": "https://thehill.com/policy/defense/6266515-zelensky-hegseth-memo-ukraine-funding-shutdown/",
+              "published": "2026-12-08T18:57:23+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+              "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+              "published": "2026-12-09T12:17:18+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | The Ukraine-Iran Shutdown Hostage Game",
+              "url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a?mod=rss_worldnews",
+              "published": "2026-12-08T22:41:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "Nvidia said it will miss a quarterly filing deadline after finding material weaknesses in its internal controls, as the political fallout over the reinstatement of its chief executive continued. Courts and lawmakers also moved on consumer privacy, prediction markets and surveillance cameras, while reports pointed to higher car prices and eased federal approvals for wind power.",
+      "intro_narration": "In tech and science: Nvidia delays a quarterly filing, the Supreme Court widens a video privacy law, Utah's gambling ban survives a challenge, and California weighs a ban on license plate cameras.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Nvidia to miss quarterly filing deadline after identifying 'material weaknesses' in internal controls",
+          "summary": "Nvidia said in a corporate filing that it will miss the deadline to file a quarterly report because it identified a series of 'material weaknesses' in internal communications and controls, The New York Times reported. A 183-page transcript released Monday records more than eight hours of closed-door testimony to House lawmakers by general counsel Tim Teter on the company's handling of concerns about its customer Megaspeed and his contacts with the Commerce Department. A Washington Post/Ipsos poll found 71 percent of respondents called President Trump's pressure on Nvidia's board to reinstate chief executive Jensen Huang mostly or totally inappropriate. Vice President Vance said Monday that Huang is not under investigation.",
+          "key_facts": [
+            "Nvidia said it will miss the deadline for a quarterly report after identifying material weaknesses.",
+            "A 183-page transcript of general counsel Tim Teter's House briefing was released Monday.",
+            "A Washington Post/Ipsos poll found 71% called Trump's pressure to reinstate Huang inappropriate.",
+            "Vice President Vance said Huang is not under investigation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Huang is not under investigation, and the administration is weighing support from Silicon Valley allies against concerns from China hawks in Washington.",
+              "held_by": "Vice President JD Vance, according to The Hill"
+            },
+            {
+              "viewpoint": "President Trump's pressure on Nvidia's board to bring Huang back was inappropriate.",
+              "held_by": "71 percent of respondents in a Washington Post/Ipsos poll"
+            }
+          ],
+          "framing_note": "NYT Technology focused on the company's own filing and the internal failures it disclosed. The Hill emphasized the political side, including the poll, Vance's position and takeaways from the Teter transcript. No right-leaning outlet in this set covered the story.",
+          "unknowns": [
+            "When Nvidia will file the delayed quarterly report.",
+            "The specific nature and scope of the material weaknesses.",
+            "What the House committees will do next with the testimony."
+          ],
+          "why_it_matters": "A delayed filing from a major chipmaker leaves investors without quarterly figures and adds to scrutiny of its governance and its links to China-related export concerns.",
+          "narration": "Nvidia says it will miss the deadline to file its quarterly report. In a corporate filing, the chipmaker said it had found a series of material weaknesses in its internal communications and controls. Separately, House lawmakers released a one hundred eighty-three page transcript of testimony from Nvidia's general counsel, Tim Teter, about how the company handled concerns over its customer Megaspeed. A Washington Post and Ipsos poll found seventy-one percent of respondents called President Trump's pressure to reinstate chief executive Jensen Huang inappropriate. Vice President Vance says Huang is not under investigation. Investors are now waiting for the delayed figures.",
+          "key_figure": "71%",
+          "key_figure_label": "poll: Huang pressure inappropriate",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn04_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6266357-nvidia-counsel-house-briefing-transcript-takeaways/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn04_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6266357-nvidia-counsel-house-briefing-transcript-takeaways/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+              "published": "2026-12-08T16:49:49+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia's general counsel gives his account of Huang scandal: 5 takeaways",
+              "url": "https://thehill.com/policy/technology/6266357-nvidia-counsel-house-briefing-transcript-takeaways/",
+              "published": "2026-12-08T19:02:42+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Most say Trump push to reinstate Huang inappropriate: Survey",
+              "url": "https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/",
+              "published": "2026-12-09T14:48:46+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Vance walks fine line between Silicon Valley and China hawks on Nvidia",
+              "url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/",
+              "published": "2026-12-09T11:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Supreme Court rules unanimously against Paramount, widening reach of 1988 video privacy law",
+          "summary": "The US Supreme Court on Wednesday unanimously ruled against Paramount in a dispute over whether the 1988 Video Privacy Protection Act applies to a newsletter subscriber. The court held that the law, designed to protect video rental records, protects consumers who subscribe to any of a company's products.",
+          "key_facts": [
+            "The ruling was unanimous.",
+            "The case concerned the 1988 Video Privacy Protection Act.",
+            "The court held the law covers subscribers to any of a company's products."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The video privacy law should not extend to a person whose subscription was to a newsletter.",
+              "held_by": "Paramount"
+            },
+            {
+              "viewpoint": "The law protects consumers who subscribe to any of a company's products.",
+              "held_by": "The challengers to Paramount, and the Supreme Court in its ruling"
+            }
+          ],
+          "framing_note": "Only The Hill reported the ruling in this set, presenting it as a straightforward legal decision on the scope of the law.",
+          "unknowns": [
+            "How lower courts will apply the ruling to pending cases."
+          ],
+          "why_it_matters": "The decision could broaden the range of customers able to bring privacy claims against media companies that share data about what they watch.",
+          "narration": "The United States Supreme Court has ruled unanimously against Paramount in a privacy case. The question was whether a law from nineteen eighty-eight, the Video Privacy Protection Act, covers someone who subscribed to a company's newsletter. That law was written to protect video rental records. Paramount argued it did not reach that subscriber. The justices disagreed. They held that the law protects consumers who subscribe to any of a company's products. The ruling could widen the group of customers who are able to bring privacy claims against media companies under the decades-old law.",
+          "key_figure": "1988",
+          "key_figure_label": "year privacy law enacted",
+          "location": "United States",
+          "photo_query": "Supreme Court building columns",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/69a2072e7c9ae1.53522387-e1796832971730.jpeg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/69a2072e7c9ae1.53522387-e1796832971730.jpeg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+              "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+              "published": "2026-12-09T16:21:41+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Judge rules federal government cannot block Utah gambling laws as Polymarket files free-speech challenge",
+          "summary": "A US judge ruled that the Trump administration cannot block Utah's gambling laws, in a case brought by the prediction market company Kalshi, leaving the state's ban in place despite lawsuits from both Kalshi and the federal government. On Tuesday, Polymarket filed its own lawsuit against Utah over its attempt to ban prediction markets, calling itself a 'publisher' and arguing that its markets and the trades tied to them are protected by the First Amendment.",
+          "key_facts": [
+            "A federal judge ruled the Trump administration cannot block Utah's gambling laws.",
+            "Kalshi and the US government had both sued over the Utah ban.",
+            "Polymarket filed a separate lawsuit against Utah on Tuesday citing the First Amendment."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Prediction markets are a form of publishing, and the speech they generate and the trades tied to it are protected by the First Amendment.",
+              "held_by": "Polymarket"
+            },
+            {
+              "viewpoint": "State gambling laws should not apply to these markets, and the federal government sought to block Utah's laws.",
+              "held_by": "Kalshi and the Trump administration"
+            },
+            {
+              "viewpoint": "The state may ban prediction markets under its gambling laws.",
+              "held_by": "Utah"
+            }
+          ],
+          "framing_note": "Ars Technica focused on the court ruling and the federal government's failed attempt to block the state law, while The Verge led with Polymarket's free-speech argument, using the headline phrase 'gambling on anything.' Only lean-left outlets covered it in this set.",
+          "unknowns": [
+            "The legal reasoning behind the judge's ruling.",
+            "Whether Kalshi or the federal government will appeal.",
+            "How courts will treat Polymarket's First Amendment claim."
+          ],
+          "why_it_matters": "The cases test whether states can restrict prediction-market betting, affecting users, the platforms and state gambling regulation nationwide.",
+          "narration": "Utah's gambling ban is still standing. A federal judge ruled that the Trump administration cannot block the state's gambling laws, in a case brought by the prediction market company Kalshi. Both Kalshi and the federal government had sued. Now a rival platform, Polymarket, has filed its own lawsuit against Utah. Polymarket calls itself a publisher. It argues that its markets, and the trades tied to them, are speech protected by the First Amendment. Utah has sought to ban prediction markets under its gambling laws. The outcome could shape whether states are able to regulate this kind of betting.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Utah",
+          "photo_query": "smartphone betting app screen",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKB384_POLYMARKET_A.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+              "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+              "published": "2026-12-08T20:04:38+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Polymarket says gambling on anything is a First Amendment right",
+              "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+              "published": "2026-12-09T18:17:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "California bill would ban most license plate reader cameras as poll shows majority opposition",
+          "summary": "California state Sen. Sabrina Cervantes, a Democrat, introduced a bill Monday to ban nearly all automated license plate reader cameras, a measure The Hill says would go further than other state bans if enacted. A Gallup poll found that when the cameras were described in general terms, 55 percent of Americans opposed their use and 44 percent favored it; responses differed when the question was worded differently, with about 28 percent opposed in another framing.",
+          "key_facts": [
+            "The bill would ban nearly all automated license plate reader cameras in California.",
+            "It was introduced Monday by state Sen. Sabrina Cervantes.",
+            "Gallup found 55% opposed and 44% favored the cameras when described in general terms.",
+            "Poll results varied depending on how the technology was described."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tracking vehicles with camera networks should be ended or sharply limited.",
+              "held_by": "State Sen. Sabrina Cervantes and 55 percent of Gallup respondents in the general framing"
+            },
+            {
+              "viewpoint": "The use of license plate reader cameras should be permitted.",
+              "held_by": "44 percent of Gallup respondents in the general framing"
+            }
+          ],
+          "framing_note": "Coverage came only from The Hill, which presented the bill and the poll in neutral terms and noted that poll results depended on question wording.",
+          "unknowns": [
+            "Whether the bill will advance in the California legislature.",
+            "Which uses, if any, the bill would exempt.",
+            "Why responses changed with different poll wording."
+          ],
+          "why_it_matters": "The bill could change how vehicles are monitored on California roads and may influence surveillance policy in other states.",
+          "narration": "A California state senator, Sabrina Cervantes, a Democrat, has introduced a bill to ban nearly all automated license plate reader cameras. If passed, it would go further than any other state's ban. A new Gallup poll suggests many Americans are wary of the technology. When the cameras were described in general terms, fifty-five percent opposed their use and forty-four percent supported it. Answers shifted when the question was worded differently. Supporters of the bill want to end camera tracking of vehicles. The outcome will help decide how closely drivers in the state can be monitored on the road.",
+          "key_figure": "55%",
+          "key_figure_label": "oppose vehicle camera tracking",
+          "location": "California",
+          "photo_query": "traffic camera on pole",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Flock-AI_091026_Bolton_Getty_Joe-Raedle.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/state-watch/6267176-california-legislator-bans-alpr-cameras/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Flock-AI_091026_Bolton_Getty_Joe-Raedle.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/state-watch/6267176-california-legislator-bans-alpr-cameras/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "California lawmaker proposes first-in-the-nation ban on automated license plate readers",
+              "url": "https://thehill.com/homenews/state-watch/6267176-california-legislator-bans-alpr-cameras/",
+              "published": "2026-12-08T21:42:41+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Most oppose tracking vehicles with camera networks: Poll",
+              "url": "https://thehill.com/policy/technology/6268443-most-oppose-automated-license-camera-tracking-gallup/",
+              "published": "2026-12-09T15:33:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Memory chip shortage driven by AI data centers expected to raise car prices",
+          "summary": "A shortage of memory chips is reaching automakers as AI data centers absorb chips the car industry also needs, Ars Technica reported. The report says car buyers should expect prices to tick up as a result.",
+          "key_facts": [
+            "Automakers face a memory chip shortage.",
+            "AI data centers are consuming chips that automakers also need.",
+            "Car prices are expected to rise."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica reported this in the set, framing it around the cost to car buyers.",
+          "unknowns": [
+            "How much car prices may rise.",
+            "How long the shortage could last.",
+            "Which automakers and models are most affected."
+          ],
+          "why_it_matters": "Higher vehicle prices would add to household costs and show how demand from AI infrastructure is spilling into other industries.",
+          "narration": "Buying a car may soon cost more. Ars Technica reports that a shortage of memory chips is now reaching automakers. The cause, according to the report, is demand from artificial intelligence data centers, which are absorbing chips that the car industry also needs. The report says car buyers should expect prices to tick up. It does not give a firm figure for how large the increases might be, or how long the shortage could last. The story shows how the race to build computing power for artificial intelligence can affect everyday purchases far beyond the tech sector.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "new cars at dealership lot",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+              "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+              "published": "2026-12-08T17:53:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "US government eases block on wind power approvals",
+          "summary": "The US government has loosened its block on approvals for wind power projects, Ars Technica reported. According to the report, the recent infrastructure law may be driving the approvals.",
+          "key_facts": [
+            "The US government has loosened its block on wind power approvals.",
+            "Ars Technica reports the recent infrastructure law may be a factor."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered the development in this set, linking it to the recent infrastructure law.",
+          "unknowns": [
+            "How many projects have been approved and which ones.",
+            "Whether the infrastructure law is the main cause of the change.",
+            "Whether the easing will continue."
+          ],
+          "why_it_matters": "More federal approvals could affect how much new wind capacity is built and the investment decisions of energy developers.",
+          "narration": "The federal government has eased its block on approvals for wind power projects in the United States. That is according to Ars Technica. The report says the recent infrastructure law may be driving the new approvals. The details available so far are limited. It is not yet clear how many projects are affected, which ones they are, or whether the change will last. Developers need federal approval to build many of these projects. Any easing could influence how much new wind power is built, and how energy companies plan their investments in the years ahead.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "wind turbines on hillside",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "US government loosens block on wind power approvals",
+              "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+              "published": "2026-12-08T20:14:43+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/tetertim_120226gn04_w.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6266357-nvidia-counsel-house-briefing-transcript-takeaways/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "World Sport",
+      "short_title": "Sport",
+      "overview": "Norwich City head coach Philippe Clement announced a pancreatic cancer diagnosis, Christian Eriksen retired from football, and Tyson Fury and Anthony Joshua's final news conference broke down into disorder days before their Cardiff fight. Off the field, Manchester United's share price rose on takeover speculation, Brighton set out £85m plans for a women's stadium, and Troy Aikman's exit from ESPN's Monday Night Football booth drew fresh attention.",
+      "intro_narration": "In World Sport: Norwich coach Philippe Clement's cancer diagnosis, Christian Eriksen's retirement, a chaotic Fury and Joshua news conference, Manchester United takeover talk, Brighton's stadium plans and Troy Aikman's ESPN exit.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Norwich City head coach Philippe Clement diagnosed with pancreatic cancer",
+          "summary": "Norwich City head coach Philippe Clement, 52, announced on Wednesday that he has been diagnosed with pancreatic cancer. In a statement on social media, he said he will take an \"extended period of medical leave\" from the Championship club. Clement had already been absent from Norwich's last two matches.",
+          "key_facts": [
+            "Philippe Clement has been diagnosed with pancreatic cancer.",
+            "He will take an extended period of medical leave from Norwich City.",
+            "Clement, 52, announced the diagnosis in a social media statement on Wednesday.",
+            "He had missed Norwich's previous two matches."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage from BBC Sport, Sky Sports and The Athletic is consistent; The Athletic adds his age and that he had missed the last two matches.",
+          "unknowns": [
+            "Who will lead Norwich during Clement's absence.",
+            "How long his medical leave will last."
+          ],
+          "why_it_matters": "Norwich face an extended period without their head coach in the middle of the Championship season.",
+          "narration": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer. The fifty-two-year-old announced the news in a statement on social media on Wednesday. He said he will take an extended period of medical leave from the Championship club. Clement had already been absent for Norwich's last two matches. The BBC, Sky Sports and The Athletic all reported the diagnosis in similar terms. The reports do not say who will take charge of the team while he is away, or how long his leave is expected to last. That leaves Norwich planning for a spell without their head coach.",
+          "key_figure": "52",
+          "key_figure_label": "Clement's age",
+          "location": "Norwich",
+          "photo_query": "empty football dugout",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-philippe-clement_7426874.jpg?20261207095629&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09124700/GettyImages-2306718372-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7850418/2026/12/09/philippe-clement-cancer-norwich-leave/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Norwich City boss Clement diagnosed with cancer",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:37:23+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
+              "url": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+              "published": "2026-12-09T17:10:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer, to take extended leave",
+              "url": "https://www.nytimes.com/athletic/7850418/2026/12/09/philippe-clement-cancer-norwich-leave/",
+              "published": "2026-12-09T17:58:22+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Fury and Joshua's final news conference breaks down as Fury wins ringwalk coin toss",
+          "summary": "Tyson Fury and Anthony Joshua's final news conference before their heavyweight fight at the Principality Stadium in Cardiff descended into disorder on Wednesday, with BBC Sport describing 20 minutes of incessant arguing. Fury won a coin toss and will walk to the ring second, and he also had a heated exchange with Joshua's promoter Eddie Hearn. Yahoo Sports reported that X-rated sound effects were played over the event's audio for about 90 seconds. Reports differ on the fight date: Sky Sports and one BBC article say Friday, while another BBC article says Saturday.",
+          "key_facts": [
+            "The final pre-fight news conference descended into disorder.",
+            "Fury won a coin toss and will walk out second.",
+            "Fury and promoter Eddie Hearn argued at the event.",
+            "The fight is at the Principality Stadium in Cardiff."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport framed the event as a decade of grievances spilling out, while Sky Sports' headlines used words such as 'explosive' and 'intense'; Yahoo Sports focused on the audio incident, and The Athletic gave a straight run-down of events.",
+          "unknowns": [
+            "Whether the explicit audio was a prank or the emcee's background video left unmuted, as Yahoo Sports said either was possible.",
+            "Whether the fight takes place on Friday or Saturday, as reports conflict."
+          ],
+          "why_it_matters": "The fight is one of British boxing's biggest commercial events, and the build-up shapes ticket, broadcast and betting interest.",
+          "narration": "Tyson Fury and Anthony Joshua's last news conference before their Cardiff fight broke down into disorder on Wednesday. BBC Sport described twenty minutes of constant arguing, as a decade of grievances spilled out. Fury won a coin toss and will make his ring walk second. He also clashed with Joshua's promoter, Eddie Hearn. Yahoo Sports reported that explicit sound effects played over the audio for about ninety seconds, though it is unclear whether that was a prank or a technical slip. Reports differ on whether the fight at the Principality Stadium is on Friday or Saturday.",
+          "key_figure": "20 min",
+          "key_figure_label": "of arguing, per BBC",
+          "location": "Cardiff",
+          "photo_query": "boxing ring under lights",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ff21/live/02c57510-f3f8-11f1-a443-271e54337b63.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-best-bits_7429045.jpg?20261209175921&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/watch/video/13622023/the-best-bits-from-fury-joshuas-explosive-press-conference",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/51e4e71baa77a68830300cc1675d94b701b52daad0aa93a598e18417f012213d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F4f86ad2165e999081cdbf4420d8720a6.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/boxing/articles/prankster-hijacks-fury-joshua-press-181040750.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ff21/live/02c57510-f3f8-11f1-a443-271e54337b63.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 10,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:40:16+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury-Joshua news conference descends into chaos",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:41:51+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Best bits from Fury-AJ's EXPLOSIVE press conference!",
+              "url": "https://www.skysports.com/watch/video/13622023/the-best-bits-from-fury-joshuas-explosive-press-conference",
+              "published": "2026-12-09T17:48:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury wins coin toss to decide ringwalk order in Joshua fight",
+              "url": "https://www.skysports.com/boxing/news/12040/13622003/fury-vs-joshua-tyson-fury-wins-coin-toss-to-make-second-ringwalk-for-all-british-heavyweight-clash-against-anthony-joshua",
+              "published": "2026-12-09T17:02:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'You're a snide!' - Fury and Hearn's HEATED argument at press conference",
+              "url": "https://www.skysports.com/watch/video/13622019/tyson-fury-and-eddie-hearns-heated-argument-at-press-conference-ahead-of-anthony-joshua-fight",
+              "published": "2026-12-09T17:40:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury wins coin toss during INTENSE three-minute face-off with AJ!",
+              "url": "https://www.skysports.com/watch/video/13621987/tyson-fury-wins-coin-toss-during-intense-three-minute-face-off-with-anthony-joshua",
+              "published": "2026-12-09T16:30:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "What was said? The key lines from Fury and Joshua fiery war of words",
+              "url": "https://www.skysports.com/boxing/live-blog/12040/13621857/tyson-fury-vs-anthony-joshua-press-conference-live-updates-ahead-of-all-british-heavyweight-clash-at-principality-stadium-in-cardiff",
+              "published": "2026-12-09T14:00:00+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Prankster hijacks Fury-Joshua press conference, pipes in X-rated sound effects (Video)",
+              "url": "https://sports.yahoo.com/boxing/articles/prankster-hijacks-fury-joshua-press-181040750.html",
+              "published": "2026-12-09T18:10:40+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Everything that happened at the final Fury vs Joshua press conference ahead of Friday’s fight",
+              "url": "https://www.nytimes.com/athletic/live-blogs/fury-joshua-press-conference-live-updates/5meoQLfBYidL/",
+              "published": "2026-12-09T17:22:51+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Joshua respects Fury but they'll never be friends - Hearn",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T08:17:28+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Klitschko predicts victory for 'powerhouse' Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-08T18:20:50+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Christian Eriksen retires from professional football at 34",
+          "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen has retired from professional football at the age of 34, BBC Sport reported on Wednesday. The decision comes months after he collapsed on the pitch for a second time.",
+          "key_facts": [
+            "Christian Eriksen has retired from professional football.",
+            "He is 34.",
+            "He previously played for Tottenham, Brentford and Manchester United.",
+            "The retirement follows a second on-pitch collapse months earlier."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered the retirement among the supplied articles.",
+          "unknowns": [
+            "The circumstances of his second collapse and whether it directly prompted the decision are not detailed in the report."
+          ],
+          "why_it_matters": "His retirement ends a long career in the English top flight and keeps attention on player health after on-pitch collapses.",
+          "narration": "Christian Eriksen has retired from professional football at the age of thirty-four. The midfielder played for Tottenham, Brentford and Manchester United during his career in England. BBC Sport reported that the decision comes months after he collapsed on the pitch for a second time. The report does not set out the details of that second collapse, or say whether it was the deciding factor. Among today's sources, only the BBC carried the news. His retirement closes a career spent largely at the top level of English football, and keeps a focus on player health.",
+          "key_figure": "34",
+          "key_figure_label": "Eriksen's age at retirement",
+          "location": null,
+          "photo_query": "football boots on grass",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Eriksen retires months after collapsing on pitch for second time",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T12:31:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Manchester United share price rises on Saudi takeover speculation",
+          "summary": "Manchester United's share price has increased following takeover speculation linked to Saudi Arabia, Sky Sports reported on Wednesday. Former Liverpool managing director Christian Purslow said he believes the Glazer family, the club's owners, will want to sell the club in 2027.",
+          "key_facts": [
+            "Manchester United's share price has risen.",
+            "The rise followed takeover speculation involving Saudi Arabia.",
+            "Christian Purslow predicts the Glazer family will want to sell in 2027."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The Glazer family will want to sell Manchester United in 2027.",
+              "held_by": "Christian Purslow, former Liverpool managing director"
+            }
+          ],
+          "framing_note": "Only Sky Sports covered the story among the supplied articles, centring it on Purslow's prediction.",
+          "unknowns": [
+            "Whether any formal Saudi bid exists.",
+            "The Glazer family's position on a sale.",
+            "The size of the share price increase."
+          ],
+          "why_it_matters": "A sale of one of the world's most valuable football clubs would affect shareholders and fans and could draw regulatory scrutiny.",
+          "narration": "Manchester United's share price has risen after speculation about a possible takeover linked to Saudi Arabia, according to Sky Sports. Christian Purslow, a former managing director at Liverpool, said he believes the Glazer family, who own the club, will want to sell in twenty twenty-seven. The report does not say whether any formal offer has been made, and there is no stated response from the Glazers. Only Sky Sports reported the story in today's sources. Any change of ownership at the club would matter to its shareholders, its supporters and to football regulators.",
+          "key_figure": "2027",
+          "key_figure_label": "Purslow's predicted sale year",
+          "location": "Manchester",
+          "photo_query": "stock market trading screen",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/25/06/1600x900/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/25/06/1600x900/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+              "url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+              "published": "2026-12-09T16:50:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Brighton unveil updated £85m plans for women's team stadium",
+          "summary": "Brighton & Hove Albion's women's team unveiled updated plans on Wednesday for a bespoke stadium costing £85m. The ground is proposed to open for the 2030-31 season.",
+          "key_facts": [
+            "Brighton presented updated plans for a dedicated women's stadium.",
+            "The project is valued at £85m.",
+            "The proposed opening is the 2030-31 season."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered the plans among the supplied articles, quoting the club's description of a stadium 'built for her'.",
+          "unknowns": [
+            "Whether the plans have planning approval.",
+            "How the project will be funded and the stadium's capacity."
+          ],
+          "why_it_matters": "A purpose-built stadium would be a significant investment in women's football infrastructure in England.",
+          "narration": "Brighton's women's team has unveiled updated plans for a stadium of its own. The project is valued at eighty-five million pounds. The club wants the ground to open for the twenty thirty to twenty thirty-one season. Brighton describes the venue as built for women's football, rather than shared with the men's side. BBC Sport reported the plans, but the excerpt does not say whether planning permission has been granted, how the stadium will be paid for, or how many fans it will hold. If built, it would be a major investment in the women's game in England.",
+          "key_figure": "£85m",
+          "key_figure_label": "proposed stadium cost",
+          "location": "Brighton",
+          "photo_query": "empty modern football stadium",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Built for her' - Brighton showcase £85m women's stadium plans",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-09T17:10:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "Troy Aikman to leave ESPN's Monday Night Football after Super Bowl 2027",
+          "summary": "Troy Aikman will leave ESPN when his contract expires after he calls Super Bowl 2027 alongside broadcast partner Joe Buck, the New York Post reported. The paper said ESPN has \"more than a few options\" to replace him, and that Dallas Cowboys owner Jerry Jones has offered a view on what Aikman might do next. The Post also reported speculation that Travis Kelce could feature in the booth.",
+          "key_facts": [
+            "Troy Aikman will leave ESPN when his contract expires.",
+            "His last major assignment is Super Bowl 2027 with Joe Buck.",
+            "ESPN is reported to be considering replacements for its Monday Night Football booth."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post covered the story among the supplied articles, using terms such as 'shown the door' and 'divorce gets uglier' that suggest an acrimonious split.",
+          "unknowns": [
+            "Who ESPN will choose as a replacement.",
+            "Aikman's next role.",
+            "Whether the departure was his decision or ESPN's."
+          ],
+          "why_it_matters": "Monday Night Football is one of US television's most-watched sports broadcasts, so its commentary line-up matters to viewers and the network.",
+          "narration": "Troy Aikman will leave ESPN when his contract runs out, according to the New York Post. The former quarterback is due to call Super Bowl twenty twenty-seven with his broadcast partner Joe Buck before he goes. The Post reports that ESPN has more than a few options to replace him on Monday Night Football, and has raised the possibility of Travis Kelce joining the booth. Dallas Cowboys owner Jerry Jones has also suggested what could be next for Aikman. It is not yet clear who will replace him, or where he will work next.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "television broadcast booth stadium",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wcgfq5ql4-1796831696528.jpg?quality=75&strip=all&1796813732&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/09/sports/the-outrageous-travis-kelce-possibility-in-mnf-booth-drama/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wcgfq5ql4-1796831696528.jpg?quality=75&strip=all&1796813732&w=1200",
+            "credit": "New York Post Sports",
+            "article_url": "https://nypost.com/2026/12/09/sports/the-outrageous-travis-kelce-possibility-in-mnf-booth-drama/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "The ‘outrageous’ Travis Kelce possibility in ‘MNF’ booth drama",
+              "url": "https://nypost.com/2026/12/09/sports/the-outrageous-travis-kelce-possibility-in-mnf-booth-drama/",
+              "published": "2026-12-09T16:50:20+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Jerry Jones reveals what’s next for Troy Aikman amid ESPN exit",
+              "url": "https://nypost.com/2026/12/09/sports/jerry-jones-reveals-whats-next-for-troy-aikman-amid-espn-exit/",
+              "published": "2026-12-09T16:20:51+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "ESPN has ‘more than a few options’ to replace Troy Aikman as ‘MNF’ divorce gets uglier",
+              "url": "https://nypost.com/2026/12/09/sports/espn-has-more-than-a-few-options-to-replace-troy-aikman/",
+              "published": "2026-12-09T15:59:32+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 424,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
