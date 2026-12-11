@@ -1,0 +1,2384 @@
+{
+  "date": "2026-12-11",
+  "edition_id": "2026-12-11-2218",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-11T21:18:56+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "US and European stocks fell sharply after a Dow drop of more than 1,500 points tied to AI spending worries and expectations of tighter Federal Reserve policy, while oil fell to its lowest level in months on hopes of easing Middle East hostilities. Elsewhere, a cyberattack left Principal Financial 401(k) customers locked out for nine days, Nvidia's chief executive faced renewed anger in Congress over chip smuggling, and the UK economy recorded zero growth in October.",
+      "intro_narration": "Markets and the economy: a Fed rate hike draws criticism from the White House, stocks slide, and oil drops. Plus a retirement account outage, Nvidia in Congress, and Britain's stalled economy.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Fed raises interest rates as Trump criticizes Chair Kevin Warsh",
+          "summary": "The Federal Reserve's policy committee raised interest rates, prompting President Donald Trump to criticize Fed Chair Kevin Warsh, Fox Business reported on December 10. Trump argued that lower rates would bring down inflation and help housing. MarketWatch reported that Fed officials have taken a tougher tone after more than a year of stubbornly high inflation, citing concern over spillover effects. CNBC reported that US consumer prices dipped in November while the annual inflation rate remained at 3.7%.",
+          "key_facts": [
+            "The Fed's policy committee raised interest rates this week.",
+            "President Trump publicly criticized Fed Chair Kevin Warsh after the decision.",
+            "US annual inflation stood at 3.7% in November, per CNBC.",
+            "Fed officials have signaled concern about persistently high inflation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Higher rates are needed because inflation has stayed stubbornly high for more than a year and risks spilling over into the wider economy.",
+              "held_by": "Federal Reserve officials, as reported by MarketWatch"
+            },
+            {
+              "viewpoint": "Lower interest rates would bring down inflation and help the housing market; the chair should be willing to challenge the board.",
+              "held_by": "President Donald Trump"
+            }
+          ],
+          "framing_note": "Fox Business centered its coverage on Trump's criticism of Warsh, while MarketWatch focused on the reasoning behind the Fed's shift and CNBC on the inflation data. None of the excerpts specify the size of the hike.",
+          "unknowns": [
+            "The size of the rate increase is not stated in the excerpts.",
+            "Whether the Fed will raise rates further."
+          ],
+          "why_it_matters": "Higher Fed rates can raise borrowing costs for mortgages, car loans and businesses, and the public dispute adds to questions about the Fed's relationship with the White House.",
+          "narration": "The US Federal Reserve has raised interest rates, and President Donald Trump has criticized the move. Trump argued that lower rates would bring down inflation and help the housing market, and said Fed Chair Kevin Warsh does not want to take on the board. Fed officials have taken a tougher tone after more than a year of stubbornly high inflation, which MarketWatch links to worries about spillover effects. Consumer prices dipped in November, but the annual rate was still three point seven percent. The decision affects borrowing costs for mortgages, cars and businesses.",
+          "key_figure": "3.7%",
+          "key_figure_label": "US annual inflation, November",
+          "location": "Washington",
+          "photo_query": "Federal Reserve building exterior",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-86144657?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-warsh-split.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108547570-1794323517569-gettyimages-2300828388-US-NEW_YORK-US_INFLATION-SEPTEMBER-RISE.jpeg?v=1794323558&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-86144657?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+              "url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board",
+              "published": "2026-12-10T20:38:05+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+              "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+              "published": "2026-12-11T18:01:00+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+              "published": "2026-12-10T22:57:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Dow drops more than 1,500 points as selloff spreads to Europe",
+          "summary": "US stocks fell sharply on Thursday, December 10, with the Dow Jones Industrial Average down more than 1,500 points as investors reassessed AI spending and rising bets on rate hikes, even as November consumer prices eased, Fox Business reported. European indexes fell across all sectors on Friday as they caught up with the US selloff. US stocks recovered partly on Friday, with the Nasdaq rising, but they still finished the week lower, according to the Wall Street Journal. Treasury and eurozone bond yields swung as investors tentatively returned to riskier assets.",
+          "key_facts": [
+            "The Dow fell more than 1,500 points on Thursday.",
+            "AI spending concerns and rate-hike expectations were cited as drivers.",
+            "European stock indexes opened lower in every sector on Friday.",
+            "US stocks finished the week lower despite a Friday Nasdaq gain."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Heavy AI spending and the prospect of higher rates signal growing strain in the AI sector and justify caution.",
+              "held_by": "Investors and commentators cited by Fox Business and the Wall Street Journal"
+            },
+            {
+              "viewpoint": "Periods of high fear around tech and AI may offer buying opportunities, in line with Warren Buffett's advice to be greedy when others are fearful.",
+              "held_by": "Some investment commentators, as discussed by MarketWatch"
+            }
+          ],
+          "framing_note": "Fox Business emphasized the size of the Dow's drop and its link to AI and rate worries, while the Wall Street Journal highlighted the partial Friday rebound and bond market swings. MarketWatch framed the selloff partly as a possible buying opportunity.",
+          "unknowns": [
+            "Whether Friday's partial recovery will hold.",
+            "How much of the drop reflects AI concerns versus rate expectations."
+          ],
+          "why_it_matters": "Sharp stock swings affect retirement savings and pension portfolios and can influence business investment and consumer confidence.",
+          "narration": "Stock markets had a rough week. On Thursday, the Dow Jones Industrial Average fell more than fifteen hundred points as investors worried about heavy spending on artificial intelligence and the chance of further rate hikes. That happened even though November consumer prices eased. European markets followed on Friday, with every sector opening lower. By the close on Friday, US stocks had partly recovered and the Nasdaq rose, but stocks still ended the week down. Some commentators warn of strains in the AI sector, while others ask whether the fear creates a buying opportunity. The swings touch retirement savings and pensions.",
+          "key_figure": "1,500+",
+          "key_figure_label": "Dow points lost Thursday",
+          "location": "New York",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-50448679?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
+              "credit": "Fox Business",
+              "article_url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-50448679?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+              "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+              "published": "2026-12-10T19:52:40+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
+              "published": "2026-12-11T08:22:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Treasury, Eurozone Bond Yields Bounce Back Up as Stocks Recover",
+              "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+              "published": "2026-12-11T20:19:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Nasdaq Rises, but Stocks Finish Lower for the Week",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "published": "2026-12-11T10:06:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Alarm Bells are Ringing in the AI Ecosystem",
+              "url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
+              "published": "2026-12-11T11:33:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
+              "url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
+              "published": "2026-12-11T18:34:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The CEO Is a Total Dork. That’s Good.",
+              "url": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
+              "published": "2026-12-11T11:35:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Oil prices fall to lowest level in months",
+          "summary": "Oil prices fell on December 11 to their lowest level since August, according to the BBC, and are down about 25% since the end of October, according to the New York Times. MarketWatch reported that Brent and West Texas Intermediate crude were headed for their biggest one-day percentage drops since early November after Gadi Eisenkot's rise to power in Israel led traders to bet on an end to the war involving Iran. The Wall Street Journal attributed the slump to weak demand.",
+          "key_facts": [
+            "Benchmark oil prices hit their lowest level in months.",
+            "Prices are down about 25% since the end of October, per the New York Times.",
+            "Brent and WTI were on track for their largest one-day drops since early November.",
+            "Hopes of easing Middle East hostilities were widely cited."
+          ],
+          "perspectives": [],
+          "framing_note": "MarketWatch, the BBC and the New York Times attributed the fall mainly to hopes of easing hostilities involving Iran, with MarketWatch tying it to political change in Israel; the Wall Street Journal's markets summary cited weak demand.",
+          "unknowns": [
+            "Whether hostilities involving Iran will actually ease.",
+            "The relative weight of peace hopes versus weak demand in driving prices."
+          ],
+          "why_it_matters": "Lower crude prices can feed through to fuel costs and inflation, though the direction depends on how Middle East tensions develop.",
+          "narration": "Oil prices have dropped to their lowest level in months. The BBC says benchmark prices are at their lowest since August, and the New York Times says they are down about twenty five percent since the end of October. Brent and West Texas Intermediate crude were headed for their biggest one day falls since early November. MarketWatch linked the drop to Gadi Eisenkot's rise to power in Israel, with traders betting on an end to the war involving Iran. The Wall Street Journal pointed to weak demand. Cheaper crude can ease fuel costs and inflation.",
+          "key_figure": "-25%",
+          "key_figure_label": "oil price since late October",
+          "location": "Middle East",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-00232356?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-925349?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-00232356?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+              "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+              "published": "2026-12-11T18:15:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Oil Prices Drop to Lowest Level in Months",
+              "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+              "published": "2026-12-11T17:32:15+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T13:53:36+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Nasdaq Rises, but Stocks Finish Lower for the Week",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "published": "2026-12-11T10:06:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Energy & Utilities Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
+              "published": "2026-12-11T17:27:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Principal Financial 401(k) customers locked out for nine days after cyberattack",
+          "summary": "Principal Financial, a large 401(k) provider, took its customer-facing systems offline after a cyberattack last week, blocking customer access for nine days as of December 11, the Wall Street Journal reported. Employers including American Express and McCormick have warned staff of ongoing disruptions, according to CNBC. MarketWatch reported that savers are asking whether their retirement money is safe.",
+          "key_facts": [
+            "Principal Financial took customer-facing systems offline after a cyberattack.",
+            "Customers have been unable to access accounts for nine days.",
+            "American Express and McCormick notified employees of disruptions."
+          ],
+          "perspectives": [],
+          "framing_note": "The Wall Street Journal placed the outage among a series of technology failures in the financial system, CNBC focused on affected employers, and MarketWatch on practical questions for savers. Coverage of the core facts is consistent.",
+          "unknowns": [
+            "When full access will be restored.",
+            "Whether customer data or funds were compromised.",
+            "Who carried out the cyberattack."
+          ],
+          "why_it_matters": "Millions of savers rely on 401(k) providers, and prolonged outages limit their ability to manage retirement money and raise questions about financial-sector cybersecurity.",
+          "narration": "Customers of Principal Financial, a major provider of four oh one k retirement plans, have been unable to reach their accounts for nine days. The company took its customer-facing systems offline after a cyberattack last week. Employers including American Express and McCormick have warned staff about ongoing disruptions. The Wall Street Journal counts the outage among a string of technology failures hitting the financial system. It is not yet clear when full access will return, or whether any customer data was affected. For savers, it means being temporarily unable to check balances or manage retirement money.",
+          "key_figure": "9 days",
+          "key_figure_label": "customer access blocked",
+          "location": "United States",
+          "photo_query": "retirement savings paperwork",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-17371343?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-16976497?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108569074-1797001823267-108569074-1796995548818-gettyimages-2191898588-PSWAT_DSC03819.jpg?v=1797001834&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-17371343?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+              "url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+              "published": "2026-12-11T19:35:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+              "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+              "published": "2026-12-11T20:56:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+              "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+              "published": "2026-12-11T17:19:37+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Nvidia's Huang faces lawmakers' anger over chip smuggling to China",
+          "summary": "Nvidia chief executive Jensen Huang testified to US lawmakers this week, pledging to overhaul the company's AI chip sales days after admitting its chips had been smuggled into China, the BBC reported. Huang said Nvidia would stop selling its high-powered AI chips to some international cloud computing providers, according to Sky News. Lawmakers were angered by the testimony, and MarketWatch reported that Commerce Secretary Howard Lutnick also faces pressure and is due on Capitol Hill next week.",
+          "key_facts": [
+            "Huang admitted Nvidia AI chips were smuggled into China.",
+            "Nvidia will stop selling high-powered AI chips to some international cloud providers.",
+            "US lawmakers expressed frustration with Huang's testimony.",
+            "Commerce Secretary Howard Lutnick is due to appear before Congress next week."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The company is addressing the problem by overhauling chip sales and cutting off some international cloud customers.",
+              "held_by": "Nvidia chief executive Jensen Huang"
+            },
+            {
+              "viewpoint": "Nvidia's response does not adequately address national security concerns about advanced chips reaching China.",
+              "held_by": "US lawmakers"
+            }
+          ],
+          "framing_note": "Sky News led with Nvidia's sales change, calling it 'stunning', while the BBC emphasized lawmakers' anger and national security. MarketWatch and the New York Post focused on Huang's future at the company, with the Post saying Wall Street is weighing 'life after Jensen'.",
+          "unknowns": [
+            "Which cloud providers will be cut off.",
+            "Whether Congress or regulators will take further action.",
+            "The extent of the smuggling."
+          ],
+          "why_it_matters": "The outcome could shape US export controls on advanced chips and the outlook for a central supplier to the AI industry.",
+          "narration": "Nvidia chief executive Jensen Huang has frustrated US lawmakers again. In testimony to Congress, Huang pledged to overhaul how the company sells its artificial intelligence chips, days after admitting some had been smuggled into China. He said Nvidia would stop selling its most powerful chips to some international cloud computing providers. Lawmakers remained unsatisfied, citing national security concerns. Commerce Secretary Howard Lutnick also faces pressure and is due before Congress next week. Some on Wall Street are weighing a future without Huang. The outcome could shape chip export rules and the outlook for a key supplier to the AI industry.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-09401925?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
+              "url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+              "published": "2026-12-11T09:29:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T11:15:53+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+              "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+              "published": "2026-12-11T20:31:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Here’s why Wall Street is slowly coming to terms with ‘life after Jensen’ at Nvidia",
+              "url": "https://nypost.com/2026/12/11/business/why-wall-street-is-coming-to-terms-with-life-after-jensen-huang-at-nvidia/",
+              "published": "2026-12-11T11:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "What Past CEO Scandals Say About Nvidia’s Future",
+              "url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+              "published": "2026-12-11T10:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "UK economy records zero growth in October",
+          "summary": "The UK economy did not grow in October, according to official figures released on December 11, a result weaker than analysts had expected. The BBC reported that overall growth nonetheless remains robust. The Telegraph reported that London's FTSE index slumped the same day, as European indexes also fell following the US selloff.",
+          "key_facts": [
+            "UK GDP showed zero growth in October.",
+            "The figure was weaker than analysts expected.",
+            "The FTSE fell on the day of the release."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky News stressed that the stall was unexpected, the BBC added that overall growth remains robust, and the Telegraph linked the data to a FTSE slump.",
+          "unknowns": [
+            "Whether the October stall is a one-off or the start of a slowdown."
+          ],
+          "why_it_matters": "Weak growth data can influence Bank of England interest rate decisions, hiring and household budgets.",
+          "narration": "Britain's economy did not grow at all in October, according to official figures. The result was weaker than analysts had expected. The BBC noted that overall growth remains robust despite the stall. The Telegraph reported that London's FTSE index slumped on the same day, as European markets also fell after a selloff in the United States. It is not yet clear whether October was a one-off pause or the start of a slowdown. The figures matter for interest rate decisions, jobs and household budgets across the UK.",
+          "key_figure": "0%",
+          "key_figure_label": "UK GDP growth, October",
+          "location": "United Kingdom",
+          "photo_query": "London financial district skyline",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/07/1920x1080/skynews-money-blog-shopping_7297845.jpg?20260715062840",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.telegraph.co.uk/content/dam/business/2026/12/11/TELEMMGLPICT000510672269_17969871092440_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg?impolicy=OG-Live",
+              "credit": "The Telegraph Business",
+              "article_url": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/07/1920x1080/skynews-money-blog-shopping_7297845.jpg?20260715062840",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK economy unexpectedly flatlines with no growth recorded in October",
+              "url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592",
+              "published": "2026-12-11T06:20:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK economy stalls in October but overall growth robust",
+              "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T10:07:51+00:00"
+            },
+            {
+              "name": "The Telegraph Business",
+              "lean": "lean_right",
+              "region": "UK",
+              "title": "FTSE slumps as economy flatlines",
+              "url": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/",
+              "published": "2026-12-11T12:30:48+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.mktw.net/im-86144657?width=1280",
+        "credit": "MarketWatch",
+        "article_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "Israel's new prime minister, Gadi Eisenkot, took office as Benjamin Netanyahu moved into opposition and urged protests, while President Trump announced holiday ceasefires in Ukraine on a day of deadly strikes and a car bombing in Kyiv. Xi Jinping confirmed he will attend next week's G20 summit in Miami amid trade friction, Congo's Ebola outbreak passed 13,000 confirmed cases, and EU leaders again delayed agreement on the bloc's next budget.",
+      "intro_narration": "In world news: Israel's new prime minister takes office, Washington and Moscow announce holiday ceasefires in Ukraine, deadly strikes hit Ukrainian cities, and Xi Jinping heads to Miami for the G20.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Gadi Eisenkot takes office as Israel's prime minister, replacing Benjamin Netanyahu",
+          "summary": "Israel's parliament, the Knesset, approved a new government led by former military chief Gadi Eisenkot on Thursday, ending Benjamin Netanyahu's tenure as prime minister. Eisenkot, 66, leads a coalition that includes liberal, conservative and ultra-Orthodox parties and relied on votes from Arab Israelis; the New York Post reported it did not win an absolute majority. On his first full day on Friday, Eisenkot pledged to ease divisions, repair relations abroad and expand the military and reservist ranks, and met Netanyahu, now opposition leader, who has urged protests to oust the new government. President Trump said 'it was time' and invited Eisenkot to the White House.",
+          "key_facts": [
+            "The Knesset approved Eisenkot's government on Thursday, December 10.",
+            "Eisenkot is a former Israeli military chief; Netanyahu becomes opposition leader.",
+            "President Trump congratulated Eisenkot and invited him to the White House.",
+            "Netanyahu has vowed to fight on against the new government.",
+            "The new defense minister said he would restore administrative detention as a tool against extremist settlers in the West Bank."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The new government says it will change the country's course, ease internal divisions, repair Israel's international standing and strengthen the military, and is lining up a state inquiry into the October 7 security failures.",
+              "held_by": "Prime Minister Gadi Eisenkot and his coalition"
+            },
+            {
+              "viewpoint": "Netanyahu and his supporters reject the new government, with Netanyahu calling for protests to bring it down; supporters such as US Senator John Fetterman say history will vindicate his war against Hamas and Hezbollah.",
+              "held_by": "Benjamin Netanyahu and his supporters"
+            },
+            {
+              "viewpoint": "The change of leadership is an opportunity to reset US-Israel ties, with Trump saying 'it was time' and calling Eisenkot 'excellent'.",
+              "held_by": "President Donald Trump"
+            }
+          ],
+          "framing_note": "HuffPost describes Netanyahu as a 'longtime far-right leader' and highlights a possible October 7 reckoning, while the New York Post calls the coalition 'oddball' and Fox News focuses on Trump's reaction and signals from Hamas and the Palestinian Authority. The NYT and France 24 emphasize the coalition's fragility and settler-violence policy, and the WSJ highlights Netanyahu's legal exposure, including corruption trials and an international warrant.",
+          "unknowns": [
+            "Whether the ideologically mixed coalition can hold together.",
+            "The timing of Eisenkot's White House visit.",
+            "What happens to Netanyahu's corruption trials and whether a state inquiry into October 7 will go ahead."
+          ],
+          "why_it_matters": "A change of leadership in Israel could shift its policies on Gaza, the West Bank, Iran and its relationship with the United States.",
+          "narration": "Israel has a new prime minister. Parliament on Thursday approved a government led by Gadi Eisenkot, a sixty-six-year-old former military chief, ending Benjamin Netanyahu's time in office. Eisenkot's coalition joins liberals, conservatives, ultra-Orthodox parties and Arab Israelis. On his first full day, he pledged to ease divisions, repair ties abroad and expand the army and its reserves. Netanyahu, now opposition leader, has vowed to fight on and urged protests against the new government. President Trump said it was time, and invited Eisenkot to the White House. The shift could reshape Israeli policy on Gaza, the West Bank and ties with Washington.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Israel",
+          "photo_query": "Jerusalem city skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-13732326?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343678133959-e1797018656172.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 6,
+            "center": 13,
+            "right": 6
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T11:40:39+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+              "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-10T22:12:55+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office",
+              "url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
+              "published": "2026-12-11T17:00:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
+              "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732?mod=rss_worldnews",
+              "published": "2026-12-11T00:03:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "The Man Who Unseated Israel’s Longest-Serving Leader",
+              "url": "https://www.wsj.com/world/middle-east/the-man-who-unseated-israels-longest-serving-leader-28f7f1ca?mod=rss_worldnews",
+              "published": "2026-12-10T21:18:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Fetterman after Eisenkot victory: 'My support for Israel is unbreakable'",
+              "url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
+              "published": "2026-12-11T20:12:16+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump: 'It was time' for Netanyahu ouster",
+              "url": "https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/",
+              "published": "2026-12-11T13:34:44+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu is out, but Israel’s tension with Washington is far from over.",
+              "url": "https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/",
+              "published": "2026-12-11T11:00:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu ousted as Eisenkot confirmed as Israel's prime minister",
+              "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+              "published": "2026-12-10T20:41:29+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+              "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "published": "2026-12-11T18:02:58+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+              "url": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next",
+              "published": "2026-12-11T16:58:28+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+              "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+              "published": "2026-12-11T12:14:30+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+              "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+              "published": "2026-12-11T19:06:06+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+              "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+              "published": "2026-12-11T05:01:08+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Netanyahu May Face October 7 Reckoning As Eisenkot Lines Up State Probe",
+              "url": "https://www.huffpost.com/entry/netanyahu-face-october-7-reckoning-eisenkot-state-probe_n_6b1b7989e4b0043a1fe538bc",
+              "published": "2026-12-11T04:22:32+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Gadi Eisenkot Is Officially Israel's New Prime Minister",
+              "url": "https://www.huffpost.com/entry/gadi-eisenkot-israel-new-prime-minister_n_6b1b09e9e4b0043a1fe4be3c",
+              "published": "2026-12-10T20:28:55+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Can Gadi Eisenkot deliver political change in Israel?",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+              "published": "2026-12-11T20:31:19+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump renders verdict on Netanyahu exit",
+              "url": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+              "published": "2026-12-11T20:21:21+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+              "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+              "published": "2026-12-10T20:15:51+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "World leaders welcome Eisenkot government as Israeli political divisions persist",
+              "url": "https://nypost.com/2026/12/11/world-news/world-leaders-welcome-eisenkot-government-as-israeli-political-divisions-persist/",
+              "published": "2026-12-11T16:10:43+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "What happens to Netanyahu’s corruption charges after being ousted as Israel’s prime minister?",
+              "url": "https://nypost.com/2026/12/10/world-news/what-happens-to-netanyahus-corruption-charges/",
+              "published": "2026-12-11T00:18:47+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "How Gadi Eisenkot will change Israel’s stance on Iran, the US and Gaza after Benjamin Netanyahu’s ouster",
+              "url": "https://nypost.com/2026/12/10/world-news/how-gadi-eisenkot-will-change-israels-stance-on-iran-the-us-and-gaza/",
+              "published": "2026-12-10T20:38:53+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu ousted as Israel’s prime minister after Gadi Eisenkot assembles oddball coalition",
+              "url": "https://nypost.com/2026/12/10/world-news/gadi-eisenkot-elected-new-israeli-pm-as-strange-bedfellows-boot-netanyahu/",
+              "published": "2026-12-10T20:18:52+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Trump invites new Israel PM Eisenkot to White House",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+              "published": "2026-12-11T18:17:55+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
+              "published": "2026-12-11T13:02:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Trump says Putin agreed to holiday ceasefires in Ukraine and a large prisoner exchange",
+          "summary": "President Trump said on Friday, after a phone call with Vladimir Putin, that Russia had agreed to a pair of holiday ceasefires in Ukraine and to an exchange of thousands of Russian and Ukrainian prisoners next week. The Kremlin also announced the ceasefire, and Ukraine's President Volodymyr Zelensky said he supports the pause. Putin said the call produced a commitment from Trump to free a Russian journalist arrested by the US Department of Homeland Security. US special envoy Kushner said 'considerable' work remains to end the war.",
+          "key_facts": [
+            "Trump announced the ceasefires after a call with Putin on Friday.",
+            "The two sides arranged a prisoner exchange involving thousands of people, set for next week.",
+            "Zelensky said he supports the pause in fighting.",
+            "US envoy Kushner said considerable work remains to end the war."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The ceasefires and prisoner swap are a concrete step produced by direct talks with Moscow as the administration seeks to restart peace negotiations.",
+              "held_by": "President Trump and his administration"
+            },
+            {
+              "viewpoint": "The call also secured a US commitment to free a Russian journalist detained in the United States.",
+              "held_by": "President Putin"
+            },
+            {
+              "viewpoint": "Kyiv backs the pause in fighting.",
+              "held_by": "President Zelensky"
+            }
+          ],
+          "framing_note": "The WSJ and NYT lead on the ceasefire announcement, with the NYT adding Zelensky's support, while the South China Morning Post includes Putin's claim about the Russian journalist and Al Jazeera foregrounds Kushner's caution that much work remains.",
+          "unknowns": [
+            "The exact dates and terms of the ceasefires; the WSJ links the pause to Russia's Christmas.",
+            "Whether the US will release the Russian journalist as Putin said.",
+            "How the ceasefires would be monitored."
+          ],
+          "why_it_matters": "A pause and prisoner exchange could bring brief relief to soldiers, civilians and detainees' families, and may signal whether wider peace talks can restart.",
+          "narration": "President Trump says Russia's Vladimir Putin has agreed to two holiday ceasefires in Ukraine. Trump made the announcement on Friday after a phone call with Putin. He said the two sides had also arranged an exchange of thousands of prisoners next week. Ukraine's President Volodymyr Zelensky said he supports the pause in fighting. Putin said the call also brought a promise from Trump to free a Russian journalist held by the American Department of Homeland Security. The US special envoy, Kushner, cautioned that considerable work remains to end the war. For many families, the swap could mean the return of captives.",
+          "key_figure": "2",
+          "key_figure_label": "holiday ceasefires agreed",
+          "location": "Ukraine",
+          "photo_query": "barbed wire field winter",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-93744785?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/12/068d95e8-8529-4072-8c00-f31c71963513_38351c10.jpg?itok=GS7UF91g&v=1797011077",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-93744785?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+              "url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+              "published": "2026-12-11T18:26:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+              "published": "2026-12-11T21:05:26+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+              "published": "2026-12-11T17:44:48+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+              "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
+              "published": "2026-12-11T19:25:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Strikes on buses in Zaporizhzhia and a car bomb in Kyiv kill dozens in Ukraine",
+          "summary": "Russian strikes on two buses in the southern Ukrainian city of Zaporizhzhia killed at least 25 people on Friday, Ukrainian officials said, part of attacks that killed at least 29 across Ukraine according to the BBC. The same day, a car bomb in Kyiv killed four people, including senior military figures; outlets variously describe the victims as three senior military figures, a commander or a top general. Ukrainian authorities suspect Russia, and the NYT reports it was the first such car bombing in the capital. President Zelensky called the bus strike 'absolutely insane, savage'.",
+          "key_facts": [
+            "At least 25 people were killed in strikes on two buses in Zaporizhzhia, according to Ukrainian officials.",
+            "A car bomb in Kyiv killed four people, including senior military personnel.",
+            "Zelensky described the bus strike as 'insane' and 'savage'.",
+            "The attacks took place on the same day holiday ceasefires were announced."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Russia deliberately struck civilian buses and is suspected of carrying out the Kyiv car bombing, which officials describe as a targeted attack on military leaders.",
+              "held_by": "President Zelensky and Ukrainian officials"
+            }
+          ],
+          "framing_note": "France 24 and the BBC lead with Zelensky's condemnation, the New York Post calls the car bombing a 'suspected terrorist attack', and the WSJ places it in the context of both Russian and Ukrainian intelligence services stepping up targeted assassinations; Fox News carries a first-person account from Ukrainian lawmaker Kira Rudik. No Russian response is included in the supplied coverage.",
+          "unknowns": [
+            "Who carried out the Kyiv car bombing has not been confirmed.",
+            "The identities and ranks of the officers killed vary between reports.",
+            "Russia's account of the Zaporizhzhia strikes was not reported."
+          ],
+          "why_it_matters": "The deaths and a new type of attack in the capital add pressure on any ceasefire and on security for Ukraine's civilians and military leadership.",
+          "narration": "Strikes on two buses in the southern Ukrainian city of Zaporizhzhia killed at least twenty-five people on Friday, Ukrainian officials said. Across Ukraine, attacks that day killed at least twenty-nine. President Zelensky called the bus strike insane and savage, and Ukraine blames Russia. Earlier, a car bomb in Kyiv killed four people, among them senior military officers. Ukrainian authorities suspect Russia, and reports describe it as the first such car bombing in the capital. The Wall Street Journal reports that both countries' intelligence services are stepping up targeted killings. Russia's response was not reported. The violence came on the same day holiday ceasefires were announced.",
+          "key_figure": "25",
+          "key_figure_label": "killed in bus strikes",
+          "location": "Zaporizhzhia",
+          "photo_query": "city bus stop winter",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-23602944?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/ukrainian-commander-among-four-killed-by-car-bomb-in-kyiv-7cabd40d?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/8101d060-f581-11f1-bdc4-79671445f994/w:1280/p:16x9/EN-20261211-160219-160534-CS-01.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T21:09:39+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T16:43:48+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Ukrainian Commander Among Four Killed by Car Bomb in Kyiv",
+              "url": "https://www.wsj.com/world/europe/ukrainian-commander-among-four-killed-by-car-bomb-in-kyiv-7cabd40d?mod=rss_worldnews",
+              "published": "2026-12-11T16:52:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+              "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+              "published": "2026-12-11T16:56:22+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+              "published": "2026-12-11T18:52:52+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+              "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
+              "published": "2026-12-11T20:36:30+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Top Ukrainian general killed in Kyiv car bombing in suspected terrorist attack",
+              "url": "https://nypost.com/2026/12/11/world-news/ukraine-capital-kyiv-rocked-by-deadly-car-explosion-mayor-says/",
+              "published": "2026-12-11T12:10:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Xi Jinping to attend G20 summit in Miami as US and China spar over trade",
+          "summary": "Chinese President Xi Jinping will attend the Group of 20 summit in Miami next week at President Trump's invitation and deliver an address on the global economy, China's Foreign Ministry said. It would be the fourth in-person meeting between Trump and Xi this year, after a phone call in which friction emerged, according to the WSJ. Trump has vowed to renew a US-China trade truce expiring January 10, along with large soybean purchases, while Chinese officials have not committed. US Trade Representative Jamieson Greer accused China and US allies of distorting global trade and defended tariffs.",
+          "key_facts": [
+            "Xi will attend and address the G20 summit in Miami next week.",
+            "It would be the fourth in-person Trump-Xi meeting this year.",
+            "The US-China trade truce expires on January 10.",
+            "Trump said his administration expedited visas for relatives to attend the funeral of a Chinese chef killed in New York.",
+            "Fox News reports Saudi Crown Prince Mohammed bin Salman will skip the summit amid Houthi attacks on the kingdom."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "China is the biggest contributor to structural trade imbalances through market-distorting policies, and US tariffs are a justified response.",
+              "held_by": "US Trade Representative Jamieson Greer"
+            },
+            {
+              "viewpoint": "Xi will use the summit to set out China's positions and proposals for promoting the global economy, while Beijing has not publicly committed to extending the truce.",
+              "held_by": "Chinese government"
+            }
+          ],
+          "framing_note": "Fox News emphasizes China's silence on Trump's truce pledge, the South China Morning Post highlights Greer's combative tone and a poll showing US voters favor engagement over confrontation, and the NYT and DW focus on Beijing's strategy of avoiding a fight while strengthening its position.",
+          "unknowns": [
+            "Whether the trade truce will be extended before January 10.",
+            "What specific agreements, if any, will come out of the Trump-Xi meeting."
+          ],
+          "why_it_matters": "The talks could affect tariffs, farm exports such as soybeans, and prices tied to trade between the world's two largest economies.",
+          "narration": "China's Xi Jinping will attend the Group of Twenty summit in Miami next week at President Trump's invitation, Beijing's foreign ministry said. It would be the fourth in-person meeting between the two leaders this year. Trade is at the center. A truce between the two countries expires on January tenth. Trump has promised to extend it, along with big soybean purchases, but Chinese officials have not committed. The US trade representative, Jamieson Greer, accused China and some American allies of distorting global trade and defended tariffs. Beijing says Xi will set out its vision for the global economy. The outcome could affect tariffs, farmers and prices.",
+          "key_figure": "Jan 10",
+          "key_figure_label": "US-China trade truce expiry",
+          "location": "Miami",
+          "photo_query": "Miami skyline waterfront",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-05354614?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/79989751_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-05354614?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 5,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week",
+              "url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews",
+              "published": "2026-12-11T05:17:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "China’s Xi to attend G20 in Miami",
+              "url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+              "published": "2026-12-11T12:50:43+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "What does China want to achieve at Trump's G20 summit?",
+              "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-11T13:29:00+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+              "published": "2026-12-11T20:54:21+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+              "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+              "published": "2026-12-11T07:48:07+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil",
+              "url": "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil",
+              "published": "2026-12-11T18:11:22+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
+              "url": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+              "published": "2026-12-11T19:39:46+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+              "published": "2026-12-11T18:59:20+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+              "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+              "published": "2026-12-11T03:23:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Congo's Ebola outbreak passes 13,000 confirmed cases",
+          "summary": "The Ebola outbreak in the Democratic Republic of Congo has reached 13,037 confirmed cases, according to Congo's Ministry of Health, as reported by the New York Post. Nearly half of those infected have died. The outbreak is described as the fastest-growing Ebola outbreak in history.",
+          "key_facts": [
+            "13,037 confirmed cases, according to Congo's Ministry of Health.",
+            "Nearly half of those infected have died.",
+            "It is described as the fastest-growing Ebola outbreak on record."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post covered the outbreak among the supplied articles; its report relies on Congo's Ministry of Health figures.",
+          "unknowns": [
+            "Where cases are concentrated and whether the virus has spread to neighboring countries.",
+            "The scale of the international response."
+          ],
+          "why_it_matters": "An outbreak of this size strains health systems in Congo and the region and could draw on international aid and public health resources.",
+          "narration": "The Ebola outbreak in the Democratic Republic of Congo has passed thirteen thousand confirmed cases. Congo's health ministry puts the total at thirteen thousand and thirty-seven. It says nearly half of those infected have died. The outbreak is described as the fastest-growing Ebola outbreak in history. The figures come from a single report citing the Congolese government. That report did not detail where cases are concentrated or how international agencies are responding. An outbreak on this scale puts heavy pressure on health services in Congo and on international aid, and raises concern among neighboring countries.",
+          "key_figure": "13,037",
+          "key_figure_label": "confirmed Ebola cases",
+          "location": "Democratic Republic of Congo",
+          "photo_query": "laboratory test tubes rack",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151802012.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151802012.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post World",
+            "article_url": "https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Congo’s historic Ebola outbreak tops 13,000 confirmed cases",
+              "url": "https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/",
+              "published": "2026-12-11T16:42:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "EU leaders again delay agreement on the bloc's next budget",
+          "summary": "Negotiations on the European Union's next budget have been pushed back again, after EU leaders had hoped to reach a deal before the end of the year, DW reported. Member states are split between seven net-paying 'frugal' countries that want to cut the budget's overall size and 17 'friends of cohesion' that say the cuts already proposed go too far, according to France 24. DW reports the delay raises questions over spending priorities and leaves future support for Ukraine in 'limbo'.",
+          "key_facts": [
+            "EU leaders had aimed to agree the next budget before year-end.",
+            "Negotiations have been postponed again.",
+            "Seven 'frugal' net payers want a smaller budget.",
+            "Seventeen 'friends of cohesion' countries say proposed cuts already go too far."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "As net contributors, they argue the overall size of the EU budget should be reduced.",
+              "held_by": "The seven 'frugal' member states"
+            },
+            {
+              "viewpoint": "The cuts currently on the table already go too far and would hurt cohesion spending.",
+              "held_by": "The 17 'friends of cohesion' member states"
+            }
+          ],
+          "framing_note": "DW frames the delay around its consequences for Ukraine support, while France 24 focuses on the split between the two blocs of member states.",
+          "unknowns": [
+            "When negotiations will resume and conclude.",
+            "How much funding for Ukraine the final budget will include."
+          ],
+          "why_it_matters": "The budget will set EU spending priorities for years, including regional funding and support for Ukraine.",
+          "narration": "European Union leaders have again postponed agreement on the bloc's next budget. They had hoped to strike a deal before the end of the year. The divide is sharp. Seven so-called frugal countries, which pay more into the budget than they get back, want to shrink its overall size. Seventeen countries calling themselves friends of cohesion say the cuts already proposed go too far. Germany's international broadcaster reports that the delay leaves future support for Ukraine in limbo. The final deal will shape how the European Union spends its money for years, from regional development to aid for Kyiv.",
+          "key_figure": "17",
+          "key_figure_label": "'friends of cohesion' states",
+          "location": "Brussels",
+          "photo_query": "European Union flags row",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/77117991_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/fb3d9b42-f4ba-11f1-87a3-f7e012e49acf/w:1280/p:16x9/PHOTO-DEBAT-EN-3.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/77117991_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+              "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-11T16:56:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+              "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+              "published": "2026-12-11T16:45:14+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "Nvidia chief executive Jensen Huang faced closed-door questioning from the House Intelligence Committee as the company cut his salary, flagged new risks and saw its stock fall. Security researchers and journalists reported exposed passport data and a widely exploited Windows flaw, while Anthropic raised its own estimate of catastrophic AI risk and Republicans split over a proposed data center moratorium.",
+      "intro_narration": "In tech and science: Nvidia's chief faces lawmakers, passport data exposed across six countries, a widely exploited Windows flaw, Anthropic's new risk rating, a data center dispute, and measles death reporting.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Nvidia CEO Jensen Huang tells House Intelligence Committee he showed 'poor judgment' about security",
+          "summary": "Nvidia chief executive Jensen Huang spent more than two hours in a closed-door House Intelligence Committee session on Thursday, saying his affair with a former tech executive was a personal mistake that reflected poor judgment about security. Before the hearing he outlined measures to remake Nvidia's chip business to prevent smuggling, and the company cut his salary to $1 and released a delayed filing saying 'additional matters may come to light.' Lawmakers from both parties said they remained unsatisfied, while Vice President Vance said the US can safeguard chip technology without 'destroying' Nvidia. Nvidia's share price has erased its gains since Huang's return to the company.",
+          "key_facts": [
+            "Huang appeared before the House Intelligence Committee in a closed, classified session on Thursday.",
+            "Nvidia cut Huang's salary to $1 and said in a delayed filing that additional matters may come to light.",
+            "Huang pledged new security measures to prevent chip smuggling.",
+            "The Justice Department and Commerce Department are investigating, according to Vice President Vance.",
+            "In a survey cited by The Hill, 47 percent said Huang should not have returned as CEO, versus 28 percent who said he should."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The affair and its aftermath amount to a serious national security lapse, and Huang's testimony did not provide enough clarity on the risks.",
+              "held_by": "Rep. Ami Bera (D-Calif.), Rep. Pat Fallon (R-Texas) and other House Intelligence Committee members"
+            },
+            {
+              "viewpoint": "The affair was a personal mistake that reflected poor judgment, for which Huang takes responsibility, and new measures will tighten security against smuggling.",
+              "held_by": "Jensen Huang and Nvidia"
+            },
+            {
+              "viewpoint": "Congress and federal agencies should investigate, but chip technology can be protected without destroying a leading US company.",
+              "held_by": "Vice President JD Vance, citing President Trump's approach"
+            }
+          ],
+          "framing_note": "The Hill focused on lawmakers' reactions, polling and Vance's comments, while the New York Times emphasized the stock decline, financial filings and implications for Europe's ties with the US and China. The Hill's excerpts name the former executive both as 'Alice Huang' and 'Alice Hung'; no right-leaning outlet in this set covered the story.",
+          "unknowns": [
+            "What classified matters Huang discussed with the committee.",
+            "Whether the federal investigations will lead to charges or penalties; Rep. Fallon said he did not know whether anything was criminal.",
+            "What 'additional matters' Nvidia's internal review may uncover.",
+            "The spelling of the former executive's name differs between excerpts."
+          ],
+          "why_it_matters": "The scrutiny could affect US chip export controls, Nvidia's share price and the investors and AI businesses that depend on the company.",
+          "narration": "Nvidia chief executive Jensen Huang answered questions from the House Intelligence Committee behind closed doors on Thursday. He told members his affair with a former tech executive was a personal mistake that reflected poor judgment about security. Before the session, he promised new measures to stop chip smuggling. Nvidia has cut his salary to one dollar and warned that more matters may come to light. Lawmakers from both parties said they were left unsatisfied, with one Democrat calling it a massive counterintelligence failure. Vice President Vance said America can protect chip technology without destroying the company. The case could shape chip export policy.",
+          "key_figure": "$1",
+          "key_figure_label": "Huang's new salary",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/beraami_031926gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/beraami_031926gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 7,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House Democrat: Nvidia hearing reveals 'massive counterintelligence failure'",
+              "url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+              "published": "2026-12-11T17:15:39+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "GOP rep: 'Every American should be concerned' about Huang's Nvidia scandal",
+              "url": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
+              "published": "2026-12-11T03:59:29+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House Intel members left unsatisfied as Huang changes up briefing tone",
+              "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
+              "published": "2026-12-11T00:00:34+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Lawmakers air concerns over AI, export controls heading into 2027: 4 takeaways",
+              "url": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+              "published": "2026-12-10T21:26:09+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Vance says US can safeguard chip technology without ‘destroying’ Nvidia",
+              "url": "https://thehill.com/policy/technology/6272930-vance-nvidia-chip-safety/",
+              "published": "2026-12-10T21:15:41+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Huang tells House Intelligence Committee he had 'poor judgment' about security",
+              "url": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/",
+              "published": "2026-12-10T19:06:36+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "About half say Huang should not have returned to Nvidia: Survey",
+              "url": "https://thehill.com/policy/technology/6272031-poll-nvidia-ceo-reinstatement/",
+              "published": "2026-12-10T16:56:12+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+              "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+              "published": "2026-12-10T22:39:27+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+              "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+              "published": "2026-12-10T23:03:46+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+              "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+              "published": "2026-12-10T16:44:48+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+              "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+              "published": "2026-12-11T01:27:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Researcher says flaws in six countries' immigration systems exposed millions of passports",
+          "summary": "Security researcher Eaton Zveare says he found flaws in the immigration systems of six countries that allowed him to access millions of passports and visas. Passports that appear to belong to Prince Harry, Meghan Markle, Angelina Jolie and former prime ministers were among the data exposed, according to reports. Ars Technica reported that the data of world leaders, government officials, top executives and celebrities was exposed through flaws in border systems.",
+          "key_facts": [
+            "Eaton Zveare says he found flaws in six countries' immigration systems.",
+            "The flaws allowed access to millions of passports and visas, according to the researcher.",
+            "Documents appearing to belong to high-profile figures were posted or exposed."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC describes Zveare as a security researcher and 'ethical hacker' and links the case to AI changing cybersecurity, while Fox News refers to 'a hacker' who posted celebrity passports and invites readers to weigh in on personal data safety. Ars Technica emphasizes the exposure of world leaders' data through border-system weaknesses.",
+          "unknowns": [
+            "Which six countries' systems were affected.",
+            "Whether the flaws have been fixed.",
+            "Whether anyone other than the researcher accessed the data."
+          ],
+          "why_it_matters": "Weaknesses in border systems could put the identity documents of millions of ordinary travelers at risk, not only those of public figures.",
+          "narration": "A security researcher says he found flaws in the immigration systems of six countries. Eaton Zveare says the weaknesses let him reach millions of passports and visas. Documents that appear to belong to Prince Harry, Meghan Markle, Angelina Jolie and former prime ministers were among those exposed, according to reports. The BBC describes him as an ethical hacker who looks for weaknesses before criminals can. Fox News referred to him as a hacker who posted the documents. Which countries were affected has not been made clear. The case raises questions about how governments protect the travel records of millions of people.",
+          "key_figure": "6",
+          "key_figure_label": "countries' systems affected",
+          "location": "Global",
+          "photo_query": "passport at airport border",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/07/passport-and-visa-travel-picture.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/what-do-you-think-celebrity-passport-hack-is-personal-info-safe",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T20:56:01+00:00"
+            },
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+              "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T16:21:44+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The passport data of world leaders was exposed by flaws in border systems",
+              "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+              "published": "2026-12-11T11:00:59+00:00"
+            },
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "WEIGH IN: After celebrity passport hack, is your personal info safe?",
+              "url": "https://www.foxnews.com/tech/what-do-you-think-celebrity-passport-hack-is-personal-info-safe",
+              "published": "2026-12-11T15:04:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Critical Windows vulnerability under widespread exploitation, report says",
+          "summary": "A critical vulnerability in Microsoft Windows is being exploited on a mass scale by many different hackers, Ars Technica reported on Wednesday. Thousands of organizations have already been hit by exploits known as NemesIIS, and many may not know they have been compromised, according to the report.",
+          "key_facts": [
+            "A critical Windows vulnerability is being actively exploited.",
+            "Thousands of organizations have been hit by NemesIIS exploits, Ars Technica reports.",
+            "Many affected organizations may be unaware of the compromise."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered the vulnerability in this set, describing the activity as a 'hacker free-for-all.'",
+          "unknowns": [
+            "The exact number of organizations affected.",
+            "Who is behind the attacks and what data has been taken.",
+            "Whether a fix is available and how widely it has been applied."
+          ],
+          "why_it_matters": "Because Windows is widely used by businesses and public bodies, compromised systems could expose data and services that ordinary people rely on.",
+          "narration": "Attackers are widely exploiting a critical flaw in Microsoft Windows, according to the technology site Ars Technica. The site reports that thousands of organizations have already been hit by the attacks. It describes the activity as a free-for-all, with many different hackers taking part at once. Many victims may not yet know their systems were compromised. The report does not say who is behind the attacks, what has been taken, or which sectors are most affected. Because Windows runs on computers in businesses and public offices around the world, organizations may need to check and update their systems quickly.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "server room network cables",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+              "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+              "published": "2026-12-10T21:02:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Anthropic raises its assessment of catastrophic risk from automated AI research",
+          "summary": "Anthropic said Thursday it had raised its risk rating for automated AI research and development from 'low' to 'uncertain' after internally deploying a new model, saying it can no longer confidently rate the risk as low. The announcement came the same week Time magazine named Anthropic chief executive Dario Amodei its 2026 person of the year, citing his role in accelerating AI development and his advocacy for safeguards.",
+          "key_facts": [
+            "Anthropic moved its automated AI research and development risk rating from 'low' to 'uncertain.'",
+            "The change followed internal deployment of a new model.",
+            "Time named Anthropic CEO Dario Amodei its 2026 person of the year."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered the risk assessment in this set, reporting it largely in the company's own terms.",
+          "unknowns": [
+            "Which new model prompted the change and what it demonstrated.",
+            "What additional safeguards, if any, Anthropic will adopt."
+          ],
+          "why_it_matters": "A leading AI developer's own risk rating may inform how regulators and other companies approach oversight of advanced AI systems.",
+          "narration": "Anthropic has raised its own estimate of how risky automated AI research could become. The company said on Thursday that after deploying a new model internally, it could no longer confidently rate the risk of catastrophic outcomes from automated research and development as low. It moved that rating from low to uncertain. The change came in the same week Time magazine named Anthropic's chief executive, Dario Amodei, its person of the year, citing his role in speeding up AI development and his calls for safeguards. Assessments like this one feed into debates over how developers and governments should manage AI risks.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "AI data center servers",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/anthropic_homepage_02262026_AP26300045777402-2.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/anthropic_homepage_02262026_AP26300045777402-2.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Anthropic raises assessment of catastrophic AI risk",
+              "url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+              "published": "2026-12-11T17:18:13+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Anthropic CEO named Time person of the year",
+              "url": "https://thehill.com/homenews/media/6271594-time-person-of-year-dario-amodei-anthropic/",
+              "published": "2026-12-10T15:45:03+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Republican senators push back on Hawley's data center moratorium bill",
+          "summary": "Some congressional Republicans criticized Sen. Josh Hawley's recently announced bill for a data center moratorium, warning it would hurt US industry. Sen. Mike Rounds, co-chair of the Senate Artificial Intelligence Caucus, said at The Hill's AI in America Summit on Thursday that he does not like the idea of a moratorium. Lawmakers from both parties at the event signaled that concerns over data centers, chip export controls and Nvidia will persist into 2027.",
+          "key_facts": [
+            "Sen. Josh Hawley has introduced a data center moratorium bill.",
+            "Sen. Mike Rounds said he does not like the idea of a moratorium.",
+            "Lawmakers from both parties expect data center concerns to continue into 2027."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A moratorium would hurt US industry and is the wrong approach.",
+              "held_by": "Sen. Mike Rounds and other Republican critics"
+            },
+            {
+              "viewpoint": "Concerns about data centers are serious enough to justify a moratorium.",
+              "held_by": "Sen. Josh Hawley, the bill's sponsor"
+            }
+          ],
+          "framing_note": "Only The Hill covered the debate in this set, centering on critics speaking at its own summit; the excerpts do not detail Hawley's arguments for the bill.",
+          "unknowns": [
+            "The bill's specific provisions and scope.",
+            "How much support it has in Congress."
+          ],
+          "why_it_matters": "The outcome could affect where AI data centers are built, local communities near them and the pace of US AI investment.",
+          "narration": "Senator Josh Hawley's proposal for a moratorium on data centers is meeting resistance from some fellow Republicans. Speaking at a technology summit hosted by The Hill on Thursday, Senator Mike Rounds, who co-chairs the Senate Artificial Intelligence Caucus, said he does not like the idea of a moratorium. Republican critics warn the bill would hurt American industry. Hawley, the bill's sponsor, backs a pause, though the coverage does not detail his arguments. Lawmakers from both parties signaled that worries over data centers and chip exports will continue next year. The debate could affect where and how quickly AI infrastructure is built.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "data center building exterior",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/ai_in_america_121026gn006_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/ai_in_america_121026gn006_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Lawmakers air concerns over AI, export controls heading into 2027: 4 takeaways",
+              "url": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+              "published": "2026-12-10T21:26:09+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "GOP lawmakers signal opposition to Hawley's data center moratorium bill",
+              "url": "https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/",
+              "published": "2026-12-10T17:18:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "CDC reports all measles deaths after states adopt shared definition",
+          "summary": "The Centers for Disease Control and Prevention is now reporting all measles deaths, Ars Technica reported, after state epidemiologists this week announced a unified definition for measles deaths. Ars Technica reports that some deaths had previously been deleted from the data under Robert F. Kennedy Jr.",
+          "key_facts": [
+            "State epidemiologists announced a unified definition for measles deaths this week.",
+            "The CDC is now reporting all measles deaths, according to Ars Technica."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered the story in this set; its account that RFK Jr. deleted deaths from the data is not accompanied by a response from federal health officials in the excerpt.",
+          "unknowns": [
+            "How many deaths had been removed from the data and why.",
+            "The response from federal health officials to Ars Technica's account."
+          ],
+          "why_it_matters": "Consistent death counts help health officials, doctors and parents judge the severity of measles outbreaks.",
+          "narration": "The Centers for Disease Control and Prevention is now reporting all measles deaths, according to the science and technology site Ars Technica. This week, state epidemiologists announced a single, shared definition of what counts as a death from measles. Ars Technica reports that the change follows the earlier removal of some deaths from federal data under Robert F. Kennedy Junior. The coverage does not include a response from federal health officials, and it is not clear how many deaths were affected. Consistent counting matters because health officials, doctors and parents rely on these figures to judge how serious outbreaks are.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "vaccine vial and syringe",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+              "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+              "published": "2026-12-11T19:49:32+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/beraami_031926gn01_w.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "World Sport",
+      "short_title": "Sport",
+      "overview": "The draw for the 2027 Women's World Cup in Brazil set the groups, while The Athletic reported that Netflix outbid Fox and Univision for World Cup TV rights at around $3.75bn. In England, the High Court threw out more than 500 rugby head-injury claims, Manchester City's former auditor came under regulatory investigation, Cardiff prepared for Tyson Fury against Anthony Joshua, and Sindarov won the World Chess Championship.",
+      "intro_narration": "In world sport: the Women's World Cup groups are drawn, Netflix wins World Cup rights, rugby concussion claims are dismissed, Manchester City's auditor is investigated, Fury meets Joshua, and chess has a new champion.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Groups drawn for 2027 Women's World Cup in Brazil",
+          "summary": "The groups for the 2027 Women's World Cup in Brazil were drawn on 11 December. England are in Group B with Denmark, Colombia and Morocco. The United States are in Group H with Sweden, the Republic of Ireland and the Philippines. Holders Spain will play debutants Malawi, hosts Brazil face North Korea and Germany meet Norway.",
+          "key_facts": [
+            "The 2027 Women's World Cup will be held in Brazil.",
+            "England are in Group B with Denmark, Colombia and Morocco.",
+            "The USA are in Group H with Sweden, Republic of Ireland and the Philippines.",
+            "Holders Spain were drawn against debutants Malawi."
+          ],
+          "perspectives": [],
+          "framing_note": "UK outlets BBC Sport and Sky Sports focused on England's group, Sky also highlighting Ireland. US outlets CBS Sports and The Athletic focused on the USWNT, and The Athletic separately asked whether FIFA followed its own draw rules. DW gave a broader international overview.",
+          "unknowns": [
+            "Whether FIFA followed its own rules in the draw, a question raised by The Athletic; no FIFA response appears in the excerpts.",
+            "Whether Group A will include a European team, which depends on Austria's playoff against El Salvador."
+          ],
+          "why_it_matters": "The draw shapes travel, broadcast scheduling and preparation for teams and fans ahead of the tournament in Brazil.",
+          "narration": "The groups are set for the twenty twenty-seven Women's World Cup in Brazil. England will face Denmark, Colombia and Morocco in Group B. The United States drew Sweden, the Republic of Ireland and the Philippines in Group H. Holders Spain meet debutants Malawi. Hosts Brazil play North Korea, and Germany face Norway. The Athletic questioned whether FIFA followed its own draw rules. It noted that Group A could have no European team if Austria lose a playoff to El Salvador. The draw sets travel and preparation plans for teams and fans.",
+          "key_figure": "2027",
+          "key_figure_label": "Women's World Cup year",
+          "location": "Brazil",
+          "photo_query": "women's football match stadium",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/854c/live/b6bcd050-f58c-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-football-womens-world-cup_7427663.jpg?20261208095801&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/11/bda34baa-5388-42bf-9883-295b9dc148c1/thumbnail/1200x675/e3b28a5b75a59b7e26fad70dd2e86627/emma-hayes-uswnt.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/soccer/news/way-too-early-womens-world-cup-scouting-report-what-uswnt-can-expect-from-ireland-philippines-sweden/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/854c/live/b6bcd050-f58c-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "England drawn with Colombia for 2027 Women's World Cup",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T17:44:45+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA",
+              "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+              "published": "2026-12-11T18:00:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Way too early Women's World Cup scouting report: What USWNT can expect from Ireland, Philippines, Sweden",
+              "url": "https://www.cbssports.com/soccer/news/way-too-early-womens-world-cup-scouting-report-what-uswnt-can-expect-from-ireland-philippines-sweden/",
+              "published": "2026-12-11T21:06:52+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Women’s World Cup 2027 draw live updates: USWNT to face Sweden, Ireland, Philippines in Group H",
+              "url": "https://www.nytimes.com/athletic/live-blogs/womens-world-cup-2027-draw-live-updates/ZLEJbXGqvuMr/",
+              "published": "2026-12-11T21:16:55+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Did FIFA break its own rules in drawing groups for the Women's World Cup?",
+              "url": "https://www.nytimes.com/athletic/7856210/2026/12/11/fifa-womens-world-cup-group-rules/",
+              "published": "2026-12-11T21:03:26+00:00"
+            },
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+              "url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-11T18:36:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Netflix to pay FIFA about $3.75bn for World Cup TV rights, report says",
+          "summary": "The Athletic reports that Netflix will pay FIFA in the region of $3.75 billion for World Cup television rights. The bid was about $700 million more than the offer from Fox and Univision, according to the report. The excerpt does not specify which territories or tournaments the deal covers.",
+          "key_facts": [
+            "Netflix will pay FIFA around $3.75 billion for World Cup TV rights, The Athletic reports.",
+            "The bid was about $700 million higher than the Fox and Univision offer."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Athletic reported the deal among the supplied articles. Its headline frames the result as money deciding the outcome.",
+          "unknowns": [
+            "Which territories and tournaments the rights cover.",
+            "Whether FIFA or Netflix has confirmed the figure."
+          ],
+          "why_it_matters": "The deal could change where and how viewers watch the World Cup, including whether a streaming subscription is needed.",
+          "narration": "Netflix has outbid traditional broadcasters for World Cup television rights, according to The Athletic. The outlet reports that the streaming company will pay FIFA around three point seven five billion dollars. That is roughly seven hundred million dollars more than Fox and Univision offered. The Athletic was the only outlet in this set to report the deal. The report does not say which territories or tournaments the rights cover. If confirmed, the deal could change where and how viewers watch football's biggest tournament, and whether they need a subscription to do so.",
+          "key_figure": "$3.75bn",
+          "key_figure_label": "reported Netflix rights fee",
+          "location": null,
+          "photo_query": "television remote streaming screen",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11153046/GettyImages-2286936524-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7856196/2026/12/11/netflix-fox-fifa-world-cup-2030-tv-rights/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11153046/GettyImages-2286936524-scaled.jpg",
+            "credit": "The Athletic",
+            "article_url": "https://www.nytimes.com/athletic/7856196/2026/12/11/netflix-fox-fifa-world-cup-2030-tv-rights/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Money wins! Netflix blew away Fox on only scoreboard that mattered with World Cup TV rights",
+              "url": "https://www.nytimes.com/athletic/7856196/2026/12/11/netflix-fox-fifa-world-cup-2030-tv-rights/",
+              "published": "2026-12-11T21:03:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "High Court dismisses more than 500 rugby head-injury claims",
+          "summary": "More than 500 claims brought by former players against rugby's governing bodies were thrown out by the High Court on 11 December, before reaching trial. The players alleged they had suffered brain injuries during their careers and sought compensation. The BBC described the case as landmark.",
+          "key_facts": [
+            "More than 500 claims were dismissed.",
+            "The claims were brought against rugby's governing bodies by former players.",
+            "The claimants alleged brain injuries suffered during their careers.",
+            "The claims were thrown out before a trial."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage by BBC Sport and Sky Sports is consistent. The BBC refers to head-injury claims in a landmark case, while Sky uses the term concussion claims. Neither excerpt includes the court's reasoning or responses from the parties.",
+          "unknowns": [
+            "The court's reasons for dismissing the claims.",
+            "Whether any claims remain or whether the claimants will appeal.",
+            "How the governing bodies and the claimants have responded."
+          ],
+          "why_it_matters": "The ruling could affect how sports bodies are held liable for head injuries and how similar cases are brought in future.",
+          "narration": "The High Court has dismissed more than five hundred claims brought by former rugby players against the sport's governing bodies. The players alleged that they suffered brain injuries during their careers, and they sought compensation. The claims were thrown out before reaching trial, in what the BBC calls a landmark case. Sky Sports and the BBC reported the ruling in similar terms. The reports do not set out the court's reasoning, or whether the players will appeal. The outcome could shape how sports bodies are held responsible for head injuries.",
+          "key_figure": "500+",
+          "key_figure_label": "claims thrown out",
+          "location": "UK",
+          "photo_query": "rugby ball on grass",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/db17/live/dfeafec0-f573-11f1-9d6e-911d62292df9.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-twickenham-stadium_7430472.jpg?20261211124905&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/rugby-union/news/12040/13622674/high-court-dismisses-more-than-500-concussion-claims-by-ex-players-against-rugbys-governing-bodies",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/db17/live/dfeafec0-f573-11f1-9d6e-911d62292df9.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Hundreds of head-injury claims thrown out of landmark rugby court case",
+              "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T12:58:42+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "High court dismisses more than 500 rugby concussion claims by ex-players",
+              "url": "https://www.skysports.com/rugby-union/news/12040/13622674/high-court-dismisses-more-than-500-concussion-claims-by-ex-players-against-rugbys-governing-bodies",
+              "published": "2026-12-11T12:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Regulator investigates Manchester City's former auditor",
+          "summary": "A financial regulator is investigating the auditor of Manchester City's accounts for the period in which the club was found to have breached Premier League financial rules, BBC Sport reported on 11 December. City are appealing against the findings on profit and sustainability rules. BBC Sport has examined possible points deductions, citing figures of 207, 77 and 42 points if the appeal fails.",
+          "key_facts": [
+            "The auditor of Manchester City's accounts is under investigation by a financial regulator.",
+            "The investigation covers the period in which City were found to have breached Premier League rules.",
+            "City are appealing against the findings."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The club breached the league's profit and sustainability rules and could face sanctions.",
+              "held_by": "Premier League, according to the findings reported by the BBC"
+            },
+            {
+              "viewpoint": "The findings should be overturned on appeal.",
+              "held_by": "Manchester City"
+            }
+          ],
+          "framing_note": "Only BBC Sport covered the auditor investigation and the possible deductions. Its points-deduction piece frames the figures as possible outcomes rather than expected ones.",
+          "unknowns": [
+            "The scope and likely timing of the regulator's investigation.",
+            "The outcome of City's appeal and any sanction that follows."
+          ],
+          "why_it_matters": "The case could reshape the Premier League table and test how English football enforces its financial rules.",
+          "narration": "A financial regulator is investigating the firm that audited Manchester City's accounts, the BBC reports. The inquiry covers the period in which the club was found to have breached Premier League financial rules. City are appealing against those findings, which relate to profit and sustainability rules. If the appeal fails, the club could face a points deduction. The BBC has examined scenarios of forty-two, seventy-seven and two hundred and seven points. The appeal remains unresolved. The outcome could reshape the league table and test how English football enforces its rules.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Manchester",
+          "photo_query": "football stadium empty seats",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3adb/live/ac030b10-f48e-11f1-95e4-7551c3b45a6e.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3adb/live/ac030b10-f48e-11f1-95e4-7551c3b45a6e.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T09:48:36+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City auditor investigated by finance regulator",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T20:17:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Tyson Fury and Anthony Joshua meet in Cardiff heavyweight fight",
+          "summary": "Tyson Fury and Anthony Joshua are meeting in Cardiff in a fight billed as British boxing's biggest in a generation. BBC Sport describes it as a WBA 'super' heavyweight world-title fight, while The Athletic refers to both men as former heavyweight champions. Most reports place the fight on Saturday, though one CBS Sports preview lists it as Friday 11 December. CBS says the fight is being shown on Netflix.",
+          "key_facts": [
+            "Tyson Fury and Anthony Joshua are meeting in Cardiff.",
+            "The fight is billed as British boxing's biggest in a generation.",
+            "Crowds were arriving in Cardiff on 11 December."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport emphasised history, legacy and the future of boxing, while CBS Sports focused heavily on betting odds and sportsbook promotions. The Athletic and Sky Sports ran live coverage. Outlets differ on the fight's status, with the BBC describing a title fight and The Athletic calling both men former champions.",
+          "unknowns": [
+            "The fight date as reported: most outlets say Saturday, while one CBS Sports preview says Friday 11 December.",
+            "The result."
+          ],
+          "why_it_matters": "The fight is drawing large crowds and travel demand in Cardiff and significant betting activity, and the BBC says it offers insight into boxing's commercial future.",
+          "narration": "Tyson Fury and Anthony Joshua are meeting in Cardiff in a fight billed as British boxing's biggest in a generation. The BBC describes it as a World Boxing Association super heavyweight title fight, while The Athletic refers to both men as former champions. Reports differ on timing. Most say Saturday, but one CBS Sports preview lists Friday. Crowds have been arriving in the Welsh capital, and CBS says the fight is on Netflix. The event is drawing heavy betting promotion, and the BBC says it offers clues to boxing's future.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cardiff",
+          "photo_query": "boxing ring under lights",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-tyson-fury-anthony-joshua_7430665.jpg?20261211184809&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/thumbnail/1200x675/b2a16b37f0f76c2be93bb8be978e0128/betmgm-promo-code-september-2026.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 11,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T06:42:27+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury v Joshua - heavyweight title fight predictions",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-10T15:41:39+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "When the world stopped for Cardiff's first Battle of Britain",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T08:47:39+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "What Fury-AJ superfight tells us about future of boxing",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T00:00:15+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+              "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T20:05:04+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Will Fury v Joshua be defining fight of their careers?",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/c3wyv7e84489o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T06:13:04+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury vs Joshua LIVE! Ringwalk times released",
+              "url": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+              "published": "2026-12-11T18:35:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Spurs vs. Celtics NBA Cup Final, Fury vs. Joshua",
+              "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/",
+              "published": "2026-12-11T20:40:03+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Tyson Fury vs. Anthony Joshua betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks",
+              "url": "https://www.cbssports.com/betting/news/tyson-fury-vs-anthony-joshua-betting-promos-nearly-4000-in-bonuses-betting-apps-sportsbooks/",
+              "published": "2026-12-11T20:37:36+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "How, where to bet on Tyson Fury vs. Anthony Joshua: Top betting apps, get almost $4,000 in sportsbook promos",
+              "url": "https://www.cbssports.com/betting/news/how-where-to-bet-on-tyson-fury-vs-anthony-joshua-top-betting-apps-almost-4000-in-sportsbook-promos/",
+              "published": "2026-12-11T20:36:14+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Tyson Fury vs. Anthony Joshua odds, prediction, time: Boxing picks for Dec. 11 fight card via top expert",
+              "url": "https://www.cbssports.com/betting/news/tyson-fury-anthony-joshua-odds-prediction-time-december-11-2026-fight-card-picks-bets/",
+              "published": "2026-12-11T20:12:25+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fury vs Joshua live updates: Fight results, main event predictions and ring walk times",
+              "url": "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/",
+              "published": "2026-12-11T21:17:37+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "Sindarov wins World Chess Championship",
+          "summary": "Sindarov of Uzbekistan has won the World Chess Championship, DW reported on 11 December. A draw in the 13th game was enough to clinch the title. According to DW, Sindarov now aims to climb the world chess rankings.",
+          "key_facts": [
+            "Sindarov, an Uzbek player, won the World Chess Championship.",
+            "The title was clinched with a draw in the 13th game."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW covered the result among the supplied articles. It described the deciding draw as hard-fought.",
+          "unknowns": [
+            "The opponent and the final score are not given in the excerpt."
+          ],
+          "why_it_matters": "The world title is the top individual prize in chess, and a new champion can raise interest in the game and in national chess programmes.",
+          "narration": "Sindarov of Uzbekistan has won the World Chess Championship, Deutsche Welle reports. A hard-fought draw in the thirteenth game was enough to clinch the title. According to the report, the new champion now aims to climb the world chess rankings. The report does not name the opponent or give the final score. Deutsche Welle was the only outlet in this set to cover the result. The world title is the top individual prize in chess. A new champion can lift interest in the game and in national chess programmes.",
+          "key_figure": "13",
+          "key_figure_label": "deciding game number",
+          "location": null,
+          "photo_query": "chess pieces on board",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80100435_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80100435_6.jpg",
+            "credit": "DW Sports",
+            "article_url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "Sindarov wins World Chess Championship",
+              "url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-11T14:55:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/854c/live/b6bcd050-f58c-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 405,
+    "failed_sources": {
+      "France 24 Sport": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/sport/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "skipped_topics": {}
+  }
+}
