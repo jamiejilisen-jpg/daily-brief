@@ -19,6 +19,7 @@ import argparse
 import json
 import os
 import sys
+import threading
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -32,11 +33,59 @@ from fetch import Article, fetch_all
 from sources import LANGUAGES, REGIONS, SOURCES, TOPIC_TITLES, TOPICS, lean_bucket, region_of
 
 MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-opus-5-5")
+# Writing the briefing is the hard part; translating finished text is not, so it runs on
+# a much cheaper model and falls back to MODEL if that one declines or fails.
+DRAFT_EFFORT = os.environ.get("DAILY_BRIEF_EFFORT", "medium")
+TRANSLATE_MODEL = os.environ.get("DAILY_BRIEF_TRANSLATE_MODEL", "claude-haiku-5-5")
+TRANSLATE_EFFORT = os.environ.get("DAILY_BRIEF_TRANSLATE_EFFORT", "low")
+# USD per million tokens (input, output, cache read), from platform.claude.com/docs/en/about-claude/pricing
+# (checked 2026-12-12). Only used to report what a run cost.
+PRICES = {
+    "claude-opus-5-5": (4.0, 20.0, 0.20),
+    "claude-sonnet-5-5": (2.0, 10.0, 0.10),
+    "claude-haiku-5-5": (0.10, 0.50, 0.01),  # prompts up to 100k tokens
+}
 STORIES_PER_TOPIC = int(os.environ.get("DAILY_BRIEF_STORIES", "6"))
 # ~150 spoken words per minute: 6 stories x ~90 words + intro is about 3.5-4 minutes per topic.
 NARRATION_WORDS = os.environ.get("DAILY_BRIEF_NARRATION_WORDS", "80-100")
 ARCHIVE_EDITIONS = 90  # three editions a day, about a month
 LOCAL_TZ = ZoneInfo("Europe/Amsterdam")  # editions are named by this clock
+
+
+# ---------- Usage and cost tracking ----------
+
+_usage_lock = threading.Lock()
+USAGE: dict[str, dict] = {}  # "draft/claude-opus-5-5" -> token counts and calls
+
+
+def record_usage(kind: str, message) -> None:
+    u = getattr(message, "usage", None)
+    if u is None:
+        return
+    model = getattr(message, "model", None) or "unknown"
+    key = f"{kind}/{model}"
+    with _usage_lock:
+        row = USAGE.setdefault(key, {"calls": 0, "input": 0, "output": 0, "cache_read": 0, "cache_write": 0})
+        row["calls"] += 1
+        row["input"] += u.input_tokens or 0
+        row["output"] += u.output_tokens or 0
+        row["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
+        row["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
+
+
+def usage_report() -> dict:
+    total = 0.0
+    rows = {}
+    for key, row in USAGE.items():
+        model = key.split("/", 1)[1]
+        price = next((p for m, p in PRICES.items() if model.startswith(m)), None)
+        cost = None
+        if price:
+            cost = (row["input"] * price[0] + row["output"] * price[1] + row["cache_read"] * price[2]
+                    + row["cache_write"] * price[0] * 1.25) / 1e6
+            total += cost
+        rows[key] = {**row, "usd": round(cost, 4) if cost is not None else None}
+    return {"by_call": rows, "estimated_usd": round(total, 4)}
 
 
 # ---------- What Claude must return (enforced by structured outputs) ----------
@@ -164,12 +213,13 @@ def draft_topic(
         max_tokens=32000,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
-        output_config={"effort": "high"},
+        output_config={"effort": DRAFT_EFFORT},
         system=system,
         messages=[{"role": "user", "content": user}],
         output_format=TopicDraft,
     ) as stream:
         message = stream.get_final_message()
+    record_usage("draft", message)
 
     if message.stop_reason == "refusal":
         return None
@@ -396,21 +446,40 @@ def topic_text(topic: dict) -> dict:
     }
 
 
-def translate_topic(client: anthropic.Anthropic, topic: dict, source: str, target: str) -> TopicText | None:
+def _translate_once(client, model: str, effort: str, topic: dict, source: str, target: str) -> TopicText | None:
+    extra = {}
+    if model == MODEL:  # the cheap model has no server-side fallback; the main one does
+        extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
     with client.beta.messages.stream(
-        model=MODEL,
+        model=model,
         max_tokens=32000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        output_config={"effort": "medium"},
+        output_config={"effort": effort},
         system=TRANSLATE_PROMPT.format(source=LANGUAGES[source], target=LANGUAGES[target]),
         messages=[{"role": "user", "content": json.dumps(topic_text(topic), ensure_ascii=False)}],
         output_format=TopicText,
+        **extra,
     ) as stream:
         message = stream.get_final_message()
+    record_usage("translate", message)
     if message.stop_reason in ("refusal", "max_tokens"):
         return None
-    return message.parsed_output
+    text = message.parsed_output
+    # Every story must come back, or the cheap model gets a second opinion from the main one.
+    if text is None or {s.id for s in text.stories} != {s["id"] for s in topic["stories"]}:
+        return None
+    return text
+
+
+def translate_topic(client: anthropic.Anthropic, topic: dict, source: str, target: str) -> TopicText | None:
+    if TRANSLATE_MODEL != MODEL:
+        try:
+            text = _translate_once(client, TRANSLATE_MODEL, TRANSLATE_EFFORT, topic, source, target)
+            if text is not None:
+                return text
+            print(f"  translation of {topic['id']} by {TRANSLATE_MODEL} incomplete; retrying with {MODEL}")
+        except anthropic.APIError as e:
+            print(f"  translation of {topic['id']} by {TRANSLATE_MODEL} failed ({e}); retrying with {MODEL}")
+    return _translate_once(client, MODEL, "medium", topic, source, target)
 
 
 def apply_translation(topic: dict, text: TopicText, target: str) -> dict:
@@ -563,10 +632,27 @@ def main() -> int:
                     write_edition(e, out)  # for app versions from before regions existed
             written += 1
 
+    print_usage()
     if not written:
         print("No editions produced; keeping the previous ones.", file=sys.stderr)
         return 1
     return 0
+
+
+def print_usage() -> None:
+    """Log what this run cost, and add it to the GitHub Actions run summary."""
+    report = usage_report()
+    lines = ["| Call / model | Calls | Input tokens | Output tokens | Est. USD |", "|---|---|---|---|---|"]
+    for key, row in sorted(report["by_call"].items()):
+        lines.append(f"| {key} | {row['calls']} | {row['input'] + row['cache_read'] + row['cache_write']:,} "
+                     f"| {row['output']:,} | {row['usd'] if row['usd'] is not None else '?'} |")
+    lines.append(f"\n**Estimated Claude cost of this run: ${report['estimated_usd']:.2f}**")
+    text = "\n".join(lines)
+    print("\nClaude usage:\n" + text)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write("## Claude usage\n\n" + text + "\n")
 
 
 if __name__ == "__main__":

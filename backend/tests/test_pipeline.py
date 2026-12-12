@@ -231,3 +231,69 @@ def test_earlier_headlines_reach_the_prompt():
     generate.draft_topic(Client(), "world", [article], earlier=["Talks resume"])
     prompt = sent["messages"][0]["content"]
     assert "- Talks resume" in prompt and "new since then" in prompt
+
+
+def _fake_client(replies, calls):
+    """A client whose stream() returns the queued replies in order and records each call."""
+    class Stream:
+        def __init__(self, reply):
+            self.reply = reply
+        def __enter__(self):
+            return self
+        def __exit__(self, *a):
+            return False
+        def get_final_message(self):
+            return self.reply
+
+    class Client:
+        class beta:
+            class messages:
+                @staticmethod
+                def stream(**kwargs):
+                    calls.append(kwargs)
+                    return Stream(replies.pop(0))
+    return Client()
+
+
+def _reply(text, model):
+    class U:
+        input_tokens, output_tokens = 1000, 500
+        cache_read_input_tokens = cache_creation_input_tokens = 0
+    class M:
+        stop_reason = "end_turn"
+        parsed_output = text
+        usage = U()
+    M.model = model
+    return M()
+
+
+def _topic():
+    return {"id": "markets", "overview": "o", "intro_narration": "i",
+            "stories": [{"id": "markets-1", "headline": "h", "summary": "s", "key_facts": [], "perspectives": [],
+                         "framing_note": "", "unknowns": [], "why_it_matters": ""}]}
+
+
+def _text(ids):
+    return generate.TopicText(overview="o", intro_narration="i", stories=[
+        generate.StoryText(id=i, headline="h", summary="s", key_facts=[], perspectives=[], framing_note="",
+                           unknowns=[], why_it_matters="", narration="n", key_figure="", key_figure_label="",
+                           location="") for i in ids])
+
+
+def test_translation_uses_cheap_model_without_fallback_beta():
+    generate.USAGE.clear()
+    calls = []
+    client = _fake_client([_reply(_text(["markets-1"]), "claude-haiku-5-5")], calls)
+    assert generate.translate_topic(client, _topic(), "en", "nl") is not None
+    assert len(calls) == 1 and calls[0]["model"] == generate.TRANSLATE_MODEL
+    assert "fallbacks" not in calls[0] and "betas" not in calls[0]
+    assert generate.usage_report()["estimated_usd"] > 0
+
+
+def test_incomplete_cheap_translation_falls_back_to_main_model():
+    calls = []
+    client = _fake_client([_reply(_text([]), "claude-haiku-5-5"),
+                           _reply(_text(["markets-1"]), "claude-opus-5-5")], calls)
+    assert generate.translate_topic(client, _topic(), "en", "nl") is not None
+    assert [c["model"] for c in calls] == [generate.TRANSLATE_MODEL, generate.MODEL]
+    assert calls[1]["fallbacks"] == "default"
