@@ -6,6 +6,8 @@ enum ReaderSettings {
     static let autoAdvanceKey = "autoAdvance"
     static let showCaptionsKey = "showCaptions"
     static let photoMotionKey = "photoMotion"
+    /// Hides tabs and buttons so the feed can be screen-recorded for social media.
+    static let recordingModeKey = "recordingMode"
     static let hiddenTopicsKey = "hiddenTopics"
     static let newsLanguageKey = "newsLanguage"
     static let newsRegionsKey = "newsRegions"

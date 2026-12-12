@@ -14,6 +14,7 @@ struct SettingsView: View {
     @AppStorage(ReaderSettings.showCaptionsKey) private var showCaptions = true
     @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
     @AppStorage(ReaderSettings.photoMotionKey) private var photoMotion = true
+    @AppStorage(ReaderSettings.recordingModeKey) private var recordingMode = false
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
     @AppStorage(ReaderSettings.newsLanguageKey) private var newsLanguage = "en"
     @AppStorage(ReaderSettings.newsRegionsKey) private var newsRegions = "intl"
@@ -103,6 +104,14 @@ struct SettingsView: View {
                     Text("Photos")
                 } footer: {
                     Text("Turned off automatically when Reduce Motion is on in your iPhone's accessibility settings.")
+                }
+
+                Section {
+                    Toggle("Clean screen for recording", isOn: $recordingMode)
+                } header: {
+                    Text("Recording")
+                } footer: {
+                    Text("Hides the tabs and buttons, so you can screen-record the feed for TikTok or Instagram. Press and hold the screen for a second to show them again.")
                 }
 
                 if !topics.isEmpty {

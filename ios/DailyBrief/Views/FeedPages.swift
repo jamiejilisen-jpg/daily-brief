@@ -86,11 +86,14 @@ struct StoryPage: View {
     @State private var shownPhoto: StoryImage?
     @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
     @AppStorage(ReaderSettings.showCaptionsKey) private var showCaptions = true
+    @AppStorage(ReaderSettings.recordingModeKey) private var recordingMode = false
 
     var body: some View {
         ZStack(alignment: .bottom) {
             StoryBackground(story: story, topicID: topicID, isActive: isActive, shown: $shownPhoto)
                 .contentShape(Rectangle())
+                // Recording mode: press and hold to bring the buttons back.
+                .onLongPressGesture(minimumDuration: 1) { if recordingMode { recordingMode = false } }
                 .onTapGesture(perform: onTogglePause)
 
             // Darken the bottom so text stays readable on any photo.
@@ -129,6 +132,7 @@ struct StoryPage: View {
                         .fixedSize(horizontal: false, vertical: true)
                     CoverageRow(story: story)
                 }
+                if !recordingMode {
                 ActionRail(
                     story: story,
                     isPaused: isPaused,
@@ -139,6 +143,7 @@ struct StoryPage: View {
                     onToggleSave: onToggleSave,
                     onShowDetails: onShowDetails
                 )
+                }
             }
             .foregroundStyle(.white)
             .padding(.horizontal, 16)

@@ -16,6 +16,7 @@ struct FeedView: View {
     @State private var showingSaved = false
     @State private var showingSettings = false
     @State private var showingPaywall = false
+    @AppStorage(ReaderSettings.recordingModeKey) private var recordingMode = false
 
     @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
     @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
@@ -69,6 +70,7 @@ struct FeedView: View {
                 .scrollIndicators(.hidden)
                 .ignoresSafeArea()
 
+                if !recordingMode {
                 TopBar(
                     topics: Self.oneTabPerTitle(allTopics.filter { !hiddenTopics.contains($0.id) }),
                     currentTopicID: currentTab,
@@ -81,6 +83,7 @@ struct FeedView: View {
                     onShowSettings: { showingSettings = true },
                     onShowAbout: { showingAbout = true }
                 )
+                }
             }
         }
         .preferredColorScheme(.dark)
