@@ -52,10 +52,10 @@ enum TopicStyle {
         case "markets": "Markets & Economy"
         case "world": "Geopolitics & World"
         case "tech": "Tech & Science"
-        case "sport": "World Sport"
+        case "sport": "Sport"
         case "nl-news": "The Netherlands"
         case "nl-economy": "Dutch Economy"
-        case "nl-sport": "Dutch Sport"
+        case "nl-sport": "Sport"
         default: nil
         }
     }

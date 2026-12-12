@@ -70,8 +70,8 @@ struct FeedView: View {
                 .ignoresSafeArea()
 
                 TopBar(
-                    topics: allTopics.filter { !hiddenTopics.contains($0.id) },
-                    currentTopicID: currentItem?.topicID,
+                    topics: Self.oneTabPerTitle(allTopics.filter { !hiddenTopics.contains($0.id) }),
+                    currentTopicID: currentTab,
                     isSample: store.edition?.isSample ?? false,
                     updatedAt: store.edition?.generatedDate,
                     savedCount: saved.items.count,
@@ -232,11 +232,26 @@ struct FeedView: View {
         }
     }
 
+    /// Topics that share a tab name (international and Dutch sport) get a single tab.
+    static func oneTabPerTitle(_ topics: [Topic]) -> [Topic] {
+        var seen = Set<String>()
+        return topics.filter { seen.insert($0.tabTitle).inserted }
+    }
+
+    /// The tab of the story on screen: the first topic with the same tab name.
+    private var currentTab: String? {
+        guard let id = currentItem?.topicID else { return nil }
+        let title = allTopics.first { $0.id == id }?.tabTitle
+        return allTopics.first { $0.tabTitle == title }?.id ?? id
+    }
+
     /// Topic tabs jump to that topic's first story in the edition you are reading.
     private func jumpToTopic(_ topicID: String) {
+        let title = allTopics.first { $0.id == topicID }?.tabTitle
+        let ids = Set(allTopics.filter { $0.tabTitle == title }.map(\.id)).union([topicID])
         let editionKey = currentItem?.context?.editionKey ?? store.edition?.key
-        let target = items.first { $0.context?.editionKey == editionKey && $0.topicID == topicID }
-            ?? items.first { $0.topicID == topicID }
+        let target = items.first { $0.context?.editionKey == editionKey && ids.contains($0.topicID ?? "") }
+            ?? items.first { ids.contains($0.topicID ?? "") }
         jump(to: target?.id)
     }
 

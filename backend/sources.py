@@ -38,10 +38,10 @@ TOPIC_TITLES = {
     "markets": {"en": ("Markets & Economy", "Markets"), "nl": ("Markten & Economie", "Markten")},
     "world": {"en": ("Geopolitics & World", "World"), "nl": ("Geopolitiek & Wereld", "Wereld")},
     "tech": {"en": ("Tech & Science", "Tech"), "nl": ("Tech & Wetenschap", "Tech")},
-    "sport": {"en": ("World Sport", "Sport"), "nl": ("Sport wereldwijd", "Sport")},
+    "sport": {"en": ("Sport", "Sport"), "nl": ("Sport", "Sport")},
     "nl-news": {"en": ("The Netherlands", "Netherlands"), "nl": ("Nederland", "Nederland")},
     "nl-economy": {"en": ("Dutch Economy", "NL Economy"), "nl": ("Economie", "Economie")},
-    "nl-sport": {"en": ("Dutch Sport", "NL Sport"), "nl": ("Sport in Nederland", "Sport NL")},
+    "nl-sport": {"en": ("Sport", "Sport"), "nl": ("Sport", "Sport")},
 }
 
 # Title of each topic in its region's own language (used when writing the briefing).

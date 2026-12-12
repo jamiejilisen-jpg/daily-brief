@@ -68,9 +68,10 @@ struct Topic: Codable, Hashable, Identifiable {
     let image: StoryImage?
     let stories: [Story]
 
-    /// The tab label: "Markets", "Sport NL"... (older editions: the first word of the title).
+    /// The tab label: "Markets", "Sport"... Both sport topics share the "Sport" tab.
     var tabTitle: String {
-        shortTitle ?? title.components(separatedBy: " ").first ?? title
+        if id.hasSuffix("sport") { return "Sport" }
+        return shortTitle ?? title.components(separatedBy: " ").first ?? title
     }
 }
 

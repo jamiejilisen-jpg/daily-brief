@@ -108,7 +108,7 @@ struct SettingsView: View {
                 if !topics.isEmpty {
                     Section {
                         ForEach(topics) { topic in
-                            Toggle(topic.title, isOn: topicBinding(topic.id))
+                            Toggle(settingsTitle(topic), isOn: topicBinding(topic.id))
                                 .disabled(!subscriptions.isPremium || isLastVisible(topic.id))
                         }
                         if !subscriptions.isPremium {
@@ -156,6 +156,12 @@ struct SettingsView: View {
     }
 
     private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
+
+    /// Two topics can both be called "Sport": the Dutch one gets a flag.
+    private func settingsTitle(_ topic: Topic) -> String {
+        let shared = topics.filter { $0.title == topic.title }.count > 1
+        return shared && topic.id.hasPrefix("nl-") ? "🇳🇱 \(topic.title)" : topic.title
+    }
 
     private var enabledRegions: Set<String> { Set(newsRegions.split(separator: ",").map(String.init)) }
 
