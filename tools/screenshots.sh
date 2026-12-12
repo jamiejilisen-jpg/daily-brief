@@ -35,7 +35,7 @@ shoot() {  # shoot <file name> <launch arguments...>
   echo "  saved store/screenshots/$name.png"
 }
 
-shoot 1-feed      -forcePremium
+shoot 1-feed      -forcePremium -screenshot feed
 shoot 2-world     -forcePremium -screenshot world
 shoot 3-details   -forcePremium -screenshot details
 shoot 4-tech      -forcePremium -screenshot tech

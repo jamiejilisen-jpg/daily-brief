@@ -37,7 +37,7 @@ THE FULL STORY WHEN YOU WANT IT
 MAKE IT YOURS
 • Scroll back through earlier editions
 • Choose which topics and regions you follow
-• Read in English or Dutch
+• Read in English or Dutch: choose when you first open the app
 
 Summaries are written by AI from the linked reporting and can contain mistakes; always check the original sources. Images are labeled when they are AI illustrations.
 

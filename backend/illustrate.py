@@ -77,9 +77,12 @@ def find_image_data(payload) -> str | None:
 class Gemini:
     def __init__(self, api_key: str, model: str, aspect: str):
         self.api_key, self.model, self.aspect = api_key, model, aspect
+        self.stopped: str | None = None  # set when retrying is pointless (no quota for this key)
 
     def generate(self, prompt: str) -> bytes:
-        for attempt in range(4):
+        if self.stopped:
+            raise RuntimeError(self.stopped)
+        for attempt in range(6):
             resp = httpx.post(
                 ENDPOINT,
                 headers={"x-goog-api-key": self.api_key, "Content-Type": "application/json",
@@ -96,7 +99,18 @@ class Gemini:
                 print(f"  Aspect ratio {self.aspect} not accepted; using 1:1.", file=sys.stderr)
                 self.aspect = "1:1"
                 continue
-            if resp.status_code == 429 or resp.status_code >= 500:
+            if resp.status_code == 429:
+                detail = resp.text[:600]
+                lowered = detail.lower()
+                # A quota of zero (no billing on the key's project) never recovers: stop at once.
+                if "limit: 0" in lowered or "billing" in lowered or "free_tier" in lowered:
+                    self.stopped = f"No image quota for this key (Google says: {detail})"
+                    print(f"  ! {self.stopped}", file=sys.stderr)
+                    raise RuntimeError(self.stopped)
+                wait = resp.headers.get("retry-after")
+                time.sleep(min(60, float(wait)) if wait and wait.replace(".", "").isdigit() else 10 * (attempt + 1))
+                continue
+            if resp.status_code >= 500:
                 time.sleep(5 * (attempt + 1))
                 continue
             resp.raise_for_status()
@@ -104,6 +118,7 @@ class Gemini:
             if not data:
                 raise ValueError("no image in response")
             return base64.b64decode(data)
+        print(f"  ! Gemini keeps answering {resp.status_code}: {resp.text[:600]}", file=sys.stderr)
         resp.raise_for_status()
         raise ValueError("image generation kept failing")
 
@@ -185,7 +200,7 @@ def illustrate(edition: dict, site: Path, generator, reuse: dict[str, str] | Non
         return story["id"], None
 
     failed = {}
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         for story_id, error in pool.map(render, stories):
             if error:
                 failed[story_id] = error

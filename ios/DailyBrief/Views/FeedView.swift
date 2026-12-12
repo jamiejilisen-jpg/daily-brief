@@ -23,6 +23,7 @@ struct FeedView: View {
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
     @AppStorage(ReaderSettings.newsLanguageKey) private var newsLanguage = "en"
     @AppStorage(ReaderSettings.newsRegionsKey) private var newsRegions = "intl"
+    @AppStorage(ReaderSettings.welcomeDoneKey) private var welcomeDone = false
 
     /// Choosing topics is a Premium feature; without it every topic shows.
     private var hiddenTopics: Set<String> {
@@ -109,6 +110,16 @@ struct FeedView: View {
             }
         }
         .onChange(of: speed) { _, newSpeed in narrator.setRate(Float(newSpeed)) }
+        .fullScreenCover(isPresented: Binding(get: { !welcomeDone }, set: { _ in })) {
+            WelcomeView { language, regions in
+                newsLanguage = language
+                newsRegions = regions
+                welcomeDone = true
+                applyNewsChoice()
+                currentID = items.first?.id
+                playCurrent()
+            }
+        }
         .onChange(of: newsLanguage) { _, _ in applyNewsChoice() }
         .onChange(of: newsRegions) { _, _ in applyNewsChoice() }
         .onChange(of: store.latestEditions.map(\.key)) { _, _ in
@@ -206,6 +217,7 @@ struct FeedView: View {
     }
 
     private func playCurrent() {
+        guard welcomeDone else { return }  // quiet until a language is chosen
         guard let item = currentItem, item.context != nil else {
             narrator.stop()
             return
@@ -291,6 +303,7 @@ struct FeedView: View {
     private func openScreenForScreenshots() {
         #if DEBUG
         let args = ProcessInfo.processInfo.arguments
+        if args.contains("-screenshot") { welcomeDone = true }
         guard let index = args.firstIndex(of: "-screenshot"), index + 1 < args.count else { return }
         let mode = args[index + 1]
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) {

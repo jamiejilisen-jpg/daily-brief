@@ -13,6 +13,8 @@ enum ReaderSettings {
     static let hiddenTopicsKey = "hiddenTopics"
     static let newsLanguageKey = "newsLanguage"
     static let newsRegionsKey = "newsRegions"
+    /// Set after the first-launch language choice.
+    static let welcomeDoneKey = "welcomeDone"
 
     /// News languages and regions the app offers.
     static let languages: [(code: String, name: String)] = [("en", "English"), ("nl", "Nederlands")]
