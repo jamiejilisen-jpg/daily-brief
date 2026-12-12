@@ -34,11 +34,10 @@ THE FULL STORY WHEN YOU WANT IT
 • Every story links to the original reporting.
 • Save stories to read later.
 
-DAILY BRIEF PREMIUM
+MAKE IT YOURS
 • Scroll back through earlier editions
-• Save as many stories as you like
-• Choose which topics you follow
-Premium is an auto-renewing subscription, monthly or yearly, with a free trial for new subscribers. Payment is charged to your Apple Account at confirmation. It renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel any time in your Apple Account settings.
+• Choose which topics and regions you follow
+• Read in English or Dutch
 
 Summaries are written by AI from the linked reporting and can contain mistakes; always check the original sources. Images are labeled when they are AI illustrations.
 
@@ -63,7 +62,7 @@ First release.
 - Sign-in required: No
 - Contact: your name, phone number and the contact email
 - Notes:
-  "Daily Brief is a news briefing app. Editions are generated three times a day on our server: an AI model (Anthropic's Claude) writes short, neutral summaries from public RSS reporting by outlets across the political spectrum, each story linking to and crediting its sources; Google Cloud Text-to-Speech reads them aloud. No account is needed. Premium (auto-renewing subscription) unlocks earlier editions, unlimited saved stories and topic selection; it can be tested with a sandbox account. Publishers can ask us to remove content via the support page."
+  "Daily Brief is a news briefing app. Editions are generated three times a day on our server: an AI model (Anthropic's Claude) writes short, neutral summaries from public RSS reporting by outlets across the political spectrum, each story linking to and crediting its sources; Google Cloud Text-to-Speech reads them aloud. No account is needed and there are no in-app purchases in this version. Publishers can ask us to remove content via the support page."
 
 ## App Privacy (App Store Connect → App Privacy)
 - "Do you or your third-party partners collect data from this app?" → **No, we do not collect data from this app.**
@@ -89,6 +88,8 @@ Expected result: 12+ (Apple shows the result; accept it).
 All countries except **China mainland** (it requires an AI-content filing and a security assessment we do not have).
 
 ## Subscriptions (App Store Connect → Monetization → Subscriptions)
+**Not used in version 1.0** (free launch, `AppConfig.premiumEnabled = false`). Keep for the update that adds Premium.
+
 Subscription group: **Daily Brief Premium**
 
 | Reference name | Product ID (must match the app) | Duration | Price | Introductory offer |

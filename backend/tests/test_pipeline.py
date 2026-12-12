@@ -199,6 +199,9 @@ def test_earlier_headlines_only_from_same_day(tmp_path):
     previous = {"date": "2026-12-02", "topics": [{"id": "world", "stories": [{"headline": "Talks resume"}]}]}
     (tmp_path / "edition.json").write_text(json.dumps(previous))
     assert generate.earlier_headlines(tmp_path, "2026-12-02") == {"world": ["Talks resume"]}
+    previous["topics"][0]["stories"][0]["photo_query"] = "conference table"
+    (tmp_path / "edition.json").write_text(json.dumps(previous))
+    assert generate.earlier_headlines(tmp_path, "2026-12-02") == {"world": ["Talks resume [picture: conference table]"]}
     assert generate.earlier_headlines(tmp_path, "2026-12-03") == {}
     assert generate.earlier_headlines(tmp_path / "missing", "2026-12-02") == {}
 

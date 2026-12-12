@@ -203,7 +203,8 @@ def draft_topic(
             "An earlier edition today already covered these stories:\n"
             f"{listed}\n\n"
             "Prefer stories that are new since then. Include an earlier story again only if there "
-            "is a significant new development, and then lead with what is new.\n\n"
+            "is a significant new development, and then lead with what is new. When you include one "
+            "again, copy its [picture: ...] text exactly as the photo_query, so it keeps its picture.\n\n"
         )
     user += "Write the briefing for this topic."
     # Streaming avoids HTTP timeouts on long outputs. `fallbacks: "default"` lets the
@@ -541,7 +542,10 @@ def earlier_headlines(out_dir: Path, date: str) -> dict[str, list[str]]:
         return {}
     if previous.get("date") != date or previous.get("is_sample"):
         return {}
-    return {t["id"]: [s["headline"] for s in t.get("stories", [])] for t in previous.get("topics", [])}
+    def line(s):
+        q = s.get("photo_query")
+        return f'{s["headline"]} [picture: {q}]' if q else s["headline"]
+    return {t["id"]: [line(s) for s in t.get("stories", [])] for t in previous.get("topics", [])}
 
 
 def main() -> int:

@@ -97,3 +97,14 @@ def test_no_key_means_no_change(tmp_path, monkeypatch):
     monkeypatch.setattr(sys, "argv", ["illustrate.py", "--site", str(tmp_path)])
     assert illustrate.main() == 0
     assert json.loads((tmp_path / "edition.json").read_text()) == edition()
+
+
+def test_repeated_story_reuses_earlier_picture(tmp_path):
+    gen = FakeGenerator()
+    reuse = {illustrate.picture_key({"photo_query": "Harbor at dawn", "location": "Rotterdam"}): "https://site/img.jpg"}
+    fetched = []
+    e = illustrate.illustrate(edition(), tmp_path, gen, reuse, fetch=lambda u: fetched.append(u) or b"jpegbytes")
+    assert fetched == ["https://site/img.jpg"]
+    assert len(gen.prompts) == 1 and "parliament building" in gen.prompts[0]
+    assert e["diagnostics"]["reused_illustrations"] == 1
+    assert (tmp_path / e["topics"][0]["stories"][0]["image"]["url"]).read_bytes() == b"jpegbytes"

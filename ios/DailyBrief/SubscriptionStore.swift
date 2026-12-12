@@ -12,6 +12,10 @@ final class SubscriptionStore {
     @ObservationIgnored private var updates: Task<Void, Never>?
 
     init() {
+        guard AppConfig.premiumEnabled else {
+            isPremium = true  // Premium is switched off: everyone gets every feature
+            return
+        }
         #if DEBUG
         // For screenshots and testing: launch with -forcePremium
         if ProcessInfo.processInfo.arguments.contains("-forcePremium") { isPremium = true }
@@ -29,6 +33,7 @@ final class SubscriptionStore {
 
     /// Checks the account's current subscriptions with Apple.
     func refresh() async {
+        guard AppConfig.premiumEnabled else { return }
         #if DEBUG
         if ProcessInfo.processInfo.arguments.contains("-forcePremium") { return }
         #endif

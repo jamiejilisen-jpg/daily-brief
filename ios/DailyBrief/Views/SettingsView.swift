@@ -26,6 +26,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                if AppConfig.premiumEnabled {
                 Section {
                     if subscriptions.isPremium {
                         Label("Premium is active", systemImage: "checkmark.seal.fill")
@@ -52,6 +53,7 @@ struct SettingsView: View {
                     if !subscriptions.isPremium {
                         Text("Earlier editions, unlimited saved stories and choosing your topics.")
                     }
+                }
                 }
 
                 Section {

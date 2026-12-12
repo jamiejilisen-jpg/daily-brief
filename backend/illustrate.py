@@ -120,15 +120,61 @@ def to_jpeg(data: bytes) -> bytes:
     return out.getvalue()
 
 
-def illustrate(edition: dict, site: Path, generator) -> dict:
+def picture_key(story: dict) -> str | None:
+    q = (story.get("photo_query") or "").strip().lower()
+    return f"{q}|{(story.get('location') or '').strip().lower()}" if q else None
+
+
+def earlier_pictures(base_url: str | None, channel: str, date: str) -> dict[str, str]:
+    """Illustrations in the live edition of this channel, if it is from the same day:
+    picture key -> absolute image URL. A story repeated later in the day keeps its picture."""
+    if not base_url:
+        return {}
+    url = f"{base_url}/{channel}/edition.json" if channel else f"{base_url}/edition.json"
+    try:
+        live = httpx.get(url, timeout=30, follow_redirects=True).json()
+    except Exception:
+        return {}
+    if live.get("date") != date:
+        return {}
+    found = {}
+    for topic in live.get("topics", []):
+        for story in topic.get("stories", []):
+            image = story.get("image") or {}
+            key = picture_key(story)
+            if key and image.get("kind") == "ai" and image.get("url"):
+                found.setdefault(key, f"{base_url}/{image['url']}")
+    return found
+
+
+def download(url: str) -> bytes:
+    response = httpx.get(url, timeout=60, follow_redirects=True)
+    response.raise_for_status()
+    return response.content
+
+
+def illustrate(edition: dict, site: Path, generator, reuse: dict[str, str] | None = None,
+               fetch=download) -> dict:
     edition_id = edition.get("edition_id", edition["date"])
     folder = Path("images") / edition["region"] / edition_id if edition.get("region") else Path("images") / edition_id
     (site / folder).mkdir(parents=True, exist_ok=True)
     stories = [s for t in edition["topics"] for s in t["stories"]]
 
+    reuse = reuse or {}
+    reused = []
+
     def render(story):
+        jpeg = None
+        earlier = reuse.get(picture_key(story) or "")
+        if earlier:
+            try:
+                jpeg = fetch(earlier)
+                reused.append(story["id"])
+            except Exception:
+                jpeg = None
         try:
-            jpeg = to_jpeg(generator.generate(prompt_for(story)))
+            if jpeg is None:
+                jpeg = to_jpeg(generator.generate(prompt_for(story)))
         except Exception as exc:
             return story["id"], f"{type(exc).__name__}: {exc}"[:200]
         rel = (folder / f"{story['id']}.jpg").as_posix()
@@ -147,7 +193,8 @@ def illustrate(edition: dict, site: Path, generator) -> dict:
     for topic in edition["topics"]:  # topic image follows its first story
         topic["image"] = next((s["image"] for s in topic["stories"] if s.get("image")), None)
     edition.setdefault("diagnostics", {})["failed_illustrations"] = failed
-    print(f"Illustrations: {len(stories) - len(failed)}/{len(stories)}")
+    edition["diagnostics"]["reused_illustrations"] = len(reused)
+    print(f"Illustrations: {len(stories) - len(failed)}/{len(stories)} ({len(reused)} reused from earlier today)")
     return edition
 
 
@@ -170,7 +217,9 @@ def main() -> int:
         print(f"No edition at {path}; skipping.")
         return 0
     edition = json.loads(path.read_text(encoding="utf-8"))
-    illustrate(edition, site, generator)
+    import carry_over
+    reuse = earlier_pictures(carry_over.default_base_url(), args.channel, edition.get("date", ""))
+    illustrate(edition, site, generator, reuse)
     save(edition, path)
     # The same story in another language gets the same picture (story ids match).
     pictures = {s["id"]: s.get("images") for t in edition["topics"] for s in t["stories"]}

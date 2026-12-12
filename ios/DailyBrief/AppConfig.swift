@@ -12,6 +12,9 @@ enum AppConfig {
     }
 
     // MARK: Daily Brief Premium
+    /// Off for the first public version: everything is free and no paywall is shown.
+    /// Turn on once the subscriptions exist in App Store Connect (LAUNCH.md).
+    static let premiumEnabled = false
     // Product IDs must match the subscriptions in App Store Connect (store/listing.md).
     static let premiumProductIDs = [
         "com.jamiejilisen.dailybrief.premium.monthly",
