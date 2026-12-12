@@ -86,6 +86,21 @@ struct FeedView: View {
                 )
                 }
             }
+
+            // First launch: choose English or Dutch. Drawn on top of everything, so it
+            // shows even before an edition has downloaded.
+            if !welcomeDone {
+                WelcomeView { language, regions in
+                    newsLanguage = language
+                    newsRegions = regions
+                    withAnimation(.easeOut(duration: 0.3)) { welcomeDone = true }
+                    applyNewsChoice()
+                    currentID = items.first?.id
+                    playCurrent()
+                }
+                .transition(.opacity)
+                .zIndex(10)
+            }
         }
         .preferredColorScheme(.dark)
         .onAppear {
@@ -110,16 +125,6 @@ struct FeedView: View {
             }
         }
         .onChange(of: speed) { _, newSpeed in narrator.setRate(Float(newSpeed)) }
-        .fullScreenCover(isPresented: Binding(get: { !welcomeDone }, set: { _ in })) {
-            WelcomeView { language, regions in
-                newsLanguage = language
-                newsRegions = regions
-                welcomeDone = true
-                applyNewsChoice()
-                currentID = items.first?.id
-                playCurrent()
-            }
-        }
         .onChange(of: newsLanguage) { _, _ in applyNewsChoice() }
         .onChange(of: newsRegions) { _, _ in applyNewsChoice() }
         .onChange(of: store.latestEditions.map(\.key)) { _, _ in
