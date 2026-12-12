@@ -1,0 +1,2272 @@
+{
+  "date": "2026-12-12",
+  "edition_id": "2026-12-12-1603",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-12T15:03:13+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "US stocks ended a losing week mixed as a slide in oil prices on hopes of easing Middle East hostilities offset worries about artificial-intelligence spending, while Nvidia faced pressure from lawmakers over chip smuggling to China. A cyberattack-related outage at 401(k) provider Principal Financial entered its ninth day, Britain's economy failed to grow in October, and Democrats preparing to take over Congress are weighing moves against President Trump's tariffs.",
+      "intro_narration": "Here is your markets and economy briefing. Wall Street closes a losing week, oil hits a four-month low, Nvidia faces lawmakers, a 401(k) outage drags on, Britain's economy stalls, and a tariff fight looms.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US stocks finish mixed Friday but major indexes fall for the week",
+          "summary": "US stocks ended Friday, December 11, mixed, with the Nasdaq rising but major indexes failing to recover deep losses for the week, according to the Wall Street Journal. A plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back. Reports differ on the bond market: one Journal item said Treasury yields fell further, while another said long-dated yields whipsawed and bounced back up as investors returned to riskier assets. MarketWatch counted 19 stocks, including Meta Platforms, Broadcom and Coinbase, that rose at least 5% while the S&P 500 fell over the week.",
+          "key_facts": [
+            "Major US stock indexes posted losses for the week ending December 11.",
+            "The Nasdaq rose on Friday.",
+            "Concerns about a possible scaling back of AI investment weighed on markets during the week.",
+            "Meta Platforms, Broadcom and Coinbase were among 19 stocks up at least 5% for the week."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage comes from centrist US outlets. The Wall Street Journal emphasizes AI-related anxiety and oil's role in stabilizing stocks, while MarketWatch highlights stocks and sectors that gained during the technology selloff.",
+          "unknowns": [
+            "Journal reports differ on whether Treasury yields ended the day lower or higher.",
+            "Whether concerns about AI spending will lead companies to scale back investment."
+          ],
+          "why_it_matters": "Weekly losses in major indexes affect the value of retirement and investment accounts, and investor doubts about AI spending could influence technology companies' plans.",
+          "narration": "Wall Street ended a rough week on a mixed note. On Friday the Nasdaq edged higher, but the major indexes still finished the week with losses. The Wall Street Journal reported that a sharp drop in oil prices helped offset worries that the artificial intelligence building boom may have to be scaled back. Reports on the bond market differed, with one saying Treasury yields fell further and another saying long-dated yields bounced back up. Not everything fell. MarketWatch counted nineteen stocks, including Meta and Broadcom, that rose at least five percent. The swings matter for anyone with savings in the market.",
+          "key_figure": "19",
+          "key_figure_label": "S&P stocks up 5%+",
+          "location": "New York",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925349?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-65262644?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925349?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 7,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "published": "2026-12-11T10:06:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks Stabilize After Big Drop",
+              "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+              "published": "2026-12-11T21:37:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+              "published": "2026-12-11T22:13:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Treasury Yields Bounce Back Up as Stocks Recover",
+              "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+              "published": "2026-12-11T21:40:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Alarm Bells are Ringing in the AI Ecosystem",
+              "url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
+              "published": "2026-12-11T11:33:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+              "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+              "published": "2026-12-12T13:30:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+              "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+              "published": "2026-12-12T13:17:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Oil falls to lowest level since August while natural gas gains nearly 11% for the week",
+          "summary": "Benchmark oil prices fell on December 11 to their lowest since August, which the BBC attributed to developments in the US and Israel raising hopes of an easing of hostilities in the war involving Iran. The Wall Street Journal also cited weak demand for the slump. US natural gas futures moved the other way, gaining 10.8% for the week as traders positioned for a possible cold snap in January.",
+          "key_facts": [
+            "Benchmark oil prices fell to their lowest level since August.",
+            "Natural gas futures rose 10.8% over the week despite slipping 0.1% on Friday.",
+            "The oil decline helped offset other pressures on US stocks."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC ties the oil drop mainly to peace hopes in the Middle East, while the Wall Street Journal also points to weak demand. The New York Times separately examines whether the war's push toward electric vehicles and solar power will last if fuel prices fall.",
+          "unknowns": [
+            "Whether hostilities involving Iran will actually ease.",
+            "How lasting the weakness in oil demand is."
+          ],
+          "why_it_matters": "Lower oil prices can feed through to fuel costs for households and businesses, while rising gas prices could affect winter heating bills.",
+          "narration": "Oil prices have dropped to their lowest level since August. The BBC reported that the fall came after developments in the United States and Israel raised hopes of an easing in hostilities in the war involving Iran. The Wall Street Journal also pointed to weak demand. Natural gas went the other way. Futures climbed ten point eight percent over the week as traders prepared for a possible cold spell in January. The New York Times notes the war pushed investment into electric cars and solar power. Energy prices feed directly into what people pay for fuel and heating.",
+          "key_figure": "+10.8%",
+          "key_figure_label": "natural gas weekly gain",
+          "location": "Global",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-925349?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T13:53:36+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+              "published": "2026-12-11T10:06:26+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+              "published": "2026-12-11T22:13:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Natural Gas Finish Week Nearly 11% Higher",
+              "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
+              "published": "2026-12-11T20:28:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Energy & Utilities Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
+              "published": "2026-12-11T21:53:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iran War Could Usher in a New Energy World Order",
+              "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+              "published": "2026-12-12T10:01:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Nvidia to halt some AI chip sales abroad as lawmakers question chief executive over smuggling to China",
+          "summary": "Nvidia chief executive Jensen Huang said the company will stop selling its high-powered AI chips to some international cloud computing providers amid fears of smuggling to China, a change Sky News described as stunning. The announcement came days after he acknowledged that the company's chips had been smuggled into China. According to the BBC, his testimony to US lawmakers angered them despite the pledge, and raised questions after he said he was unsure whether he held a security clearance. Separately, the company has filed a delayed quarterly report that some Wall Street executives found unimpressive, the New York Post reported.",
+          "key_facts": [
+            "Nvidia said it will stop selling high-powered AI chips to some international cloud providers.",
+            "Huang had acknowledged days earlier that Nvidia chips were smuggled into China.",
+            "Huang testified before US lawmakers.",
+            "Nvidia filed a delayed quarterly 10-Q report."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The company is overhauling how it sells chips abroad to address smuggling risks.",
+              "held_by": "Nvidia and Jensen Huang"
+            },
+            {
+              "viewpoint": "The testimony left serious national security questions unanswered, including on security clearance.",
+              "held_by": "US lawmakers, as reported by the BBC"
+            }
+          ],
+          "framing_note": "The BBC and Sky News focus on national security and congressional reaction, while the New York Post and Wall Street Journal look at investor views, governance and the prospect of leadership change at Nvidia.",
+          "unknowns": [
+            "Which cloud providers are affected by the sales halt.",
+            "The scale of chip smuggling into China.",
+            "Whether leadership or governance changes will follow at Nvidia."
+          ],
+          "why_it_matters": "Nvidia is a major component of stock indexes and a central supplier of AI hardware, so restrictions on its sales and questions over its leadership can affect markets and US technology policy.",
+          "narration": "Nvidia says it will stop selling its most powerful artificial intelligence chips to some international cloud computing companies. Chief executive Jensen Huang made the pledge amid fears the chips were being smuggled to China, days after admitting that some had been. Nvidia presents the move as an overhaul of its sales. But the BBC reports that his testimony angered US lawmakers, who questioned his approach to national security, including his uncertainty over whether he held a security clearance. Wall Street is also weighing a delayed company filing. Nvidia's fortunes ripple through retirement funds and technology policy alike.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-06223886?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
+              "url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
+              "published": "2026-12-11T09:29:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+              "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T21:49:15+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T11:15:53+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Here’s why Wall Street is slowly coming to terms with ‘life after Jensen’ at Nvidia",
+              "url": "https://nypost.com/2026/12/11/business/why-wall-street-is-coming-to-terms-with-life-after-jensen-huang-at-nvidia/",
+              "published": "2026-12-11T11:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "What Past CEO Scandals Say About Nvidia’s Future",
+              "url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+              "published": "2026-12-11T10:30:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Tech, Media & Telecom Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
+              "published": "2026-12-11T21:53:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Principal Financial 401(k) outage after cyberattack enters ninth day",
+          "summary": "Principal Financial, a large US 401(k) provider, took its customer-facing systems offline after a cyberattack last week, blocking customer access for nine days as of December 11, the Wall Street Journal reported. Employers including American Express and McCormick have notified their staff of ongoing disruptions to their retirement plans, according to CNBC.",
+          "key_facts": [
+            "Principal Financial took customer-facing systems offline after a cyberattack.",
+            "Customers had been unable to access accounts for nine days.",
+            "American Express and McCormick warned employees of ongoing disruptions."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent. The Wall Street Journal places the outage among a series of technology failures in the financial system, while CNBC focuses on employers notifying workers.",
+          "unknowns": [
+            "When full access will be restored.",
+            "Whether any customer data or funds were compromised.",
+            "Who carried out the attack."
+          ],
+          "why_it_matters": "Workers whose retirement savings are held with Principal cannot currently access their accounts, and the case adds to concerns about cybersecurity in financial services.",
+          "narration": "Customers of one of America's largest 401(k) providers have been locked out of their accounts for nine days. Principal Financial took its customer-facing systems offline after a cyberattack last week, the Wall Street Journal reports. Employers including American Express and spice maker McCormick have warned their staff of continuing disruption to retirement plans, CNBC reports. It is not yet known when access will be fully restored, or whether any data was taken. The outage leaves workers unable to manage their savings and adds to a string of technology failures across the financial system.",
+          "key_figure": "9 days",
+          "key_figure_label": "customer access blocked",
+          "location": "United States",
+          "photo_query": "laptop with padlock screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-17371343?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108569074-1797001823267-108569074-1796995548818-gettyimages-2191898588-PSWAT_DSC03819.jpg?v=1797001834&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-17371343?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+              "url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+              "published": "2026-12-11T22:04:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+              "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+              "published": "2026-12-11T21:41:41+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "UK economy fails to grow in October as FTSE falls",
+          "summary": "Britain's economy did not grow in October, a weaker result than analysts had expected, the BBC reported on December 11, though it described overall growth as robust. The Telegraph reported that the FTSE stock index slumped as the economy flatlined.",
+          "key_facts": [
+            "UK economic output showed no growth in October.",
+            "The figure was weaker than analysts expected.",
+            "The FTSE index fell on the day of the release."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC balances the weak October figure with a broader picture of robust growth, while The Telegraph's headline links the data to a slump in the FTSE.",
+          "unknowns": [
+            "Whether the stall in October marks the start of a longer slowdown."
+          ],
+          "why_it_matters": "Weak monthly growth can shape expectations for jobs, wages and interest-rate decisions in the UK.",
+          "narration": "Britain's economy failed to grow in October. The BBC reported the result was weaker than analysts had expected, although it said growth over a longer period remained robust. The Telegraph reported that London's FTSE share index slumped as the figures came out. Monthly numbers can be volatile, and it is not yet clear whether October signals a broader slowdown. Still, economic growth figures influence how businesses plan for hiring and investment, and they feed into thinking about interest rates that affect mortgages and savings across the country.",
+          "key_figure": "0%",
+          "key_figure_label": "UK October growth",
+          "location": "United Kingdom",
+          "photo_query": "London financial district skyline",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.telegraph.co.uk/content/dam/business/2026/12/11/TELEMMGLPICT000510672269_17969871092440_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg?impolicy=OG-Live",
+              "credit": "The Telegraph Business",
+              "article_url": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK economy stalls in October but overall growth robust",
+              "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T10:07:51+00:00"
+            },
+            {
+              "name": "The Telegraph Business",
+              "lean": "lean_right",
+              "region": "UK",
+              "title": "FTSE slumps as economy flatlines",
+              "url": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/",
+              "published": "2026-12-11T12:30:48+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Democrats weigh ways to repeal Trump tariffs as administration seeks to make some duties permanent",
+          "summary": "Democrats, who are set to take control of Congress next year, are exploring ways to repeal President Donald Trump's tariffs and restrict the trade war, the New York Times reported on December 11. The Trump administration, meanwhile, is encouraging Congress to cement some duties in law to protect industries it considers vital. MarketWatch reported that Congress avoided a government shutdown but that new budget battles between the Democratic-led Congress and the president are expected next year.",
+          "key_facts": [
+            "Democrats will take control of Congress next year.",
+            "Democrats are considering options to repeal or limit Trump's tariffs.",
+            "The administration wants Congress to make some tariffs permanent.",
+            "Congress avoided a government shutdown."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tariffs and the trade war should be repealed or restricted by Congress.",
+              "held_by": "Congressional Democrats"
+            },
+            {
+              "viewpoint": "Some duties should be written into law to protect vital industries.",
+              "held_by": "The Trump administration"
+            }
+          ],
+          "framing_note": "Only the New York Times reported on the tariff plans; MarketWatch covered the broader budget outlook. The story was not covered by right-leaning outlets in this set.",
+          "unknowns": [
+            "Which specific repeal mechanisms Democrats will pursue.",
+            "Which tariffs the administration wants Congress to make permanent.",
+            "Whether either effort can pass given a divided government."
+          ],
+          "why_it_matters": "The outcome could affect import prices for consumers and businesses and the trade relationships of US partners.",
+          "narration": "A fight over tariffs is shaping up in Washington. The New York Times reports that Democrats, who take control of Congress next year, are looking at ways to repeal President Trump's tariffs and restrict the trade war. The administration is pushing the other way, urging Congress to write some duties into law to protect industries it calls vital. MarketWatch notes Congress has avoided a government shutdown for now, but new budget battles are expected. Which tariffs could change is not yet clear. The outcome could shape prices on imported goods for households and businesses.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "shipping containers at port",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-69424786?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-69424786?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+              "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+              "published": "2026-12-11T18:29:48+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+              "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+              "published": "2026-12-12T14:23:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925349?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "Russia and Ukraine signalled support for short holiday ceasefires and a large prisoner exchange after separate calls with President Trump, while Israel's new prime minister Gadi Eisenkot took office as Benjamin Netanyahu vowed to fight his government. Explosions at a Serbian explosives factory killed at least 11 people, Congo's Ebola outbreak passed 13,000 confirmed cases, and leaders prepared for a G20 summit in Miami that China's Xi Jinping will attend.",
+      "intro_narration": "In world news: a proposed holiday truce in Ukraine, a new government in Israel, a deadly factory explosion in Serbia, Congo's growing Ebola outbreak, the G20 in Miami, and India and Canada resetting ties.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Russia and Ukraine back holiday ceasefires and prisoner swap after calls with Trump",
+          "summary": "President Trump announced on Thursday a temporary ceasefire in Ukraine over the Christmas period and a prisoner exchange after a call with Vladimir Putin; Volodymyr Zelensky held a separate call with Trump and said he supports a pause in fighting. Al Jazeera reports the sides back two short truces, over Christmas and New Year, and a swap involving 3,404 people, while France 24 reports the exact dates have not been agreed. The announcement came the same day a car bomb in Kyiv killed a Ukrainian commander and three others, and HuffPost reported 25 people killed in Russian strikes on passenger buses.",
+          "key_facts": [
+            "Trump announced the holiday ceasefire after a call with Putin",
+            "Zelensky said he supports the pause and held a separate call with Trump",
+            "The plan includes a large prisoner exchange, put at 3,404 people by Al Jazeera",
+            "A car bomb in Kyiv killed a Ukrainian commander and three others on Friday"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The holiday truces and prisoner swap are a step that could help open a path to a wider peace; Zelensky invited Trump to visit Ukraine to hear that Ukrainians want peace.",
+              "held_by": "Trump administration, Ukrainian government, Kremlin"
+            },
+            {
+              "viewpoint": "Short pauses are unlikely to end the war soon, with spring 2027 seen as potentially decisive, and Russia is stepping up pressure on Europe.",
+              "held_by": "Former Serbian leader Aleksandar Vučić in a Fox News interview; some analysts cited by WSJ"
+            }
+          ],
+          "framing_note": "WSJ and NYT led with Trump's announcement after the Putin call, while BBC and France 24 stressed that both Moscow and Kyiv signalled support and that dates remain unsettled; Al Jazeera questioned whether it will hold. HuffPost and Fox News foregrounded the Kyiv car bomb and Russian strikes occurring alongside the diplomacy.",
+          "unknowns": [
+            "Exact dates of the Christmas and New Year truces",
+            "Timing and full details of the prisoner exchange",
+            "Who carried out the Kyiv car bombing"
+          ],
+          "why_it_matters": "Even brief truces and a large prisoner exchange would affect thousands of families and could shape the agenda for further negotiations on the war.",
+          "narration": "Russia and Ukraine have both signalled support for short ceasefires over Christmas and New Year. President Trump announced the plan after a call with Vladimir Putin. Volodymyr Zelensky, who also spoke with Trump, said he backs a pause in fighting. The deal includes a prisoner exchange that Al Jazeera puts at three thousand four hundred and four people, though exact truce dates are not yet agreed. Supporters say it could open a path to wider talks. Skeptics, including former Serbian leader Aleksandar Vučić, say the war is unlikely to end soon. On Friday, a car bomb in Kyiv killed a Ukrainian commander and three others.",
+          "key_figure": "3,404",
+          "key_figure_label": "people in prisoner swap",
+          "location": "Ukraine",
+          "photo_query": "snowy field with barbed wire",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-93744785?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1280/p:16x9/EN-20261212-090603-090746-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 4,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T06:02:14+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+              "url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+              "published": "2026-12-11T21:56:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Putin agrees to holiday ceasefire",
+              "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+              "published": "2026-12-12T09:21:34+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+              "published": "2026-12-11T21:05:26+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+              "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+              "published": "2026-12-12T12:14:09+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+              "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+              "published": "2026-12-12T00:23:59+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+              "url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
+              "published": "2026-12-12T11:00:48+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Ukrainian Commander Among Four Killed by Car Bomb in Kyiv",
+              "url": "https://www.wsj.com/world/europe/ukrainian-commander-among-four-killed-by-car-bomb-in-kyiv-7cabd40d?mod=rss_worldnews",
+              "published": "2026-12-11T16:52:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+              "published": "2026-12-11T18:52:53+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "25 People Dead In ‘Insane’ Russian Strikes On Ukrainian Passenger Buses",
+              "url": "https://www.huffpost.com/entry/kyiv-car-bomb-russia-strikes-buses_n_6b1c3d71e4b09299d349179c",
+              "published": "2026-12-11T18:32:04+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+              "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
+              "published": "2026-12-11T20:36:30+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Top Ukrainian general killed in Kyiv car bombing in suspected terrorist attack",
+              "url": "https://nypost.com/2026/12/11/world-news/ukraine-capital-kyiv-rocked-by-deadly-car-explosion-mayor-says/",
+              "published": "2026-12-11T12:10:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Gadi Eisenkot takes office as Israeli prime minister, Netanyahu vows to fight new government",
+          "summary": "Gadi Eisenkot was voted in as Israel's prime minister on Thursday, ending Benjamin Netanyahu's tenure; Netanyahu, now opposition leader, has vowed to bring the new government down and called supporters to a demonstration. President Trump said 'it was time' and invited Eisenkot to the White House. Eisenkot has committed to an inquiry into the October 7 security failures and, according to France 24, reinstated administrative detention for Israeli settlers to curb West Bank violence. The BBC reported that new Israeli air strikes in Gaza have dented cautious optimism around the change of government.",
+          "key_facts": [
+            "Eisenkot was approved as prime minister on Thursday",
+            "Netanyahu becomes opposition leader and has vowed to fight the government",
+            "Trump congratulated Eisenkot and invited him to the White House",
+            "Israel's ambassador to the US, a Netanyahu ally, announced his resignation"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The new government offers a chance to reset relations with Washington, investigate October 7 failures and curb settler violence.",
+              "held_by": "Eisenkot government; Trump, who called Eisenkot 'excellent'; world leaders who congratulated him"
+            },
+            {
+              "viewpoint": "Netanyahu's leadership was justified and his wars against Hamas and Hezbollah will be vindicated; the new government must be opposed.",
+              "held_by": "Netanyahu and his supporters; Sen. John Fetterman praised Netanyahu's war record while pledging support for Israel"
+            }
+          ],
+          "framing_note": "NYT and WSJ focused on Netanyahu's legal and political jeopardy, while The Hill and Fox News emphasised Trump's reaction; France 24 highlighted the settler detention policy and the BBC led with continued Gaza strikes. The New York Post stressed the October 7 probe and the ambassador's resignation.",
+          "unknowns": [
+            "Whether Netanyahu's campaign against the government will gain traction",
+            "Scope and timing of the October 7 inquiry",
+            "How the new government's Gaza policy will differ"
+          ],
+          "why_it_matters": "A change of leadership in Israel could alter its relations with Washington, policy in Gaza and the West Bank, and Netanyahu's legal exposure.",
+          "narration": "Israel has a new prime minister. Gadi Eisenkot was approved by parliament on Thursday, ending Benjamin Netanyahu's time in office. Netanyahu, now opposition leader, has vowed to bring the government down and called supporters to demonstrate. President Trump said it was time for a change and invited Eisenkot to the White House. Eisenkot has promised an inquiry into the October seventh security failures and, France twenty four reports, restored detention without trial for settlers suspected of violence. Netanyahu's supporters say his wars were justified. The change could reshape Israel's ties with Washington and its policy in Gaza.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Israel",
+          "photo_query": "Jerusalem skyline at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-13732326?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343678133959-e1797018656172.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 7,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+              "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T12:44:39+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T11:40:39+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office",
+              "url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
+              "published": "2026-12-11T17:00:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Fetterman after Eisenkot victory: 'My support for Israel is unbreakable'",
+              "url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
+              "published": "2026-12-11T20:12:16+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump: 'It was time' for Netanyahu ouster",
+              "url": "https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/",
+              "published": "2026-12-11T13:34:44+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Netanyahu is out, but Israel’s tension with Washington is far from over.",
+              "url": "https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/",
+              "published": "2026-12-11T11:00:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Gadi Eisenkot moves to rein in settlers",
+              "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
+              "published": "2026-12-12T09:18:46+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+              "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+              "published": "2026-12-11T12:14:30+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+              "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+              "published": "2026-12-12T05:55:30+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump renders verdict on Netanyahu exit",
+              "url": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+              "published": "2026-12-11T20:21:21+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel ambassador to US and Netanyahu ally resigns after Bibi ousted",
+              "url": "https://nypost.com/2026/12/11/world-news/israel-ambassador-to-us-and-netanyahu-ally-resigns-after-bibi-ousted/",
+              "published": "2026-12-11T21:59:20+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu faces reckoning after Eisenkot commits to probe Oct. 7 security failures",
+              "url": "https://nypost.com/2026/12/11/world-news/bibi-faces-reckoning-after-eisenkot-commits-to-commission-to-probe-oct-7-security-failures/",
+              "published": "2026-12-11T21:36:53+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "World leaders welcome Eisenkot government as Israeli political divisions persist",
+              "url": "https://nypost.com/2026/12/11/world-news/world-leaders-welcome-eisenkot-government-as-israeli-political-divisions-persist/",
+              "published": "2026-12-11T16:10:43+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Explosions at Serbian explosives factory near Belgrade kill at least 11",
+          "summary": "A series of blasts early Saturday at the Prva Iskra explosives factory near the town of Baric, about 30 kilometres from Belgrade, killed at least 11 people, including a firefighter, according to Serbian officials. An Interior Ministry emergency official said 1,642 people had reported injuries; earlier reports put the toll at seven dead and 600 to 1,300 injured. Authorities declared a state of emergency and evacuated residents, and the defence minister did not rule out sabotage.",
+          "key_facts": [
+            "At least 11 people were killed, including a firefighter",
+            "More than 1,600 people reported injuries, per the latest official count",
+            "Residents of nearby Baric were evacuated and homes damaged",
+            "Officials have not ruled out sabotage"
+          ],
+          "perspectives": [],
+          "framing_note": "Casualty figures varied with time of publication, from NPR and NYT's earlier seven dead to WSJ, France 24 and Fox News's 11 dead. Fox News and NYT emphasised the possibility of sabotage, WSJ noted the plant has supplied Ukraine's arsenal, and NYT linked the disaster to Serbia's pending new government.",
+          "unknowns": [
+            "Cause of the explosions",
+            "Whether the death toll will rise",
+            "Number of people seriously injured versus treated for minor injuries"
+          ],
+          "why_it_matters": "The disaster has displaced a town, strained Serbian emergency services and raises questions about the security of munitions plants supplying Ukraine.",
+          "narration": "A series of explosions has torn through an explosives factory near the Serbian capital Belgrade. Officials say at least eleven people were killed, including a firefighter, and more than one thousand six hundred reported injuries. Earlier counts were lower. The blasts hit the Prva Iskra plant near the town of Baric, about thirty kilometres from the capital. Homes were damaged and residents evacuated under a state of emergency. The defence minister has not ruled out sabotage. The Wall Street Journal reports the plant has supplied Ukraine's arsenal. The cause remains under investigation.",
+          "key_figure": "11",
+          "key_figure_label": "confirmed deaths",
+          "location": "Baric, Serbia",
+          "photo_query": "industrial smoke over countryside",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-05434013?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/5166286a-f635-11f1-9d32-efe0e62d6892/w:1280/p:16x9/EN-20261212-120138-120313-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 7,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+              "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T11:33:13+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
+              "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+              "published": "2026-12-12T13:37:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Deadly blast hits Serbian factory, injuring hundreds of people",
+              "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
+              "published": "2026-12-12T14:28:02+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "What we know: The Serbian factory blast devastating an entire town",
+              "url": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
+              "published": "2026-12-12T13:57:56+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+              "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+              "published": "2026-12-12T08:50:08+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+              "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+              "published": "2026-12-12T08:36:07+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,600",
+              "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+              "published": "2026-12-12T07:26:13+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+              "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+              "published": "2026-12-12T09:18:01+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
+              "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+              "published": "2026-12-12T14:48:03+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The authorities are not ruling out sabotage in explosives factory blast.",
+              "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast",
+              "published": "2026-12-12T14:48:02+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+              "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+              "published": "2026-12-12T14:18:43+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Large blasts flatten Serbian explosives factory with 11 dead and over 1,600 injured",
+              "url": "https://www.washingtonexaminer.com/news/world/4832320/large-blast-flatten-serbia-explosive-factory/",
+              "published": "2026-12-12T14:23:53+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Massive factory blasts kill at least 11, injure more than 1,600 as officials refuse to rule out 'sabotage'",
+              "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+              "published": "2026-12-12T14:52:57+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Series of blasts at Serbian defense facility cause deaths, 700 injured",
+              "url": "https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/",
+              "published": "2026-12-12T06:56:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Congo Ebola outbreak passes 13,000 confirmed cases",
+          "summary": "The Ebola outbreak in the Democratic Republic of Congo has exceeded 13,000 confirmed cases, at 13,037, according to Congo's Ministry of Health. The ministry describes it as the fastest-growing Ebola outbreak in history, with nearly half of those infected having died.",
+          "key_facts": [
+            "13,037 confirmed cases, per Congo's Ministry of Health",
+            "Nearly half of those infected have died",
+            "Described as the fastest-growing Ebola outbreak on record"
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage in HuffPost and the New York Post was consistent and based on the same health ministry figures; centrist outlets in this set did not cover it.",
+          "unknowns": [
+            "Exact death toll",
+            "Which regions are most affected and whether spread is slowing"
+          ],
+          "why_it_matters": "An outbreak of this scale threatens public health across Central Africa and could strain international aid and health resources.",
+          "narration": "Congo's Ebola outbreak has now passed thirteen thousand confirmed cases. The country's Ministry of Health puts the figure at thirteen thousand and thirty seven. It says this is the fastest-growing Ebola outbreak ever recorded. Nearly half of the people infected have died. The ministry's figures were reported consistently across outlets. Details on where the virus is spreading fastest, and whether new infections are slowing, were not included in the reports. An outbreak on this scale puts pressure on health systems in the region and on international aid efforts.",
+          "key_figure": "13,037",
+          "key_figure_label": "confirmed Ebola cases",
+          "location": "Democratic Republic of Congo",
+          "photo_query": "medical protective suits gloves",
+          "images": [
+            {
+              "url": "https://img.huffingtonpost.com/asset/6b1bf6ff1800002ca0d9ad57.jpeg?cache=mxYv8Ae7j7&ops=1200_630",
+              "credit": "HuffPost World",
+              "article_url": "https://www.huffpost.com/entry/congo-ebola-cases-rising_n_6b1bf5a5e4b09299d347a565",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151802012.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://img.huffingtonpost.com/asset/6b1bf6ff1800002ca0d9ad57.jpeg?cache=mxYv8Ae7j7&ops=1200_630",
+            "credit": "HuffPost World",
+            "article_url": "https://www.huffpost.com/entry/congo-ebola-cases-rising_n_6b1bf5a5e4b09299d347a565",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Ebola Outbreak In Congo Tops 13,000 Confirmed Cases",
+              "url": "https://www.huffpost.com/entry/congo-ebola-cases-rising_n_6b1bf5a5e4b09299d347a565",
+              "published": "2026-12-11T13:17:32+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Congo’s historic Ebola outbreak tops 13,000 confirmed cases",
+              "url": "https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/",
+              "published": "2026-12-11T16:42:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Xi Jinping to attend G20 summit in Miami as US-China trade truce nears expiry",
+          "summary": "Chinese President Xi Jinping will attend next week's G20 summit at Trump National Doral in Miami at President Trump's invitation and address the global economy, China's Foreign Ministry said. Fox News reports Chinese officials have not committed to extending a US-China trade truce that expires on January 10, though Trump has said it will be renewed. The South China Morning Post reports Washington is focusing the agenda on deregulation, energy supply chains and emerging technologies, while European leaders arrive with concerns over Ukraine and security.",
+          "key_facts": [
+            "Xi will attend and speak at the Miami G20 next week",
+            "The US-China trade truce expires January 10",
+            "The US military deployed a laser system to guard against drones at the summit"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The summit should focus on business priorities such as deregulation, energy and technology, and the trade truce will be renewed alongside large soybean purchases.",
+              "held_by": "Trump administration"
+            },
+            {
+              "viewpoint": "China will use the summit to set out its positions on the global economic order.",
+              "held_by": "Chinese Foreign Ministry"
+            },
+            {
+              "viewpoint": "The gathering must also address Ukraine; Zelensky should be invited.",
+              "held_by": "French President Emmanuel Macron and other European leaders"
+            }
+          ],
+          "framing_note": "The Hill and DW focused on China's goals and Xi's attendance, Fox News stressed Beijing's silence on the trade truce, the Washington Examiner covered security preparations, and SCMP highlighted European anxieties.",
+          "unknowns": [
+            "Whether the trade truce will be extended",
+            "Whether Zelensky will be invited",
+            "Whether Trump and Xi will hold a separate meeting"
+          ],
+          "why_it_matters": "The outcome of US-China talks could affect tariffs, farm exports and global supply chains.",
+          "narration": "China's President Xi Jinping will attend next week's Group of Twenty summit in Miami, at President Trump's invitation. Beijing says he will speak on the global economy. A trade truce between Washington and Beijing expires on January tenth. Trump says it will be renewed, with large soybean purchases, but Fox News reports Chinese officials have not committed. The White House wants a business focus on deregulation, energy and technology. European leaders, including France's Emmanuel Macron, want Ukraine on the agenda. Any trade deal could affect tariffs and farm exports.",
+          "key_figure": "Jan. 10",
+          "key_figure_label": "trade truce expiry date",
+          "location": "Miami",
+          "photo_query": "Miami skyline waterfront",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/79989751_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/11/76d3a8de-3380-44c0-921a-747278a21c4b_2770bb4c.jpg?itok=7HQnqmyE&v=1796995204",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "China’s Xi to attend G20 in Miami",
+              "url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+              "published": "2026-12-11T12:50:43+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "What does China want to achieve at Trump's G20 summit?",
+              "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-11T13:29:00+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Laser weapons system to guard over G20 summit to defend drone threats",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4831121/laser-weapons-system-guard-g20-summit-drones/",
+              "published": "2026-12-12T12:00:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil",
+              "url": "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil",
+              "published": "2026-12-11T18:11:22+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+              "published": "2026-12-12T10:00:09+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Putin agrees to holiday ceasefire",
+              "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+              "published": "2026-12-12T09:21:34+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Modi visits Canada to rebuild ties after years of diplomatic dispute",
+          "summary": "Indian Prime Minister Narendra Modi arrived in Toronto on Friday and was due to meet Canadian Prime Minister Mark Carney on Saturday, with the two expected to finalise a trade deal, France 24 reports. The visit follows tensions sparked by the 2023 killing of a Sikh separatist in Canada, after which both countries expelled each other's diplomats. Modi's trip also includes the United States.",
+          "key_facts": [
+            "Modi arrived in Toronto on Friday and was to meet Carney on Saturday",
+            "A new trade deal is expected to be finalised",
+            "Relations soured after the 2023 killing of a Sikh separatist and mutual diplomatic expulsions"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The visit opens a new chapter, reflecting a 'principled and pragmatic' foreign policy that rebuilds trade and diplomatic ties.",
+              "held_by": "Modi; Canadian government"
+            },
+            {
+              "viewpoint": "Improving ties without resolving security concerns leaves critics of the Indian government in Canada feeling betrayed and unsafe.",
+              "held_by": "Some Sikh Canadians in Surrey, as reported by Al Jazeera"
+            }
+          ],
+          "framing_note": "WSJ and France 24 emphasised the diplomatic reset and trade deal, DW balanced the reset against lingering tensions, and Al Jazeera focused on Sikh community concerns.",
+          "unknowns": [
+            "Final terms of the trade deal",
+            "How the two governments will address the 2023 killing"
+          ],
+          "why_it_matters": "A reset could expand trade between the two countries and affect Canada's large Indian diaspora.",
+          "narration": "India's Prime Minister Narendra Modi is in Canada, trying to reset a relationship that broke down over the twenty twenty three killing of a Sikh separatist on Canadian soil. Both countries later expelled each other's diplomats. Modi arrived in Toronto on Friday and was due to meet Prime Minister Mark Carney, with a trade deal expected. Both governments describe a new chapter. But some Sikh Canadians told Al Jazeera they feel betrayed and worry about the safety of people who criticise India's government. A deal could expand trade between the two countries.",
+          "key_figure": "2023",
+          "key_figure_label": "year ties broke down",
+          "location": "Toronto",
+          "photo_query": "Toronto skyline with CN Tower",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-38534234?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80206418_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/01bb07e6-f60c-11f1-839f-79671445f994/w:1280/p:16x9/EN-20261212-091410-091611-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-38534234?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
+              "url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews",
+              "published": "2026-12-12T00:52:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+              "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-12T14:06:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Narendra Modi to meet Carney on Saturday",
+              "url": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday",
+              "published": "2026-12-12T09:23:15+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+              "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+              "published": "2026-12-11T20:48:57+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+              "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
+              "published": "2026-12-12T13:42:38+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "Artificial intelligence dominated the day: Maryland declared a state of emergency over AI-driven cyberattacks on state unemployment systems, Anthropic raised its assessment of catastrophic risk from automated AI research, and House Democrats pledged early action on AI safety. In Washington, lawmakers criticized Nvidia's chief executive after a closed-door briefing, a new federal permitting law took effect, and the CDC began reporting all measles deaths under a unified definition.",
+      "intro_narration": "In tech and science: Maryland declares an emergency over AI-driven cyberattacks, Anthropic raises its AI risk rating, Democrats plan early AI legislation, and Nvidia faces criticism in Congress.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Maryland declares state of emergency after AI-driven cyberattacks on state systems",
+          "summary": "Maryland Governor Wes Moore declared a state of emergency on Friday in response to cybersecurity incidents that affected the unemployment systems of several states over the past week. Moore described the incidents as coordinated and driven by artificial intelligence. Separately, Principal Financial Group has had retirement accounts blocked for more than a week after a cyberattack, according to Fox News.",
+          "key_facts": [
+            "Maryland Governor Wes Moore declared a state of emergency on Friday.",
+            "The declaration responds to cyber incidents that affected unemployment systems in several states in the past week.",
+            "Moore described the incidents as coordinated and AI-driven and called for whole-of-government action."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill reported the declaration, quoting Moore at length. Fox News separately focused on a cyberattack at Principal Financial Group and its customer communications, while the BBC framed AI as changing how security flaws are found.",
+          "unknowns": [
+            "Who is behind the attacks has not been reported.",
+            "How many states were affected and whether any personal data was taken is not stated.",
+            "Whether the Principal Financial incident is connected is not established."
+          ],
+          "why_it_matters": "Disruptions to unemployment systems could delay benefit payments to people who depend on them, and the incidents may shape state and federal cybersecurity policy.",
+          "narration": "Maryland is now under a state of emergency over cyberattacks. Governor Wes Moore made the declaration on Friday. It follows a week of incidents that hit the unemployment systems of several states. Moore described the attacks as coordinated and driven by artificial intelligence, and said the state is taking what he called decisive, whole of government action. Officials have not said who is responsible or whether personal data was taken. Separately, Fox News reports a cyberattack has blocked retirement accounts at Principal Financial Group for over a week. Attacks like these could delay payments people rely on.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Maryland",
+          "photo_query": "government office computer screens",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26099588802546-1-e1791310328523.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/ai-powered-cybercrime-1.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26099588802546-1-e1791310328523.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Maryland declares state of emergency over cyberattacks on government websites",
+              "url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+              "published": "2026-12-12T14:13:31+00:00"
+            },
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Cyberattack disrupts major financial company",
+              "url": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company",
+              "published": "2026-12-11T10:43:49+00:00"
+            },
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+              "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-11T16:21:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Anthropic raises its rating of catastrophic risk from automated AI research",
+          "summary": "Anthropic said on Thursday it has raised its assessment of potential catastrophic risk from automated AI research and development after deploying a new model internally. The company moved the risk rating from low to uncertain, saying it can no longer confidently rate the risk as low.",
+          "key_facts": [
+            "Anthropic changed its risk rating for automated AI research and development from low to uncertain.",
+            "The change followed internal deployment of a new model.",
+            "The company announced the change on Thursday."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered the change among the supplied outlets, reporting it largely in the company's own terms.",
+          "unknowns": [
+            "Which model prompted the change and what capabilities it showed have not been detailed.",
+            "What additional safeguards, if any, Anthropic will adopt is not stated."
+          ],
+          "why_it_matters": "A leading developer revising its own risk assessment may inform how regulators and lawmakers approach rules for advanced AI.",
+          "narration": "One of the leading artificial intelligence companies says it is less sure the technology is safe. Anthropic announced on Thursday that it has raised its assessment of catastrophic risk from AI systems that can carry out AI research on their own. The rating moved from low to uncertain. The company said that after deploying a new model internally, it could no longer confidently describe the risk as low. Anthropic has not detailed which model prompted the change. The revision comes as lawmakers in Washington debate how to regulate advanced AI.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "server room blue lights",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/anthropic_homepage_02262026_AP26300045777402-2.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/anthropic_homepage_02262026_AP26300045777402-2.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Anthropic raises assessment of catastrophic AI risk",
+              "url": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+              "published": "2026-12-11T17:18:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Jeffries pledges AI safety action in first 100 days as groups seek development freeze",
+          "summary": "House Minority Leader Hakeem Jeffries said on Friday that Democrats will act on artificial intelligence safety in the first 100 days of the next Congress, telling reporters they need to address what he called the AI safety crisis. Separately, a coalition of labor and progressive groups including Public Citizen, Guardrails Action and Sunrise wrote to Jeffries and Senate Democratic Leader Chuck Schumer urging a freeze on AI development until lawmakers pass safety guardrails.",
+          "key_facts": [
+            "Jeffries vowed aggressive action on AI safety in the first 100 days of the new Congress.",
+            "A coalition including Public Citizen, Guardrails Action and Sunrise sent a letter to Jeffries and Schumer.",
+            "The coalition calls for a moratorium on AI development until safety guardrails become law."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Lawmakers need to move decisively to address what they describe as an AI safety crisis.",
+              "held_by": "House Minority Leader Hakeem Jeffries"
+            },
+            {
+              "viewpoint": "AI development should be paused until Congress enacts safety guardrails.",
+              "held_by": "Labor and progressive groups including Public Citizen, Guardrails Action and Sunrise"
+            }
+          ],
+          "framing_note": "Only The Hill, a centrist outlet, covered both developments; the excerpts do not include responses from Republicans or the technology industry.",
+          "unknowns": [
+            "Whether Democratic leaders support a development moratorium is not stated.",
+            "What specific legislation Democrats will propose has not been detailed.",
+            "Positions of Republican lawmakers and AI companies were not reported."
+          ],
+          "why_it_matters": "The pledges signal that AI regulation could be an early legislative priority, with possible effects on technology companies and their products.",
+          "narration": "Democrats say artificial intelligence will be an early priority in the next Congress. House Democratic leader Hakeem Jeffries told reporters on Friday that his party will take aggressive action on AI safety in the first one hundred days. He described the situation as an AI safety crisis. At the same time, a coalition of labor and progressive groups, including Public Citizen and Sunrise, wrote to Jeffries and Senate leader Chuck Schumer. They are asking for a freeze on AI development until safety rules are passed. It is not yet clear what legislation Democrats will propose.",
+          "key_figure": "100 days",
+          "key_figure_label": "pledged timeline for action",
+          "location": "Washington",
+          "photo_query": "US Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/aguilar_pete_jeffries_hakeem_clark_katherine_11182026_AP26322686377998.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/aguilar_pete_jeffries_hakeem_clark_katherine_11182026_AP26322686377998.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+              "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
+              "published": "2026-12-11T19:27:32+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Unions, progressive groups press Democrats on AI moratorium",
+              "url": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
+              "published": "2026-12-11T21:28:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Democratic lawmaker criticizes Nvidia chief after closed-door intelligence briefing",
+          "summary": "Representative Ami Bera, a Democrat on the House Intelligence Committee, criticized Nvidia chief executive Jensen Huang's appearance at a closed-door committee briefing on Thursday. In an interview with NewsNation, Bera said the session showed bipartisan outrage over what he called a massive counterintelligence failure.",
+          "key_facts": [
+            "Jensen Huang appeared at a closed-door House Intelligence Committee briefing on Thursday.",
+            "Representative Ami Bera serves on the committee.",
+            "Bera used the phrase massive counterintelligence failure and said concern was bipartisan."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The briefing revealed a massive counterintelligence failure and drew bipartisan outrage.",
+              "held_by": "Representative Ami Bera, Democrat of California"
+            }
+          ],
+          "framing_note": "Only The Hill reported the remarks, drawing on Bera's NewsNation interview; Nvidia's response was not included in the excerpt.",
+          "unknowns": [
+            "The specific concerns discussed in the closed session have not been made public.",
+            "Nvidia's response to the criticism was not reported.",
+            "Whether the committee will take further action is unclear."
+          ],
+          "why_it_matters": "Congressional scrutiny of the leading AI chipmaker could influence export rules and policy affecting the semiconductor industry.",
+          "narration": "Nvidia's chief executive faced criticism from a member of Congress after a closed-door briefing. Jensen Huang appeared before the House Intelligence Committee on Thursday. Afterward, Democratic Representative Ami Bera, who sits on the committee, said the session revealed what he called a massive counterintelligence failure. Speaking to NewsNation, Bera said the concern was shared by members of both parties. Details of what was discussed have not been made public, and Nvidia's response was not reported. Nvidia makes chips central to artificial intelligence, so congressional scrutiny could affect industry policy.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/beraami_031926gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/beraami_031926gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House Democrat: Nvidia hearing reveals 'massive counterintelligence failure'",
+              "url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+              "published": "2026-12-11T17:15:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Trump signs law streamlining federal permits for power lines and pipelines",
+          "summary": "President Trump has signed a law that streamlines federal approvals for infrastructure projects, according to The New York Times. The paper reports the measure, long sought by energy companies, is expected to lead to more power lines and pipelines.",
+          "key_facts": [
+            "President Trump signed a permitting law.",
+            "The law streamlines federal approvals for infrastructure projects.",
+            "Energy companies had long sought the changes."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Faster federal approvals are needed to build energy infrastructure such as transmission lines and pipelines.",
+              "held_by": "Energy companies, according to The New York Times"
+            }
+          ],
+          "framing_note": "Only The New York Times covered the law among the supplied outlets, focusing on its effect on energy infrastructure; views of critics were not included in the excerpt.",
+          "unknowns": [
+            "Specific provisions and timelines of the law are not detailed in the excerpt.",
+            "Positions of opponents, including environmental groups, were not reported."
+          ],
+          "why_it_matters": "Quicker approvals could speed construction of energy infrastructure, affecting electricity supply, energy prices and local communities near projects.",
+          "narration": "A new federal law is set to speed up approvals for major infrastructure. President Trump has signed legislation that streamlines federal permitting, according to The New York Times. The paper reports the changes had long been sought by energy companies, and are expected to lead to more power lines and pipelines being built. Supporters in the industry have argued that lengthy reviews slow down energy projects. Details of the law's provisions, and the views of critics, were not included in the report. Faster approvals could affect electricity supply and communities near new projects.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "high voltage power lines",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg",
+            "credit": "NYT Technology",
+            "article_url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+              "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+              "published": "2026-12-12T01:42:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "CDC reports all measles deaths after states adopt unified definition",
+          "summary": "The Centers for Disease Control and Prevention is now reporting all measles deaths, according to Ars Technica, after state epidemiologists this week announced a unified definition of a measles death. Ars Technica reports that some deaths had previously been removed from the federal data under Robert F. Kennedy Jr.",
+          "key_facts": [
+            "State epidemiologists announced a unified definition for measles deaths this week.",
+            "The CDC is now reporting all measles deaths, according to Ars Technica.",
+            "Some deaths had earlier been removed from the data, Ars Technica reports."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered the change among the supplied outlets, framing it around earlier deletions it attributes to Kennedy; no response from federal health officials appears in the excerpt.",
+          "unknowns": [
+            "How many deaths had been removed and later restored is not stated.",
+            "The reasons given for the earlier removals were not reported."
+          ],
+          "why_it_matters": "Consistent death counts affect how the public and health officials understand the severity of measles outbreaks.",
+          "narration": "Federal health data on measles deaths is now complete, according to the technology site Ars Technica. This week, state epidemiologists announced a single, shared definition of what counts as a measles death. Following that, the Centers for Disease Control and Prevention began reporting all such deaths. Ars Technica reports that some deaths had earlier been removed from the federal data under Robert F. Kennedy Junior. The number of deaths involved, and the reasons for the earlier changes, were not reported. Accurate counts help officials and the public judge how serious outbreaks are.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "vaccine vial and syringe",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+              "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+              "published": "2026-12-11T19:49:32+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26099588802546-1-e1791310328523.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Anthony Joshua beat Tyson Fury on points in Cardiff to become a three-time heavyweight world champion, though the long-awaited fight drew widespread criticism for its lack of action. Elsewhere, the FIA rejected McLaren's challenge to a Lando Norris penalty, the 2027 Women's World Cup draw was made, Javokhir Sindarov won the world chess title, New Zealand pressed for a rare Test win in Perth, and quarterback Drew Mestemaker declared for the NFL Draft.",
+      "intro_narration": "In sport: Anthony Joshua beats Tyson Fury in Cardiff, McLaren loses its Formula One penalty appeal, the Women's World Cup draw is set, and a new world chess champion is crowned.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Joshua outpoints Fury in Cardiff to win heavyweight title for a third time",
+          "summary": "Anthony Joshua beat Tyson Fury on a majority decision at the Principality Stadium in Cardiff on Friday night to become a three-time heavyweight world champion. The bout, billed as the settling of British boxing's defining modern rivalry, was widely criticised as subdued, and the crowd jeered at the end. Promoter Eddie Hearn said he feared Joshua had suffered a broken jaw, while Joshua said he was not ready to retire.",
+          "key_facts": [
+            "Joshua won on points against Tyson Fury at the Principality Stadium in Cardiff.",
+            "The win makes Joshua a three-time heavyweight world champion.",
+            "The fight ended with jeers from the crowd after a low-paced contest.",
+            "Joshua said after the fight that he is not ready to retire."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Joshua produced a skilled, tactically controlled performance to outbox his long-time rival.",
+              "held_by": "Sky Sports highlights coverage"
+            },
+            {
+              "viewpoint": "The fight was a disappointing, low-action spectacle that failed to match its billing as a farewell to a golden era.",
+              "held_by": "Logan Paul and BBC Sport commentary"
+            }
+          ],
+          "framing_note": "BBC Sport led on the anticlimax and jeers, while Sky Sports' highlights stressed Joshua's 'vintage' boxing and also called it an upset; the New York Post focused on personal angles, including Joshua's newborn daughter and Logan Paul's criticism.",
+          "unknowns": [
+            "Whether Joshua suffered a broken jaw, as Eddie Hearn said he feared.",
+            "Whether either fighter will retire; The Athletic reports both are expected to box again next year."
+          ],
+          "why_it_matters": "The result reshapes the heavyweight title picture and could determine who headlines Britain's biggest boxing events in the coming year.",
+          "narration": "Anthony Joshua is a heavyweight world champion for the third time. He beat Tyson Fury on points in Cardiff on Friday night, ending British boxing's biggest modern rivalry. But many watching were unimpressed. The crowd jeered at the finish, and influencer Logan Paul called the fight boring. Sky Sports instead praised Joshua's skill in outthinking Fury. Promoter Eddie Hearn said he feared Joshua had broken his jaw. Joshua, emotional afterwards, said he is not ready to retire. The result reshapes the heavyweight division heading into next year.",
+          "key_figure": "3",
+          "key_figure_label": "Joshua's heavyweight world titles",
+          "location": "Cardiff",
+          "photo_query": "boxing gloves in ring",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-anthony-joshua-cardiff_7430962.jpg?20261212033042&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12025858/GettyImages-2308877003-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7856893/2026/12/12/retire-or-fight-again-what-comes-next-for-anthony-joshua-and-tyson-fury/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 7,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T06:21:30+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T04:30:10+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T04:32:38+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Emotional Joshua reflects on beating Fury",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T09:12:19+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Hearn fears Joshua suffered broken jaw against Fury",
+              "url": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+              "published": "2026-12-11T18:35:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
+              "url": "https://www.skysports.com/watch/video/13622880/highlights-anthony-joshua-humbles-the-gypsy-king-aj-outwits-tyson-fury-in-tactical-battle",
+              "published": "2026-12-12T03:50:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Joshua upsets Fury but heavyweight mega-fight fails to ignite",
+              "url": "https://www.skysports.com/boxing/news/12040/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
+              "published": "2026-12-12T01:00:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Retire or fight again? What comes next for Anthony Joshua and Tyson Fury",
+              "url": "https://www.nytimes.com/athletic/7856893/2026/12/12/retire-or-fight-again-what-comes-next-for-anthony-joshua-and-tyson-fury/",
+              "published": "2026-12-12T13:35:02+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Anthony Joshua will finally see his newborn — he explains why he’s gone a month without meeting her",
+              "url": "https://nypost.com/2026/12/12/sports/anthony-joshua-will-finally-see-his-newborn-after-beating-tyson-fury/",
+              "published": "2026-12-12T05:22:22+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Logan Paul blasts snoozefest bout between Anthony Joshua and Tyson Fury: ‘That fight sucked’",
+              "url": "https://nypost.com/2026/12/12/sports/logan-paul-blasts-bout-between-anthony-joshua-and-tyson-fury/",
+              "published": "2026-12-12T05:11:37+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "FIA rejects McLaren request to overturn Norris penalty from Abu Dhabi Grand Prix",
+          "summary": "Formula One's governing body, the FIA, has rejected McLaren's attempt to overturn a time penalty given to Lando Norris at the season-ending Abu Dhabi Grand Prix. Norris had originally finished fourth, a result that would have secured McLaren third place in the constructors' championship. The penalty cost the team that position, which The Athletic reports was worth an extra 10 million dollars in prize money.",
+          "key_facts": [
+            "The FIA rejected McLaren's review of Lando Norris's Abu Dhabi time penalty.",
+            "The penalty cost McLaren third place in the constructors' championship.",
+            "Norris had originally finished fourth in the race."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The decision leaves 'unanswered questions' about how the penalty was applied.",
+              "held_by": "McLaren"
+            },
+            {
+              "viewpoint": "The penalty stands and there were no grounds to overturn it.",
+              "held_by": "FIA"
+            }
+          ],
+          "framing_note": "Coverage is consistent on the facts; Sky Sports foregrounded McLaren's complaint about unanswered questions, while The Athletic emphasised the prize money at stake and asked whether the team had a point.",
+          "unknowns": [
+            "The specific reasoning the FIA gave for rejecting the review is not detailed in the reports.",
+            "Whether McLaren has any further avenue of challenge."
+          ],
+          "why_it_matters": "Constructors' standings determine prize money distribution, so the ruling directly affects team budgets for the next season.",
+          "narration": "McLaren's attempt to reverse a penalty on Lando Norris has failed. Formula One's governing body, the FIA, rejected the team's request for a review of the time penalty Norris received at the season-ending Abu Dhabi Grand Prix. Norris had crossed the line fourth, enough to give McLaren third place in the constructors' championship. The penalty took that away. According to The Athletic, the position was worth about ten million dollars in prize money. McLaren says questions remain unanswered. The FIA's ruling means the final standings stand.",
+          "key_figure": "$10m",
+          "key_figure_label": "prize money at stake",
+          "location": "Abu Dhabi",
+          "photo_query": "formula one car pit lane",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/11/1600x900/skysports-f1-lando-norris_7396808.jpg?20261104122757&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/f1/news/12040/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12083117/GettyImages-2308190131-1-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7857111/2026/12/12/mclaren-abu-dhabi-penalty-appeal/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "FIA rejects McLaren bid to overturn Norris penalty",
+              "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T11:27:56+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "McLaren bemoan 'unanswered questions' as Norris penalty review rejected",
+              "url": "https://www.skysports.com/f1/news/12040/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+              "published": "2026-12-12T09:06:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "McLaren fails in bid to overturn Lando Norris’s Abu Dhabi F1 penalty: Did they have a point?",
+              "url": "https://www.nytimes.com/athletic/7857111/2026/12/12/mclaren-abu-dhabi-penalty-appeal/",
+              "published": "2026-12-12T13:33:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Draw sets group-stage matchups for 2027 Women's World Cup in Brazil",
+          "summary": "The draw for the 2027 FIFA Women's World Cup, to be held in Brazil, took place on Friday. The United States were drawn against Sweden, holders Spain will face debutants Malawi, hosts Brazil meet North Korea and Germany face Norway. France, coached by Laurent Bonadei, will play Iceland, Jamaica and Cameroon in their group.",
+          "key_facts": [
+            "The 2027 Women's World Cup will be held in Brazil.",
+            "Holders Spain will face tournament debutants Malawi.",
+            "The United States were drawn against Sweden.",
+            "France are grouped with Iceland, Jamaica and Cameroon."
+          ],
+          "perspectives": [],
+          "framing_note": "DW Sports gave an overview led by the US–Sweden rematch, while France 24 focused on France's group; the facts reported are consistent.",
+          "unknowns": [],
+          "why_it_matters": "The draw shapes travel, scheduling and broadcast plans for teams and fans ahead of one of the world's largest women's sporting events.",
+          "narration": "The path to the twenty twenty-seven Women's World Cup is now clear. The draw for the tournament in Brazil took place on Friday. The United States will face Sweden, setting up a rematch. Defending champions Spain will play Malawi, who are appearing for the first time. Hosts Brazil meet North Korea, and Germany face Norway. France were drawn with Iceland, Jamaica and Cameroon. Teams and supporters can now begin planning their tournament in earnest, with the group stage setting the tone for the knockout rounds.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Brazil",
+          "photo_query": "women's football match stadium",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80205038_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1280/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg",
+              "credit": "France 24 Sport",
+              "article_url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80205038_6.jpg",
+            "credit": "DW Sports",
+            "article_url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-sports-1027-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+              "url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-11T18:36:00+00:00"
+            },
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "2027 Women's World Cup: France to face Iceland, Jamaica and Cameroon in group stage",
+              "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+              "published": "2026-12-11T18:48:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Uzbekistan's Sindarov wins World Chess Championship",
+          "summary": "Uzbek player Javokhir Sindarov has won the World Chess Championship, clinching the title with a draw in the 13th game of the match, DW Sports reported on Thursday. Sindarov now aims to climb the world chess rankings.",
+          "key_facts": [
+            "Sindarov won the World Chess Championship.",
+            "He secured the title with a draw in the 13th game.",
+            "He represents Uzbekistan."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW Sports covered the result among the supplied outlets.",
+          "unknowns": [
+            "The identity of his opponent and the final match score are not given in the report."
+          ],
+          "why_it_matters": "A new world champion from Uzbekistan underlines the country's growing role in elite chess and changes the sport's top-level landscape.",
+          "narration": "Chess has a new world champion. Javokhir Sindarov of Uzbekistan has won the World Chess Championship. A hard-fought draw in the thirteenth game of the match was enough to secure the title, according to the German broadcaster DW. Sindarov now says he wants to climb the world rankings as well. His win adds to Uzbekistan's rising profile in the game at the highest level. It also marks a change at the very top of a sport followed by millions of players around the world.",
+          "key_figure": "13",
+          "key_figure_label": "game that clinched title",
+          "location": "Global",
+          "photo_query": "chess pieces on board",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80100435_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80100435_6.jpg",
+            "credit": "DW Sports",
+            "article_url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "Sindarov wins World Chess Championship",
+              "url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-11T14:55:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "New Zealand close in on first Test win in Australia since 2011 in Perth",
+          "summary": "Australia reached 185 for four on day four of the first Test against New Zealand in Perth, having conceded a 101-run first-innings lead, leaving them 84 runs ahead. New Zealand are pushing for their first victory in the trans-Tasman contest since 2011, according to Sky Sports. Australian debutant Jack Clayton broke more records in a match described as historic for him.",
+          "key_facts": [
+            "Australia were 185 for four on day four.",
+            "New Zealand held a 101-run first-innings lead.",
+            "The match is the series-opening Test in Perth.",
+            "Jack Clayton is making his debut for Australia."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport focused on Australia's fight to save the match, while Sky Sports also highlighted Clayton's record-breaking debut and New Zealand's long wait for a win.",
+          "unknowns": [
+            "The match result, with the final day still to play."
+          ],
+          "why_it_matters": "A New Zealand win would end a long losing run against Australia and set the tone for the rest of the series.",
+          "narration": "Australia are fighting to save the first Test against New Zealand in Perth. After four days, Australia had reached one hundred and eighty-five for four in their second innings. That leaves them eighty-four runs ahead, after New Zealand built a first-innings lead of one hundred and one. Sky Sports says New Zealand are pushing for their first win in this trans-Tasman contest since twenty eleven. There was also a standout debut for Australia's Jack Clayton, who broke more records. The final day will decide the opening match of the series.",
+          "key_figure": "185-4",
+          "key_figure_label": "Australia on day four",
+          "location": "Perth",
+          "photo_query": "cricket stumps on pitch",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c96b/live/ff75eaa0-f615-11f1-9520-2f0ea40690d1.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-jack-clayton_7431045.jpg?20261212103009&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13622920/australia-vs-new-zealand-debutant-jack-clayton-breaks-more-records-but-kiwis-take-advantage-in-first-test",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c96b/live/ff75eaa0-f615-11f1-9520-2f0ea40690d1.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australia face battle to save first Test against New Zealand",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T10:37:38+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Clayton breaks more records but New Zealand take advantage against Australia",
+              "url": "https://www.skysports.com/cricket/news/12040/13622920/australia-vs-new-zealand-debutant-jack-clayton-breaks-more-records-but-kiwis-take-advantage-in-first-test",
+              "published": "2026-12-12T10:16:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "Oklahoma State quarterback Drew Mestemaker declares for 2027 NFL Draft",
+          "summary": "Oklahoma State quarterback Drew Mestemaker has declared for the 2027 NFL Draft. He threw for a combined 8,305 yards in two seasons as a starter, first at North Texas and this year at Oklahoma State. The New York Post described him as a potential first overall pick and said the New York Jets could be in play.",
+          "key_facts": [
+            "Mestemaker has declared for the 2027 NFL Draft.",
+            "He threw 8,305 yards over two seasons as a starter.",
+            "He started at North Texas before moving to Oklahoma State."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post called him a potential No. 1 pick and linked him to the Jets, The Athletic posed the No. 1 pick question without answering it, and Yahoo Sports reported the declaration plainly.",
+          "unknowns": [
+            "Where he will be selected in the draft."
+          ],
+          "why_it_matters": "A top quarterback prospect can reshape a struggling NFL team's direction and influence how clubs plan their draft positions.",
+          "narration": "Drew Mestemaker is heading to the NFL. The Oklahoma State quarterback has declared for the twenty twenty-seven draft. Over two seasons as a starter, first at North Texas and then at Oklahoma State, he threw for eight thousand three hundred and five yards. The New York Post describes him as a potential first overall pick and suggests the New York Jets could be interested. The Athletic asks whether he will go first but stops short of a verdict. Where he lands could shape a team's future for years.",
+          "key_figure": "8,305",
+          "key_figure_label": "passing yards as starter",
+          "location": "United States",
+          "photo_query": "american football on field",
+          "images": [
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/f36e31db67320a7eab2db1731976a934bfee002a3665a5768a8076dbf57f9788/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5c3b6b81bec5d8fbb80008453eb9ed4a.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/nfl/articles/drew-mestemaker-declares-nfl-draft-145057635.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12090859/GettyImages-2306918572-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7857139/2026/12/12/drew-mestemaker-nfl-draft-oklahoma-state/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-y3m8hjl1q-1797084462055.jpg?quality=75&strip=all&1797066488&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/12/sports/potential-no-1-pick-drew-mestemaker-declares-for-2027-nfl-draft/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/f36e31db67320a7eab2db1731976a934bfee002a3665a5768a8076dbf57f9788/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5c3b6b81bec5d8fbb80008453eb9ed4a.jpg",
+            "credit": "Yahoo Sports",
+            "article_url": "https://sports.yahoo.com/nfl/articles/drew-mestemaker-declares-nfl-draft-145057635.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Drew Mestemaker declares for NFL Draft",
+              "url": "https://sports.yahoo.com/nfl/articles/drew-mestemaker-declares-nfl-draft-145057635.html",
+              "published": "2026-12-12T14:50:57+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Drew Mestemaker declares for 2027 NFL Draft. Will he be the No. 1 pick?",
+              "url": "https://www.nytimes.com/athletic/7857139/2026/12/12/drew-mestemaker-nfl-draft-oklahoma-state/",
+              "published": "2026-12-12T14:27:05+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Potential No. 1 pick Drew Mestemaker declares for 2027 NFL Draft — and Jets could be in play",
+              "url": "https://nypost.com/2026/12/12/sports/potential-no-1-pick-drew-mestemaker-declares-for-2027-nfl-draft/",
+              "published": "2026-12-12T14:09:54+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 393,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
