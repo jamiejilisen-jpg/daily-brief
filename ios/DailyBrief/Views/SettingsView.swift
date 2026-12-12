@@ -15,6 +15,8 @@ struct SettingsView: View {
     @AppStorage(CaptionStyle.storageKey) private var captionStyle: CaptionStyle = .standard
     @AppStorage(ReaderSettings.photoMotionKey) private var photoMotion = true
     @AppStorage(ReaderSettings.recordingModeKey) private var recordingMode = false
+    @AppStorage(ReaderSettings.recordingUnlockedKey) private var recordingUnlocked = false
+    @State private var versionTaps = 0
     @AppStorage(ReaderSettings.hiddenTopicsKey) private var hiddenTopicsStored = ""
     @AppStorage(ReaderSettings.newsLanguageKey) private var newsLanguage = "en"
     @AppStorage(ReaderSettings.newsRegionsKey) private var newsRegions = "intl"
@@ -106,12 +108,14 @@ struct SettingsView: View {
                     Text("Turned off automatically when Reduce Motion is on in your iPhone's accessibility settings.")
                 }
 
+                if recordingUnlocked {
                 Section {
                     Toggle("Clean screen for recording", isOn: $recordingMode)
                 } header: {
                     Text("Recording")
                 } footer: {
                     Text("Hides the tabs and buttons, so you can screen-record the feed for TikTok or Instagram. Press and hold the screen for a second to show them again.")
+                }
                 }
 
                 if !topics.isEmpty {
@@ -138,6 +142,16 @@ struct SettingsView: View {
 
                 Section("About") {
                     LabeledContent("Version", value: Self.version)
+                        .contentShape(Rectangle())
+                        .onTapGesture {
+                            // Hidden: 5 taps shows (or hides) the recording option, for making promo videos.
+                            versionTaps += 1
+                            if versionTaps >= 5 {
+                                versionTaps = 0
+                                recordingUnlocked.toggle()
+                                if !recordingUnlocked { recordingMode = false }
+                            }
+                        }
                     Link("Privacy policy", destination: AppConfig.privacyURL)
                     Link("Terms of Use", destination: AppConfig.termsURL)
                     Text("Send feedback through the TestFlight app: open Daily Brief there and tap Send Beta Feedback.")

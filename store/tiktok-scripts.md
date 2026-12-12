@@ -2,7 +2,7 @@
 
 Five short videos that promote the app itself. Film them on your phone; "real" beats polished.
 
-**Before filming:** in the app, turn on **⋯ → Settings → Recording → Clean screen for recording**. That hides the tabs and buttons. Press and hold the screen for a second to get them back. Start a screen recording from Control Centre (long-press the record button and turn the **microphone off**, so only the app's voice is recorded).
+**Before filming:** in the app, open **⋯ → Settings** and tap the **Version** number 5 times. A hidden **Recording** section appears (only on your phone); turn on **Clean screen for recording**. Tap the version 5 times again to hide the section. That hides the tabs and buttons. Press and hold the screen for a second to get them back. Start a screen recording from Control Centre (long-press the record button and turn the **microphone off**, so only the app's voice is recorded).
 
 **Every video:**
 - Turn on TikTok's **"AI-generated content"** label (the summaries and illustrations are AI).
