@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "edition_id": "2026-12-12-2100",
+  "date": "2026-12-13",
+  "edition_id": "2026-12-13-2027",
   "edition_label": "Avondeditie",
   "region": "nl",
   "language": "nl",
   "channel": "nl-nl",
-  "generated_at": "2026-12-12T20:00:27+00:00",
+  "generated_at": "2026-12-13T19:27:23+00:00",
   "model": "claude-opus-5-5",
   "is_sample": false,
   "methodology": "Daily Brief leest RSS-feeds van media uit het hele politieke spectrum en uit meerdere landen. Een AI-model (Claude) groepeert artikelen over dezelfde gebeurtenis, gebruikt alleen feiten die de artikelen melden, schrijft betwiste beweringen toe aan wie ze doet en beschrijft hoe media het verhaal brachten. De politieke kleur van media is een benadering. Elk verhaal linkt naar de bronnen; lees die voor het volledige beeld. AI-samenvattingen kunnen fouten bevatten.",
@@ -14,278 +14,53 @@
       "id": "nl-news",
       "title": "Nederland",
       "short_title": "Nederland",
-      "overview": "De stroomstoring rond Raalte en Heino duurt voort, al neemt het aantal getroffen huishoudens af, terwijl de adviesprijzen voor benzine en diesel verder dalen. Verder zorgen over de medische kindzorg, camera's tegen rellen rond de jaarwisseling, kritiek van premier Jetten op een satellietplan van Elon Musk en een heropende spoorlijn naar Duitsland.",
-      "intro_narration": "In Nederland: de stroomstoring rond Raalte sleept zich voort, brandstof wordt weer goedkoper, en ouders maken zich zorgen over zorg voor zieke kinderen. Ook: camera's tegen rellen en een trein naar Duitsland.",
+      "overview": "Gemeenten eisen jaarlijks circa vier miljard euro extra voor de jeugdzorg, terwijl premier Jetten naar de G20-top in Miami reist met ASML en het Strafhof op de agenda. Daarnaast overleed oud-staatssecretaris Aad Kosto, onderzoekt de Duitse politie mogelijke sabotage op de nieuwe spoorlijn bij Coevorden en naderen per 1 januari nieuwe regels voor funderingsrisico's en het einde van de salderingsregeling.",
+      "intro_narration": "Dit is het nieuws uit Nederland. Gemeenten eisen miljarden voor de jeugdzorg, premier Jetten reist naar de G20-top, oud-staatssecretaris Aad Kosto is overleden en er is mogelijke sabotage op een nieuwe spoorlijn.",
       "stories": [
         {
           "id": "nl-news-1",
-          "headline": "Stroomstoring Raalte duurt anderhalve dag, Enexis geeft geen eindtijd meer",
-          "summary": "Rond Raalte en Heino zitten zaterdag nog altijd huishoudens zonder stroom, nadat vrijdagochtend rond vier uur brand uitbrak in een elektriciteitsvoorziening aan de Westdorplaan. Aanvankelijk waren volgens De Telegraaf meer dan 20.000 huishoudens getroffen. Netbeheerder Enexis haalde eerdere verwachtingen niet en doet volgens NU.nl geen exacte voorspellingen meer; een deel van het spanningsstation is volgens de NOS onherstelbaar beschadigd. Het aantal huishoudens zonder stroom daalde zaterdag in de loop van de dag, maar de gemelde aantallen lopen uiteen.",
+          "headline": "Gemeenten vragen kabinet om circa 4 miljard euro per jaar extra voor jeugdzorg",
+          "summary": "Gemeenten zeggen jaarlijks zo'n 4 miljard euro extra nodig te hebben om de jeugdzorg te kunnen betalen, meldt de NOS. Komt dat geld er niet, dan stappen zij naar de rechter. Tien jaar geleden werd afgesproken dat gemeenten de jeugdzorg regelen en betalen met geld van het Rijk, maar dat bedrag blijkt volgens de gemeenten lager dan nodig. Tegelijk zijn jeugdhulpmedewerkers boos omdat hun verplichte jaarlijkse registratie per 1 februari 2027 stijgt van 107,50 naar 190 euro.",
           "key_facts": [
-            "De storing begon vrijdag rond 04.00 uur door brand in een elektriciteitsvoorziening in Raalte.",
-            "Aanvankelijk zaten naar schatting meer dan 20.000 huishoudens zonder stroom.",
-            "Enexis heeft eerdere hersteltijden niet gehaald.",
-            "Zaterdagmiddag waren nog ruim duizend huishoudens zonder stroom."
-          ],
-          "perspectives": [],
-          "framing_note": "De NOS en AD richten zich op het verloop van het herstel en de gevolgen voor ondernemers, NU.nl benadrukt dat Enexis geen eindtijd meer noemt, en De Telegraaf koppelt de storing aan de oproep van de overheid om een noodpakket in huis te hebben. De genoemde aantallen verschillen per moment van publicatie: 3000 bij de NOS zaterdagochtend, 2500 bij het AD, ongeveer 1000 bij NU.nl en 1300 bij De Telegraaf.",
-          "unknowns": [
-            "Wanneer alle huishoudens weer stroom hebben.",
-            "De oorzaak van de brand in de elektriciteitsvoorziening.",
-            "Het exacte aantal huishoudens dat nog zonder stroom zit."
-          ],
-          "why_it_matters": "Duizenden inwoners en ondernemers konden langdurig niet koken, verwarmen of werken, en de storing laat zien hoe kwetsbaar lokale stroomvoorziening kan zijn.",
-          "narration": "In Raalte en Heino zitten nog altijd mensen zonder stroom. De storing begon vrijdagochtend rond vier uur met een brand in een elektriciteitsvoorziening. In eerste instantie waren volgens De Telegraaf meer dan twintigduizend huishoudens getroffen. Netbeheerder Enexis haalde meerdere verwachte hersteltijden niet en noemt nu geen eindtijd meer. Een deel van het spanningsstation is volgens de NOS onherstelbaar beschadigd. Zaterdagmiddag ging het nog om ruim duizend huishoudens, al lopen de aantallen per bron uiteen. Een brasserie moest een kerstfeest met tweehonderdzeventig gasten improviseren. De storing laat zien hoe afhankelijk huishoudens en bedrijven zijn van één stroomvoorziening.",
-          "key_figure": "20.000+",
-          "key_figure_label": "huishoudens aanvankelijk zonder stroom",
-          "location": "Raalte",
-          "photo_query": "elektriciteitsstation hoogspanning",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/2/8/c/V/y/G/z9CWR2WUWjQy7EqdNyJQPfKpzqH53XhauJyYZ7q/0x0x1024x576-1024x576.webp",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2643446",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/asixpe6a99wp_wd1280/0/362/5998/3374/stroomstoring-in-raalte-zo-hardnekkig-dat-netbeheerder-geen-eindtijd-kan-geven.jpg",
-              "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/binnenland/6419659/stroomstoring-in-raalte-zo-hardnekkig-dat-netbeheerder-geen-eindtijd-kan-geven.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/ZWZiNzIyODRkMjg1NzhjYjZjMjkvZGlvLzI4MTI0OTI3OS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/een-noodstroomstation-wordt-op-zijn-plek-gezet",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/2500-huishoudens-in-raalte-en-heino-zitten-nog-altijd-zonder-stroom-herstel-duurt-langer-dan-verwacht~a1baba74/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/2/8/c/V/y/G/z9CWR2WUWjQy7EqdNyJQPfKpzqH53XhauJyYZ7q/0x0x1024x576-1024x576.webp",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2643446",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 5,
-            "right": 2
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Herstel stroomvoorziening Raalte duurt langer, nog 3000 huishoudens zonder stroom",
-              "url": "https://nos.nl/l/2643446",
-              "published": "2026-12-12T06:30:23+00:00"
-            },
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Raalte improviseert tijdens stroomstoring: 'Tap werkt en lampen staan aan'",
-              "url": "https://nos.nl/l/2643427",
-              "published": "2026-12-11T21:55:47+00:00"
-            },
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Nog 4000 aansluitingen Raalte zonder stroom, deel spanningsstation 'onherstelbaar beschadigd'",
-              "url": "https://nos.nl/l/2643354",
-              "published": "2026-12-11T15:40:50+00:00"
-            },
-            {
-              "name": "NU.nl",
-              "lean": "center",
-              "region": "NL",
-              "title": "Stroomstoring in Raalte zo hardnekkig dat netbeheerder geen eindtijd kan geven",
-              "url": "https://www.nu.nl/binnenland/6419659/stroomstoring-in-raalte-zo-hardnekkig-dat-netbeheerder-geen-eindtijd-kan-geven.html",
-              "published": "2026-12-12T14:53:19+00:00"
-            },
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "2500 huishoudens in Raalte en Heino zitten nog altijd zonder stroom, herstel duurt langer dan verwacht",
-              "url": "https://www.ad.nl/binnenland/2500-huishoudens-in-raalte-en-heino-zitten-nog-altijd-zonder-stroom-herstel-duurt-langer-dan-verwacht~a1baba74/",
-              "published": "2026-12-12T11:23:00+00:00"
-            },
-            {
-              "name": "De Telegraaf",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Stroomstoring dwingt inwoners Raalte tot ultieme test van noodpakket: ’We zijn ontzettend afhankelijk’",
-              "url": "https://www.telegraaf.nl/binnenland/stroomstoring-dwingt-inwoners-raalte-tot-ultieme-test-van-noodpakket-we-zijn-ontzettend-afhankelijk/166042942.html",
-              "published": "2026-12-12T17:20:00+00:00"
-            },
-            {
-              "name": "De Telegraaf",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "LIVE | Storing Raalte houdt aan, einde in zicht: nog steeds 1300 huishoudens die geen stroom hebben",
-              "url": "https://www.telegraaf.nl/binnenland/live-storing-raalte-houdt-aan-einde-in-zicht-nog-steeds-1300-huishoudens-die-geen-stroom-hebben/165983857.html",
-              "published": "2026-12-12T16:43:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-2",
-          "headline": "Adviesprijzen benzine en diesel dalen verder",
-          "summary": "De landelijke adviesprijzen voor benzine en diesel zijn zaterdag opnieuw gedaald, meldt het AD. Diesel kwam onder de 2,29 euro per liter. Vrijdag zakte de adviesprijs voor diesel al voor het eerst sinds begin juli onder de 2,30 euro.",
-          "key_facts": [
-            "De adviesprijzen voor benzine en diesel daalden zaterdag opnieuw.",
-            "Diesel staat onder de 2,29 euro per liter.",
-            "Vrijdag zakte diesel voor het eerst sinds begin juli onder de 2,30 euro."
-          ],
-          "perspectives": [],
-          "framing_note": "Alleen het AD bericht over de prijsdaling; de oorzaak wordt in het fragment niet genoemd.",
-          "unknowns": [
-            "Wat de oorzaak is van de aanhoudende daling.",
-            "Hoe de adviesprijzen zich verhouden tot de werkelijke prijzen aan de pomp."
-          ],
-          "why_it_matters": "Lagere brandstofprijzen drukken de kosten voor automobilisten, transporteurs en bedrijven die afhankelijk zijn van vervoer.",
-          "narration": "Tanken wordt opnieuw iets goedkoper. De landelijke adviesprijzen voor benzine en diesel zijn zaterdag weer gedaald, meldt het AD. Een liter diesel kost nu minder dan twee euro negenentwintig. Vrijdag zakte de adviesprijs voor diesel al voor het eerst sinds begin juli onder de twee euro dertig. Daarmee zet de daling van de afgelopen tijd door. Wat de oorzaak is, staat niet in de berichtgeving. Ook betalen automobilisten aan de pomp vaak minder dan de adviesprijs. Voor huishoudens, vervoerders en bedrijven die veel rijden betekent de daling lagere kosten.",
-          "key_figure": "< €2,29",
-          "key_figure_label": "adviesprijs diesel per liter",
-          "location": "Nederland",
-          "photo_query": "benzinepomp tankstation",
-          "images": [
-            {
-              "url": "https://images.ad.nl/NGU1YzkwZDI3NTFkZTQyM2I4NmEvZGlvLzI4MTIzMTY3MS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/foto-ter-illustratie",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/economie/adviesprijzen-aan-de-pomp-dalen-verder-diesel-onder-2-29-euro~a1ccb367/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.ad.nl/NGU1YzkwZDI3NTFkZTQyM2I4NmEvZGlvLzI4MTIzMTY3MS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/foto-ter-illustratie",
-            "credit": "AD Binnenland",
-            "article_url": "https://www.ad.nl/economie/adviesprijzen-aan-de-pomp-dalen-verder-diesel-onder-2-29-euro~a1ccb367/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
-          "sources": [
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Adviesprijzen aan de pomp dalen verder: diesel onder 2,29 euro",
-              "url": "https://www.ad.nl/economie/adviesprijzen-aan-de-pomp-dalen-verder-diesel-onder-2-29-euro~a1ccb367/",
-              "published": "2026-12-12T09:51:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-3",
-          "headline": "Ouders en instellingen bezorgd over druk op medische kindzorg",
-          "summary": "Ouders van kinderen die dagelijks verpleegkundige zorg nodig hebben, maken zich grote zorgen over de toekomst van gespecialiseerde opvanghuizen, meldt de NOS. De kinderen wonen thuis, maar worden overdag vaak in zulke huizen opgevangen en kunnen er ook 's nachts logeren, zodat gezinnen worden ontlast. Volgens de NOS staan deze voorzieningen steeds meer onder druk en sloten afgelopen jaar vier huizen.",
-          "key_facts": [
-            "Het gaat om kinderen die thuis wonen maar dagelijks verpleegkundige zorg nodig hebben.",
-            "Gespecialiseerde opvanghuizen bieden dagopvang en logeerzorg voor de nacht.",
-            "Afgelopen jaar sloten volgens de NOS vier van zulke huizen."
+            "Gemeenten claimen ongeveer 4 miljard euro per jaar extra voor jeugdzorg.",
+            "Gemeenten dreigen naar de rechter te stappen als het geld niet komt.",
+            "Sinds ongeveer tien jaar zijn gemeenten verantwoordelijk voor jeugdzorg.",
+            "De verplichte registratie voor zo'n 65.000 jeugdhulpmedewerkers stijgt per 1 februari 2027 van 107,50 naar 190 euro."
           ],
           "perspectives": [
             {
-              "viewpoint": "De voorzieningen staan onder druk en dat leidt tot grote zorgen over de ontlasting van gezinnen.",
-              "held_by": "Ouders en zorginstellingen"
-            }
-          ],
-          "framing_note": "Alleen de NOS bericht hierover; het fragment noemt geen reactie van overheid of zorgverzekeraars.",
-          "unknowns": [
-            "Wat de precieze oorzaken zijn van de druk op de opvanghuizen.",
-            "Hoeveel gezinnen getroffen worden door sluitingen.",
-            "Of de overheid of zorgverzekeraars maatregelen overwegen."
-          ],
-          "why_it_matters": "Wanneer opvanghuizen sluiten, komt de zware dagelijkse zorg voor ernstig zieke kinderen meer bij gezinnen zelf te liggen.",
-          "narration": "Ouders van kinderen die dagelijks verpleegkundige zorg nodig hebben, maken zich grote zorgen. Dat meldt de NOS. Het gaat om kinderen die thuis wonen, maar overdag vaak worden opgevangen in gespecialiseerde huizen. Daar kunnen ze ook 's nachts logeren, zodat ouders en broertjes en zusjes even rust krijgen. Volgens ouders en instellingen staan die voorzieningen steeds meer onder druk. Afgelopen jaar gingen vier van zulke huizen dicht. Wat de precieze oorzaken zijn, is nog niet duidelijk. Als er minder plekken zijn, komt de zware zorg voor deze kinderen meer bij de gezinnen zelf te liggen.",
-          "key_figure": "4",
-          "key_figure_label": "opvanghuizen gesloten",
-          "location": "Nederland",
-          "photo_query": "kinderziekenhuis verpleegkundige zorg",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/6/3/W/G/1/L/wwFh7g83cKCawpi9ECRjGuik1HZLLJQUueWrrZs/0x0x1920x1080-1280x720.jpg",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2643442",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/6/3/W/G/1/L/wwFh7g83cKCawpi9ECRjGuik1HZLLJQUueWrrZs/0x0x1920x1080-1280x720.jpg",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2643442",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
-          "sources": [
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Grote zorgen bij ouders en instellingen: medische kindzorg staat onder druk",
-              "url": "https://nos.nl/l/2643442",
-              "published": "2026-12-12T06:10:47+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-4",
-          "headline": "Gemeenten plaatsen camera's op ruim twintig plekken voor jaarwisseling",
-          "summary": "Gemeenten in het hele land zetten op meer dan twintig plekken bewakingscamera's in rond de komende jaarwisseling, blijkt uit een inventarisatie van persbureau ANP. De maatregel volgt op de vorige jaarwisseling, die politiek en hulpdiensten omschreven als een 'veldslag' met veel aanhoudingen en agressie tegen hulpverleners. In Borne vond de politie vrijdag een grote hoeveelheid zwaar illegaal vuurwerk en materiaal voor vuurwerkbommen, en in Gorinchem raakten in de nacht naar zaterdag bedrijfspanden beschadigd door zwaar vuurwerk.",
-          "key_facts": [
-            "Op meer dan twintig plekken komen bewakingscamera's voor de jaarwisseling.",
-            "De vorige jaarwisseling werd door politiek en hulpdiensten een 'veldslag' genoemd.",
-            "In Borne werden vier woningen tijdelijk ontruimd na de vondst van zwaar vuurwerk.",
-            "In Gorinchem is nog niemand aangehouden voor de vuurwerkschade."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Camera's helpen de jaarwisseling in goede banen te leiden na de geweldsincidenten van vorig jaar.",
+              "viewpoint": "Het Rijk geeft te weinig geld voor de taken die gemeenten bij de jeugdzorg hebben gekregen; zonder circa 4 miljard euro extra per jaar is de zorg niet te betalen en is een rechtszaak de volgende stap.",
               "held_by": "Gemeenten"
-            }
-          ],
-          "framing_note": "Het AD baseert zich op de ANP-inventarisatie; NU.nl en het AD berichten afzonderlijk over vuurwerkincidenten. Kritische geluiden over de inzet van camera's komen in de fragmenten niet aan bod.",
-          "unknowns": [
-            "Welke gemeenten precies camera's plaatsen.",
-            "Of de inventarisatie volledig is."
-          ],
-          "why_it_matters": "De maatregel raakt de veiligheid van hulpverleners en bewoners en het toezicht in de openbare ruimte rond oud en nieuw.",
-          "narration": "Gemeenten bereiden zich voor op de jaarwisseling met extra camera's. Op meer dan twintig plekken in het land komen bewakingscamera's, blijkt uit een rondgang van persbureau ANP. De gemeenten willen daarmee voorkomen dat het net zo uit de hand loopt als vorig jaar. Politiek en hulpdiensten spraken toen van een veldslag, met veel aanhoudingen en geweld tegen hulpverleners. Intussen vond de politie in Borne een grote hoeveelheid zwaar vuurwerk en materiaal voor vuurwerkbommen. Vier woningen werden tijdelijk ontruimd. In Gorinchem raakten bedrijfspanden beschadigd. De maatregelen raken de veiligheid van bewoners en hulpverleners.",
-          "key_figure": "20+",
-          "key_figure_label": "plekken met bewakingscamera's",
-          "location": "Nederland",
-          "photo_query": "bewakingscamera aan paal",
-          "images": [
-            {
-              "url": "https://images.ad.nl/MmU3OTA1ZGQyZDVhYTNkN2QzMDQvZGlvLzI4MDg4NDAyNC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-mobiele-eenheid-in-actie-tijdens-oud-en-nieuw-in-het-rooie-dorp-in-alphen-aan-den-rijn",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/gemeenten-zetten-tientallen-bewakingscameras-in-tegen-rellen-tijdens-oud-en-nieuw~a5cb43de/",
-              "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/i1jxpi0aghcr_wd1280/0/222/2118/1192/meerdere-panden-in-gorinchem-vannacht-beschadigd-door-zwaar-vuurwerk.jpg",
-              "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/binnenland/6419655/meerdere-panden-in-gorinchem-vannacht-beschadigd-door-zwaar-vuurwerk.html",
+              "viewpoint": "De bijna verdubbeling van de verplichte registratiekosten is onterecht en treft een sector die al onder druk staat.",
+              "held_by": "Jeugdhulpmedewerkers"
+            }
+          ],
+          "framing_note": "Het onderwerp is in deze selectie alleen door de NOS (inclusief Nieuwsuur) behandeld; die legt de nadruk op de financiële claim van gemeenten en de onvrede onder medewerkers. Een reactie van het kabinet of de registratiestichting ontbreekt in de excerpten.",
+          "unknowns": [
+            "Hoe het minderheidskabinet op de claim reageert.",
+            "Waarom de registratiekosten zo sterk stijgen.",
+            "Op welke termijn gemeenten eventueel naar de rechter zouden stappen."
+          ],
+          "why_it_matters": "De uitkomst kan bepalen hoeveel jeugdzorg gemeenten kunnen bieden en of er elders bezuinigd of belasting verhoogd moet worden.",
+          "narration": "Gemeenten zeggen elk jaar ongeveer vier miljard euro extra nodig te hebben om de jeugdzorg te kunnen betalen. Komt dat geld er niet, dan stappen ze naar de rechter, meldt de NOS. Tien jaar geleden kregen gemeenten de verantwoordelijkheid voor de jeugdzorg, maar volgens hen is het geld van het Rijk te weinig. Ook bij medewerkers is onvrede. Hun verplichte registratie wordt per februari tweeduizend zevenentwintig bijna twee keer zo duur: van honderdzeven euro vijftig naar honderdnegentig euro. Dat geldt voor zo'n vijfenzestigduizend mensen. Een reactie van het kabinet is nog niet bekend. De uitkomst raakt gezinnen die op jeugdzorg rekenen.",
+          "key_figure": "€4 mld",
+          "key_figure_label": "extra per jaar gevraagd",
+          "location": "Nederland",
+          "photo_query": "gemeentehuis vergaderzaal",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/2/5/R/2/S/a/iBbLZKAjq8nubaXfoGDBfC6bYH8vsFVb583bSdC/8x85x3984x2241-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2643654",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.ad.nl/MmU3OTA1ZGQyZDVhYTNkN2QzMDQvZGlvLzI4MDg4NDAyNC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-mobiele-eenheid-in-actie-tijdens-oud-en-nieuw-in-het-rooie-dorp-in-alphen-aan-den-rijn",
-            "credit": "AD Binnenland",
-            "article_url": "https://www.ad.nl/binnenland/gemeenten-zetten-tientallen-bewakingscameras-in-tegen-rellen-tijdens-oud-en-nieuw~a5cb43de/",
+            "url": "https://images.cdn.nos.nl/2/5/R/2/S/a/iBbLZKAjq8nubaXfoGDBfC6bYH8vsFVb583bSdC/8x85x3984x2241-1280x720.jpg",
+            "credit": "NOS Binnenland",
+            "article_url": "https://nos.nl/l/2643654",
             "kind": "news"
           },
           "coverage": {
@@ -296,129 +71,347 @@
           "blindspot": null,
           "sources": [
             {
-              "name": "AD Binnenland",
+              "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Gemeenten zetten tientallen bewakingscamera’s in tegen rellen tijdens oud en nieuw",
-              "url": "https://www.ad.nl/binnenland/gemeenten-zetten-tientallen-bewakingscameras-in-tegen-rellen-tijdens-oud-en-nieuw~a5cb43de/",
-              "published": "2026-12-12T06:49:00+00:00"
+              "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg",
+              "url": "https://nos.nl/l/2643654",
+              "published": "2026-12-13T15:03:09+00:00"
             },
             {
-              "name": "AD Binnenland",
+              "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Zwaar vuurwerk en materiaal voor vuurwerkbommen aangetroffen in Borne, woningen tijdelijk ontruimd",
-              "url": "https://www.ad.nl/binnenland/zwaar-vuurwerk-en-materiaal-voor-vuurwerkbommen-aangetroffen-in-borne-woningen-tijdelijk-ontruimd~a1c21789/",
-              "published": "2026-12-12T09:42:00+00:00"
+              "title": "Boosheid onder jeugdhulpmedewerkers: verplichte registratie bijna twee keer zo duur",
+              "url": "https://nos.nl/l/2643558",
+              "published": "2026-12-12T20:24:42+00:00"
             },
             {
-              "name": "NU.nl",
+              "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Meerdere panden in Gorinchem vannacht beschadigd door zwaar vuurwerk",
-              "url": "https://www.nu.nl/binnenland/6419655/meerdere-panden-in-gorinchem-vannacht-beschadigd-door-zwaar-vuurwerk.html",
-              "published": "2026-12-12T13:57:00+00:00"
+              "title": "12/12 in Nieuwsuur: Explosie Servië • Rapport-Wennink • Kritiek jeugdzorgmedewerkers",
+              "url": "https://nos.nl/l/2643532",
+              "published": "2026-12-12T18:08:51+00:00"
             }
           ]
         },
         {
-          "id": "nl-news-5",
-          "headline": "Premier Jetten spreekt zich uit tegen satellietplan van Musk",
-          "summary": "Premier Jetten heeft zich op zijn wekelijkse persconferentie uitgesproken tegen het plan van Elon Musk om de komende jaren een miljoen datacentersatellieten de ruimte in te brengen. \"Dit moeten we niet willen\", zei Jetten. Het project, Starmind genaamd, kreeg twee weken geleden groen licht van Amerikaanse autoriteiten; wetenschappers waarschuwen volgens de NOS voor de gevolgen.",
+          "id": "nl-news-2",
+          "headline": "Premier Jetten reist naar G20-top in Miami met ASML en Strafhof op agenda",
+          "summary": "Premier Rob Jetten vertrekt zondag naar Miami voor de G20-top, waar hij hoopt op een apart gesprek met de Amerikaanse president Trump, meldt het AD. Hij wil opnieuw lobbyen voor chipmachinemaker ASML en het Strafhof, wat in het voorjaar nog geen resultaat opleverde. Bij de top zit ook de Russische buitenlandminister Lavrov aan tafel, die onder Europese sancties staat; volgens Trump neemt Poetin per video deel. Trouw meldt dat minister Heinen zijn G20-reis afzegt na druk uit de Eerste Kamer.",
           "key_facts": [
-            "Musk wil de komende jaren een miljoen datacentersatellieten lanceren.",
-            "Het project heet Starmind en kreeg twee weken geleden goedkeuring van Amerikaanse autoriteiten.",
-            "Jetten zei op zijn persconferentie: \"Dit moeten we niet willen\"."
+            "Jetten vertrekt zondag naar de G20-top in Miami.",
+            "Jetten hoopt op een afzonderlijk gesprek met Trump.",
+            "ASML en het Strafhof staan op zijn agenda.",
+            "De Russische minister Lavrov, die onder EU-sancties staat, neemt deel aan de top."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Een miljoen satellieten is een ontwikkeling die Nederland niet moet willen.",
-              "held_by": "Premier Jetten"
-            },
-            {
-              "viewpoint": "Het project heeft de vereiste goedkeuring en kan doorgaan.",
-              "held_by": "Amerikaanse autoriteiten die het plan goedkeurden"
-            },
-            {
-              "viewpoint": "Het plan kan nadelige gevolgen hebben.",
-              "held_by": "Wetenschappers"
-            }
-          ],
-          "framing_note": "Alleen de NOS bericht hierover; een reactie van Musk of zijn bedrijf ontbreekt in het fragment.",
+          "perspectives": [],
+          "framing_note": "AD en Het Parool richten zich op de lastige dossiers van Jetten, RTL Nieuws op de ongemakkelijke ontmoeting met Lavrov, Trouw op de afzegging van Heinen en EW op Trumps uitspraak dat Poetin per video deelneemt. De NOS vermeldt dat Poetin wel en Zelensky niet aanwezig is bij de G20.",
           "unknowns": [
-            "Welke gevolgen de wetenschappers precies vrezen.",
-            "Of Nederland of de EU stappen overweegt.",
-            "Hoe Musk op de kritiek reageert."
+            "Of het gesprek tussen Jetten en Trump doorgaat.",
+            "Welke bezwaren de Eerste Kamer precies had tegen de reis van Heinen.",
+            "Of Poetin daadwerkelijk per video deelneemt; dat is gebaseerd op een uitspraak van Trump."
           ],
-          "why_it_matters": "Het plan raakt aan de internationale regels voor de ruimte en de digitale infrastructuur, waarover Europa en de VS mogelijk verschillend denken.",
-          "narration": "Premier Jetten heeft zich uitgesproken tegen een plan van Elon Musk. Die wil de komende jaren een miljoen satellieten lanceren die als datacenter in de ruimte werken. Het project heet Starmind en kreeg twee weken geleden groen licht van de Amerikaanse autoriteiten. Op zijn wekelijkse persconferentie zei Jetten: dit moeten we niet willen. Volgens de NOS waarschuwen ook wetenschappers voor de gevolgen. Welke gevolgen dat precies zijn, blijkt niet uit de berichtgeving. Een reactie van Musk is er nog niet. Het plan raakt aan de vraag wie bepaalt wat er in de ruimte gebeurt.",
-          "key_figure": "1.000.000",
-          "key_figure_label": "geplande datacentersatellieten",
-          "location": "Den Haag",
-          "photo_query": "satelliet in baan rond aarde",
+          "why_it_matters": "De gesprekken kunnen van invloed zijn op Amerikaanse maatregelen rond ASML, een van de grootste Nederlandse bedrijven, en op de positie van het Strafhof in Den Haag.",
+          "narration": "Premier Rob Jetten vertrekt naar Miami voor de top van de G-twintig, de groep van grote economieën. Hij hoopt daar op een apart gesprek met de Amerikaanse president Trump. Volgens het AD wil Jetten opnieuw aandacht vragen voor chipmachinemaker ASML en voor het Strafhof. Dat probeerde hij in het voorjaar ook, toen nog zonder resultaat. Aan tafel zit ook de Russische buitenlandminister Lavrov, die onder Europese sancties staat. Trump zegt dat Poetin per video meedoet. Minister Heinen zegt zijn reis af na druk uit de Eerste Kamer, meldt Trouw. De gesprekken kunnen gevolgen hebben voor Nederlandse bedrijven.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Miami",
+          "photo_query": "vlaggen bij internationale top",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/7/E/M/t/Q/2/JUcVM2hwwaVxtPTc8qKkH3yf7owj7pjcezovJ4s/7x9x3520x1980-1280x720.jpg",
-              "credit": "NOS Politiek",
-              "article_url": "https://nos.nl/l/2643365",
+              "url": "https://images.ad.nl/ZDg1ODU5NzE3OWQxNDFlNGQ0ZTUvZGlvLzI4MTIxNTI1My9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/archieffoto-minister-president-rob-jetten-op-de-trap-van-het-regeringsvliegtuig",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/politiek/jetten-vliegt-naar-miami-voor-top-die-voor-nederland-op-een-ongekend-lastig-moment-komt~a9d32595/",
+              "kind": "news"
+            },
+            {
+              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/10/ANP-574118759.jpg?itok=1Ux0NNDl&width=2048&height=1152&impolicy=semi_dynamic",
+              "credit": "RTL Nieuws",
+              "article_url": "https://www.rtl.nl/nieuws/buitenland/artikel/5669873/g20-top-miami-sergej-lavrov-rusland-europa-match-act-vs-trump",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.cdn.nos.nl/5/G/v/s/K/N/nu3j6KYazZJ5KNhWhj8x4GWDcS7osnRGooznoWw/0x0x1920x1080-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2643655",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/7/E/M/t/Q/2/JUcVM2hwwaVxtPTc8qKkH3yf7owj7pjcezovJ4s/7x9x3520x1980-1280x720.jpg",
-            "credit": "NOS Politiek",
-            "article_url": "https://nos.nl/l/2643365",
+            "url": "https://images.ad.nl/ZDg1ODU5NzE3OWQxNDFlNGQ0ZTUvZGlvLzI4MTIxNTI1My9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/archieffoto-minister-president-rob-jetten-op-de-trap-van-het-regeringsvliegtuig",
+            "credit": "AD Binnenland",
+            "article_url": "https://www.ad.nl/politiek/jetten-vliegt-naar-miami-voor-top-die-voor-nederland-op-een-ongekend-lastig-moment-komt~a9d32595/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 1,
+            "left": 2,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Jetten vliegt naar Miami voor top, die voor Nederland op een ongekend lastig moment komt",
+              "url": "https://www.ad.nl/politiek/jetten-vliegt-naar-miami-voor-top-die-voor-nederland-op-een-ongekend-lastig-moment-komt~a9d32595/",
+              "published": "2026-12-13T17:09:00+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Rusland aan tafel, Jetten op jacht naar Trump: spanning op G20-top",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5669873/g20-top-miami-sergej-lavrov-rusland-europa-match-act-vs-trump",
+              "published": "2026-12-13T18:31:25+00:00"
+            },
+            {
+              "name": "Het Parool",
+              "lean": "left",
+              "region": "NL",
+              "title": "Strafhof, ASML, Lavrov: G20-bezoek van Jetten is een reis vol hoofdpijndossiers",
+              "url": "https://www.parool.nl/wereld/strafhof-asml-lavrov-g20-bezoek-van-jetten-is-een-reis-vol-hoofdpijndossiers~b9d32595/",
+              "published": "2026-12-13T17:19:03+00:00"
+            },
+            {
+              "name": "Trouw",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Heinen zwicht voor druk uit Eerste Kamer en zegt G20-reis af",
+              "url": "https://www.trouw.nl/politiek/heinen-zwicht-voor-druk-uit-eerste-kamer-en-zegt-g20-reis-af~b29b66f8/",
+              "published": "2026-12-13T12:33:00+00:00"
+            },
+            {
+              "name": "EW",
+              "lean": "right",
+              "region": "NL",
+              "title": "LIVE | Poetin neemt per video deel aan G20-top in Miami, zegt Trump",
+              "url": "https://www.ewmagazine.nl/buitenland/2025/12/live-oekraine-zelensky-moet-concessies-doen-nu-rusland-de-overhand-heeft-1521532/",
+              "published": "2026-12-13T08:16:14+00:00"
+            },
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "13/12 in Nieuwsuur: Puin ruimen in Servië, sabotage niet uitgesloten • Wel Poetin, geen Zelensky bij G20 • Nationale Opera in Kyiv weer open",
+              "url": "https://nos.nl/l/2643655",
+              "published": "2026-12-13T15:05:46+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-3",
+          "headline": "Oud-staatssecretaris Aad Kosto op 88-jarige leeftijd overleden",
+          "summary": "Voormalig PvdA-staatssecretaris van Justitie Aad Kosto is zondagochtend na een kort ziekbed overleden, heeft zijn dochter aan persbureau ANP laten weten. Hij werd 88 jaar. Kosto zat van 1972 tot 1989 in de Tweede Kamer, was daarna staatssecretaris en kort vervangend minister van Justitie, en zat zo'n veertien jaar in de Raad van State. In november 1991 werd een bomaanslag gepleegd op zijn huis; een foto van hem met zijn kat August ging daarna de wereld over.",
+          "key_facts": [
+            "Kosto overleed zondagochtend op 88-jarige leeftijd.",
+            "Hij was van 1972 tot 1989 Tweede Kamerlid voor de PvdA.",
+            "Als staatssecretaris van Justitie was hij verantwoordelijk voor het vreemdelingenbeleid.",
+            "In november 1991 werd een bomaanslag op zijn woning gepleegd."
+          ],
+          "perspectives": [],
+          "framing_note": "Alle outlets melden de feiten gelijkluidend. De NOS benadrukt de foto met kat August, Trouw dat hij binnen de PvdA vroeg waarschuwde voor onvrede over asiel, en NRC dat hij liever herinnerd was om zijn uitleg van het vreemdelingenbeleid dan om de aanslag.",
+          "unknowns": [],
+          "why_it_matters": "Kosto was als bewindspersoon verantwoordelijk voor het vreemdelingenbeleid in een periode waarin dat onderwerp een blijvende plaats in de Nederlandse politiek kreeg.",
+          "narration": "Aad Kosto is overleden. De oud-staatssecretaris van Justitie stierf zondagochtend na een kort ziekbed, op achtentachtigjarige leeftijd. Dat heeft zijn dochter laten weten. Kosto zat voor de PvdA van negentienhonderdtweeënzeventig tot negentienhonderdnegenentachtig in de Tweede Kamer. Daarna werd hij staatssecretaris, verantwoordelijk voor het vreemdelingenbeleid, en later lid van de Raad van State. In november negentienhonderdeenennegentig werd een bomaanslag op zijn huis gepleegd. Een foto van Kosto met zijn kat August ging toen de wereld over. Trouw schrijft dat hij binnen zijn partij al vroeg waarschuwde voor onvrede over asiel. Hij overleed in het bijzijn van zijn vrouw en naasten.",
+          "key_figure": "88",
+          "key_figure_label": "leeftijd bij overlijden",
+          "location": "Nederland",
+          "photo_query": "Tweede Kamer gebouw Den Haag",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/1/9/8/R/w/o/Hzygi7H5VVAfYyXvfYLU5AjmWZyqkYf7wUCNQC2/6x540x2368x1332-1280x720.jpg",
+              "credit": "NOS Politiek",
+              "article_url": "https://nos.nl/l/2643673",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/r7oxleta0gf9_wd1280/0/122/2450/1379/oud-staatssecretaris-aad-kosto-88-overleden-in-1991-doelwit-van-bomaanslag.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/binnenland/6419734/oud-staatssecretaris-aad-kosto-88-overleden-in-1991-doelwit-van-bomaanslag.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/NTZmM2ZhNTI4MGY0YjcwNWIzNGMvZGlvLzEwMDg2MzU2MS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/aad-kosto-met-zijn-kat-na-de-aanslag-op-zijn-woning-in-1991",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/politiek/oud-staatssecretaris-aad-kosto-88-overleden-overleefde-in-1991-bomaanslag~a1b5c266/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/1/9/8/R/w/o/Hzygi7H5VVAfYyXvfYLU5AjmWZyqkYf7wUCNQC2/6x540x2368x1332-1280x720.jpg",
+            "credit": "NOS Politiek",
+            "article_url": "https://nos.nl/l/2643673",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 4,
             "right": 0
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
               "name": "NOS Politiek",
               "lean": "center",
               "region": "NL",
-              "title": "Jetten over miljoen satellieten van Musk: 'Dit moeten we niet willen'",
-              "url": "https://nos.nl/l/2643365",
-              "published": "2026-12-11T16:32:14+00:00"
+              "title": "Foto met kat leverde politicus Aad Kosto na aanslag golf van sympathie op",
+              "url": "https://nos.nl/l/2643673",
+              "published": "2026-12-13T16:10:44+00:00"
+            },
+            {
+              "name": "NOS Politiek",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oud-PvdA-politicus Aad Kosto overleden, ontkwam in 1991 aan bomaanslag",
+              "url": "https://nos.nl/l/2643645",
+              "published": "2026-12-13T14:34:12+00:00"
+            },
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oud-staatssecretaris Aad Kosto (88) overleden, in 1991 doelwit van bomaanslag",
+              "url": "https://www.nu.nl/binnenland/6419734/oud-staatssecretaris-aad-kosto-88-overleden-in-1991-doelwit-van-bomaanslag.html",
+              "published": "2026-12-13T14:19:20+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oud-staatssecretaris Aad Kosto (88) overleden, overleefde in 1991 bomaanslag",
+              "url": "https://www.ad.nl/politiek/oud-staatssecretaris-aad-kosto-88-overleden-overleefde-in-1991-bomaanslag~a1b5c266/",
+              "published": "2026-12-13T13:59:00+00:00"
+            },
+            {
+              "name": "Trouw",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Aad Kosto, scherp debater die binnen de PvdA al vroeg waarschuwde voor asielonvrede",
+              "url": "https://www.trouw.nl/politiek/aad-kosto-scherp-debater-die-binnen-de-pvda-al-vroeg-waarschuwde-voor-asielonvrede~b4daf84c/",
+              "published": "2026-12-13T14:51:00+00:00"
+            },
+            {
+              "name": "NRC",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "De staatssecretaris die altijd herinnerd zal worden om de aanslag op zijn leven",
+              "url": "https://www.nrc.nl/nieuws/2026/12/13/als-vroege-kwartiermaker-van-een-strenger-vreemdelingenbeleid-overleefde-aad-kosto-een-bomaanslag-a4929590",
+              "published": "2026-12-13T14:55:52+00:00"
+            },
+            {
+              "name": "Het Parool",
+              "lean": "left",
+              "region": "NL",
+              "title": "Oud-staatssecretaris Aad Kosto (88) overleden",
+              "url": "https://www.parool.nl/nederland/oud-staatssecretaris-aad-kosto-88-overleden~b84f9bde/",
+              "published": "2026-12-13T14:21:00+00:00"
             }
           ]
         },
         {
-          "id": "nl-news-6",
-          "headline": "Trein rijdt weer tussen Coevorden en Bad Bentheim",
-          "summary": "Voor het eerst in bijna negentig jaar rijdt er weer een trein tussen het Drentse Coevorden en het Duitse Bad Bentheim, meldt de NOS. De spoorlijn over de grens is heropend.",
+          "id": "nl-news-4",
+          "headline": "Duitse politie onderzoekt mogelijke sabotage op nieuwe spoorlijn Coevorden–Bad Bentheim",
+          "summary": "Op de vrijdag geopende treinverbinding tussen het Drentse Coevorden en het Duitse Bad Bentheim was zaterdag flinke vertraging, volgens de Duitse vervoerder door vermoedelijke sabotage. De Duitse politie meldde zondagochtend dat onbekende daders meerdere technische installaties langs de spoorlijn hebben gemanipuleerd. Zondag reden zeven van de dertien treinen van Coevorden naar Bad Bentheim niet.",
           "key_facts": [
-            "De spoorlijn Coevorden-Bad Bentheim is heropend.",
-            "Er reed bijna negentig jaar geen trein tussen beide plaatsen."
+            "De verbinding Coevorden–Bad Bentheim werd vrijdag feestelijk geopend.",
+            "Volgens de Duitse politie zijn meerdere technische installaties gemanipuleerd door onbekenden.",
+            "Zondag vielen zeven van de dertien treinen vanuit Coevorden uit."
           ],
           "perspectives": [],
-          "framing_note": "Alleen de NOS noemt de heropening, in haar ochtendoverzicht; details over dienstregeling en kosten ontbreken.",
+          "framing_note": "NOS en AD brengen het nieuws grotendeels gelijk; de NOS legt meer nadruk op de uitgevallen ritten, het AD op de mededeling van de Duitse politie over gemanipuleerde installaties.",
           "unknowns": [
-            "Hoe vaak de trein gaat rijden.",
-            "Wie de verbinding exploiteert en wat de aanleg kostte."
+            "Wie achter de manipulatie zit en met welk motief.",
+            "Hoe lang de verstoring duurt."
           ],
-          "why_it_matters": "Een nieuwe grensoverschrijdende verbinding kan reizen tussen Drenthe en Duitsland voor forenzen en bezoekers makkelijker maken.",
-          "narration": "Tussen Coevorden en het Duitse Bad Bentheim rijdt weer een trein. Dat is voor het eerst in bijna negentig jaar, meldt de NOS. De spoorlijn over de grens is heropend. Coevorden ligt in Drenthe, Bad Bentheim net over de grens in Nedersaksen. Hoe vaak de trein gaat rijden en wie de verbinding verzorgt, staat nog niet in de berichtgeving. Ook over de kosten is niets bekend. Voor inwoners van de grensstreek kan de verbinding het makkelijker maken om in het buurland te werken, te winkelen of op bezoek te gaan.",
-          "key_figure": "90 jaar",
-          "key_figure_label": "bijna zonder treinverbinding",
+          "why_it_matters": "Reizigers tussen Drenthe en Duitsland hebben direct na de opening van de lijn te maken met uitval en vertraging.",
+          "narration": "De nieuwe treinverbinding tussen Coevorden en het Duitse Bad Bentheim heeft een moeizame start. De lijn werd vrijdag feestelijk geopend, maar zaterdag liepen treinen flinke vertraging op. Volgens de Duitse vervoerder ging het vermoedelijk om sabotage. De Duitse politie meldt dat onbekende daders meerdere technische installaties langs het spoor hebben gemanipuleerd. Zondag reden zeven van de dertien treinen van Coevorden naar Bad Bentheim niet. Wie erachter zit en waarom, is nog niet bekend. De politie doet onderzoek. Voor reizigers tussen Drenthe en Duitsland betekent dit voorlopig uitval en vertraging, juist in het eerste weekend van de nieuwe verbinding.",
+          "key_figure": "7 van 13",
+          "key_figure_label": "treinen uitgevallen zondag",
           "location": "Coevorden",
           "photo_query": "regionale trein op spoor",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/7/F/x/B/W/D/gwa7TPyxxErjpQQvS61T5XuTMGBWvMQF68YKNjU/8x4x1904x1071-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/3/G/n/J/e/c/N6UZbPXp4Y81ThMughdK4QZFkpb3jnvtPzhgf1g/0x0x1696x954-1280x720.jpg",
               "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2643447",
+              "article_url": "https://nos.nl/l/2643579",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/YzI5MjBkMjlmNGJjNjkwNTZmOGUvZGlvLzI4MTI5NjM4NS9mb2N1cy1hbmQtZmlsbC8wLjUyLzAuNjQvMTIwMC82MzA/de-nieuwe-treinverbinding-tussen-coevorden-en-bad-bentheim-werd-vrijdag-nog-feestelijk-geopend",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/buitenland/politie-onderzoekt-sabotage-op-spoorlijn-tussen-coevorden-en-duitsland-die-dit-weekend-in-gebruik-is-genomen~a537bb00/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/7/F/x/B/W/D/gwa7TPyxxErjpQQvS61T5XuTMGBWvMQF68YKNjU/8x4x1904x1071-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/3/G/n/J/e/c/N6UZbPXp4Y81ThMughdK4QZFkpb3jnvtPzhgf1g/0x0x1696x954-1280x720.jpg",
             "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2643447",
+            "article_url": "https://nos.nl/l/2643579",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Duitse politie onderzoekt sabotage bij nieuwe treinverbinding",
+              "url": "https://nos.nl/l/2643579",
+              "published": "2026-12-13T02:12:38+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Politie onderzoekt sabotage op spoorlijn tussen Coevorden en Duitsland die dit weekend in gebruik is genomen",
+              "url": "https://www.ad.nl/buitenland/politie-onderzoekt-sabotage-op-spoorlijn-tussen-coevorden-en-duitsland-die-dit-weekend-in-gebruik-is-genomen~a537bb00/",
+              "published": "2026-12-13T09:12:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-5",
+          "headline": "Strengere hypotheekregels voor funderingsschade gaan op 1 januari in",
+          "summary": "Vanaf 1 januari gelden strengere regels rond funderingsschade bij het kopen en verkopen van een huis, meldt NU.nl. Hypotheekverstrekkers toetsen scherper op verzakkingen en taxateurs moeten het risico verplicht melden. Volgens NU.nl worden daardoor zo'n half miljoen woningen moeilijker verkoopbaar, terwijl kopers meer zekerheid krijgen.",
+          "key_facts": [
+            "De nieuwe regels gelden vanaf 1 januari.",
+            "Hypotheekverstrekkers toetsen scherper op verzakkingen.",
+            "Taxateurs moeten funderingsrisico verplicht melden.",
+            "Ongeveer een half miljoen woningen worden moeilijker verkoopbaar."
+          ],
+          "perspectives": [],
+          "framing_note": "Alleen NU.nl behandelt dit onderwerp in deze selectie; het artikel benoemt zowel de extra zekerheid voor kopers als de gevolgen voor eigenaren van risicowoningen.",
+          "unknowns": [
+            "Welk effect de regels hebben op de prijzen van risicowoningen.",
+            "Welke regio's het zwaarst worden getroffen."
+          ],
+          "why_it_matters": "Eigenaren van woningen met funderingsrisico kunnen moeite krijgen met verkopen, terwijl kopers beter geïnformeerd worden over mogelijke schade.",
+          "narration": "Wie een huis koopt of verkoopt, krijgt vanaf een januari te maken met strengere regels rond funderingsschade. Hypotheekverstrekkers kijken scherper naar verzakkingen, en taxateurs moeten een funderingsrisico verplicht melden. Dat meldt NU.nl. Volgens de site worden daardoor zo'n half miljoen woningen moeilijker verkoopbaar. Tegelijk krijgen kopers meer zekerheid over de staat van een huis voordat ze het kopen. Hoe groot het effect op de prijzen van deze woningen wordt, is nog niet duidelijk. Voor eigenaren van huizen met een kwetsbare fundering kan de verkoop lastiger worden, terwijl kopers minder snel voor onverwachte herstelkosten komen te staan.",
+          "key_figure": "500.000",
+          "key_figure_label": "woningen moeilijker verkoopbaar",
+          "location": "Nederland",
+          "photo_query": "rij oude Nederlandse woningen",
+          "images": [
+            {
+              "url": "https://images.nu.nl/m/pswxr6gak7zg_wd1280/0/0/3999/2250/strengere-hypotheekregels-maken-half-miljoen-woningen-moeilijker-verkoopbaar.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/economie/6419338/strengere-hypotheekregels-maken-half-miljoen-woningen-moeilijker-verkoopbaar.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.nu.nl/m/pswxr6gak7zg_wd1280/0/0/3999/2250/strengere-hypotheekregels-maken-half-miljoen-woningen-moeilijker-verkoopbaar.jpg",
+            "credit": "NU.nl",
+            "article_url": "https://www.nu.nl/economie/6419338/strengere-hypotheekregels-maken-half-miljoen-woningen-moeilijker-verkoopbaar.html",
             "kind": "news"
           },
           "coverage": {
@@ -429,20 +422,71 @@
           "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "NOS Binnenland",
+              "name": "NU.nl",
               "lean": "center",
               "region": "NL",
-              "title": "Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent",
-              "url": "https://nos.nl/l/2643447",
-              "published": "2026-12-12T06:43:12+00:00"
+              "title": "Strengere hypotheekregels maken half miljoen woningen moeilijker verkoopbaar",
+              "url": "https://www.nu.nl/economie/6419338/strengere-hypotheekregels-maken-half-miljoen-woningen-moeilijker-verkoopbaar.html",
+              "published": "2026-12-13T12:13:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-6",
+          "headline": "Salderingsregeling voor zonnepanelen stopt per 1 januari",
+          "summary": "Vanaf 1 januari stopt de salderingsregeling voor zonnepanelen, schrijft het AD. Daardoor zien volgens de krant ruim 3 miljoen huishoudens hun energierekening stijgen, omdat zelf opgewekte stroom die aan het net wordt teruggeleverd niet langer kan worden weggestreept tegen verbruik. Het AD onderzocht welke mogelijkheden er zijn om de gevolgen te beperken.",
+          "key_facts": [
+            "De salderingsregeling eindigt op 1 januari.",
+            "Ruim 3 miljoen huishoudens hebben volgens het AD te maken met een hogere energierekening.",
+            "Zonnepanelen leveren eigenaren daardoor minder op."
+          ],
+          "perspectives": [],
+          "framing_note": "Alleen het AD behandelt dit onderwerp in deze selectie, vanuit het perspectief van een verslaggever met zonnepanelen die zoekt naar manieren om de financiële gevolgen te verzachten.",
+          "unknowns": [
+            "Hoeveel de energierekening per huishouden precies stijgt."
+          ],
+          "why_it_matters": "Huishoudens met zonnepanelen krijgen minder terug voor hun opgewekte stroom, wat hun energiekosten en de terugverdientijd van panelen beïnvloedt.",
+          "narration": "Huishoudens met zonnepanelen krijgen vanaf een januari te maken met een belangrijke verandering. Dan stopt de salderingsregeling. Met die regeling konden mensen de stroom die ze aan het net terugleverden wegstrepen tegen de stroom die ze zelf gebruikten. Volgens het AD zien daardoor ruim drie miljoen huishoudens hun energierekening stijgen. De krant zocht uit hoe mensen de gevolgen kunnen beperken, bijvoorbeeld door meer van hun eigen stroom direct te gebruiken. Hoeveel de rekening per huishouden stijgt, hangt af van de situatie. De verandering raakt een groot deel van de Nederlandse huishoudens en hun maandelijkse uitgaven aan energie.",
+          "key_figure": "3 miljoen",
+          "key_figure_label": "huishoudens met zonnepanelen",
+          "location": "Nederland",
+          "photo_query": "zonnepanelen op dak",
+          "images": [
+            {
+              "url": "https://images.ad.nl/MjZlNWIwZmJjNDk1YTA0MzVmODIvZGlvLzI4MTAwMDIwMS9mb2N1cy1hbmQtZmlsbC8wLjUxLzAuNDAvMTIwMC82MzA",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/economie/zijn-14-zonnepanelen-leveren-straks-bijna-niks-meer-op-dus-gaat-verslaggever-paolo-op-zoek-naar-andere-manieren~a30c5b75/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.ad.nl/MjZlNWIwZmJjNDk1YTA0MzVmODIvZGlvLzI4MTAwMDIwMS9mb2N1cy1hbmQtZmlsbC8wLjUxLzAuNDAvMTIwMC82MzA",
+            "credit": "AD Binnenland",
+            "article_url": "https://www.ad.nl/economie/zijn-14-zonnepanelen-leveren-straks-bijna-niks-meer-op-dus-gaat-verslaggever-paolo-op-zoek-naar-andere-manieren~a30c5b75/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "sources": [
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Zijn 14 zonnepanelen leveren straks bijna niks meer op, dus gaat verslaggever Paolo op zoek naar andere manieren",
+              "url": "https://www.ad.nl/economie/zijn-14-zonnepanelen-leveren-straks-bijna-niks-meer-op-dus-gaat-verslaggever-paolo-op-zoek-naar-andere-manieren~a30c5b75/",
+              "published": "2026-12-13T14:00:00+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/2/8/c/V/y/G/z9CWR2WUWjQy7EqdNyJQPfKpzqH53XhauJyYZ7q/0x0x1024x576-1024x576.webp",
+        "url": "https://images.cdn.nos.nl/2/5/R/2/S/a/iBbLZKAjq8nubaXfoGDBfC6bYH8vsFVb583bSdC/8x85x3984x2241-1280x720.jpg",
         "credit": "NOS Binnenland",
-        "article_url": "https://nos.nl/l/2643446",
+        "article_url": "https://nos.nl/l/2643654",
         "kind": "news"
       }
     },
@@ -450,30 +494,160 @@
       "id": "nl-economy",
       "title": "Economie",
       "short_title": "Economie",
-      "overview": "Het Belgische kabinet is gevallen nadat het begrotingsoverleg mislukte, terwijl Europa zoekt naar manieren om de groeiende stroom Chinese producten in te dammen. In Nederland past het kabinet de huurregels aan, blijkt de benzineaccijns hoger dan ooit, zijn klantgegevens van Saxo Bank gestolen en wijst Limburg een overnamebod van Schiphol op Maastricht Aachen Airport af.",
-      "intro_narration": "In België is de regering gevallen over de begroting. Verder: Europa en de Chinese export, nieuwe huurregels, een datalek bij Saxo Bank, de benzineaccijns en de toekomst van Maastricht Aachen Airport.",
+      "overview": "Europa werkt aan regels om sneller heffingen in te voeren nu China meer dan ooit naar Europa exporteert, terwijl in België de regering is gevallen na mislukt begrotingsoverleg. Daarnaast kijken beleggers uit naar het rentebesluit van de ECB en krijgen huishoudens te maken met hogere prijzen voor elektronica, zorgverzekeringen en kinderopvang.",
+      "intro_narration": "Het economienieuws: Europa zoekt een antwoord op de Chinese exportgolf, België zit zonder regering, de ECB neemt een rentebesluit, en elektronica, zorgverzekering en kinderopvang worden duurder.",
       "stories": [
         {
           "id": "nl-economy-1",
-          "headline": "Belgisch kabinet gevallen na mislukt begrotingsoverleg",
-          "summary": "In België is de regering gevallen nadat het overleg over de begroting is mislukt. De koning heeft het ontslag van het kabinet aanvaard. Premier De Wever zei dat zijn ontgoocheling groot is.",
+          "headline": "Chinese export naar Europa groeit ondanks heffingen, EU werkt aan snellere invoer van nieuwe heffingen",
+          "summary": "China exporteert meer dan ooit naar Europa, ondanks bestaande heffingen, zo werd afgelopen week duidelijk. Het gaat om uiteenlopende producten, van zonnepanelen en elektrische auto's tot grondstoffen en speelgoed. Europa komt met nieuwe regels om sneller heffingen te kunnen invoeren en Chinese goederen zo minder aantrekkelijk te maken. Ook de Europese bierbranche wijst op concurrentie uit China.",
           "key_facts": [
-            "Het begrotingsoverleg in België is mislukt.",
-            "De koning heeft het ontslag van het kabinet aanvaard.",
-            "Premier De Wever sprak van een grote ontgoocheling."
+            "De Chinese export naar Europa is groter dan ooit, ondanks heffingen.",
+            "Het gaat onder meer om zonnepanelen, elektrische auto's en grondstoffen.",
+            "Europa werkt aan regels om sneller heffingen in te voeren.",
+            "Volgens de bierlobby is het voor supermarkten nu goedkoper om een blikje bier uit China te importeren."
           ],
-          "perspectives": [],
-          "framing_note": "Alleen het FD bericht over de val van het kabinet; de beschikbare tekst gaat niet in op de inhoud van de onderhandelingen of de standpunten van de coalitiepartijen.",
+          "perspectives": [
+            {
+              "viewpoint": "Als Europa niets doet, lopen Europese bedrijven het risico verdrongen te worden door goedkope Chinese concurrentie; snellere heffingen zijn daarom nodig.",
+              "held_by": "Voorstanders van strengere Europese handelsmaatregelen, zoals beschreven door NOS"
+            },
+            {
+              "viewpoint": "Goedkope Chinese producten bieden ook voordelen voor Nederlandse ondernemers die ze inkopen of gebruiken, waardoor heffingen hen kunnen raken.",
+              "held_by": "Ondernemers die profiteren van Chinese import, volgens NOS"
+            }
+          ],
+          "framing_note": "NOS presenteert het als een dilemma met voor- en nadelen voor Nederlandse ondernemers; het FD belicht de concurrentie vanuit het perspectief van de bierlobby in Brussel. Rechtse en linkse media in deze selectie berichtten er niet over.",
           "unknowns": [
-            "Welke begrotingspunten het overleg deden mislukken.",
-            "Hoe en wanneer een nieuwe regering of verkiezingen volgen."
+            "Hoe de nieuwe Europese regels er precies uitzien en wanneer ze ingaan.",
+            "Welke producten als eerste onder snellere heffingen kunnen vallen."
           ],
-          "why_it_matters": "Zonder regering en goedgekeurde begroting is onzeker hoe België zijn overheidsfinanciën de komende periode inricht, wat gevolgen kan hebben voor beleid, burgers en bedrijven in het buurland.",
-          "narration": "In België is de regering gevallen. Het overleg over de begroting liep vast, waarna het kabinet zijn ontslag aanbood. De koning heeft dat ontslag aanvaard. Premier De Wever liet weten dat zijn ontgoocheling groot is. Over welke begrotingspunten de partijen het precies oneens waren, is uit de berichtgeving nog niet duidelijk. Ook is onbekend wat er nu volgt: een nieuwe poging tot een regering of verkiezingen. Voor België betekent het voorlopig onzekerheid over de overheidsfinanciën. Dat raakt ook burgers en bedrijven, die moeten afwachten welke keuzes er straks over uitgaven en belastingen worden gemaakt.",
+          "why_it_matters": "Snellere Europese heffingen kunnen de prijzen van onder meer zonnepanelen en elektrische auto's beïnvloeden en de concurrentiepositie van Europese bedrijven veranderen.",
+          "narration": "China exporteert meer dan ooit naar Europa, en dat ondanks de heffingen die al gelden. Het gaat om zonnepanelen, elektrische auto's, grondstoffen en zelfs speelgoed. Europa werkt daarom aan nieuwe regels om sneller heffingen te kunnen invoeren. Volgens de NOS is dat een lastig dilemma. Voorstanders zeggen dat Europese bedrijven anders worden weggeconcurreerd. Tegelijk profiteren Nederlandse ondernemers juist van goedkope Chinese producten. Ook de Europese bierbranche klaagt: volgens de bierlobby is een blikje bier uit China voor supermarkten inmiddels goedkoper. De uitkomst kan gevolgen hebben voor prijzen en voor Europese banen.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "België",
-          "photo_query": "Belgische vlag bij overheidsgebouw",
+          "location": "Europa",
+          "photo_query": "containerschip in haven",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/3/9/F/R/U/C/8VjV8AtxQSRUF9wSVY9ojCPYjgzhZod3KJmTxDk/0x0x1920x1080-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2643510",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.fd.nl/5a7b18c4560e3d8a01253e3641a45052ab84df62.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/bedrijfsleven/1622241/wie-bier-drinkt-zit-minder-op-zijn-telefoon",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/3/9/F/R/U/C/8VjV8AtxQSRUF9wSVY9ojCPYjgzhZod3KJmTxDk/0x0x1920x1080-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2643510",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Overvloed aan Chinese producten: vloek en zegen voor Nederlandse ondernemers",
+              "url": "https://nos.nl/l/2643510",
+              "published": "2026-12-12T15:19:48+00:00"
+            },
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Bierlobby komt samen in Brussel: ‘Bier is niet de volgende drug die bestreden moet worden’",
+              "url": "https://fd.nl/bedrijfsleven/1622241/wie-bier-drinkt-zit-minder-op-zijn-telefoon",
+              "published": "2026-12-13T05:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-economy-2",
+          "headline": "Prijzen van smartphones, laptops en computers stijgen door vraag naar geheugenchips voor AI",
+          "summary": "Consumenten betalen meer voor computers, laptops en smartphones, meldt De Telegraaf. Volgens de krant komt dat doordat technologiebedrijven op grote schaal geheugenchips opkopen voor hun AI-datacenters. Daarmee dreigt een einde te komen aan een jarenlange periode waarin elektronica steeds goedkoper werd.",
+          "key_facts": [
+            "Prijzen van smartphones, laptops en computers stijgen.",
+            "Technologiebedrijven kopen massaal geheugenchips voor AI-datacenters.",
+            "Elektronica werd jarenlang juist steeds goedkoper."
+          ],
+          "perspectives": [],
+          "framing_note": "Alleen De Telegraaf bericht hierover en legt de nadruk op de gevolgen voor consumenten. De Volkskrant schreef in dezelfde periode over geplande datacenters in Texas die nog geen klant hebben, maar legde geen verband met consumentenprijzen.",
+          "unknowns": [
+            "Hoe sterk en hoe lang de prijsstijgingen aanhouden.",
+            "Om welke percentages het per productgroep gaat."
+          ],
+          "why_it_matters": "Huishoudens en bedrijven die nieuwe apparatuur nodig hebben, kunnen meer gaan betalen voor elektronica.",
+          "narration": "Wie een nieuwe telefoon, laptop of computer wil kopen, moet rekening houden met een hogere prijs. Dat meldt De Telegraaf. De oorzaak ligt volgens de krant bij grote technologiebedrijven. Zij kopen op grote schaal geheugenchips op voor hun datacenters voor kunstmatige intelligentie. Daardoor wordt het aanbod voor gewone elektronica krapper. Jarenlang werden apparaten juist steeds goedkoper. Aan die trend dreigt nu een einde te komen. Hoe groot de stijging precies is en hoe lang die duurt, is nog niet duidelijk. Het raakt consumenten, scholen en bedrijven die apparatuur moeten vervangen.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Wereldwijd",
+          "photo_query": "computerchip close-up",
+          "images": [
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/dfrbvd-gettyimages-664646981.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-664646981.jpg",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/geld/consumenten-moeten-fors-meer-betalen-voor-smartphones-laptops-en-computers-jacht-op-ai-chips-jaagt-prijzen-omhoog/166064744.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://prod-img.telegraaf.nl/public/incoming/dfrbvd-gettyimages-664646981.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-664646981.jpg",
+            "credit": "De Telegraaf Financieel",
+            "article_url": "https://www.telegraaf.nl/financieel/geld/consumenten-moeten-fors-meer-betalen-voor-smartphones-laptops-en-computers-jacht-op-ai-chips-jaagt-prijzen-omhoog/166064744.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "sources": [
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Consumenten moeten fors meer betalen voor smartphones, laptops en computers: jacht op AI-chips jaagt prijzen omhoog",
+              "url": "https://www.telegraaf.nl/financieel/geld/consumenten-moeten-fors-meer-betalen-voor-smartphones-laptops-en-computers-jacht-op-ai-chips-jaagt-prijzen-omhoog/166064744.html",
+              "published": "2026-12-13T14:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-economy-3",
+          "headline": "Belgische regering gevallen na mislukt begrotingsoverleg",
+          "summary": "De Belgische koning heeft het ontslag van de regering van premier De Wever aanvaard nadat het overleg over de begroting is mislukt. De Wever had begin november al het ontslag van zijn regering aangeboden, maar de koning hield dat toen in beraad. De premier zei dat zijn ontgoocheling groot is.",
+          "key_facts": [
+            "Het begrotingsoverleg in België is mislukt.",
+            "De koning heeft het ontslag van de regering aanvaard.",
+            "Premier De Wever bood begin november al zijn ontslag aan.",
+            "De Wever zei dat zijn ontgoocheling groot is."
+          ],
+          "perspectives": [],
+          "framing_note": "Alleen het FD bericht hierover in deze selectie, feitelijk en kort, zonder in te gaan op de inhoud van de begrotingsgeschillen.",
+          "unknowns": [
+            "Waarover de partijen het precies oneens waren.",
+            "Of er nieuwe verkiezingen komen of een nieuwe coalitie wordt gevormd.",
+            "Hoe België zonder goedgekeurde begroting verder gaat."
+          ],
+          "why_it_matters": "Zonder regering en goedgekeurde begroting kunnen Belgische overheidsuitgaven en hervormingen vertraging oplopen, wat ook gevolgen kan hebben voor buurland Nederland.",
+          "narration": "België zit zonder regering. De koning heeft het ontslag van de ploeg van premier De Wever aanvaard. Aanleiding is het mislukte overleg over de begroting. De Wever had begin november al zijn ontslag aangeboden. De koning hield dat toen nog in beraad, in de hoop op een akkoord. Dat akkoord kwam er niet. De premier zei dat zijn ontgoocheling groot is. Hoe het nu verder gaat, met verkiezingen of een nieuwe coalitie, is nog onduidelijk. Zonder goedgekeurde begroting kunnen plannen en uitgaven van de Belgische overheid vertraging oplopen.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Brussel",
+          "photo_query": "Belgische vlag op gebouw",
           "images": [
             {
               "url": "https://images.fd.nl/f5c66004e1e7ff78cb2032fe29a54f955a7cb4e9.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
@@ -506,291 +680,139 @@
           ]
         },
         {
-          "id": "nl-economy-2",
-          "headline": "Europa wil sneller heffingen invoeren nu Chinese export naar Europa recordniveau bereikt",
-          "summary": "Ondanks bestaande heffingen exporteert China meer dan ooit naar Europa, van zonnepanelen en elektrische auto's tot grondstoffen en speelgoed, meldt de NOS. Europa komt daarom met nieuwe regels om sneller heffingen in te voeren. Het FD beschrijft hoe de douane op Liège Airport worstelt met miljarden pakketjes, waaronder vervalste en onveilige producten.",
-          "key_facts": [
-            "China exporteert ondanks heffingen meer dan ooit naar Europa.",
-            "Europa werkt aan regels om sneller heffingen te kunnen invoeren.",
-            "De douane op Liège Airport kampt met grote aantallen pakketten, waaronder vervalste en gevaarlijke producten."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Zonder ingrijpen lopen Europese bedrijven risico door de toestroom van goedkope Chinese goederen, en moet Europa strenger optreden tegen ondeugdelijke producten.",
-              "held_by": "Voorstanders van snellere Europese heffingen en strengere controles"
-            },
-            {
-              "viewpoint": "De overvloed aan Chinese producten biedt ook voordelen voor Nederlandse ondernemers, zoals goedkopere goederen en grondstoffen.",
-              "held_by": "Ondernemers die profiteren van Chinese import, volgens de NOS"
-            }
-          ],
-          "framing_note": "De NOS presenteert het als dilemma met voor- en nadelen voor Nederlandse ondernemers, terwijl het FD de nadruk legt op de praktische handhaving door de douane en op vervalste en gevaarlijke producten. Een ander FD-stuk belicht 25 jaar Chinees WTO-lidmaatschap vanuit Chinese huishoudens.",
-          "unknowns": [
-            "Wanneer de nieuwe Europese regels ingaan en hoe ver ze reiken.",
-            "Hoe China op snellere heffingen zal reageren."
-          ],
-          "why_it_matters": "Snellere heffingen kunnen de prijzen van Chinese producten voor consumenten en bedrijven verhogen, terwijl ze Europese producenten mogelijk meer ruimte geven.",
-          "narration": "China exporteert meer dan ooit naar Europa, ondanks de heffingen die al gelden. Het gaat om zonnepanelen, elektrische auto's, grondstoffen en goedkope consumentenspullen. Europa werkt daarom aan regels om sneller heffingen te kunnen invoeren. Voorstanders zeggen dat Europese bedrijven anders in de knel komen en dat er strenger moet worden opgetreden tegen ondeugdelijke producten. Op het vliegveld van Luik worstelt de douane met miljarden pakketjes, waaronder vervalste en gevaarlijke waar. Tegelijk profiteren sommige Nederlandse ondernemers juist van de goedkope Chinese import. Strengere regels kunnen dus prijzen voor consumenten verhogen, maar Europese producenten meer lucht geven.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Europa",
-          "photo_query": "containerschip in haven",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/3/9/F/R/U/C/8VjV8AtxQSRUF9wSVY9ojCPYjgzhZod3KJmTxDk/0x0x1920x1080-1280x720.jpg",
-              "credit": "NOS Economie",
-              "article_url": "https://nos.nl/l/2643510",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.fd.nl/4325d33ef73613574150dd1a09345ae365a44c18.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/economie/1622042/vervalst-en-gevaarlijk-de-ongelijke-strijd-van-de-luikse-douane-tegen-de-pakjestsunami",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/3/9/F/R/U/C/8VjV8AtxQSRUF9wSVY9ojCPYjgzhZod3KJmTxDk/0x0x1920x1080-1280x720.jpg",
-            "credit": "NOS Economie",
-            "article_url": "https://nos.nl/l/2643510",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 3,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NOS Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Overvloed aan Chinese producten: vloek en zegen voor Nederlandse ondernemers",
-              "url": "https://nos.nl/l/2643510",
-              "published": "2026-12-12T15:19:48+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Vervalst en gevaarlijk: ongelijke strijd Luikse douane tegen pakjestsunami",
-              "url": "https://fd.nl/economie/1622042/vervalst-en-gevaarlijk-de-ongelijke-strijd-van-de-luikse-douane-tegen-de-pakjestsunami",
-              "published": "2026-12-11T23:30:01+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "25 jaar na toetreding WTO is China rijker, maar onzekerder",
-              "url": "https://fd.nl/samenleving/1621790/25-jaar-na-toetreding-wto-is-china-rijker-maar-onzekerder",
-              "published": "2026-12-11T23:30:01+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-economy-3",
-          "headline": "Kabinet past regels voor tijdelijke huur aan en introduceert studentencontract",
-          "summary": "Het kabinet wil de regels voor huurcontracten aanpassen. Vaste contracten blijven de standaard, maar op specifieke plekken en voor bepaalde doelgroepen komt meer ruimte voor tijdelijke verhuur, waaronder een studentencontract. Kortetermijnverhuur wordt beperkt tot maximaal dertig nachten.",
-          "key_facts": [
-            "Vaste huurcontracten blijven de standaard.",
-            "Op specifieke plekken en voor bepaalde doelgroepen komt meer ruimte voor tijdelijke verhuur.",
-            "Er komt een apart studentencontract.",
-            "Kortetermijnverhuur wordt beperkt tot maximaal dertig nachten."
-          ],
-          "perspectives": [],
-          "framing_note": "Alleen NU.nl bericht hierover; de beschikbare tekst bevat geen reacties van huurders- of verhuurdersorganisaties.",
-          "unknowns": [
-            "Voor welke plekken en doelgroepen tijdelijke verhuur precies wordt toegestaan.",
-            "Wanneer de nieuwe regels ingaan en hoe huurders en verhuurders reageren."
-          ],
-          "why_it_matters": "De aanpassing bepaalt welke huurzekerheid studenten en andere huurders krijgen en hoeveel ruimte verhuurders hebben voor tijdelijke en kortetermijnverhuur.",
-          "narration": "Het kabinet wil de regels voor huurcontracten veranderen. Een vast contract blijft de norm. Maar op bepaalde plekken en voor bepaalde groepen komt er meer ruimte voor tijdelijke verhuur. Zo komt er een apart contract voor studenten. Daarnaast wordt kortetermijnverhuur voortaan beperkt tot maximaal dertig nachten. Welke plekken en doelgroepen precies onder de ruimere regels vallen, is nog niet bekend. Ook is niet duidelijk wanneer de wijzigingen ingaan. Voor huurders gaat het om de vraag hoeveel zekerheid ze op hun woning krijgen. Voor verhuurders om hoeveel vrijheid ze houden bij tijdelijke verhuur.",
-          "key_figure": "30 nachten",
-          "key_figure_label": "maximum kortetermijnverhuur",
-          "location": "Nederland",
-          "photo_query": "studentenkamer met bureau",
-          "images": [
-            {
-              "url": "https://images.nu.nl/m/czmx5duaq2mj_wd1280/0/73/5103/2871/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.jpg",
-              "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6419571/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.nu.nl/m/czmx5duaq2mj_wd1280/0/73/5103/2871/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.jpg",
-            "credit": "NU.nl Economie",
-            "article_url": "https://www.nu.nl/economie/6419571/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.html",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
-          "sources": [
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Kabinet past regels voor tijdelijke huur aan en komt met studentencontract",
-              "url": "https://www.nu.nl/economie/6419571/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.html",
-              "published": "2026-12-11T15:47:11+00:00"
-            }
-          ]
-        },
-        {
           "id": "nl-economy-4",
-          "headline": "Identiteitsgegevens van klanten Saxo Bank buitgemaakt bij hack van leverancier",
-          "summary": "Bij een hack bij een externe leverancier van onlinebank en broker Saxo hebben criminelen persoonsgegevens van klanten buitgemaakt. Volgens De Telegraaf gaat het om een beperkt aantal klanten van wie kopieën van paspoorten en identiteitskaarten zijn ingezien. De bank stelt dat haar eigen systemen niet zijn geraakt.",
+          "headline": "Beleggers wachten op rentebesluit ECB na onrustige beursweek",
+          "summary": "Beleggers kijken komende week uit naar het rentebesluit van de Europese Centrale Bank, meldt De Telegraaf in een vooruitblik. Volgens de krant was de voorbije beursweek bedrukt, mede door de sterke actiebereidheid bij de Amerikaanse Federal Reserve. De Telegraaf spreekt van een verwachte nieuwe renteverhoging door de ECB. Ook staan resultaten van Amerikaanse techbedrijven en cijfers over het vertrouwen van Duitse ondernemers op de agenda.",
           "key_facts": [
-            "Het datalek vond plaats bij een externe partij van Saxo Bank.",
-            "Er zijn persoonsgegevens van klanten gestolen.",
-            "Saxo zegt dat de eigen systemen niet zijn geraakt."
+            "De ECB neemt komende week een rentebesluit.",
+            "De voorbije beursweek verliep bedrukt, mede door de Federal Reserve.",
+            "Er komen resultaten van Amerikaanse techbedrijven en cijfers over Duits ondernemersvertrouwen."
           ],
           "perspectives": [],
-          "framing_note": "De Telegraaf benadrukt dat kopieën van paspoorten en identiteitskaarten zijn ingezien en dat gegevens kunnen worden misbruikt; de Volkskrant spreekt in de kop algemener over gestolen persoonsgegevens na een datalek bij een externe partij.",
+          "framing_note": "Alleen De Telegraaf bericht hierover, in de vorm van een vooruitblik die een renteverhoging als verwachting presenteert.",
           "unknowns": [
-            "Om hoeveel klanten het precies gaat.",
-            "Welke leverancier is gehackt en wie erachter zit."
+            "Of de ECB de rente daadwerkelijk verhoogt en met hoeveel."
           ],
-          "why_it_matters": "Gestolen kopieën van identiteitsbewijzen kunnen worden gebruikt voor identiteitsfraude, waardoor getroffen klanten extra alert moeten zijn.",
-          "narration": "Criminelen hebben persoonsgegevens buitgemaakt van klanten van de onlinebank en broker Saxo. De hack vond plaats bij een externe leverancier van de bank. Volgens De Telegraaf gaat het om een beperkt aantal klanten, van wie kopieën van paspoorten en identiteitskaarten zijn ingezien. De bank zegt dat haar eigen systemen niet zijn geraakt. Hoeveel klanten precies zijn getroffen en welke leverancier het betreft, is nog niet bekend. Het lek komt in een week met meer datalekken, zoals bij een betaaldienstverlener van Ryanair. Gestolen identiteitsbewijzen kunnen worden misbruikt voor fraude.",
+          "why_it_matters": "Een hogere ECB-rente kan doorwerken in hypotheekrentes, spaarrentes en de kosten van lenen voor bedrijven.",
+          "narration": "Komende week neemt de Europese Centrale Bank een besluit over de rente. Beleggers kijken daar volgens De Telegraaf in spanning naar uit. De afgelopen beursweek was bedrukt, mede doordat de Amerikaanse centrale bank zich strijdbaar toonde. De Telegraaf spreekt van een verwachte nieuwe renteverhoging door de ECB, maar het besluit moet nog vallen. Daarnaast publiceren Amerikaanse techbedrijven hun resultaten en komen er cijfers over het vertrouwen van Duitse ondernemers. Een rentebesluit van de ECB kan doorwerken in hypotheken, spaarrentes en de leenkosten van bedrijven.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": null,
-          "photo_query": "paspoort op laptoptoetsenbord",
+          "location": "Frankfurt",
+          "photo_query": "eurobankbiljetten op tafel",
           "images": [
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/v6z9ef-gettyimages-2274816949.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2274816949.jpg",
+              "url": "https://prod-img.telegraaf.nl/public/incoming/ds9z2q-lagarde-ecb-.jpg/alternates/BASE_SIXTEEN_NINE/lagarde%20ecb%20.jpg",
               "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/hack-bij-toeleverancier-onlinebank-saxo-paspoorten-klanten-ingezien-gegevens-kunnen-worden-misbruikt/166039025.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://image.volkskrant.nl/280542756/feature-crop/1200/630/afbeelding",
-              "credit": "de Volkskrant Economie",
-              "article_url": "https://www.volkskrant.nl/economie/persoonsgegevens-klanten-saxo-bank-gestolen-na-datalek-bij-externe-partij~b485e386/",
+              "article_url": "https://www.telegraaf.nl/financieel/weekblik-ecb-neemt-het-stokje-over-van-de-fed-met-nieuwe-renteverhoging/166016328.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://prod-img.telegraaf.nl/public/incoming/v6z9ef-gettyimages-2274816949.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2274816949.jpg",
+            "url": "https://prod-img.telegraaf.nl/public/incoming/ds9z2q-lagarde-ecb-.jpg/alternates/BASE_SIXTEEN_NINE/lagarde%20ecb%20.jpg",
             "credit": "De Telegraaf Financieel",
-            "article_url": "https://www.telegraaf.nl/financieel/hack-bij-toeleverancier-onlinebank-saxo-paspoorten-klanten-ingezien-gegevens-kunnen-worden-misbruikt/166039025.html",
+            "article_url": "https://www.telegraaf.nl/financieel/weekblik-ecb-neemt-het-stokje-over-van-de-fed-met-nieuwe-renteverhoging/166016328.html",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
+            "left": 0,
             "center": 0,
             "right": 1
           },
-          "blindspot": null,
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
               "name": "De Telegraaf Financieel",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Hack bij toeleverancier onlinebank Saxo: paspoorten klanten ingezien, ’gegevens kunnen worden misbruikt’",
-              "url": "https://www.telegraaf.nl/financieel/hack-bij-toeleverancier-onlinebank-saxo-paspoorten-klanten-ingezien-gegevens-kunnen-worden-misbruikt/166039025.html",
-              "published": "2026-12-11T20:50:00+00:00"
-            },
-            {
-              "name": "de Volkskrant Economie",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Persoonsgegevens klanten Saxo Bank gestolen na datalek bij externe partij",
-              "url": "https://www.volkskrant.nl/economie/persoonsgegevens-klanten-saxo-bank-gestolen-na-datalek-bij-externe-partij~b485e386/",
-              "published": "2026-12-11T22:44:21+00:00"
+              "title": "Weekblik: ’ECB neemt het stokje over van de Fed met nieuwe renteverhoging’",
+              "url": "https://www.telegraaf.nl/financieel/weekblik-ecb-neemt-het-stokje-over-van-de-fed-met-nieuwe-renteverhoging/166016328.html",
+              "published": "2026-12-13T06:15:00+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-5",
-          "headline": "Benzineaccijns hoger dan ooit en stijgt na afbouw korting boven één euro per liter",
-          "summary": "Ondanks de lopende accijnskorting is de benzineaccijns hoger dan ooit, schrijft het FD. In 2028 wordt de korting verder afgebouwd en in 2029 verdwijnt die. De accijns komt dan boven de één euro per liter uit, ongeveer twintig procent meer dan nu.",
+          "headline": "Zorgpremies stijgen volgend jaar gemiddeld met 14,74 euro per maand",
+          "summary": "De premies voor de zorgverzekering stijgen ten opzichte van 2026 gemiddeld met 14,74 euro per maand, meldt De Telegraaf. Dat komt neer op 176,88 euro per jaar. Volgens de krant is het effect direct zichtbaar in het overstapseizoen, waarin consumenten fouten kunnen maken die honderden euro's kosten.",
           "key_facts": [
-            "De benzineaccijns is ondanks korting hoger dan ooit.",
-            "De korting wordt in 2028 verder afgebouwd en verdwijnt in 2029.",
-            "De accijns gaat dan boven één euro per liter, circa twintig procent meer dan nu."
+            "Zorgverzekeraars hebben hun premies voor volgend jaar bekendgemaakt.",
+            "De premie stijgt gemiddeld met 14,74 euro per maand.",
+            "Op jaarbasis is dat 176,88 euro."
           ],
           "perspectives": [],
-          "framing_note": "Alleen het FD bericht hierover; andere outlets in de selectie behandelen de benzineaccijns niet.",
+          "framing_note": "Alleen De Telegraaf bericht hierover in deze selectie, met de nadruk op praktische tips voor consumenten die overstappen.",
           "unknowns": [
-            "Of een volgend kabinet de afbouw van de korting aanpast."
+            "Hoe groot de verschillen tussen verzekeraars en polissen precies zijn."
           ],
-          "why_it_matters": "Een hogere accijns maakt tanken duurder voor automobilisten en levert de overheid meer inkomsten op.",
-          "narration": "Automobilisten betalen nu al meer benzineaccijns dan ooit, ondanks de korting die nog geldt. Dat schrijft het Financieele Dagblad. En de accijns gaat verder omhoog. In tweeduizend achtentwintig wordt de korting verder afgebouwd. Een jaar later, in tweeduizend negenentwintig, verdwijnt die helemaal. De accijns komt dan boven de één euro per liter uit. Dat is ongeveer twintig procent meer dan nu. Of een volgend kabinet die plannen nog aanpast, is niet bekend. Voor wie veel rijdt, kan tanken de komende jaren dus merkbaar duurder worden.",
-          "key_figure": "€1",
-          "key_figure_label": "benzineaccijns per liter 2029",
+          "why_it_matters": "Vrijwel alle Nederlandse huishoudens krijgen te maken met hogere vaste lasten voor de zorgverzekering.",
+          "narration": "De zorgverzekering wordt volgend jaar duurder. Volgens De Telegraaf stijgt de premie gemiddeld met veertien euro vierenzeventig per maand. Over een heel jaar is dat honderdzesenzeventig euro achtentachtig. Verzekeraars maakten hun premies onlangs bekend, en daarmee is het overstapseizoen begonnen. De krant waarschuwt dat consumenten bij het overstappen fouten kunnen maken die honderden euro's kosten. Omdat iedere volwassene in Nederland verplicht verzekerd is, raakt de stijging vrijwel alle huishoudens in hun vaste lasten.",
+          "key_figure": "+€14,74",
+          "key_figure_label": "gemiddelde premiestijging per maand",
           "location": "Nederland",
-          "photo_query": "benzinepomp bij tankstation",
+          "photo_query": "stethoscoop en rekenmachine",
           "images": [
             {
-              "url": "https://images.fd.nl/a97c0c04efc50c640b7c97995ef352964e73832f.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/economie/1622290/ondanks-korting-is-de-benzineaccijns-hoger-dan-ooit",
+              "url": "https://prod-img.telegraaf.nl/public/incoming/hegzck-combi-denkfouten-zorgverzekering.jpg/alternates/BASE_SIXTEEN_NINE/Combi%20-%20Denkfouten%20zorgverzekering.jpg",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/consumenten-de-mist-in-bij-overstappen-naar-nieuwe-zorgverzekering-deze-vijf-denkfouten-kunnen-je-honderden-euros-kosten/165958953.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.fd.nl/a97c0c04efc50c640b7c97995ef352964e73832f.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb",
-            "credit": "FD",
-            "article_url": "https://fd.nl/economie/1622290/ondanks-korting-is-de-benzineaccijns-hoger-dan-ooit",
+            "url": "https://prod-img.telegraaf.nl/public/incoming/hegzck-combi-denkfouten-zorgverzekering.jpg/alternates/BASE_SIXTEEN_NINE/Combi%20-%20Denkfouten%20zorgverzekering.jpg",
+            "credit": "De Telegraaf Financieel",
+            "article_url": "https://www.telegraaf.nl/financieel/consumenten-de-mist-in-bij-overstappen-naar-nieuwe-zorgverzekering-deze-vijf-denkfouten-kunnen-je-honderden-euros-kosten/165958953.html",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 1,
-            "right": 0
+            "center": 0,
+            "right": 1
           },
           "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "FD",
-              "lean": "center",
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
               "region": "NL",
-              "title": "Ondanks korting is de benzineaccijns hoger dan ooit",
-              "url": "https://fd.nl/economie/1622290/ondanks-korting-is-de-benzineaccijns-hoger-dan-ooit",
-              "published": "2026-12-11T14:00:47+00:00"
+              "title": "Consumenten de mist in bij overstappen naar nieuwe zorgverzekering: deze vijf denkfouten kunnen je honderden euro’s kosten",
+              "url": "https://www.telegraaf.nl/financieel/consumenten-de-mist-in-bij-overstappen-naar-nieuwe-zorgverzekering-deze-vijf-denkfouten-kunnen-je-honderden-euros-kosten/165958953.html",
+              "published": "2026-12-13T04:30:00+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-6",
-          "headline": "Limburg wijst meerderheidsbelang Schiphol in Maastricht Aachen Airport af",
-          "summary": "Provinciale Staten van Limburg hebben vrijdag tegen een voorstel van de Schiphol Group gestemd om het belang in Maastricht Aachen Airport te vergroten van 40 naar 80 procent. De luchthaven verkeert in financiële problemen. Met de stemming gaat de provincie niet akkoord met een meerderheidsbelang voor Schiphol.",
+          "headline": "Prijzen kinderopvang stijgen volgend jaar met ruim 5 procent",
+          "summary": "De prijzen voor kinderopvang stijgen volgend jaar met ruim 5 procent, meldt NU.nl. Ouders gaan een groter deel van de uurprijs zelf betalen, al voelt niet iedereen dat. Het extra geld gaat volgens NU.nl vooral naar de salarissen van het personeel, maar soms ook naar zaken als luxere maaltijden.",
           "key_facts": [
-            "Provinciale Staten van Limburg stemden vrijdag tegen het voorstel.",
-            "Schiphol wilde zijn belang vergroten van 40 naar 80 procent.",
-            "Maastricht Aachen Airport verkeert in financiële problemen."
+            "De prijzen van kinderopvang stijgen volgend jaar met ruim 5 procent.",
+            "Ouders betalen een groter deel van de uurprijs zelf.",
+            "Het geld gaat vooral naar salarissen van personeel."
           ],
           "perspectives": [],
-          "framing_note": "Alleen NU.nl bericht hierover; de beschikbare tekst vermeldt niet de argumenten van voor- en tegenstanders in Provinciale Staten.",
+          "framing_note": "Alleen NU.nl bericht hierover in deze selectie; de krant noemt naast hogere lonen ook voorbeelden van uitgaven zoals quiche met parmaham.",
           "unknowns": [
-            "Waarom een meerderheid van Provinciale Staten tegenstemde.",
-            "Hoe de luchthaven nu verder gefinancierd wordt."
+            "Welke ouders de stijging wel en niet merken in hun eigen bijdrage."
           ],
-          "why_it_matters": "De afwijzing laat de financiële toekomst van de regionale luchthaven open, met mogelijke gevolgen voor werkgelegenheid en provinciale financiën.",
-          "narration": "De provincie Limburg zegt nee tegen Schiphol. Provinciale Staten stemden vrijdag tegen een voorstel van de Schiphol Group om meer zeggenschap te krijgen over Maastricht Aachen Airport. Schiphol heeft nu een belang van veertig procent en wilde dat verdubbelen naar tachtig procent. Daarmee zou het concern de meerderheid in handen krijgen. De luchthaven verkeert in financiële problemen. Waarom een meerderheid van de Staten tegenstemde, en hoe de luchthaven nu verder moet, is nog niet duidelijk. De beslissing laat de toekomst van het vliegveld open, met mogelijke gevolgen voor banen in de regio en voor de provinciekas.",
-          "key_figure": "80%",
-          "key_figure_label": "beoogd belang Schiphol",
-          "location": "Maastricht",
-          "photo_query": "klein regionaal vliegveld terminal",
+          "why_it_matters": "Werkende ouders met kinderen op de opvang kunnen volgend jaar meer uit eigen zak gaan betalen.",
+          "narration": "Kinderopvang wordt volgend jaar ruim vijf procent duurder. Dat meldt NU.nl. Ouders gaan een groter deel van de uurprijs zelf betalen. Toch merkt niet iedereen dat, afhankelijk van de eigen situatie. Het extra geld gaat volgens de nieuwssite vooral naar de lonen van het personeel. Maar soms wordt het ook besteed aan andere zaken, zoals luxere maaltijden voor de kinderen. Welke gezinnen de stijging precies voelen, is nog niet helemaal duidelijk. Voor werkende ouders kan het betekenen dat de maandelijkse kosten voor opvang verder oplopen.",
+          "key_figure": "+5%",
+          "key_figure_label": "prijsstijging kinderopvang",
+          "location": "Nederland",
+          "photo_query": "speelgoed in kinderdagverblijf",
           "images": [
             {
-              "url": "https://images.nu.nl/m/e5rx84ia2isy_wd1280/0/595/6500/3657/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.jpg",
+              "url": "https://images.nu.nl/m/um4xue6agmgb_wd1280/0/1055/5236/2946/kosten-kinderopvang-stijgen-door-hogere-lonen-en-quiche-met-parmaham.jpg",
               "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html",
+              "article_url": "https://www.nu.nl/economie/6419547/kosten-kinderopvang-stijgen-door-hogere-lonen-en-quiche-met-parmaham.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/e5rx84ia2isy_wd1280/0/595/6500/3657/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.jpg",
+            "url": "https://images.nu.nl/m/um4xue6agmgb_wd1280/0/1055/5236/2946/kosten-kinderopvang-stijgen-door-hogere-lonen-en-quiche-met-parmaham.jpg",
             "credit": "NU.nl Economie",
-            "article_url": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html",
+            "article_url": "https://www.nu.nl/economie/6419547/kosten-kinderopvang-stijgen-door-hogere-lonen-en-quiche-met-parmaham.html",
             "kind": "news"
           },
           "coverage": {
@@ -804,17 +826,17 @@
               "name": "NU.nl Economie",
               "lean": "center",
               "region": "NL",
-              "title": "Limburg wijst overnamebod Schiphol voor noodlijdend Maastricht Airport af",
-              "url": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html",
-              "published": "2026-12-11T18:09:49+00:00"
+              "title": "Kosten kinderopvang stijgen door hogere lonen én quiche met parmaham",
+              "url": "https://www.nu.nl/economie/6419547/kosten-kinderopvang-stijgen-door-hogere-lonen-en-quiche-met-parmaham.html",
+              "published": "2026-12-13T04:02:01+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.fd.nl/f5c66004e1e7ff78cb2032fe29a54f955a7cb4e9.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-        "credit": "FD",
-        "article_url": "https://fd.nl/politiek/1622376/belgisch-kabinet-gevallen-na-mislukte-begrotingsonderhandelingen",
+        "url": "https://images.cdn.nos.nl/3/9/F/R/U/C/8VjV8AtxQSRUF9wSVY9ojCPYjgzhZod3KJmTxDk/0x0x1920x1080-1280x720.jpg",
+        "credit": "NOS Economie",
+        "article_url": "https://nos.nl/l/2643510",
         "kind": "news"
       }
     },
@@ -822,61 +844,299 @@
       "id": "nl-sport",
       "title": "Sport",
       "short_title": "Sport",
-      "overview": "Op de sportzaterdag kwamen er nieuwe berichten over een bod van PSV op Kevin De Bruyne, en sc Heerenveen klom met een achtste competitiezege op rij naar de tweede plaats in de eredivisie. In Stavanger veroverde Kjeld Nuis zijn negenennegentigste wereldbekermedaille, Emmanuel Emegha raakte opnieuw geblesseerd, Mathieu van der Poel maakte zijn veldritprogramma bekend en Borussia Dortmund liep uit in de Bundesliga.",
-      "intro_narration": "In de sport vandaag: PSV verhoogt het bod op Kevin De Bruyne, Heerenveen blijft winnen, Kjeld Nuis nadert de honderd medailles en Emmanuel Emegha valt opnieuw geblesseerd uit.",
+      "overview": "Feyenoord verloor in Groningen met 6-5 en wacht nu elf wedstrijden op een zege, terwijl een incident tussen aanvoerder Luciano Valente en trainer Giovanni van Bronckhorst de druk op de club verder verhoogt. PSV liep verder uit in de eredivisie en werkt aan de komst van Kevin De Bruyne, Femke Kok won opnieuw de 500 meter in Stavanger, en in het buitenland wonnen Arsenal en Lazio terwijl Bayern München opnieuw verloor.",
+      "intro_narration": "In het sportnieuws: de crisis bij Feyenoord na een zes-vijf nederlaag, PSV en Kevin De Bruyne, schaatssucces in Stavanger, en topvoetbal in Engeland, Duitsland en Italië.",
       "stories": [
         {
           "id": "nl-sport-1",
-          "headline": "PSV doet Napoli nieuw bod op Kevin De Bruyne",
-          "summary": "PSV heeft bij Napoli een nieuw bod uitgebracht om de Belgische middenvelder Kevin De Bruyne in januari over te nemen. Dat melden onder meer De Telegraaf en Voetbal International. Volgens die media staat Napoli niet langer afwijzend tegenover een vertrek en nadert een akkoord. De transfer zou mogelijk voor de Kerst rond kunnen zijn; vorige maand deed PSV al een eerste bod.",
+          "headline": "Feyenoord verliest met 6-5 in Groningen en is elf duels zonder zege",
+          "summary": "Feyenoord verloor zondag in de Euroborg met 6-5 van FC Groningen, nadat de ploeg was teruggekomen van 3-0 tot 3-3. Het is de elfde wedstrijd op rij zonder overwinning. Aanvoerder Luciano Valente weigerde na zijn wissel na een halfuur de hand van trainer Giovanni van Bronckhorst, die dat 'schandalig' noemde. Van Bronckhorst zegt na te denken over hoe het verder moet, net als de clubleiding, en hoopt woensdag in de beker tegen GVVV nog op de bank te zitten.",
           "key_facts": [
-            "PSV heeft een nieuw bod gedaan bij Napoli op Kevin De Bruyne.",
-            "Het gaat om een overgang in de winterse transferperiode van januari.",
-            "Vorige maand deed PSV een eerste bod.",
-            "Volgens De Telegraaf en Voetbal International staat Napoli niet langer afwijzend tegenover een vertrek."
+            "FC Groningen won met 6-5 van Feyenoord",
+            "Feyenoord kwam terug van 3-0 naar 3-3",
+            "Feyenoord is elf wedstrijden op rij zonder zege",
+            "Valente weigerde na zijn wissel de hand van Van Bronckhorst",
+            "Woensdag speelt Feyenoord in de beker tegen GVVV"
           ],
-          "perspectives": [],
-          "framing_note": "NOS brengt het nieuws tussen aanhalingstekens en verwijst naar De Telegraaf en Voetbal International als bron; De Telegraaf spreekt van een 'sensationele winteraanwinst' en een 'grote stap'.",
+          "perspectives": [
+            {
+              "viewpoint": "Het weigeren van de hand is schandalig en kan gevolgen hebben voor de aanvoerder.",
+              "held_by": "Trainer Giovanni van Bronckhorst"
+            },
+            {
+              "viewpoint": "Het gebaar van Valente ondermijnt de positie van de trainer definitief.",
+              "held_by": "Telegraaf-columnist Valentijn Driessen"
+            },
+            {
+              "viewpoint": "De kern van het probleem is een selectie zonder ervaring, leiderschap en karakter.",
+              "held_by": "Door NOS geraadpleegde kenners"
+            }
+          ],
+          "framing_note": "De Telegraaf en AD leggen de nadruk op het handincident en de druk op Van Bronckhorst en de clubleiding; de Volkskrant plaatst Valentes gedrag in een bredere maatschappelijke 'gezagscrisis'. NOS en Voetbal International besteden meer aandacht aan de wedstrijd, de reeks en de samenstelling van de selectie.",
           "unknowns": [
-            "De hoogte van het nieuwe bod is niet bekendgemaakt.",
-            "Napoli en PSV hebben een akkoord niet bevestigd.",
-            "Of de transfer voor de Kerst rond is, is onzeker."
+            "Of Van Bronckhorst aanblijft als trainer",
+            "Of Valente sancties krijgt",
+            "Hoe Valente zelf zijn gedrag verklaart"
           ],
-          "why_it_matters": "Een komst van De Bruyne zou de sportieve slagkracht en de commerciële uitstraling van PSV en de eredivisie kunnen vergroten.",
-          "narration": "PSV heeft een nieuw bod uitgebracht op Kevin De Bruyne. Dat melden De Telegraaf en Voetbal International. De Eindhovenaren willen de Belgische middenvelder in januari overnemen van Napoli. Vorige maand deed PSV al een eerste bod. Volgens beide media staat de Italiaanse club niet langer afwijzend tegenover een vertrek, waardoor een akkoord dichterbij lijkt. Mogelijk is de overgang voor de Kerst rond. Hoe hoog het nieuwe bod is, is niet bekend, en de clubs hebben nog niets bevestigd. Een komst van De Bruyne zou een van de grootste transfers naar de eredivisie in jaren zijn.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Eindhoven",
-          "photo_query": "voetbal op grasveld stadion",
+          "why_it_matters": "Een mogelijk trainersontslag en sancties tegen de aanvoerder kunnen grote gevolgen hebben voor de koers van een van de grootste clubs van Nederland.",
+          "narration": "Feyenoord heeft ook zijn elfde wedstrijd op rij niet gewonnen. In Groningen verloren de Rotterdammers met zes tegen vijf, nadat ze eerst van drie-nul achter waren teruggekomen tot drie-drie. Aanvoerder Luciano Valente weigerde na zijn wissel na een halfuur de hand van trainer Giovanni van Bronckhorst. De trainer noemde dat schandalig en sloot gevolgen niet uit. Van Bronckhorst zegt zelf na te denken over zijn positie, net als de clubleiding. Hij hoopt woensdag in de beker tegen GVVV nog op de bank te zitten. Kenners wijzen op een selectie zonder ervaring en leiders.",
+          "key_figure": "11",
+          "key_figure_label": "wedstrijden zonder zege",
+          "location": "Groningen",
+          "photo_query": "leeg voetbalstadion in de winter",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/5/8/r/B/m/P/d3NKUUP57KjLB9RLvWpkQfYwxVSF1q2whgXHC5f/6x137x3008x1692-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/2/H/p/M/P/6/ruGtfuc63nyqk5jG7gwYMG8t5nr8kUCpd9Sc7GP/0x0x3744x2106-1280x720.jpg",
               "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2643503",
+              "article_url": "https://nos.nl/l/2643700",
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/dj59k8-anp-578128144.jpg/alternates/BASE_SIXTEEN_NINE/ANP-578128144.jpg",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/voetbal/psv-legt-nieuw-bod-voor-kevin-de-bruyne-neer-bij-napoli-en-zet-grote-stap-naar-binnenhalen-sensationele-winteraanwinst/166049887.html",
+              "url": "https://images.cdn.nos.nl/3/4/w/G/3/M/2jvnEZ3mCc7k74okoARWuxroxo5jok9hqjkMcNz/4x157x2944x1656-1280x720.jpg",
+              "credit": "NOS Voetbal",
+              "article_url": "https://nos.nl/l/2643583",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/g49xyfva2yt2_wd1280/324/904/7932/4462/feyenoord-radeloos-na-nieuwe-afgang-we-vallen-telkens-als-team-uit-elkaar.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/sport/6419742/feyenoord-radeloos-na-nieuwe-afgang-we-vallen-telkens-als-team-uit-elkaar.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/5/8/r/B/m/P/d3NKUUP57KjLB9RLvWpkQfYwxVSF1q2whgXHC5f/6x137x3008x1692-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/2/H/p/M/P/6/ruGtfuc63nyqk5jG7gwYMG8t5nr8kUCpd9Sc7GP/0x0x3744x2106-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2643503",
+            "article_url": "https://nos.nl/l/2643700",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 12,
+            "right": 5
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Bronckhorst ergert zich aan Valente: 'Schandalig, neem ik hem erg kwalijk'",
+              "url": "https://nos.nl/l/2643700",
+              "published": "2026-12-13T17:58:31+00:00"
+            },
+            {
+              "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Zwalkend Feyenoord verliest ook spektakelstuk in Groningen: 6-5",
+              "url": "https://nos.nl/l/2643660",
+              "published": "2026-12-13T15:26:04+00:00"
+            },
+            {
+              "name": "NOS Voetbal",
+              "lean": "center",
+              "region": "NL",
+              "title": "Zwalkend Feyenoord mist ervaring: 'Wie is de leider?'",
+              "url": "https://nos.nl/l/2643583",
+              "published": "2026-12-13T05:00:01+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Feyenoord radeloos na nieuwe afgang: 'We vallen telkens als team uit elkaar'",
+              "url": "https://www.nu.nl/sport/6419742/feyenoord-radeloos-na-nieuwe-afgang-we-vallen-telkens-als-team-uit-elkaar.html",
+              "published": "2026-12-13T17:39:27+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "‘Luciano Valente weigerde de hand van zijn trainer duidelijk met voorbedachten rade’",
+              "url": "https://www.ad.nl/sport/luciano-valente-weigerde-de-hand-van-zijn-trainer-duidelijk-met-voorbedachten-rade~af592adb/",
+              "published": "2026-12-13T17:50:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Bronckhorst oogt aangeslagen en gaat nadenken of hij nog wel de juiste man is voor Feyenoord",
+              "url": "https://www.ad.nl/voetbal/van-bronckhorst-oogt-aangeslagen-en-gaat-nadenken-of-hij-nog-wel-de-juiste-man-is-voor-feyenoord~a581bd4b1/",
+              "published": "2026-12-13T17:43:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Bronck­horst over Valente die hand weigert na wissel: ‘Schandalig, dit neem ik hem heel erg kwalijk’",
+              "url": "https://www.ad.nl/voetbal/van-bronckhorst-over-valente-die-hand-weigert-na-wissel-schandalig-dit-neem-ik-hem-heel-erg-kwalijk~a4971a04/",
+              "published": "2026-12-13T16:14:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Ontzetting bij Feyenoord na nieuwe nederlaag: ‘Ik schaam me kapot, eerlijk gezegd’",
+              "url": "https://www.ad.nl/voetbal/ontzetting-bij-feyenoord-na-nieuwe-nederlaag-ik-schaam-me-kapot-eerlijk-gezegd~af6021f2/",
+              "published": "2026-12-13T16:04:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Druk op Van Bronckhorst bereikt kookpunt: Feyenoord verliest spektakelstuk met 11 (!) goals in Groningen",
+              "url": "https://www.ad.nl/voetbal/druk-op-van-bronckhorst-bereikt-kookpunt-feyenoord-verliest-spektakelstuk-met-11-goals-in-groningen~ae9000f2/",
+              "published": "2026-12-13T15:26:00+00:00"
+            },
+            {
+              "name": "Voetbal International",
+              "lean": "center",
+              "region": "NL",
+              "title": "Opvallend hoog aantal tegentreffers voor Feyenoord",
+              "url": "https://www.vi.nl/nieuws/vi-live-fc-groningen-tegen-feyenoord-in-de-eredivisie",
+              "published": "2026-12-13T17:30:10+00:00"
+            },
+            {
+              "name": "Voetbal International",
+              "lean": "center",
+              "region": "NL",
+              "title": "Hakt Van Bronckhorst zelf de pijnlijke knoop door? 'Dat is een moeilijke vraag'",
+              "url": "https://www.vi.nl/video/hakt-van-bronckhorst-zelf-de-pijnlijke-knoop-door-dat-is-een-moeilijke-vraag",
+              "published": "2026-12-13T17:14:48+00:00"
+            },
+            {
+              "name": "Voetbal International",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Bronckhorst is keihard over Valente en praat over verantwoording",
+              "url": "https://www.vi.nl/video/van-bronckhorst-is-keihard-over-valente-en-praat-over-verantwoording",
+              "published": "2026-12-13T16:44:04+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Valentijn Driessen: Luciano Valente geeft Giovanni van Bronckhorst doodskus vol op de mond",
+              "url": "https://www.telegraaf.nl/sport/voetbal/valentijn-driessen-luciano-valente-geeft-giovanni-van-bronckhorst-doodskus-vol-op-de-mond/166081106.html",
+              "published": "2026-12-13T18:32:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Trainer Giovanni van Bronckhorst uit onzekerheid over eigen toekomst bij Feyenoord",
+              "url": "https://www.telegraaf.nl/sport/voetbal/trainer-giovanni-van-bronckhorst-uit-onzekerheid-over-eigen-toekomst-bij-feyenoord/166080704.html",
+              "published": "2026-12-13T17:14:12+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Captain Luciano Valente heeft het verbruid bij Giovanni van Bronckhorst: ’Schandalig, ik neem het hem heel erg kwalijk’",
+              "url": "https://www.telegraaf.nl/sport/voetbal/captain-luciano-valente-heeft-het-verbruid-bij-giovanni-van-bronckhorst-schandalig-ik-neem-het-hem-heel-erg-kwalijk/166077048.html",
+              "published": "2026-12-13T16:20:55+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Druk vol op trainer Giovanni van Bronckhorst en clubleiding na bizar verlies Feyenoord bij FC Groningen",
+              "url": "https://www.telegraaf.nl/sport/voetbal/druk-vol-op-trainer-giovanni-van-bronckhorst-en-clubleiding-na-bizar-verlies-feyenoord-bij-fc-groningen/166062710.html",
+              "published": "2026-12-13T15:26:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Pijnlijk: Luciano Valente negeert uitgestoken hand van Giovanni van Bronckhorst na wissel",
+              "url": "https://www.telegraaf.nl/sport/voetbal/pijnlijk-luciano-valente-negeert-uitgestoken-hand-van-giovanni-van-bronckhorst-na-wissel/166075339.html",
+              "published": "2026-12-13T15:22:25+00:00"
+            },
+            {
+              "name": "de Volkskrant Sport",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Hoe moet het verder met Feyenoord en coach Van Bronckhorst na bizarre nederlaag (6-5) bij FC Groningen?",
+              "url": "https://www.volkskrant.nl/sport/hoe-moet-het-verder-met-feyenoord-en-coach-van-bronckhorst-na-bizarre-nederlaag-6-5-bij-fc-groningen~b8390c58/",
+              "published": "2026-12-13T18:34:00+00:00"
+            },
+            {
+              "name": "de Volkskrant Sport",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Wangedrag van Valente past perfect in gezagscrisis in Nederland",
+              "url": "https://www.volkskrant.nl/sport/wangedrag-van-valente-past-perfect-in-gezagscrisis-in-nederland~bfe90223/",
+              "published": "2026-12-13T19:00:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-2",
+          "headline": "PSV wint van Telstar en verhoogt volgens media bod op De Bruyne",
+          "summary": "Koploper PSV won zondag met 4-1 van Telstar, dat vorig seizoen twee keer van PSV won; Ricardo Pepi maakte een hattrick. PSV heeft 38 punten uit zestien duels, vijf meer dan sc Heerenveen, dat voor de achtste keer op rij won. Volgens De Telegraaf en Voetbal International heeft PSV een verhoogd bod gedaan bij Napoli op Kevin De Bruyne en staat Napoli niet langer onwelwillend tegenover een vertrek. Trainer Peter Bosz bevestigde dat hij met De Bruyne heeft gesproken.",
+          "key_facts": [
+            "PSV won met 4-1 van Telstar",
+            "Ricardo Pepi scoorde drie keer",
+            "PSV heeft 38 punten na zestien wedstrijden",
+            "Heerenveen staat tweede op vijf punten na acht zeges op rij",
+            "Bosz sprak met De Bruyne over een wintertransfer"
+          ],
+          "perspectives": [],
+          "framing_note": "De Telegraaf schrijft dat de berichten over De Bruyne meer opwinding gaven dan de wedstrijd en noemt de transfer 'stunttransfer'; NOS brengt het transfernieuws expliciet als mediaberichten van De Telegraaf en VI. AD en NU.nl richten zich vooral op Pepi's doelpunten.",
+          "unknowns": [
+            "Of PSV en Napoli een akkoord bereiken",
+            "De hoogte van het bod en de contractvoorwaarden"
+          ],
+          "why_it_matters": "Een komst van De Bruyne zou een van de grootste transfers in de eredivisie worden en kan de titelstrijd en de clubfinanciën beïnvloeden.",
+          "narration": "PSV heeft zijn koppositie in de eredivisie uitgebreid. De ploeg van Peter Bosz won met vier tegen één van Telstar, dat vorig seizoen nog twee keer van PSV won. Ricardo Pepi maakte drie doelpunten, onder meer met een omhaal. PSV heeft achtendertig punten uit zestien duels, vijf meer dan Heerenveen, dat voor de achtste keer op rij won. Intussen heeft PSV volgens De Telegraaf en Voetbal International een hoger bod gedaan bij Napoli op Kevin De Bruyne. Napoli zou niet langer onwelwillend zijn. Bosz bevestigt dat hij met de Belg heeft gesproken. Een akkoord is nog niet bevestigd.",
+          "key_figure": "38",
+          "key_figure_label": "punten na zestien duels",
+          "location": "Eindhoven",
+          "photo_query": "voetbal op groen grasveld",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/2/6/T/v/7/M/4fhNpw95g5otC4ZURWZGxaU74sUXHF6AXQ2SCo/359x208x3392x1908-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2643629",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.cdn.nos.nl/5/8/r/B/m/P/d3NKUUP57KjLB9RLvWpkQfYwxVSF1q2whgXHC5f/6x137x3008x1692-1280x720.jpg",
+              "credit": "NOS Voetbal",
+              "article_url": "https://nos.nl/l/2643503",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/d0sxg8pa0bex_wd1280/0/104/3724/2095/psver-pepi-geniet-van-hattrick-en-omhaal-een-van-mijn-mooiste-goals-ooit.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/voetbal/6419737/psver-pepi-geniet-van-hattrick-en-omhaal-een-van-mijn-mooiste-goals-ooit.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/2/6/T/v/7/M/4fhNpw95g5otC4ZURWZGxaU74sUXHF6AXQ2SCo/359x208x3392x1908-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2643629",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 1,
-            "right": 1
+            "center": 7,
+            "right": 3
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
               "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Koploper PSV verslaat Telstar nu wel, hattrick en wonderschone treffer Pepi",
+              "url": "https://nos.nl/l/2643629",
+              "published": "2026-12-13T13:09:19+00:00"
+            },
+            {
+              "name": "NOS Voetbal",
               "lean": "center",
               "region": "NL",
               "title": "'PSV verhoogt bod op De Bruyne, toptransfer lijkt dichtbij'",
@@ -884,71 +1144,31 @@
               "published": "2026-12-12T14:51:12+00:00"
             },
             {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
+              "name": "NU.nl Sport",
+              "lean": "center",
               "region": "NL",
-              "title": "PSV legt nieuw bod voor Kevin De Bruyne neer bij Napoli en zet grote stap naar binnenhalen sensationele winteraanwinst",
-              "url": "https://www.telegraaf.nl/sport/voetbal/psv-legt-nieuw-bod-voor-kevin-de-bruyne-neer-bij-napoli-en-zet-grote-stap-naar-binnenhalen-sensationele-winteraanwinst/166049887.html",
-              "published": "2026-12-12T13:49:53+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-sport-2",
-          "headline": "Heerenveen wint achtste competitieduel op rij en stijgt naar tweede plaats",
-          "summary": "sc Heerenveen heeft zaterdag thuis met 3-0 gewonnen van Go Ahead Eagles. Dylan Vente, Maxence Rivera en Jacob Trenskow, vanaf de strafschopstip, scoorden in de tweede helft. Het was de achtste competitiezege op rij voor de ploeg van Robin Veldhuis en volgens Voetbal International de tiende overwinning op rij in alle competities. Heerenveen passeert daarmee Ajax en staat voorlopig tweede in de eredivisie.",
-          "key_facts": [
-            "Heerenveen won met 3-0 van Go Ahead Eagles.",
-            "Het was de achtste eredivisiezege op rij.",
-            "Heerenveen staat voorlopig tweede, voor Ajax.",
-            "De doelpunten vielen in de tweede helft."
-          ],
-          "perspectives": [],
-          "framing_note": "De berichtgeving is eensgezind; AD noemt de tweede plaats 'verrassend', NU.nl spreekt van een uitgebreid record en Voetbal International benadrukt de tien zeges op rij in alle competities.",
-          "unknowns": [
-            "De plaats op de ranglijst kan nog veranderen nu de topclubs, waaronder Ajax, zondag spelen."
-          ],
-          "why_it_matters": "De reeks zet Heerenveen in de strijd om de bovenste plaatsen, die toegang geven tot Europees voetbal en de bijbehorende inkomsten.",
-          "narration": "sc Heerenveen blijft winnen in de eredivisie. Go Ahead Eagles ging zaterdag in Friesland met drie-nul onderuit. Na een moeizame eerste helft scoorden Dylan Vente, Maxence Rivera en Jacob Trenskow, die laatste vanaf de strafschopstip. Het was de achtste competitiezege op rij voor de ploeg van trainer Robin Veldhuis. Volgens Voetbal International is het zelfs de tiende overwinning op rij in alle competities. Heerenveen passeert Ajax en staat voorlopig tweede. Of dat zo blijft, hangt af van zondag, als de andere topclubs spelen. Een plek bovenin geeft uitzicht op Europees voetbal.",
-          "key_figure": "8",
-          "key_figure_label": "competitiezeges op rij",
-          "location": "Heerenveen",
-          "photo_query": "voetbalstadion met supporters",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/6/E/K/F/x/6/vNGm3reuUDU6fY7ypAhKBpkFDYwMkSxfUsJLbAu/0x263x4000x2250-1280x720.jpg",
-              "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2643551",
-              "kind": "news"
+              "title": "PSV'er Pepi geniet van hattrick en omhaal: 'Een van mijn mooiste goals ooit'",
+              "url": "https://www.nu.nl/voetbal/6419737/psver-pepi-geniet-van-hattrick-en-omhaal-een-van-mijn-mooiste-goals-ooit.html",
+              "published": "2026-12-13T14:33:19+00:00"
             },
             {
-              "url": "https://images.nu.nl/m/f7fx0xmabuzn_wd1280/0/59/5994/3372/heerenveen-stijgt-naar-tweede-plek-eredivisie-en-breidt-record-verder-uit.jpg",
-              "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/voetbal/6419685/heerenveen-stijgt-naar-tweede-plek-eredivisie-en-breidt-record-verder-uit.html",
-              "kind": "news"
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "PSV-trainer Bosz sprak al met De Bruyne over wintertransfer: 'Lijkt me logisch'",
+              "url": "https://www.nu.nl/voetbal/6419720/psv-trainer-bosz-sprak-al-met-de-bruyne-over-wintertransfer-lijkt-me-logisch.html",
+              "published": "2026-12-13T11:23:15+00:00"
             },
             {
-              "url": "https://images.ad.nl/NDVkYTdiODIwYTM2MjlhNzg3NmUvZGlvLzI4MTI3OTkzMC9mb2N1cy1hbmQtZmlsbC8wLjUzLzAuMTYvMTIwMC82MzA",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/heerenveen-klimt-naar-verrassende-tweede-plaats-na-ruime-thuiszege-op-go-ahead-eagles~a98dbe55/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/6/E/K/F/x/6/vNGm3reuUDU6fY7ypAhKBpkFDYwMkSxfUsJLbAu/0x263x4000x2250-1280x720.jpg",
-            "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2643551",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 5,
-            "right": 1
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Heerenveen 'megatrots' op topklassering: 'Familie stuurde Teletekst al door'",
+              "url": "https://www.nu.nl/voetbal/6419711/heerenveen-megatrots-op-topklassering-familie-stuurde-teletekst-al-door.html",
+              "published": "2026-12-13T09:35:40+00:00"
+            },
             {
-              "name": "NOS Sport",
+              "name": "NOS Voetbal",
               "lean": "center",
               "region": "NL",
               "title": "Heerenveen wint ook van Go Ahead Eagles en stijgt naar tweede plek eredivisie",
@@ -956,327 +1176,218 @@
               "published": "2026-12-12T19:54:04+00:00"
             },
             {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Heerenveen stijgt naar tweede plek Eredivisie en breidt record verder uit",
-              "url": "https://www.nu.nl/voetbal/6419685/heerenveen-stijgt-naar-tweede-plek-eredivisie-en-breidt-record-verder-uit.html",
-              "published": "2026-12-12T19:43:50+00:00"
-            },
-            {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Heerenveen klimt naar verrassende tweede plaats na ruime thuiszege op Go Ahead Eagles",
-              "url": "https://www.ad.nl/voetbal/heerenveen-klimt-naar-verrassende-tweede-plaats-na-ruime-thuiszege-op-go-ahead-eagles~a98dbe55/",
-              "published": "2026-12-12T19:40:00+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Heerenveen vervolgt indrukwekkende zegereeks en rukt op naar tweede plek",
-              "url": "https://www.vi.nl/nieuws/heerenveen-vervolgt-indrukwekkende-zegereeks-en-rukt-op-naar-tweede-plek",
-              "published": "2026-12-12T19:42:07+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "VI Live: PEC Zwolle - Excelsior aanstaande, Heerenveen achterhaalt Ajax",
-              "url": "https://www.vi.nl/nieuws/vi-live-man-city-treft-chelsea-verder-dortmund-barca-psg-en-eredivisie-voetbal",
-              "published": "2026-12-12T19:44:09+00:00"
+              "title": "Halve omhaal Ricardo Pepi hoogtepunt in zakelijke zege van PSV op Telstar",
+              "url": "https://www.ad.nl/voetbal/halve-omhaal-ricardo-pepi-hoogtepunt-in-zakelijke-zege-van-psv-op-telstar~a1e77447/",
+              "published": "2026-12-13T13:09:00+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "LIVE Eredivisie | Comfortabele zege SC Heerenveen op Go Ahead Eagles",
-              "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-comfortabele-zege-sc-heerenveen-op-go-ahead-eagles/165985997.html",
-              "published": "2026-12-12T19:41:38+00:00"
+              "title": "Veel seinen op groen voor komst Kevin De Bruyne, PSV-trainer Peter Bosz niet bang voor overvolle selectie na kerstvakantie",
+              "url": "https://www.telegraaf.nl/sport/voetbal/veel-seinen-op-groen-voor-komst-kevin-de-bruyne-psv-trainer-peter-bosz-niet-bang-voor-overvolle-selectie-na-kerstvakantie/166076749.html",
+              "published": "2026-12-13T16:04:23+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "PSV-trainer Peter Bosz ziet in Lutsharel Geertruida een mogelijke vaste waarde voor het Nederlands elftal",
+              "url": "https://www.telegraaf.nl/sport/voetbal/psv-trainer-peter-bosz-ziet-in-lutsharel-geertruida-een-mogelijke-vaste-waarde-voor-het-nederlands-elftal/166073868.html",
+              "published": "2026-12-13T14:57:49+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Ricardo Pepi tekent met schitterende omhaal voor hoogtepunt bij eenvoudige zege van PSV op Telstar",
+              "url": "https://www.telegraaf.nl/sport/voetbal/ricardo-pepi-tekent-met-schitterende-omhaal-voor-hoogtepunt-bij-eenvoudige-zege-van-psv-op-telstar/166062688.html",
+              "published": "2026-12-13T13:11:00+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-3",
-          "headline": "Nuis pakt negenennegentigste wereldbekermedaille, Wiklund wint drie afstanden in Stavanger",
-          "summary": "Bij de wereldbeker schaatsen in het Noorse Stavanger won Kjeld Nuis zaterdag brons op de 1000 meter, achter Ning Zhongyan en Jordan Stolz. Voor de 37-jarige Nuis was het de negenennegentigste wereldbekermedaille van zijn loopbaan, nadat hij eerder die week had getwijfeld of hij nog door wilde. De Noorse Ragne Wiklund won de 1000, 1500 en 3000 meter en is daarmee de vierde vrouw ooit die dat in één wereldbekerweekend doet. Angel Daleman en Femke Kok pakten zilver en brons op de 1000 meter, Marijke Groenewoud en Joy Beune op de 3000 meter; Sander Eitrem reed een baanrecord op de 5000 meter.",
+          "headline": "Femke Kok wint opnieuw 500 meter in Stavanger, Nederland haalt veertien medailles",
+          "summary": "Femke Kok won zondag bij de wereldbeker in het Noorse Stavanger de 500 meter in 37,43, vier tienden sneller dan de Italiaanse Serena Pergher. Voor het eerst dit seizoen was het podium op die afstand niet volledig Nederlands; Angel Daleman werd vierde en is zeker van een WK-ticket. Marijke Groenewoud en Jorian ten Cate wonnen de massastart, en bij de mannen won Jordan Stolz voor de vijfde keer op rij de 500 meter zonder Nederlander in de top tien. Nederland haalde in totaal veertien medailles.",
           "key_facts": [
-            "Nuis won brons op de 1000 meter, zijn negenennegentigste wereldbekermedaille.",
-            "Ning Zhongyan won de 1000 meter bij de mannen, voor Jordan Stolz.",
-            "Wiklund won de 1000, 1500 en 3000 meter; de 1000 meter was haar eerste zege ooit op die afstand.",
-            "Daleman en Kok werden tweede en derde op de 1000 meter, Groenewoud en Beune op de 3000 meter.",
-            "Sander Eitrem verbeterde het baanrecord op de 5000 meter."
+            "Kok won de 500 meter in 37,43",
+            "Daleman werd vierde en plaatste zich voor het WK",
+            "Groenewoud en Ten Cate wonnen de massastart",
+            "Stolz won voor de vijfde keer op rij de 500 meter",
+            "Nederland won veertien medailles in Stavanger"
           ],
-          "perspectives": [],
-          "framing_note": "NOS en AD leggen de nadruk op de mijlpaal en de eerdere twijfels van Nuis; De Telegraaf en NU.nl openen met de uitslagen en de overmacht van Wiklund.",
+          "perspectives": [
+            {
+              "viewpoint": "De aangepaste selectieprocedure moet de absolute toppers beschermen richting het WK.",
+              "held_by": "Schaatsbond KNSB"
+            },
+            {
+              "viewpoint": "Van de nieuwe procedure profiteren tot nu toe alleen Angel Daleman en Merel Conijn optimaal.",
+              "held_by": "AD"
+            }
+          ],
+          "framing_note": "De Telegraaf en AD benadrukken Koks zege en de Nederlandse successen; NOS wijst er ook op dat voor het eerst geen volledig Nederlands podium en geen Nederlandse man in de top tien eindigde. NU.nl noemt Dalemans vierde plaats teleurstellend, AD belicht de selectieregels.",
           "unknowns": [],
-          "why_it_matters": "De resultaten bepalen de wereldbekerstanden en de vorm van de Nederlandse schaatsers in aanloop naar de rest van het seizoen.",
-          "narration": "Kjeld Nuis staat op één medaille van de honderd in de wereldbeker. De zevenendertigjarige schaatser pakte in Stavanger brons op de duizend meter, achter Ning Zhongyan en Jordan Stolz. Eerder deze week twijfelde Nuis nog openlijk of hij wel wilde doorgaan. Bij de vrouwen was de Noorse Ragne Wiklund oppermachtig. Ze won de duizend, vijftienhonderd en drieduizend meter, als vierde vrouw ooit in één weekend. Angel Daleman en Femke Kok werden tweede en derde op de duizend meter. Marijke Groenewoud en Joy Beune deden dat op de drieduizend meter. Sander Eitrem reed een baanrecord op de vijf kilometer.",
-          "key_figure": "99",
-          "key_figure_label": "wereldbekermedailles Kjeld Nuis",
+          "why_it_matters": "De uitslagen bepalen mede welke Nederlandse schaatsers zich plaatsen voor het WK.",
+          "narration": "Femke Kok heeft in het Noorse Stavanger opnieuw de vijfhonderd meter gewonnen. De olympisch kampioene klokte zevenendertig drieënveertig, vier tienden sneller dan de Italiaanse Serena Pergher. Voor het eerst dit seizoen was het podium niet volledig Nederlands. Angel Daleman werd vierde en is zeker van het WK. Marijke Groenewoud en Jorian ten Cate wonnen de massastart. Bij de mannen won de Amerikaan Jordan Stolz voor de vijfde keer op rij, zonder Nederlander in de top tien. Nederland haalde veertien medailles. Volgens het AD helpen nieuwe selectieregels van de schaatsbond vooral Daleman en Merel Conijn.",
+          "key_figure": "14",
+          "key_figure_label": "Nederlandse medailles",
           "location": "Stavanger",
-          "photo_query": "schaatsbaan ijs close-up",
+          "photo_query": "schaatser op ijsbaan",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/3/9/F/5/F/s/rBzXwLuj6JrdLey5hHG523k4YxG48VEJC1bQz2t/720x377x2288x1287-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/6/8/N/q/Y/B/ypgjMKmjvNcApUemcmQ8zcuZtWQkQ69UGDbzNgM/0x0x4000x2250-1280x720.jpg",
               "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2643536",
+              "article_url": "https://nos.nl/l/2643649",
               "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/kv8xw8za65vz_wd1280/527/0/2884/1623/groenewoud-en-beune-pakken-zilver-en-brons-achter-wiklund-op-3000-meter.jpg",
+              "url": "https://images.nu.nl/m/l5ax66da3p2l_wd1280/205/659/4753/2674/femke-kok-wint-ook-tweede-500-meter-in-stavanger-daleman-pakt-wk-ticket.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/schaatsen/6419662/groenewoud-en-beune-pakken-zilver-en-brons-achter-wiklund-op-3000-meter.html",
+              "article_url": "https://www.nu.nl/schaatsen/6419735/femke-kok-wint-ook-tweede-500-meter-in-stavanger-daleman-pakt-wk-ticket.html",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/M2JiYjc4NjYxOWQ0NGIzZTAwNDQvZGlvLzI4MTE5NDYwNS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuMTcvMTIwMC82MzA/joep-wennemars-en-femke-kok",
+              "url": "https://images.ad.nl/ZGVhNTUzNDRjYTI4Njc1YjgwMDEvZGlvLzI4MTMxMzM0MC9mb2N1cy1hbmQtZmlsbC8wLjI5LzAuMjEvMTIwMC82MzA/angel-daleman-en-merel-conijn-profiteren-van-de-nieuwe-selectieprocedure",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/schaatsen/al-tien-nederlandse-medailles-het-programma-en-alle-uitslagen-van-de-world-cup-in-stavanger~a2811071/",
+              "article_url": "https://www.ad.nl/schaatsen/knsb-wilde-absolute-toppers-beschermen-richting-wk-maar-alleen-deze-twee-schaatssters-profiteren~ad86dc4d/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/3/9/F/5/F/s/rBzXwLuj6JrdLey5hHG523k4YxG48VEJC1bQz2t/720x377x2288x1287-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/6/8/N/q/Y/B/ypgjMKmjvNcApUemcmQ8zcuZtWQkQ69UGDbzNgM/0x0x4000x2250-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2643536",
+            "article_url": "https://nos.nl/l/2643649",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 8,
+            "left": 1,
+            "center": 6,
             "right": 1
           },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": null,
           "sources": [
             {
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Na mentale inzinking flikt 37-jarige Nuis het weer: 'Hij is een echte kampioen'",
-              "url": "https://nos.nl/l/2643536",
-              "published": "2026-12-12T18:17:42+00:00"
+              "title": "Stolz pakt vijfde zege op rij op kortste sprintafstand, Nederlanders buiten top tien",
+              "url": "https://nos.nl/l/2643649",
+              "published": "2026-12-13T14:50:01+00:00"
             },
             {
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Nuis pakt 99ste wereldbekermedaille, bietensap 'nekt' Bosker op vijf kilometer",
-              "url": "https://nos.nl/l/2643496",
-              "published": "2026-12-12T14:26:50+00:00"
-            },
-            {
-              "name": "NOS Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Wiklund schaatst zichzelf in bijzonder rijtje met drie zeges op een rij in Stavanger",
-              "url": "https://nos.nl/l/2643489",
-              "published": "2026-12-12T13:55:17+00:00"
+              "title": "Kok haalt uit op 500 meter, voor het eerst dit WB-seizoen geen volledig Nederlands podium",
+              "url": "https://nos.nl/l/2643642",
+              "published": "2026-12-13T14:20:20+00:00"
             },
             {
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Groenewoud en Beune pakken zilver en brons achter Wiklund op 3.000 meter",
-              "url": "https://www.nu.nl/schaatsen/6419662/groenewoud-en-beune-pakken-zilver-en-brons-achter-wiklund-op-3000-meter.html",
-              "published": "2026-12-12T15:30:24+00:00"
-            },
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Daleman en Kok grijpen medaille op 1.000 meter, brons Nuis achter Ning en Stolz",
-              "url": "https://www.nu.nl/schaatsen/6419656/daleman-en-kok-grijpen-medaille-op-1000-meter-brons-nuis-achter-ning-en-stolz.html",
-              "published": "2026-12-12T13:56:26+00:00"
+              "title": "Femke Kok wint ook tweede 500 meter in Stavanger, Daleman pakt WK-ticket",
+              "url": "https://www.nu.nl/schaatsen/6419735/femke-kok-wint-ook-tweede-500-meter-in-stavanger-daleman-pakt-wk-ticket.html",
+              "published": "2026-12-13T14:17:30+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Al tien Nederlandse medailles: het programma en alle uitslagen van de World Cup in Stavanger",
-              "url": "https://www.ad.nl/schaatsen/al-tien-nederlandse-medailles-het-programma-en-alle-uitslagen-van-de-world-cup-in-stavanger~a2811071/",
-              "published": "2026-12-12T18:09:00+00:00"
+              "title": "KNSB wilde absolute toppers beschermen richting WK, maar alleen deze twee schaatssters profiteren",
+              "url": "https://www.ad.nl/schaatsen/knsb-wilde-absolute-toppers-beschermen-richting-wk-maar-alleen-deze-twee-schaatssters-profiteren~ad86dc4d/",
+              "published": "2026-12-13T18:05:23+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Kjeld Nuis (37) oogst respect met 99ste World Cup-medaille: ‘Ik loop hier als een jonge hond rond’",
-              "url": "https://www.ad.nl/schaatsen/kjeld-nuis-37-oogst-respect-met-99ste-world-cup-medaille-ik-loop-hier-als-een-jonge-hond-rond~a5858c39/",
-              "published": "2026-12-12T17:37:00+00:00"
+              "title": "14 Nederlandse medailles: bekijk hier alle uitslagen van de World Cup in Stavanger",
+              "url": "https://www.ad.nl/schaatsen/14-nederlandse-medailles-bekijk-hier-alle-uitslagen-van-de-world-cup-in-stavanger~a2811071/",
+              "published": "2026-12-13T16:40:00+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Eitrem verrast met verbetering baanrecord op 5000 meter, Nederlandse vrouwen lopen goud mis",
-              "url": "https://www.ad.nl/schaatsen/eitrem-verrast-met-verbetering-baanrecord-op-5000-meter-nederlandse-vrouwen-lopen-goud-mis~a7adc20a/",
-              "published": "2026-12-12T16:33:00+00:00"
+              "title": "Femke Kok superieur op 500 meter, Angel Daleman zeker van WK-ticket en Nederlandse zeges bij massastart",
+              "url": "https://www.ad.nl/schaatsen/femke-kok-superieur-op-500-meter-angel-daleman-zeker-van-wk-ticket-en-nederlandse-zeges-bij-massastart~ab804b3f/",
+              "published": "2026-12-13T16:27:00+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "IJzersterke Wiklund te sterk voor Nederlandse schaatsters, Ning troeft Stolz en Nuis af op 1000m, Eitrem heerst op 5km",
-              "url": "https://www.telegraaf.nl/sport/schaatsen/ijzersterke-wiklund-te-sterk-voor-nederlandse-schaatsters-ning-troeft-stolz-en-nuis-af-op-1000m-eitrem-heerst-op-5km/166049677.html",
-              "published": "2026-12-12T16:40:00+00:00"
+              "title": "Femke Kok haalt uit op 500 meter in Stavanger, Marijke Groenewoud en Jorian ten Cate winnen massastart",
+              "url": "https://www.telegraaf.nl/sport/schaatsen/femke-kok-haalt-uit-op-500-meter-in-stavanger-marijke-groenewoud-en-jorian-ten-cate-winnen-massastart/166068895.html",
+              "published": "2026-12-13T15:35:00+00:00"
+            },
+            {
+              "name": "de Volkskrant Sport",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Na een lastige seizoenstart is Femke Kok weer veruit de snelste op de 500 meter: ‘Met zo’n gat winnen is wel lekker’",
+              "url": "https://www.volkskrant.nl/sport/na-een-lastige-seizoenstart-is-femke-kok-weer-veruit-de-snelste-op-de-500-meter-met-zo-n-gat-winnen-is-wel-lekker~bb3df1ca/",
+              "published": "2026-12-13T18:11:00+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-4",
-          "headline": "Emegha valt opnieuw uit met hamstringblessure in Manchester City-Chelsea",
-          "summary": "Chelsea-spits en Oranje-international Emmanuel Emegha heeft zaterdag opnieuw een hamstringblessure opgelopen in de Premier League-wedstrijd tegen Manchester City in Manchester. De 23-jarige aanvaller verliet het veld in tranen; volgens AD en Voetbal International na 25 minuten, volgens De Telegraaf na ongeveer een half uur. De wedstrijd eindigde in 3-3.",
+          "headline": "Arsenal wint van Bournemouth en staat zes punten voor op Manchester City",
+          "summary": "Koploper Arsenal won zondag na vier gelijke spelen weer in de Premier League: 4-1 thuis tegen Bournemouth. Manchester City speelde zaterdag thuis 3-3 tegen Chelsea, waardoor Arsenal nu zes punten voorsprong heeft. Bij Chelsea viel de Nederlandse spits Emmanuel Emegha na ongeveer 25 minuten uit met een hamstringblessure.",
           "key_facts": [
-            "Emegha raakte geblesseerd aan zijn hamstring tegen Manchester City.",
-            "Het is niet de eerste hamstringblessure van de 23-jarige spits.",
-            "Hij verliet het veld in tranen.",
-            "Manchester City en Chelsea speelden 3-3."
+            "Arsenal won met 4-1 van Bournemouth",
+            "Het was de eerste zege na vier gelijke spelen",
+            "Manchester City speelde 3-3 tegen Chelsea",
+            "Arsenal staat zes punten voor op City",
+            "Emegha viel uit met een hamstringblessure"
           ],
           "perspectives": [],
-          "framing_note": "AD en De Telegraaf benadrukken zijn rol als Oranje-international en spreken van 'dreun' en 'drama'; De Telegraaf schrijft dat de hamstring 'zo goed als zeker' gescheurd is, wat de andere media niet melden.",
+          "framing_note": "Berichtgeving is consistent; NU.nl en De Telegraaf benadrukken de kloof met de concurrentie, Voetbal International belicht Arteta's reactie op de doelpuntviering van Bruno Guimarães.",
           "unknowns": [
-            "De precieze aard en duur van de blessure zijn niet officieel bevestigd.",
-            "Bronnen verschillen over het moment van uitvallen: na 25 minuten of na ongeveer een half uur."
+            "Hoe lang Emegha uitvalt"
           ],
-          "why_it_matters": "Een langdurige afwezigheid treft zowel Chelsea als het Nederlands elftal, dat een spits minder tot zijn beschikking zou hebben.",
-          "narration": "Emmanuel Emegha is opnieuw geblesseerd geraakt. De drieëntwintigjarige spits van Chelsea en het Nederlands elftal liep zaterdag weer een hamstringblessure op, in de topper bij Manchester City. Hij verliet het veld in tranen. Volgens AD en Voetbal International gebeurde dat na vijfentwintig minuten, volgens De Telegraaf na ongeveer een half uur. De Telegraaf schrijft dat de hamstring vrijwel zeker gescheurd is. Een officiële diagnose is er nog niet. De wedstrijd zelf eindigde na een wisselend verloop in drie-drie. Emegha dreigt langere tijd te missen, ook voor Oranje.",
-          "key_figure": "3-3",
-          "key_figure_label": "eindstand City-Chelsea",
-          "location": "Manchester",
-          "photo_query": "voetballer op grasveld",
+          "why_it_matters": "De voorsprong vergroot Arsenals marge in de Engelse titelstrijd, al resteert nog een groot deel van het seizoen.",
+          "narration": "Arsenal heeft na vier gelijke spelen weer gewonnen in de Premier League. De regerend kampioen versloeg Bournemouth in eigen huis met vier tegen één. Daardoor staat Arsenal nu zes punten voor op Manchester City. City speelde zaterdag thuis met drie tegen drie gelijk tegen Chelsea. Bij Chelsea viel de Nederlandse spits Emmanuel Emegha na ongeveer vijfentwintig minuten uit met een hamstringblessure. Hoe lang hij ontbreekt, is niet bekend. Bruno Guimarães scoorde voor Arsenal, en trainer Mikel Arteta nam het na afloop voor hem op vanwege zijn doelpuntviering. De voorsprong geeft Arsenal ruimte in de titelstrijd.",
+          "key_figure": "6",
+          "key_figure_label": "punten voorsprong Arsenal",
+          "location": "Londen",
+          "photo_query": "Engels voetbalstadion tribune",
           "images": [
             {
-              "url": "https://images.nu.nl/m/pawx3gtal2iz_wd1280/0/27/2259/1271/chelsea-spits-emegha-in-tranen-van-het-veld-in-spektakelstuk-tegen-city.jpg",
+              "url": "https://images.cdn.nos.nl/6/G/U/G/C/2/EwriFv4YKXD7kHRQXYHvp4jZ4jff8v5Gf6w6Zzp/0x304x4000x2250-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2643672",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.cdn.nos.nl/2/G/j/A/o/f/x16ydnw6z2WPffSFrsUiqnZuThuggf4WoqXGEzM/3x283x1792x1008-1280x720.jpg",
+              "credit": "NOS Voetbal",
+              "article_url": "https://nos.nl/l/2643524",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/7v2xyibanjfe_wd1280/847/299/4795/2698/koploper-arsenal-slaat-flinke-kloof-met-concurrenten-manchester-city-en-liverpool.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/voetbal/6419678/chelsea-spits-emegha-in-tranen-van-het-veld-in-spektakelstuk-tegen-city.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/MTM0NjcwYzliNDY2ZTRkMzk4YTEvZGlvLzI4MTI3Njc0Mi9mb2N1cy1hbmQtZmlsbC8wLjQ5LzAuMjIvMTIwMC82MzA/emmanuel-emegha-moet-met-een-blessure-het-veld-verlaten",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/dreun-voor-emmanuel-emegha-chelsea-en-oranje-spits-raakt-in-spectaculaire-topper-tegen-mancity-opnieuw-geblesseerd~a33ccb4c/",
-              "kind": "news"
-            },
-            {
-              "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/12/185e3a0512d964432b4e14cc61679b3d91d4a27c.jpg?width=1200",
-              "credit": "Voetbal International",
-              "article_url": "https://www.vi.nl/nieuws/drama-voor-emegha-chelsea-spits-in-tranen-na-nieuwe-hamstringblessure",
+              "article_url": "https://www.nu.nl/voetbal/6419740/koploper-arsenal-slaat-flinke-kloof-met-concurrenten-manchester-city-en-liverpool.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/pawx3gtal2iz_wd1280/0/27/2259/1271/chelsea-spits-emegha-in-tranen-van-het-veld-in-spektakelstuk-tegen-city.jpg",
-            "credit": "NU.nl Sport",
-            "article_url": "https://www.nu.nl/voetbal/6419678/chelsea-spits-emegha-in-tranen-van-het-veld-in-spektakelstuk-tegen-city.html",
+            "url": "https://images.cdn.nos.nl/6/G/U/G/C/2/EwriFv4YKXD7kHRQXYHvp4jZ4jff8v5Gf6w6Zzp/0x304x4000x2250-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2643672",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
             "center": 4,
-            "right": 2
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Chelsea-spits Emegha in tranen van het veld in spektakelstuk tegen City",
-              "url": "https://www.nu.nl/voetbal/6419678/chelsea-spits-emegha-in-tranen-van-het-veld-in-spektakelstuk-tegen-city.html",
-              "published": "2026-12-12T18:25:42+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Dreun voor Emmanuel Emegha: Chelsea- en Oranje-spits raakt in spectaculaire topper tegen ManCity opnieuw geblesseerd",
-              "url": "https://www.ad.nl/voetbal/dreun-voor-emmanuel-emegha-chelsea-en-oranje-spits-raakt-in-spectaculaire-topper-tegen-mancity-opnieuw-geblesseerd~a33ccb4c/",
-              "published": "2026-12-12T19:34:00+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Drama voor Emegha: Chelsea-spits in tranen na nieuwe hamstringblessure",
-              "url": "https://www.vi.nl/nieuws/drama-voor-emegha-chelsea-spits-in-tranen-na-nieuwe-hamstringblessure",
-              "published": "2026-12-12T18:02:11+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Nieuw drama voor Chelsea- en Oranje-spits Emmanuel Emegha",
-              "url": "https://www.telegraaf.nl/sport/voetbal/nieuw-drama-voor-chelsea-en-oranje-spits-emmanuel-emegha/166055385.html",
-              "published": "2026-12-12T18:17:27+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Man City slaat aanval Chelsea af in knotsgekke kraker",
-              "url": "https://www.vi.nl/nieuws/man-city-slaat-aanval-chelsea-af-in-knotsgekke-kraker",
-              "published": "2026-12-12T19:38:46+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "LIVE buitenlands voetbal | Schrik om Oranje-international Emegha, Barcelona werkt aan doelsaldo tegen hekkensluiter",
-              "url": "https://www.telegraaf.nl/sport/voetbal/live-buitenlands-voetbal-schrik-om-oranje-international-emegha-barcelona-werkt-aan-doelsaldo-tegen-hekkensluiter/166048419.html",
-              "published": "2026-12-12T19:43:51+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-sport-5",
-          "headline": "Van der Poel rijdt zes wereldbekers en WK veldrijden in Oostende",
-          "summary": "Mathieu van der Poel rijdt deze winter zes wereldbekers veldrijden en sluit af met het WK eind januari in het Belgische Oostende. De 31-jarige achtvoudig wereldkampioen maakte dat via sociale media bekend, na lange onzekerheid over een crosswinter. Volgens AD begint hij op 19 december in Antwerpen met een eerste duel met Wout van Aert. In Oostende jaagt hij op zijn negende wereldtitel.",
-          "key_facts": [
-            "Van der Poel rijdt zes wereldbekers veldrijden.",
-            "Hij sluit af met het WK eind januari in Oostende.",
-            "Zijn seizoen begint op 19 december.",
-            "Hij is achtvoudig wereldkampioen veldrijden."
-          ],
-          "perspectives": [],
-          "framing_note": "NOS benadrukt de verrassing na lange onzekerheid, AD het eerste treffen met Van Aert in Antwerpen en De Telegraaf spreekt van een comeback in het veld.",
-          "unknowns": [],
-          "why_it_matters": "Zijn deelname vergroot de belangstelling voor het veldritseizoen en het WK in Oostende.",
-          "narration": "Mathieu van der Poel kiest deze winter toch voor het veldrijden. De eenendertigjarige Nederlander rijdt zes wereldbekers en sluit eind januari af met het wereldkampioenschap in Oostende, in België. Hij maakte dat bekend op sociale media, tot verrassing van velen. Lang was onzeker of hij dit seizoen in het veld zou verschijnen. Volgens het AD begint hij op negentien december in Antwerpen, met meteen een duel met Wout van Aert. Van der Poel is achtvoudig wereldkampioen veldrijden. In Oostende gaat hij op jacht naar zijn negende titel.",
-          "key_figure": "6",
-          "key_figure_label": "wereldbekers veldrijden",
-          "location": "Oostende",
-          "photo_query": "modderig veldrijparcours",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/1/A/j/2/T/6/5H1E9XrmaqaHRLzcYWvTHBTMxNPja7XFmWPEoQq/8x212x3984x2241-1280x720.jpg",
-              "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2643542",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/Mzg3NmVhOTJhZjY1OGEzMjQ2ZjEvZGlvLzI2OTM1MzkyMS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/mathieu-van-der-poel",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/wielrennen/meteen-tegen-wout-van-aert-en-eindigen-op-het-wk-dit-is-het-veldritprogramma-van-mathieu-van-der-poel~a921a713/",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.telegraaf.nl/public/sport/2i2p3v-anp-549355206.jpg/alternates/BASE_SIXTEEN_NINE/ANP-549355206.jpg",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/wielrennen/mathieu-van-der-poel-plant-comeback-in-veld-zes-wereldbekers-en-wk-in-belgie/166056615.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/1/A/j/2/T/6/5H1E9XrmaqaHRLzcYWvTHBTMxNPja7XFmWPEoQq/8x212x3984x2241-1280x720.jpg",
-            "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2643542",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
             "right": 1
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
@@ -1285,73 +1396,88 @@
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Van der Poel rijdt dit seizoen zes wereldbekers plus WK veldrijden in Oostende",
-              "url": "https://nos.nl/l/2643542",
-              "published": "2026-12-12T18:32:41+00:00"
+              "title": "Arsenal beëindigt remisereeks tegen Bournemouth en slaat gat met achtervolgers",
+              "url": "https://nos.nl/l/2643672",
+              "published": "2026-12-13T16:06:36+00:00"
             },
             {
-              "name": "AD Sport",
+              "name": "NOS Voetbal",
               "lean": "center",
               "region": "NL",
-              "title": "Meteen tegen Wout van Aert en eindigen op het WK: dit is het veldritprogramma van Mathieu van der Poel",
-              "url": "https://www.ad.nl/wielrennen/meteen-tegen-wout-van-aert-en-eindigen-op-het-wk-dit-is-het-veldritprogramma-van-mathieu-van-der-poel~a921a713/",
-              "published": "2026-12-12T18:20:00+00:00"
+              "title": "City morst punten in spektakelstuk tegen Chelsea, Emegha valt uit",
+              "url": "https://nos.nl/l/2643524",
+              "published": "2026-12-12T17:17:31+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Koploper Arsenal slaat flinke kloof met concurrenten Manchester City en Liverpool",
+              "url": "https://www.nu.nl/voetbal/6419740/koploper-arsenal-slaat-flinke-kloof-met-concurrenten-manchester-city-en-liverpool.html",
+              "published": "2026-12-13T16:33:34+00:00"
+            },
+            {
+              "name": "Voetbal International",
+              "lean": "center",
+              "region": "NL",
+              "title": "Arteta neemt het op voor Bruno Guimarães: 'Hij heeft prachtige oren'",
+              "url": "https://www.vi.nl/nieuws/arteta-neemt-het-op-voor-bruno-guimaraes-hij-heeft-prachtige-oren",
+              "published": "2026-12-13T18:47:39+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Mathieu van der Poel plant comeback in veld: zes wereldbekers en WK in België",
-              "url": "https://www.telegraaf.nl/sport/wielrennen/mathieu-van-der-poel-plant-comeback-in-veld-zes-wereldbekers-en-wk-in-belgie/166056615.html",
-              "published": "2026-12-12T18:45:00+00:00"
+              "title": "Koploper Arsenal slaat forse kloof met concurrentie in Premier League na zege op Bournemouth",
+              "url": "https://www.telegraaf.nl/sport/voetbal/koploper-arsenal-slaat-forse-kloof-met-concurrentie-in-premier-league-na-zege-op-bournemouth/166077323.html",
+              "published": "2026-12-13T16:19:17+00:00"
             }
           ]
         },
         {
-          "id": "nl-sport-6",
-          "headline": "Dortmund verstevigt koppositie Bundesliga met 4-2 tegen Augsburg",
-          "summary": "Borussia Dortmund heeft zaterdag thuis met 4-2 gewonnen van FC Augsburg en is als koploper van de Bundesliga verder uitgelopen op Bayern München. Joey Veerman gaf twee assists; NOS en Voetbal International melden dat hij bij alle doelpunten betrokken was, AD en De Telegraaf spreken van drie doelpunten. Concurrent RB Leipzig verspeelde punten in Keulen.",
+          "id": "nl-sport-5",
+          "headline": "Bayern München verliest met 3-1 bij Hoffenheim en zakt naar derde plaats",
+          "summary": "Bayern München verloor zondag met 3-1 bij TSG Hoffenheim, de eerste uitnederlaag in de Bundesliga in bijna twee jaar. Het is de tweede nederlaag in een week voor de ploeg van Vincent Kompany, na het 3-5-verlies tegen Slavia Praag in de Champions League. Bayern, dat met veel blessures kampt, zakt naar plaats drie; koploper Borussia Dortmund won zaterdag met 4-2 van Augsburg. Invaller Wouter Burger gaf een assist bij Hoffenheim.",
           "key_facts": [
-            "Dortmund won met 4-2 van FC Augsburg.",
-            "Joey Veerman gaf twee assists.",
-            "Dortmund blijft koploper en liep uit op Bayern München.",
-            "RB Leipzig verspeelde punten in Keulen."
+            "Hoffenheim won met 3-1 van Bayern",
+            "Eerste uitnederlaag van Bayern in de competitie in bijna twee jaar",
+            "Bayern verloor dinsdag met 3-5 van Slavia Praag",
+            "Bayern zakt naar de derde plaats",
+            "Dortmund blijft koploper na 4-2 tegen Augsburg"
           ],
           "perspectives": [],
-          "framing_note": "Alle Nederlandse media stellen Veerman centraal, maar verschillen over zijn aandeel: NOS en Voetbal International noemen alle doelpunten, AD en De Telegraaf drie; Voetbal International belicht ook lof in Duitse media.",
-          "unknowns": [
-            "Bij hoeveel doelpunten Veerman precies betrokken was, verschilt per bron."
-          ],
-          "why_it_matters": "De uitslag versterkt de positie van Dortmund in de titelstrijd tegen Bayern München.",
-          "narration": "Borussia Dortmund is als koploper van de Bundesliga verder uitgelopen. De ploeg won zaterdag thuis met vier-twee van FC Augsburg. Oranje-international Joey Veerman gaf twee assists, uit een vrije trap en een hoekschop. Over zijn totale aandeel verschillen de bronnen. NOS en Voetbal International schrijven dat hij bij alle doelpunten betrokken was, het AD en De Telegraaf houden het op drie. In Duitsland kreeg Veerman lovende kritieken. Achtervolger Bayern München zag Dortmund uitlopen, en ook RB Leipzig verspeelde punten in Keulen. Daarmee staat Dortmund er sterk voor in de titelstrijd.",
-          "key_figure": "4-2",
-          "key_figure_label": "zege op Augsburg",
-          "location": "Dortmund",
-          "photo_query": "voetbalstadion vol geel publiek",
+          "framing_note": "Berichtgeving is consistent; NOS legt de nadruk op de blessures, AD en De Telegraaf op de tweede nederlaag in een week, NU.nl en Voetbal International op de assist van Wouter Burger.",
+          "unknowns": [],
+          "why_it_matters": "Bayern verliest terrein in de Duitse titelstrijd, wat de verhoudingen aan de top van de Bundesliga verandert.",
+          "narration": "Bayern München heeft voor het eerst in bijna twee jaar een uitwedstrijd in de Bundesliga verloren. Bij Hoffenheim werd het drie tegen één. De ploeg van trainer Vincent Kompany zakt daardoor naar de derde plaats. Het is de tweede nederlaag in een week, na het verlies met drie tegen vijf tegen Slavia Praag in de Champions League. Bayern kampt met veel blessures. Adam Hlozek opende de score vanaf de strafschopstip. De Nederlandse invaller Wouter Burger gaf een assist voor Hoffenheim. Koploper Borussia Dortmund won zaterdag met vier tegen twee van Augsburg. Bayern verliest zo terrein in de titelstrijd.",
+          "key_figure": "3-1",
+          "key_figure_label": "nederlaag bij Hoffenheim",
+          "location": "Hoffenheim",
+          "photo_query": "Duits voetbalstadion bij avond",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/5/C/4/E/y/X/13hkXmWbbkR5FVUXhdJoK8QNWg8ifAEFoNoA8nV/139x19x2752x1548-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/7/6/p/5/u/m/PPekmUjtA3BznnXWRM6qV86wQrQZyWvWSTKxsCm/138x453x1664x936-1280x720.jpg",
               "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2643711",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.cdn.nos.nl/5/C/4/E/y/X/13hkXmWbbkR5FVUXhdJoK8QNWg8ifAEFoNoA8nV/139x19x2752x1548-1280x720.jpg",
+              "credit": "NOS Voetbal",
               "article_url": "https://nos.nl/l/2643516",
               "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/2raxfmna40ph_wd1280/0/133/4157/2339/veerman-blinkt-met-twee-assists-uit-bij-recordwedstrijd-koploper-dortmund.jpg",
+              "url": "https://images.nu.nl/m/hgaxpj9a5al7_wd1280/1/157/2805/1578/weer-tik-voor-bayern-kansloze-uitnederlaag-na-knappe-assist-wouter-burger.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/voetbal/6419672/veerman-blinkt-met-twee-assists-uit-bij-recordwedstrijd-koploper-dortmund.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/MGZlNGRlYmRjMDc1OTAwNGQ5ZDkvZGlvLzI4MTE4NzA4OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/joey-veerman",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/joey-veerman-helpt-koploper-borussia-dortmund-met-twee-assists-aan-zege-op-fc-augsburg~ac33e2dc/",
+              "article_url": "https://www.nu.nl/voetbal/6419751/weer-tik-voor-bayern-kansloze-uitnederlaag-na-knappe-assist-wouter-burger.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/5/C/4/E/y/X/13hkXmWbbkR5FVUXhdJoK8QNWg8ifAEFoNoA8nV/139x19x2752x1548-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/7/6/p/5/u/m/PPekmUjtA3BznnXWRM6qV86wQrQZyWvWSTKxsCm/138x453x1664x936-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2643516",
+            "article_url": "https://nos.nl/l/2643711",
             "kind": "news"
           },
           "coverage": {
@@ -1363,6 +1489,14 @@
           "sources": [
             {
               "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Door blessures geteisterd Bayern München zakt door nieuwe nederlaag naar plek drie",
+              "url": "https://nos.nl/l/2643711",
+              "published": "2026-12-13T19:05:09+00:00"
+            },
+            {
+              "name": "NOS Voetbal",
               "lean": "center",
               "region": "NL",
               "title": "Uitblinker Veerman neemt koploper Dortmund op sleeptouw tegen Augsburg",
@@ -1373,58 +1507,154 @@
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Veerman blinkt met twee assists uit bij recordwedstrijd koploper Dortmund",
-              "url": "https://www.nu.nl/voetbal/6419672/veerman-blinkt-met-twee-assists-uit-bij-recordwedstrijd-koploper-dortmund.html",
-              "published": "2026-12-12T17:02:56+00:00"
+              "title": "Wéér tik voor Bayern: kansloze uitnederlaag na knappe assist Wouter Burger",
+              "url": "https://www.nu.nl/voetbal/6419751/weer-tik-voor-bayern-kansloze-uitnederlaag-na-knappe-assist-wouter-burger.html",
+              "published": "2026-12-13T18:48:46+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Joey Veerman helpt koploper Borussia Dortmund met twee assists aan zege op FC Augsburg",
-              "url": "https://www.ad.nl/voetbal/joey-veerman-helpt-koploper-borussia-dortmund-met-twee-assists-aan-zege-op-fc-augsburg~ac33e2dc/",
-              "published": "2026-12-12T16:32:00+00:00"
+              "title": "Bayern München verliest opnieuw, Arsenal loopt verder uit in de Premier League",
+              "url": "https://www.ad.nl/voetbal/bayern-munchen-verliest-opnieuw-arsenal-loopt-verder-uit-in-de-premier-league~a5653adc5/",
+              "published": "2026-12-13T18:41:00+00:00"
             },
             {
               "name": "Voetbal International",
               "lean": "center",
               "region": "NL",
-              "title": "'Tovervoet' van Joey Veerman bejubeld in Duitsland",
-              "url": "https://www.vi.nl/nieuws/tovervoet-van-joey-veerman-bejubeld-in-duitsland",
-              "published": "2026-12-12T18:56:21+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Dortmund verstevigt koppositie na historische bijdrage Veerman",
-              "url": "https://www.vi.nl/nieuws/dortmund-verstevigt-koppositie-na-historische-bijdrage-veerman",
-              "published": "2026-12-12T16:27:13+00:00"
+              "title": "Hoffenheim pijnigt wankel Bayern: Burger belangrijk met assist",
+              "url": "https://www.vi.nl/nieuws/hoffenheim-pijnigt-wankel-bayern-burger-belangrijk-met-assist",
+              "published": "2026-12-13T18:27:46+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Joey Veerman van grote waarde bij overwinning Borussia Dortmund op Augsburg",
-              "url": "https://www.telegraaf.nl/sport/voetbal/joey-veerman-van-grote-waarde-bij-overwinning-borussia-dortmund-op-augsburg/166049127.html",
-              "published": "2026-12-12T16:39:26+00:00"
+              "title": "Bayern München krijgt na klap in Champions League ook nog dreun in Bundesliga te verwerken",
+              "url": "https://www.telegraaf.nl/sport/voetbal/bayern-munchen-krijgt-na-klap-in-champions-league-ook-nog-dreun-in-bundesliga-te-verwerken/166084050.html",
+              "published": "2026-12-13T18:43:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-6",
+          "headline": "Lazio wint Romeinse derby van Roma en blijft koploper Serie A",
+          "summary": "Lazio won zondag de Derby della Capitale van AS Roma met 2-1 en behoudt daarmee de koppositie in de Serie A. De Nederlandse spitsen Tijjani Noslin, binnen vier minuten, en Donyell Malen scoorden allebei. Bij Roma was er boosheid over een niet gegeven strafschop voor Malen; trainer Gian Piero Gasperini kreeg een rode kaart en uitte kritiek op de arbitrage.",
+          "key_facts": [
+            "Lazio won met 2-1 van AS Roma",
+            "Lazio blijft koploper van de Serie A",
+            "Noslin en Malen scoorden allebei",
+            "Gasperini kreeg een rode kaart"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Malen had een strafschop moeten krijgen; de arbitrage was niet goed.",
+              "held_by": "AS Roma en trainer Gian Piero Gasperini"
+            },
+            {
+              "viewpoint": "Er was geen strafschop; een reactie van de scheidsrechter op de kritiek staat niet in de berichtgeving.",
+              "held_by": "De scheidsrechter, volgens zijn beslissing in het veld"
+            }
+          ],
+          "framing_note": "AD besteedt de meeste aandacht aan de Roma-woede over de penalty en de rol van zes Nederlanders; NOS en De Telegraaf richten zich vooral op de doelpunten van Noslin en Malen.",
+          "unknowns": [
+            "Of de strafschopsituatie terecht werd beoordeeld",
+            "Of Gasperini een schorsing krijgt"
+          ],
+          "why_it_matters": "De uitslag versterkt de positie van Lazio in de Italiaanse titelstrijd ten koste van de directe concurrent.",
+          "narration": "Lazio blijft koploper in de Serie A na winst in de Romeinse derby. Tegen stadgenoot AS Roma werd het twee tegen één. De Nederlandse spitsen Tijjani Noslin en Donyell Malen scoorden allebei. Noslin zette Lazio binnen vier minuten op voorsprong. Malen, topscorer van de Serie A, kopte Roma op gelijke hoogte. Bij Roma was er woede over een strafschop die Malen volgens de club had moeten krijgen. Trainer Gian Piero Gasperini kreeg een rode kaart en uitte kritiek op de scheidsrechter. Een reactie van de arbitrage is niet bekend. Lazio verstevigt zo zijn positie bovenaan.",
+          "key_figure": "2-1",
+          "key_figure_label": "uitslag Romeinse derby",
+          "location": "Rome",
+          "photo_query": "voetbalsupporters met fakkels",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/5/D/h/x/u/L/WZYDmou9zeDZJxrMHyuUgy4TGwxaZsXtCm5DZE9/0x132x4000x2250-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2643635",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/vj9xn3kawph8_wd1280/0/49/1760/990/voetbal-malen-kopt-roma-naast-lazio-in-derby-bekijk-de-tussenstand.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/voetbal/6419722/voetbal-malen-kopt-roma-naast-lazio-in-derby-bekijk-de-tussenstand.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/MDE1NjRmYTgzNDNlODgyOThhNjUvZGlvLzI4MTMxMjY3OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/danilho-doekhi-kenneth-taylor-tijjani-noslin-donyell-malen-marten-de-roon-en-devyne-rensch",
+              "credit": "AD Sport",
+              "article_url": "https://www.ad.nl/voetbal/oranje-boven-in-rome-sprookje-krijgt-nieuw-hoogtepunt-serie-a-topscorer-donyell-malen-slaat-weer-toe~a979f1a4/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/5/D/h/x/u/L/WZYDmou9zeDZJxrMHyuUgy4TGwxaZsXtCm5DZE9/0x132x4000x2250-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2643635",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Koploper Lazio baas in Rome en Italië na oranjegekleurde Derby della Capitale",
+              "url": "https://nos.nl/l/2643635",
+              "published": "2026-12-13T13:42:00+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Live | Voetbal | Malen kopt Roma naast Lazio in derby, bekijk de tussenstand",
+              "url": "https://www.nu.nl/voetbal/6419722/voetbal-malen-kopt-roma-naast-lazio-in-derby-bekijk-de-tussenstand.html",
+              "published": "2026-12-13T11:30:27+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oranje boven in Rome: sprookje krijgt nieuw hoogtepunt, Serie A-topscorer Donyell Malen slaat weer toe",
+              "url": "https://www.ad.nl/voetbal/oranje-boven-in-rome-sprookje-krijgt-nieuw-hoogtepunt-serie-a-topscorer-donyell-malen-slaat-weer-toe~a979f1a4/",
+              "published": "2026-12-13T17:28:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Nederlanders grijpen hoofdrol in intense derby, woede bij AS Roma na niet gegeven penalty aan Malen",
+              "url": "https://www.ad.nl/voetbal/nederlanders-grijpen-hoofdrol-in-intense-derby-woede-bij-as-roma-na-niet-gegeven-penalty-aan-malen~a68549c1/",
+              "published": "2026-12-13T13:09:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Lazio trekt in enerverende Romeinse derby aan het langste eind, hoofdrol voor Nederlanders",
+              "url": "https://www.telegraaf.nl/sport/voetbal/lazio-trekt-in-enerverende-romeinse-derby-aan-het-langste-eind-hoofdrol-voor-nederlanders/166068197.html",
+              "published": "2026-12-13T13:31:50+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/5/8/r/B/m/P/d3NKUUP57KjLB9RLvWpkQfYwxVSF1q2whgXHC5f/6x137x3008x1692-1280x720.jpg",
+        "url": "https://images.cdn.nos.nl/2/H/p/M/P/6/ruGtfuc63nyqk5jG7gwYMG8t5nr8kUCpd9Sc7GP/0x0x3744x2106-1280x720.jpg",
         "credit": "NOS Sport",
-        "article_url": "https://nos.nl/l/2643503",
+        "article_url": "https://nos.nl/l/2643700",
         "kind": "news"
       }
     }
   ],
   "diagnostics": {
-    "articles_considered": 248,
-    "failed_sources": {
-      "France 24 Sport": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/sport/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
+    "articles_considered": 237,
+    "failed_sources": {},
     "skipped_topics": {}
   }
 }

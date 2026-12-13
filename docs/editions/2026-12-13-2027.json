@@ -1,0 +1,1812 @@
+{
+  "date": "2026-12-13",
+  "edition_id": "2026-12-13-2027",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-13T19:27:23+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "The Federal Reserve under Chair Kevin Warsh raised interest rates by a quarter point to fight persistent inflation, while investors moved out of high-growth technology stocks as the artificial intelligence trade weakened. Elsewhere, a federal hemp sales ban took effect, the largest US power grid faces rising prices, BP nears a North Sea sale, and cyberattacks disrupted links between Social Security and state unemployment systems.",
+      "intro_narration": "Markets and the economy now: the Fed raises rates, investors move away from tech stocks, a federal hemp ban takes effect, and electricity prices climb on America's largest power grid.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Federal Reserve raises interest rates by a quarter point as inflation persists",
+          "summary": "The US Federal Reserve raised interest rates by 25 basis points, and Chair Kevin Warsh said the move aims to protect Americans' purchasing power. MarketWatch reports that officials have adopted tougher language after more than a year of stubbornly high inflation, citing spillover effects. Some market gauges show signs of slowing growth, and MarketWatch estimates the Iran war has cost American families $2,340 each through higher prices.",
+          "key_facts": [
+            "The Fed raised rates by 25 basis points.",
+            "Kevin Warsh is Fed Chair.",
+            "US inflation has been elevated for more than a year.",
+            "Fed officials have signaled a tougher stance on inflation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The hike is needed because inflation erodes purchasing power and Main Street needs stable money.",
+              "held_by": "Fed Chair Kevin Warsh"
+            },
+            {
+              "viewpoint": "Tighter policy risks choking economic growth, and several market gauges suggest a slowdown is already under way; hikes could add to strain on households hit by war-related price increases.",
+              "held_by": "Market participants and analysts cited by MarketWatch"
+            },
+            {
+              "viewpoint": "The Fed has good reasons to stay calm even when tech stocks fall sharply.",
+              "held_by": "WSJ Markets commentary"
+            }
+          ],
+          "framing_note": "Fox Business leads with Warsh's own explanation centered on purchasing power, while MarketWatch emphasizes risks to growth and the cost of the Iran war to families. The WSJ frames market turmoil as something the Fed can tolerate.",
+          "unknowns": [
+            "The new level of the benchmark rate is not stated in the excerpts.",
+            "Whether further increases will follow."
+          ],
+          "why_it_matters": "Higher rates can raise borrowing costs for mortgages, car loans and credit cards while aiming to slow price increases.",
+          "narration": "The Federal Reserve has raised interest rates by a quarter of a percentage point. Fed Chair Kevin Warsh told Fox Business the move aims to protect Americans' buying power, saying inflation erodes purchasing power and Main Street needs stable money. Inflation has stayed stubbornly high for more than a year. Some in financial markets fear tighter policy will choke growth, and MarketWatch says several gauges already show strain. It also estimates the Iran war is costing American families two thousand three hundred forty dollars each. Higher rates can make loans and credit cards more expensive.",
+          "key_figure": "+0.25 pt",
+          "key_figure_label": "Fed rate increase",
+          "location": "United States",
+          "photo_query": "Federal Reserve building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-95408724?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-86144657?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/08/0/0/fed-chair-kevin-warsh-july-01.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-95408724?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+              "url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+              "published": "2026-12-13T10:30:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+              "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+              "published": "2026-12-13T15:56:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+              "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+              "published": "2026-12-13T14:00:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+              "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+              "published": "2026-12-12T19:50:00+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
+              "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+              "published": "2026-12-13T14:00:53+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",
+              "url": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
+              "published": "2026-12-12T16:13:50+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Value stocks outpace growth stocks by widest margin since 2000 as AI trade weakens",
+          "summary": "Value stocks are outperforming high-growth companies by the widest margin since 2000, the Wall Street Journal reports, as investors move into established old-economy firms and away from the artificial intelligence trade. Technology stocks have fallen sharply. Memory chip maker Micron, which reports quarterly results on Thursday amid a memory-chip supply shortage, could overtake Nvidia as the S&P 500's top profit grower this year, according to MarketWatch.",
+          "key_facts": [
+            "Value stocks lead growth stocks by the widest margin since 2000.",
+            "Tech stocks have dropped sharply.",
+            "Micron reports quarterly results on Thursday.",
+            "A memory-chip supply crunch is ongoing."
+          ],
+          "perspectives": [],
+          "framing_note": "The WSJ frames the shift as the AI trade unraveling, while MarketWatch focuses on continued strong profit growth at chip maker Micron. Coverage comes from center-leaning US financial outlets.",
+          "unknowns": [
+            "Whether the rotation out of growth stocks will persist.",
+            "How Micron's results will compare with expectations."
+          ],
+          "why_it_matters": "The shift affects the value of retirement and investment accounts held in broad stock funds and signals changing investor views of AI.",
+          "narration": "Investors are moving money away from fast-growing technology companies. The Wall Street Journal reports that value stocks, the established old-economy companies, are beating high-growth firms by the widest margin since two thousand, as the artificial intelligence trade unravels. Tech shares have fallen sharply. Chip maker Micron faces a key test this week. It reports quarterly results on Thursday during a shortage of memory chips, and MarketWatch says it could overtake Nvidia as the fastest profit grower in the S and P five hundred this year. The shift matters for anyone whose savings sit in broad stock funds.",
+          "key_figure": "2000",
+          "key_figure_label": "last time gap was wider",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-07643414?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-68787435?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-07643414?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+              "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+              "published": "2026-12-13T00:00:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+              "url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+              "published": "2026-12-13T10:30:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+              "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+              "published": "2026-12-13T15:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Federal ban on hemp-derived product sales takes effect",
+          "summary": "New federal restrictions on the sale of hemp-derived products began on Friday, the New York Times reports. The rules effectively outlaw a multibillion-dollar industry that sells hemp-based beverages, gummies, cookies and vapes.",
+          "key_facts": [
+            "The restrictions took effect on Friday.",
+            "They cover hemp-derived beverages, gummies, cookies and vapes.",
+            "The affected industry is worth billions of dollars."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered the ban among the supplied articles, framing it as an explainer for consumers.",
+          "unknowns": [
+            "How the ban will be enforced.",
+            "How many businesses and jobs will be affected."
+          ],
+          "why_it_matters": "Products widely sold in stores may no longer be legally available, and businesses in the sector face losing a major revenue source.",
+          "narration": "A federal ban on many hemp-derived products took effect on Friday. The New York Times reports that the new restrictions effectively outlaw a multibillion-dollar industry. That industry sells hemp-based drinks, gummies, cookies and vapes. The rules apply across the United States. The Times coverage focuses on what the change means for buyers and sellers. Details on enforcement, and on how many businesses could close, were not included in the available report. For shoppers, products that were common on store shelves may no longer be legal to sell. Companies in the sector could lose their main source of income.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "hemp plant leaves close up",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-hemp-qcwp/12xp-hemp-qcwp-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-hemp-qcwp/12xp-hemp-qcwp-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+              "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+              "published": "2026-12-12T20:09:35+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Largest US power grid strained by data center demand as prices rise",
+          "summary": "PJM Interconnection, the largest power network in the United States, is under strain from data center electricity demand and has struggled to add new power sources, the New York Times reports. The result, according to the report, has been surging power prices.",
+          "key_facts": [
+            "PJM Interconnection is the largest US power network.",
+            "Data center demand is adding stress to the grid.",
+            "New power sources have been slow to come online.",
+            "Electricity prices on the network have risen sharply."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times reported on this in the supplied articles, linking rising prices to data centers and slow addition of new generation.",
+          "unknowns": [
+            "How quickly new power sources can be connected.",
+            "How much of the price increase will reach household bills."
+          ],
+          "why_it_matters": "Rising wholesale electricity costs can feed into household and business power bills and tie the AI boom to energy costs.",
+          "narration": "The largest power network in the United States is struggling to keep up with demand. The New York Times reports that PJM Interconnection, once considered cutting edge, is under strain from the electricity needs of data centers. At the same time, it has been slow to add new power sources. The result, according to the report, is surging prices. PJM operates the grid across a broad stretch of the country. Rising power costs on the network can feed through to the bills paid by homes and businesses, linking the artificial intelligence boom directly to energy prices.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "electricity transmission towers",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/13/multimedia/13bizsun-grid-qzjc/13bizsun-grid-qzjc-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/13/multimedia/13bizsun-grid-qzjc/13bizsun-grid-qzjc-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Electrical Grid That Couldn’t Stay Current",
+              "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+              "published": "2026-12-12T21:22:23+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "BP nears sale of North Sea business",
+          "summary": "BP is close to selling its historic North Sea business, Sky News reports, months after it began a sale process. According to Sky News, the process highlighted the challenging economics of UK oil production.",
+          "key_facts": [
+            "BP is close to offloading its North Sea operations.",
+            "The sale process began months ago.",
+            "The process highlighted difficult economics for UK oil production."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News reported the story among the supplied articles, emphasizing the economics of UK oil production.",
+          "unknowns": [
+            "The identity of the buyer.",
+            "The sale price.",
+            "Whether a deal will be finalized."
+          ],
+          "why_it_matters": "A sale would reshape ownership of UK oil production and could affect jobs and investment in the North Sea region.",
+          "narration": "B P is close to selling its historic North Sea business, according to Sky News. The oil company began a sale process several months ago. Sky reports that the process highlighted the difficult economics of producing oil in British waters. The report does not name a buyer or a price, and a deal has not yet been announced. The North Sea operations have long been part of the company's history. A sale would change who owns a key part of British oil production. It could affect jobs and investment in the region, though the outcome is not yet certain.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "North Sea",
+          "photo_query": "offshore oil platform at sea",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-bp-oil-petrol_7432221.jpg?20261213165241",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-bp-oil-petrol_7432221.jpg?20261213165241",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "BP close to offloading historic North Sea operations",
+              "url": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
+              "published": "2026-12-13T17:51:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Social Security Administration cuts state unemployment system links after cyberattacks",
+          "summary": "The Social Security Administration has cut some computer connections with state unemployment systems amid cyberattacks, the New York Post reports. The move could delay new benefit claims in states including Maryland and Texas.",
+          "key_facts": [
+            "The agency cut some connections with state unemployment systems.",
+            "The action followed cyberattacks.",
+            "New benefit claims in states such as Maryland and Texas could be delayed."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post reported this among the supplied articles, focusing on what it means for claimants.",
+          "unknowns": [
+            "Who carried out the cyberattacks.",
+            "How many states and systems are affected.",
+            "How long the connections will remain cut."
+          ],
+          "why_it_matters": "People filing new unemployment claims could face delays in receiving payments.",
+          "narration": "The Social Security Administration has cut off some computer connections with state unemployment systems following cyberattacks, the New York Post reports. The move could delay new benefit claims in several states, including Maryland and Texas. The report does not say who carried out the attacks or how many systems were affected. It is also unclear how long the connections will stay down. State unemployment offices rely on these links to process new claims. For people who have just lost a job, the disruption could mean waiting longer for the payments they depend on.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "computer server room lights",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151966905.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151966905.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks — what it means for claimants",
+              "url": "https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+              "published": "2026-12-13T00:10:20+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-95408724?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "A series of explosions at a state-owned explosives plant near Belgrade killed 13 people and injured roughly 1,700 to 1,800, while Israel's new government under Gadi Eisenkot faced street protests led by supporters of Benjamin Netanyahu. World leaders gathered in Miami for a Trump-hosted G20 summit, as Canada and India concluded a broad trade deal and Iran sought new partners under a US naval blockade.",
+      "intro_narration": "Coming up: the deadly blasts at a Serbian explosives plant, protests against Israel's new government, the G20 summit in Miami, a Canada-India trade deal, Iran under blockade, and continued strikes in Gaza.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Blasts at Serbian explosives plant near Belgrade kill 13, cause still unknown",
+          "summary": "A series of overnight explosions on Saturday at a plant run by the state-owned company Prva Iskra in Barič, near Belgrade, killed 13 people after rescuers recovered two more bodies on Sunday. Injury figures vary by outlet and report time, from more than 1,600 in early reports to more than 1,700 or almost 1,800 later. Officials have not ruled out sabotage, a state of emergency remains in place, thousands of residents are kept from their homes over the risk of further detonations, and Serbia has declared three days of national mourning.",
+          "key_facts": [
+            "The death toll rose to 13 on Sunday after two more bodies were found.",
+            "The plant in Barič is run by state-owned Prva Iskra and lies near Belgrade.",
+            "Authorities have not ruled out sabotage; the cause is under investigation.",
+            "Three days of national mourning began on Sunday and a state of emergency is in place.",
+            "Residents of the surrounding area remain evacuated because of the risk of further explosions."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage was broad and consistent on the basic facts. The WSJ and DW focused on the plant's role in Serbia's defence industry and its contribution to Ukraine's arsenal, the NYT linked the blasts to an earlier fire at a military vehicle plant as part of a pattern, and Fox News and the NYT led on officials not ruling out sabotage. BBC and Al Jazeera emphasised survivors and the relief effort.",
+          "unknowns": [
+            "What caused the explosions, including whether sabotage was involved.",
+            "The exact number of injured, which outlets put between more than 1,600 and almost 1,800.",
+            "When evacuated residents can return home."
+          ],
+          "why_it_matters": "The disaster has displaced thousands of residents and could affect the output of the Western Balkans' largest defence industry, including supplies that, according to the WSJ, have reached Ukraine.",
+          "narration": "Serbia is in three days of national mourning after a series of explosions tore through an explosives plant near Belgrade. Thirteen people are confirmed dead after rescuers found two more bodies on Sunday. Well over a thousand six hundred people were injured, with later reports putting the figure at almost one thousand eight hundred. The plant in the town of Barič is run by the state-owned company Prva Iskra. Officials say they cannot yet rule out sabotage. Thousands of residents are still kept from their homes because of the risk of more blasts. The plant is part of Serbia's defence industry, which has supplied Ukraine.",
+          "key_figure": "13",
+          "key_figure_label": "people killed",
+          "location": "Barič, Serbia",
+          "photo_query": "emergency vehicles at industrial site",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-05434013?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80210298_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 9,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+              "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T10:38:08+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "What we know about the deadly Serbia factory blast",
+              "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T06:34:05+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+              "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T00:02:27+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+              "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T19:36:43+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700",
+              "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+              "published": "2026-12-13T15:11:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+              "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-12T19:03:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Serbia: Death toll from factory blast rises to 13",
+              "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+              "published": "2026-12-13T13:43:09+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+              "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
+              "published": "2026-12-13T11:15:34+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Massive explosion rips through Serbian sky early Saturday morning",
+              "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+              "published": "2026-12-12T23:15:10+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+              "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+              "published": "2026-12-13T15:50:21+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+              "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+              "published": "2026-12-12T19:41:31+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+              "url": "https://www.washingtonexaminer.com/news/world/4832844/serbia-explosives-factory-explosion-death-toll/",
+              "published": "2026-12-13T14:19:44+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+              "published": "2026-12-13T18:21:32+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+              "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+              "published": "2026-12-12T14:52:57+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Serbia still investigating cause of blasts at factory explosive plant that killed 13, injured 1,700",
+              "url": "https://nypost.com/2026/12/13/world-news/serbia-investigating-cause-of-explosives-factory-blast-that-killed-11-injured-1700/",
+              "published": "2026-12-13T09:52:22+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Death toll in Serbia explosives factory blast rises to 13",
+              "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+              "published": "2026-12-13T11:58:43+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Netanyahu supporters protest Israel's new government as Eisenkot moves to set up October 7 inquiry",
+          "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv on Saturday against the government of Gadi Eisenkot, which won parliamentary approval as a minority government and was sworn in on Thursday. Police arrested at least 24 people, and the New York Post reported at least five officers injured, while thousands also rallied in support of the new government. Eisenkot said his cabinet would vote on Monday to establish a state commission of inquiry into the security failures before the Hamas-led attack of October 7, 2023. Foreign Minister Yair Lapid pledged to repair Israel's diplomatic standing.",
+          "key_facts": [
+            "Eisenkot became prime minister on Thursday at the head of a minority government.",
+            "Police arrested at least 24 people at Saturday's Tel Aviv protest.",
+            "Netanyahu urged the protest and said on X: \"We have only just begun.\"",
+            "The cabinet is set to vote on Monday on a state commission of inquiry into October 7 failures.",
+            "An Israeli official said Eisenkot is expected to meet Trump in Florida in the week after December 20."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The new government is illegitimate in their eyes and must be opposed until Netanyahu returns to power; Netanyahu called it a struggle to return the state to its rightful path.",
+              "held_by": "Benjamin Netanyahu and his supporters, including Itamar Ben-Gvir"
+            },
+            {
+              "viewpoint": "The government will heal internal divisions, establish a long-sought inquiry into October 7 and repair Israel's foreign relations, including ties with Washington.",
+              "held_by": "Prime Minister Gadi Eisenkot, Foreign Minister Yair Lapid and pro-government demonstrators"
+            }
+          ],
+          "framing_note": "The New York Post and Fox News led on Netanyahu's vows of a comeback and protesters setting fires on highways, while the NYT noted anti-Arab slogans and the parallel pro-government rally. Al Jazeera highlighted Lapid calling violent West Bank settlers \"terrorists\" while rejecting a Palestinian state, and the Washington Examiner and Fox News focused on a reset in US-Israeli ties.",
+          "unknowns": [
+            "Whether the minority government can survive sustained opposition.",
+            "The final scope and membership of the October 7 commission.",
+            "Whether the meeting with Trump will take place as planned."
+          ],
+          "why_it_matters": "The stability of Israel's new government could shape Gaza policy, West Bank policy and relations with the United States and the wider region.",
+          "narration": "Israel's new prime minister, Gadi Eisenkot, faced his first major street challenge days after taking office. Thousands of supporters of former leader Benjamin Netanyahu protested in Tel Aviv on Saturday, and police arrested at least twenty four people. Netanyahu said the struggle had only just begun. A rival rally welcomed the change of government. Eisenkot, who leads a minority coalition, says his cabinet will vote on Monday to set up a state inquiry into the security failures before the October seventh attack. His foreign minister, Yair Lapid, says he wants to rebuild Israel's standing abroad.",
+          "key_figure": "24",
+          "key_figure_label": "protesters arrested",
+          "location": "Tel Aviv",
+          "photo_query": "Tel Aviv highway at night",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-35867464?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/fa8ed71a-f6f9-11f1-b83e-250d84a13695/w:1280/p:16x9/EN-20261213-140308-140357-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/14/79768ed7-2655-4531-8f84-bf2f00795e6f_b8f4e0dd.jpg?itok=fQuTeWAF&v=1797188523",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-35867464?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 6,
+            "center": 5,
+            "right": 5
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Violent Protest in Israel Signals Coming Challenge for New Government",
+              "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews",
+              "published": "2026-12-13T14:14:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel to probe October 7 failures",
+              "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+              "published": "2026-12-13T13:46:15+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+              "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+              "published": "2026-12-13T12:47:26+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Protest against Israel's new government leads to arrests",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+              "published": "2026-12-13T11:52:27+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+              "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+              "published": "2026-12-13T17:42:11+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+              "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+              "published": "2026-12-13T10:01:04+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+              "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+              "published": "2026-12-12T15:46:35+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel’s government is changing. So is Washington’s posture toward it",
+              "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4830088/us-israel-relations-reset/",
+              "published": "2026-12-13T19:00:00+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu vows ‘struggle’ against new Israeli government after violent protests",
+              "url": "https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/",
+              "published": "2026-12-13T15:16:44+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+              "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+              "published": "2026-12-13T16:39:22+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Jerusalem Daily: Israelis protest new government",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+              "published": "2026-12-13T16:32:36+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+              "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+              "published": "2026-12-12T23:47:36+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+              "url": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+              "published": "2026-12-12T15:00:33+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Dozens arrested in Israel as Netanyahu backers set fire to highways after his ouster: ‘We will paralyze the country’",
+              "url": "https://nypost.com/2026/12/12/world-news/clashes-erupt-in-israel-after-netanyahu-backers-block-tel-aviv-highway-we-will-paralyze-the-country/",
+              "published": "2026-12-12T23:27:50+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israel’s Eisenkot expected to meet Trump in Florida this month, official says",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
+              "published": "2026-12-13T19:05:01+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israeli PM Gadi Eisenkot announces an inquiry into October 7 security failures",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+              "published": "2026-12-13T17:26:19+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "World leaders gather in Miami for Trump-hosted G20 summit with Xi meeting planned",
+          "summary": "World leaders began arriving in Miami on Sunday for the Group of 20 summit at President Trump's Doral golf resort. Chinese President Xi Jinping arrived for his fourth in-person meeting with Trump this year, and Trump said Russian President Vladimir Putin would join by video, while Ukraine has not been invited. The White House said Trump will sign a trade deal with Vietnam at the summit, and Ukrainian President Volodymyr Zelensky warned countries against welcoming Russia back after a prisoner swap of 1,702 people.",
+          "key_facts": [],
+          "perspectives": [
+            {
+              "viewpoint": "The summit is a chance to advance peace and commerce, including a plan for Central Asia that would reduce Russian and Chinese influence, and to press Ukraine toward a deal with Moscow.",
+              "held_by": "President Trump and supporters, including a WSJ opinion column"
+            },
+            {
+              "viewpoint": "Welcoming Russia back to the G20 is a mistake while the war continues, and Ukraine is grateful for US support and wants peace.",
+              "held_by": "Ukrainian President Volodymyr Zelensky"
+            }
+          ],
+          "framing_note": "SCMP framed the summit around the fragile US-China trade truce and the NYT around detained scholars in both countries. France 24 noted the summit follows a midterm defeat for Trump's party and is held at his own resort, and the New York Post linked the Vietnam deal to plans for a $919 million Trump Tower in Hanoi.",
+          "unknowns": [
+            "Whether the Trump-Xi talks take place Monday or at a dinner Tuesday; reports differ on timing.",
+            "The terms of the US-Vietnam trade deal.",
+            "Whether Putin's virtual participation will be formalised in the summit."
+          ],
+          "why_it_matters": "Talks between the world's two largest economies could affect the trade truce that shapes tariffs and prices, while Russia's role at the G20 bears on efforts to end the war in Ukraine.",
+          "narration": "Leaders of the world's biggest economies are gathering in Miami for a Group of Twenty summit hosted by President Trump at his Doral resort. Chinese President Xi Jinping has arrived for his fourth meeting with Trump this year, a test of the trade truce between the two countries. Trump says Russian President Vladimir Putin will join by video. Ukraine was not invited. Ukrainian President Volodymyr Zelensky warned against welcoming Russia back, as Trump urged a deal after a prisoner swap of one thousand seven hundred and two people. The White House says Trump will also sign a trade deal with Vietnam.",
+          "key_figure": "4th",
+          "key_figure_label": "Trump-Xi meeting this year",
+          "location": "Miami",
+          "photo_query": "Miami skyline at dusk",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-64912357?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26323232078136-e1795092352566.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/52e40d1c-f6f1-11f1-b205-efe0e62d6892/w:1280/p:16x9/EN-20261213-120857-121050-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-64912357?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 6,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Trump’s Big Move in Central Asia",
+              "url": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews",
+              "published": "2026-12-12T21:10:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says Putin will join G20 via Zoom",
+              "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+              "published": "2026-12-13T03:37:17+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+              "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
+              "published": "2026-12-12T20:15:15+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump to host Xi for bilateral dinner after G20",
+              "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
+              "published": "2026-12-12T20:10:15+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump to host G20 in Florida on Monday",
+              "url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
+              "published": "2026-12-13T13:39:19+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+              "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+              "published": "2026-12-13T10:01:00+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Zelensky warns countries about welcoming Russia — amid Trump’s pressure for ‘deal’ with Moscow",
+              "url": "https://nypost.com/2026/12/13/world-news/zelensky-warns-about-welcoming-russia-amid-trumps-pressure-for-deal/",
+              "published": "2026-12-13T18:02:21+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi",
+              "url": "https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/",
+              "published": "2026-12-12T20:43:02+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’",
+              "url": "https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/",
+              "published": "2026-12-12T18:09:25+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+              "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+              "published": "2026-12-13T16:22:06+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "AI-linked cyber incidents disrupted state government websites in the United States, prompting Maryland to declare a state of emergency, while a shutdown-averting spending bill moved the US Copyright Office under presidential control. Researchers reported that global fossil fuel emissions are expected to fall this year, Kaspersky flagged firmware malware on more than 220,000 Android devices, OpenAI published energy-use figures for ChatGPT, and scientists engineered plants to produce the cancer drug taxol.",
+      "intro_narration": "In tech and science: cyber incidents hit state websites, the Copyright Office changes hands, emissions data, hidden Android malware, ChatGPT's energy use, and a new way to make a cancer drug.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Maryland declares state of emergency as cyber incidents disrupt state websites",
+          "summary": "Maryland Governor Wes Moore declared a state of emergency on Friday in response to what he described as coordinated AI-driven cybersecurity incidents that affected unemployment systems in several states over the past week. On Friday night, health insurance marketplace websites in about nine states, including New Jersey, Oregon, Illinois, Minnesota, Georgia and Virginia, showed errors or emergency maintenance warnings after unusual cyber activity, according to an NBC News report cited by The Hill. Separately, Microsoft cofounder Bill Gates told CNBC he expects cyberattacks to reach a heightened level within the next year.",
+          "key_facts": [
+            "Maryland Governor Wes Moore declared a state of emergency on Friday.",
+            "Moore said states face coordinated AI-driven cybersecurity incidents that affected unemployment systems.",
+            "Health insurance marketplace sites in about nine states went offline or showed errors on Friday.",
+            "Bill Gates said cyberattacks will be at a heightened level in the next year."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered these developments in the supplied articles, reporting the Maryland emergency, the marketplace outages and Gates's warning as separate items; it relied on NBC News for the marketplace outage details.",
+          "unknowns": [
+            "Whether the marketplace outages are linked to the incidents affecting unemployment systems.",
+            "Who is behind the incidents and how AI was used.",
+            "Whether any personal data was accessed."
+          ],
+          "why_it_matters": "The disruptions affect online systems people use to claim unemployment benefits and buy health insurance, and may shape state and federal cybersecurity spending.",
+          "narration": "Maryland Governor Wes Moore declared a state of emergency on Friday. He cited what he called coordinated, A I driven cybersecurity incidents. Those incidents hit unemployment systems in several states over the past week. Also on Friday, health insurance marketplace websites in about nine states, including New Jersey, Oregon, Illinois and Georgia, went offline for emergency maintenance after unusual cyber activity, according to NBC News. It is not confirmed whether the events are connected. Separately, Microsoft cofounder Bill Gates told CNBC he expects cyberattacks to reach a heightened level next year. The disruptions touch services people rely on for jobless benefits and health coverage.",
+          "key_figure": "9",
+          "key_figure_label": "states' insurance sites disrupted",
+          "location": "United States",
+          "photo_query": "server room warning lights",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Zoom-In-ACA_081925_AP_Patrick-Sison.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Zoom-In-ACA_081925_AP_Patrick-Sison.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Multiple states take health insurance marketplaces offline over 'unusual' cyber activity",
+              "url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+              "published": "2026-12-12T16:32:04+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Maryland declares state of emergency over cyberattacks on government websites",
+              "url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+              "published": "2026-12-12T14:13:31+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Bill Gates predicts 'heightened level' of cyberattacks within the next year",
+              "url": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/",
+              "published": "2026-12-12T22:10:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Spending bill moves US Copyright Office under executive branch control",
+          "summary": "A bipartisan bill to avert a government shutdown, passed late Friday, transferred control of the US Copyright Office from the Library of Congress to the executive branch. A Republican-backed resolution included in the bill allows the president to appoint the register of copyrights, placing the agency under President Trump.",
+          "key_facts": [
+            "The shutdown-averting bill passed late Friday.",
+            "The provision lets the president appoint the register of copyrights.",
+            "The Copyright Office was previously under the Library of Congress.",
+            "The provision was Republican-backed and included in a bipartisan bill."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill reported this among the supplied articles; its excerpt describes the provision as 'tucked into' the larger bill and does not include reactions from supporters or critics.",
+          "unknowns": [
+            "How and when the transfer will be implemented.",
+            "Who the president will appoint as register of copyrights.",
+            "How lawmakers, creators and technology companies have responded."
+          ],
+          "why_it_matters": "The Copyright Office administers registrations and advises on copyright policy, so a change in who controls it could affect authors, artists and technology companies.",
+          "narration": "The bill Congress passed late Friday to avoid a government shutdown did more than keep agencies funded. It also moved the United States Copyright Office out of the Library of Congress and under the executive branch. A Republican-backed provision in the bipartisan bill lets the president appoint the register of copyrights, putting the agency under President Trump. Early reports did not include reaction from lawmakers or creative industries, and it is not yet clear when the change takes effect. The office handles copyright registrations and advises on policy, so the shift could matter to authors, artists and technology firms.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "US Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Shutdown bill gives Trump control of US Copyright Office",
+              "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+              "published": "2026-12-12T17:04:45+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Global fossil fuel emissions expected to fall in 2026 as land-use emissions rise",
+          "summary": "Global carbon dioxide emissions from fossil fuels are expected to fall in 2026, according to research reported by ScienceDaily. However, rising emissions from land-use changes are pushing total carbon dioxide emissions higher. The scientists say rapidly expanding clean energy technologies could help reverse the overall trend.",
+          "key_facts": [
+            "Fossil fuel emissions are projected to decline in 2026.",
+            "Emissions from land-use change are rising.",
+            "Total carbon dioxide emissions are still increasing."
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered the finding among the supplied articles, framing it as a positive turn with 'a catch'.",
+          "unknowns": [
+            "The size of the projected decline in fossil fuel emissions.",
+            "Which land-use changes are driving the increase."
+          ],
+          "why_it_matters": "The figures indicate whether global climate targets are within reach and can inform energy and land-use policy.",
+          "narration": "For the first time in this analysis, global carbon dioxide emissions from burning fossil fuels are expected to fall this year. But there is a complication. Emissions from changes in land use are rising, and they are pushing total carbon dioxide emissions higher overall. The scientists behind the estimate say the fast growth of clean energy technologies could help turn the total around. The data, reported by ScienceDaily, offers a snapshot of where the world stands on climate goals, and could inform decisions on energy, farming and forest policy.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "power plant smokestacks",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/fossil-fuel-carbon-dioxide-emissions.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/fossil-fuel-carbon-dioxide-emissions.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+              "published": "2026-12-13T13:10:55+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Kaspersky reports firmware malware on more than 220,000 Android devices",
+          "summary": "Researchers at security firm Kaspersky say malware they call Keenadu has been found on more than 220,000 Android devices, according to Fox News. The researchers say it can remain dormant for months on new devices and, because it is embedded in firmware, cannot be removed with a factory reset.",
+          "key_facts": [
+            "Kaspersky identified the malware as Keenadu.",
+            "More than 220,000 Android devices are affected, according to Kaspersky.",
+            "The malware is embedded in firmware and survives a factory reset.",
+            "It can stay dormant for months on new devices."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News reported this among the supplied articles, attributing the findings to Kaspersky researchers.",
+          "unknowns": [
+            "Which device makers and models are affected.",
+            "How the malware entered the firmware.",
+            "What the malware does once active."
+          ],
+          "why_it_matters": "Owners of affected phones may be unable to remove the malware themselves, which raises questions for device makers and the supply chain.",
+          "narration": "Security researchers at Kaspersky say they have found hidden malware on more than two hundred twenty thousand Android devices. They call it Keenadu. According to the researchers, it can sit quietly for months on brand new devices. Because it is built into the firmware, the core software of the device, a factory reset does not remove it. Reports so far do not say which phone makers or models are affected, or how the code got there. The finding matters because ordinary users may have no simple way to clean an infected phone.",
+          "key_figure": "220,000+",
+          "key_figure_label": "Android devices affected",
+          "location": "Global",
+          "photo_query": "smartphone circuit board close up",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/android-phone-photo-2.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/android-phone-photo-2.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Hidden malware found on more than 220,000 Android devices",
+              "url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+              "published": "2026-12-13T16:45:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "OpenAI publishes energy and water figures for ChatGPT queries",
+          "summary": "OpenAI released a technical report and blog post this week stating that a single ChatGPT query uses a median 0.33 watt-hours of energy, roughly 15 seconds of television viewing. The company also expressed water use in everyday comparisons. The Verge argued the per-query figures do not capture the local impact of data centers on surrounding communities.",
+          "key_facts": [
+            "OpenAI published a technical report and blog post on resource use.",
+            "OpenAI reported a median 0.33 watt-hours of energy per ChatGPT query.",
+            "OpenAI compared this to about 15 seconds of television."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Per-query figures give users a clear, relatable measure of the environmental footprint of using ChatGPT.",
+              "held_by": "OpenAI"
+            },
+            {
+              "viewpoint": "Per-query comparisons leave out the cumulative toll data centers take on local power and water supplies.",
+              "held_by": "The Verge"
+            }
+          ],
+          "framing_note": "Only The Verge covered the report among the supplied articles, presenting it critically and focusing on what the figures omit.",
+          "unknowns": [
+            "Total energy and water use across all ChatGPT queries and model training.",
+            "How the figures were independently verified."
+          ],
+          "why_it_matters": "How AI companies measure their resource use feeds into local debates over data center construction, electricity prices and water supplies.",
+          "narration": "OpenAI has published new figures on how much energy ChatGPT uses. In a technical report, the company says a single query uses a median of zero point three three watt hours. That is roughly the same as watching fifteen seconds of television. OpenAI also described water use with everyday comparisons. The company presents the numbers as a clear measure of each user's footprint. The Verge argues that per-query figures miss the bigger picture: the combined strain data centers place on local power and water. The debate feeds into community decisions about where new data centers are built.",
+          "key_figure": "0.33 Wh",
+          "key_figure_label": "median energy per query",
+          "location": null,
+          "photo_query": "data center server aisle",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "OpenAI’s new water and power numbers are missing the big picture",
+              "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+              "published": "2026-12-12T17:24:57+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Scientists map taxol production pathway and engineer tobacco plants to make it",
+          "summary": "Scientists have identified the complete biological pathway for producing the cancer drug taxol and engineered tobacco plants to manufacture it, ScienceDaily reported. The researchers say the method could change how taxol is produced and potentially reduce costs and expand access to the treatment.",
+          "key_facts": [
+            "Researchers mapped the full biological recipe for taxol.",
+            "Tobacco plants were engineered to produce the drug.",
+            "Taxol is used in cancer treatment."
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily reported this among the supplied articles.",
+          "unknowns": [
+            "How much taxol the engineered plants can produce.",
+            "Whether the method can be scaled commercially and what it would cost.",
+            "When, if ever, plant-made taxol could reach patients."
+          ],
+          "why_it_matters": "If the method scales, it could lower the cost and improve the supply of a widely used chemotherapy drug.",
+          "narration": "Scientists say they have worked out the full biological recipe that nature uses to make taxol, a widely used cancer drug. Using that knowledge, they engineered tobacco plants to produce it. According to the research, reported by ScienceDaily, the approach could change how the drug is manufactured, and potentially lower costs and widen access to treatment. Key questions remain, including how much of the drug the plants can make and whether the process can work at commercial scale. If it does, it could ease supply of an important chemotherapy medicine.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "tobacco plants in greenhouse",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+              "published": "2026-12-13T02:00:44+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Zoom-In-ACA_081925_AP_Patrick-Sison.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Arsenal moved six points clear at the top of the Premier League, while Harry Kane was named BBC Sports Personality of the Year and Manchester City prepared for an appeal hearing starting Monday. In the United States, Ohio State quarterback Julian Sayin committed to return in 2027 and Mike Tomlin's contract status drew attention, while Virat Kohli's century dominated Indian cricket coverage.",
+      "intro_narration": "Arsenal stretch their Premier League lead, Harry Kane takes the BBC's top award, Manchester City's appeal is about to begin, and Virat Kohli makes history against Sri Lanka.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Arsenal beat Bournemouth 4-1 to go six points clear in Premier League",
+          "summary": "Arsenal beat Bournemouth 4-1 at home on Sunday, with Martin Odegaard scoring twice, to move six points clear at the top of the Premier League. The Athletic reported the win ended a six-game winless run in all competitions for the defending champions. Bournemouth manager Rose defended a player named Adams after Arsenal were awarded penalties during the match.",
+          "key_facts": [
+            "Arsenal won 4-1 against Bournemouth",
+            "Martin Odegaard scored twice",
+            "Arsenal now lead the Premier League by six points",
+            "Arsenal are defending Premier League champions"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Arsenal's title defence increasingly looks like a formality even though the team has not yet hit top gear.",
+              "held_by": "BBC Sport analysis"
+            },
+            {
+              "viewpoint": "Adams, involved in the incidents that led to Arsenal's penalties, is a 'special' player who should be defended.",
+              "held_by": "Bournemouth manager Rose"
+            }
+          ],
+          "framing_note": "Sky Sports focused on the margin of victory and the gap at the top, The Athletic highlighted the end of a six-game winless run, and BBC Sport framed the result within a wider argument that the title race already looks settled.",
+          "unknowns": [
+            "How many penalties were awarded and the details of the decisions involving Adams are not given in the excerpts"
+          ],
+          "why_it_matters": "A six-point lead shapes the Premier League title race heading into the busy winter fixture period.",
+          "narration": "Arsenal have opened a six point lead at the top of the Premier League. They beat Bournemouth four goals to one at home, with Martin Odegaard scoring twice. According to The Athletic, the win ended a run of six games without a victory in all competitions. BBC Sport analysis argues the champions' title defence is starting to feel like a formality, even though they have not played at their best. Bournemouth manager Rose defended his player Adams after Arsenal were awarded penalties. The result tightens Arsenal's grip on the title race heading into winter.",
+          "key_figure": "6 pts",
+          "key_figure_label": "Arsenal's lead at top",
+          "location": "London",
+          "photo_query": "football stadium at night",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-football-arsenal_7432104.jpg?20261213152251&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/73d4/live/79487520-f71d-11f1-8809-836296c609cb.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/nWYTpZB35bbC_oe0qRLS2YyDS_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-bournemouth-live-updates-premier-league-score-result/nWYTpZB35bbC/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-football-arsenal_7432104.jpg?20261213152251&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Arsenal thrash Bournemouth to go six points clear",
+              "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+              "published": "2026-12-13T16:00:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Arsenal beat Bournemouth 4-1 to extend their Premier League lead to six points",
+              "url": "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-bournemouth-live-updates-premier-league-score-result/nWYTpZB35bbC/",
+              "published": "2026-12-13T17:26:05+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T18:24:49+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bournemouth latest: Rose defends 'special' Adams over Arsenal penalties",
+              "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+              "published": "2026-12-13T17:12:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Harry Kane named BBC Sports Personality of the Year 2026",
+          "summary": "England striker Harry Kane was named BBC Sports Personality of the Year 2026 on Sunday, and also took the Men's Footballer of the Year award. At the same ceremony, Irish boxer Katie Taylor received the Lifetime Achievement Award and swimmer Archie Goodburn won the Helen Rollason Award after a public plea to the Prime Minister for more brain cancer research funding. Malawi forward Temwa Chawinga was voted BBC World Service Women's Footballer of the Year.",
+          "key_facts": [
+            "Harry Kane won Sports Personality of the Year and Men's Footballer of the Year",
+            "Katie Taylor received the Lifetime Achievement Award",
+            "Archie Goodburn won the Helen Rollason Award",
+            "Temwa Chawinga of Kansas City Current was voted Women's Footballer of the Year"
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage comes only from BBC Sport, which organises the awards; no other outlet in the set reported the ceremony.",
+          "unknowns": [],
+          "why_it_matters": "The awards draw national attention, and Goodburn's recognition puts a spotlight on calls for more brain cancer research funding.",
+          "narration": "Harry Kane has been named BBC Sports Personality of the Year for twenty twenty six. The striker also won the Men's Footballer of the Year award. Irish boxer Katie Taylor received the Lifetime Achievement Award, saying she felt privileged to have played a part in the progress of women's boxing. Swimmer Archie Goodburn won the Helen Rollason Award, after an emotional appeal to the Prime Minister to invest more in brain cancer research. And Malawi forward Temwa Chawinga was voted Women's Footballer of the Year. The ceremony also gave a public platform to the cause of cancer research.",
+          "key_figure": "1954",
+          "key_figure_label": "year of first ceremony",
+          "location": "United Kingdom",
+          "photo_query": "trophy on stage spotlight",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/94e1/live/23561450-f70f-11f1-a901-6b7ba727c513.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/94e1/live/23561450-f70f-11f1-a901-6b7ba727c513.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Kane wins BBC Sports Personality of the Year 2026",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T19:24:20+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "A plea that moved the PM - swimmer Goodburn wins Helen Rollason award",
+              "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T18:58:25+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Chawinga voted BBC Women's Footballer of the Year",
+              "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T18:35:22+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Taylor wins Lifetime Achievement Award",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T18:58:11+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Can you name every Sports Personality of the Year winner?",
+              "url": "https://www.bbc.co.uk/sport/articles/cgjn65n2977o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T18:18:19+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Manchester City appeal hearing to begin Monday in London",
+          "summary": "Sky Sports reported on Sunday that Manchester City's appeal will start on Monday in central London. The excerpt gives no further details about the case or the decision being appealed.",
+          "key_facts": [
+            "Manchester City's appeal begins on Monday",
+            "The hearing takes place in central London"
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky Sports reported the hearing date among the supplied articles, and its excerpt is brief.",
+          "unknowns": [
+            "What decision is being appealed",
+            "How long the hearing will last and when a ruling is expected"
+          ],
+          "why_it_matters": "The outcome of an appeal involving one of England's leading clubs could affect the club, its rivals and the Premier League's regulatory process.",
+          "narration": "Manchester City's appeal is set to begin on Monday in central London, according to Sky Sports. The broadcaster reported the start date on Sunday, but gave few other details. It is not clear from the report exactly what decision the club is challenging, how long the hearing will run, or when a ruling might come. City drew three all with Chelsea in the league on Saturday, in what was described as a contentious match. Any outcome involving a club of City's size could have consequences for the club, its rivals and how English football is regulated.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "London",
+          "photo_query": "courtroom wooden benches",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-manchester-city_7428075.jpg?20261208164510&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-manchester-city_7428075.jpg?20261208164510&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/news/12040/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City appeal to start on Monday",
+              "url": "https://www.skysports.com/football/news/12040/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules",
+              "published": "2026-12-13T19:00:00+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-12T21:01:48+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Quarterback Julian Sayin to return to Ohio State for 2027 season",
+          "summary": "Ohio State quarterback Julian Sayin announced on December 13 that he will return to the Buckeyes for the 2027 season. Sayin, a former Heisman finalist, threw for 2,007 yards, 19 touchdowns and four interceptions in seven games before fracturing his elbow against Indiana in October. He missed the final five games, and CBS Sports reported the injury derailed the team's offence.",
+          "key_facts": [
+            "Sayin will return to Ohio State in 2027",
+            "He fractured his elbow against Indiana in October",
+            "He missed the final five games of the season",
+            "He threw for 2,007 yards and 19 touchdowns in seven games"
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage across CBS Sports, Yahoo Sports and The Athletic is consistent; CBS Sports emphasised the impact of his absence on the offence, while The Athletic focused on his statistics.",
+          "unknowns": [
+            "Whether he will be fully recovered by the start of 2027 practice is not stated"
+          ],
+          "why_it_matters": "The decision shapes the outlook for one of college football's most prominent programmes next season.",
+          "narration": "Ohio State quarterback Julian Sayin says he will return to the Buckeyes in twenty twenty seven. Sayin, a former Heisman finalist, fractured his elbow against Indiana in October and missed the last five games of the season. Before the injury he threw for more than two thousand yards, with nineteen touchdowns and four interceptions in seven games. CBS Sports reported that his absence derailed the team's offence. His decision gives Ohio State an experienced starter heading into next season, a key factor for one of college football's leading programmes.",
+          "key_figure": "2,007",
+          "key_figure_label": "passing yards in seven games",
+          "location": "Columbus, Ohio",
+          "photo_query": "american football on grass",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/13/1c5cd15e-b3f6-4faf-a720-ed385cc2afab/thumbnail/1200x675/78df6af36172dcc396542a9e6b196b70/sayin.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/college-football/news/julian-sayin-return-ohio-state-qb-buckeyes-elbow-injury-re-signs/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/879724e163d4f0a108d97ed0c68e13c67ab509f34aa2009799e54c05d40981a2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fd75c40b1383c6493ad430909a9d46287.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/college-football/articles/qb-julian-sayin-coming-back-191949936.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/13132255/GettyImages-2297898525-scaled-e1791912217673.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7859819/2026/12/13/julian-sayin-return-ohio-state-2027/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/13/1c5cd15e-b3f6-4faf-a720-ed385cc2afab/thumbnail/1200x675/78df6af36172dcc396542a9e6b196b70/sayin.png",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/college-football/news/julian-sayin-return-ohio-state-qb-buckeyes-elbow-injury-re-signs/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Julian Sayin to return to Ohio State: Buckeyes QB re-signs after elbow injury derailed offense this season",
+              "url": "https://www.cbssports.com/college-football/news/julian-sayin-return-ohio-state-qb-buckeyes-elbow-injury-re-signs/",
+              "published": "2026-12-13T18:36:15+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "QB Julian Sayin coming back to start for Ohio State football in 2027",
+              "url": "https://sports.yahoo.com/college-football/articles/qb-julian-sayin-coming-back-191949936.html",
+              "published": "2026-12-13T19:19:49+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Julian Sayin announces he'll return to Ohio State in 2027",
+              "url": "https://www.nytimes.com/athletic/7859819/2026/12/13/julian-sayin-return-ohio-state-2027/",
+              "published": "2026-12-13T18:21:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Mike Tomlin's Steelers contract complicates interest from other teams",
+          "summary": "Teams interested in hiring former Pittsburgh Steelers coach Mike Tomlin face a possible obstacle because of his contract with the Steelers, according to CBS Sports and the New York Post. The Post reported that the University of Michigan reached out to Tomlin before hiring Jake Dickert as head coach.",
+          "key_facts": [
+            "Tomlin is a Super Bowl-winning coach not currently with a team",
+            "His contract with the Steelers complicates hiring by other teams",
+            "Michigan hired Jake Dickert after showing interest in Tomlin, according to the New York Post"
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports focused on the contractual obstacle for NFL teams, while the New York Post led with Michigan's reported approach.",
+          "unknowns": [
+            "The specific contract terms that create the obstacle",
+            "Whether any NFL team has formally approached Tomlin"
+          ],
+          "why_it_matters": "The situation could affect which teams can pursue one of the most experienced available coaches during the hiring cycle.",
+          "narration": "Mike Tomlin, the Super Bowl winning former Pittsburgh Steelers coach, is drawing interest, but his contract may stand in the way. CBS Sports reports that his existing deal with the Steelers complicates matters for any NFL team looking to hire him. The New York Post reports that the University of Michigan contacted Tomlin before it hired Jake Dickert as head coach. The precise contract terms involved have not been detailed. The outcome could influence which teams are able to pursue one of the most experienced coaches available this hiring season.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Pittsburgh",
+          "photo_query": "empty football sideline",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/02/ac6115ab-7b74-4876-bd73-63b5ed3a90f8/thumbnail/1200x675/61b75277b976028630be2321775848bf/tomlinsnf.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/michigan-tomlin.jpg?quality=75&strip=all&1797158782&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/13/sports/michigan-reached-out-to-mike-tomlin-as-nfl-teams-face-contract-conundrum/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/02/ac6115ab-7b74-4876-bd73-63b5ed3a90f8/thumbnail/1200x675/61b75277b976028630be2321775848bf/tomlinsnf.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
+              "url": "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/",
+              "published": "2026-12-13T18:27:21+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Michigan reached out to Mike Tomlin as NFL teams face Steelers contract conundrum",
+              "url": "https://nypost.com/2026/12/13/sports/michigan-reached-out-to-mike-tomlin-as-nfl-teams-face-contract-conundrum/",
+              "published": "2026-12-13T15:46:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "Kohli scores century as India post 340 in first ODI against Sri Lanka",
+          "summary": "Virat Kohli scored 136 off 96 balls in India's first one-day international against Sri Lanka, his 87th international century, as India made 340. Kohli and Rohit Sharma, who made 116, shared a 230-run partnership, and Kohli's innings broke records including Sachin Tendulkar's List-A century tally. Separately, Ajinkya Rahane criticised head coach Gautam Gambhir over remarks at a press conference seen as an indirect jibe at Kohli.",
+          "key_facts": [
+            "Kohli scored 136 off 96 balls",
+            "It was his 87th international century",
+            "Rohit Sharma scored 116",
+            "The pair added 230 runs as India reached 340"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Gambhir should accept he may have made a mistake with his press conference remarks about Kohli.",
+              "held_by": "Former India player Ajinkya Rahane"
+            },
+            {
+              "viewpoint": "Kohli's celebration carried 'so many messages'.",
+              "held_by": "Ravichandran Ashwin"
+            }
+          ],
+          "framing_note": "Only Yahoo Sports covered the story in the supplied set, emphasising both the records and the off-field tension between Gambhir and Kohli; Gambhir's exact remarks are not quoted.",
+          "unknowns": [
+            "The result of the match",
+            "The exact content of Gambhir's remarks"
+          ],
+          "why_it_matters": "The performance and the public dispute draw attention to selection and leadership questions in one of cricket's largest markets.",
+          "narration": "Virat Kohli has scored his eighty seventh international century, making one hundred and thirty six off ninety six balls in India's first one day international against Sri Lanka. Rohit Sharma added one hundred and sixteen, and the pair shared a partnership of two hundred and thirty as India reached three hundred and forty. Kohli's innings broke Sachin Tendulkar's record for List A centuries. Off the field, former India player Ajinkya Rahane said head coach Gautam Gambhir should accept he may have made a mistake with remarks seen as aimed at Kohli. The dispute keeps attention on team leadership.",
+          "key_figure": "136",
+          "key_figure_label": "Kohli's runs off 96 balls",
+          "location": "India",
+          "photo_query": "cricket bat and ball",
+          "images": [
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/5b8b5e0b6e33c3e7b17ee815b2104732348b5756702c01f67938b6f6f04b8f1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwillow_sports_articles_673%2F3bdf77fedc20843b3759e7baed862c87.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/cricket/articles/one-had-many-messages-ashwin-192300549.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/5b8b5e0b6e33c3e7b17ee815b2104732348b5756702c01f67938b6f6f04b8f1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwillow_sports_articles_673%2F3bdf77fedc20843b3759e7baed862c87.jpg",
+            "credit": "Yahoo Sports",
+            "article_url": "https://sports.yahoo.com/cricket/articles/one-had-many-messages-ashwin-192300549.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "'This one had so many messages': Ashwin makes honest admission about Virat Kohli's iconic celebration",
+              "url": "https://sports.yahoo.com/cricket/articles/one-had-many-messages-ashwin-192300549.html",
+              "published": "2026-12-13T19:23:00+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "'He should accept perhaps he made a mistake': Ajinkya Rahane gives Gautam Gambhir a dressing down over jibe at Virat Kohli",
+              "url": "https://sports.yahoo.com/cricket/articles/accept-perhaps-made-mistake-ajinkya-192001665.html",
+              "published": "2026-12-13T19:20:01+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://e0.365dm.com/26/12/1600x900/skysports-football-arsenal_7432104.jpg?20261213152251&outputformat=webp",
+        "credit": "Sky Sports",
+        "article_url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 306,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
