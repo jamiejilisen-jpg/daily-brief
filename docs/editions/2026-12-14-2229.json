@@ -1,0 +1,2568 @@
+{
+  "date": "2026-12-14",
+  "edition_id": "2026-12-14-2229",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-14T21:29:03+00:00",
+  "model": "claude-opus-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "markets",
+      "title": "Markets & Economy",
+      "short_title": "Markets",
+      "overview": "US stocks fell on Monday as worries about artificial intelligence spending and a more hawkish Federal Reserve weighed on markets, while leaders prepared for a G20 summit in Miami overshadowed by tariff tensions and rare-earth shortages. BP agreed to sell its last North Sea business, concerns grew over the financing of AI data center companies, a Fed governor faced a closed-door hearing, and a string of cyberattacks hit companies and government agencies.",
+      "intro_narration": "Markets and the economy. Stocks slide on Fed and AI worries, the G20 gathers in Miami, BP leaves the North Sea, AI data center financing, the Lisa Cook hearing, and a wave of cyberattacks.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US Stocks Fall as Fed Rate Outlook and AI Concerns Weigh on Markets",
+          "summary": "US stocks ended broadly lower on Monday, December 14, amid continued worries about the AI trade and a hawkish shift by Federal Reserve officials, the Wall Street Journal reported. The Dow dropped nearly 500 points. The Fed recently raised its benchmark interest rate and signaled further increases, and the spread between Treasury yields narrowed to a two-year low as persistent inflation raised concern about the growth impact of more hikes. Gold futures fell for a third straight session, pressured by the Fed outlook and a strong dollar.",
+          "key_facts": [
+            "The Dow fell nearly 500 points at the start of the week.",
+            "The Federal Reserve raised its benchmark rate and signaled more increases are likely.",
+            "The US Treasury yield spread narrowed to a two-year low.",
+            "Gold futures fell for a third straight session."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage came almost entirely from the Wall Street Journal, which tied the decline to both AI-related worries and the Fed's hawkish shift; its personal-finance coverage highlighted the impact of a downturn on new retirees.",
+          "unknowns": [
+            "How many more rate increases the Fed will make.",
+            "Whether wholesale price data will show inflation slowing before year-end."
+          ],
+          "why_it_matters": "Higher interest rates and falling stock prices can raise borrowing costs and reduce the value of retirement savings.",
+          "narration": "US stocks ended broadly lower on Monday, weighed down by worries over artificial intelligence and a more hawkish Federal Reserve. The Wall Street Journal reported the Dow fell nearly five hundred points. The Fed recently raised its benchmark interest rate and signaled that more increases are likely. The gap between short and long term Treasury yields narrowed to a two year low, as investors weighed the growth impact of further hikes amid persistent inflation. Gold futures fell for a third straight session, pressured by a strong dollar. For savers and new retirees, a downturn could change how far their money goes.",
+          "key_figure": "~500",
+          "key_figure_label": "Dow points lost",
+          "location": "New York",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-70751424?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 7,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Slip to Start the Week",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+              "published": "2026-12-14T09:54:23+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Your Hot Growth Stocks Are Officially in the Bargain Bin",
+              "url": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
+              "published": "2026-12-14T11:31:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "A Market Downturn Could Change the Math for New Retirees",
+              "url": "https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975?mod=rss_markets_main",
+              "published": "2026-12-14T10:53:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+              "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+              "published": "2026-12-14T21:02:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+              "published": "2026-12-14T21:24:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+              "published": "2026-12-14T20:29:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Here’s how we will know if U.S. inflation is starting to slow",
+              "url": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+              "published": "2026-12-14T20:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Tariff Tensions and Rare-Earth Shortages Shape G20 Summit in Miami",
+          "summary": "World leaders are gathering in Miami for a two-day G20 summit expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union, the New York Times reported. Trump and Chinese leader Xi Jinping are scheduled to meet there, though the White House is lowering expectations. Prices for some rare-earth metals have risen to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia's advanced chips. Commerce Secretary Howard Lutnick also faces Senate questioning this week.",
+          "key_facts": [
+            "The G20 summit is being held in Florida, in Miami.",
+            "Trump and Xi are scheduled to meet at the gathering.",
+            "Some rare-earth metal prices have reached more than 100 times their price in China.",
+            "The White House has dialed down expectations for the Trump-Xi meeting."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Times emphasized economic tension with allies and adversaries and rare-earth shortages; Fox Business presented the summit within a week-ahead preview alongside earnings and Lutnick's testimony; the BBC framed it around trade wars, armed conflicts and AI risks.",
+          "unknowns": [
+            "Whether new tariffs on China, Canada or the EU will be announced.",
+            "What, if anything, the Trump-Xi meeting will produce on rare earths."
+          ],
+          "why_it_matters": "New tariffs or rare-earth supply disruptions could raise prices for consumers and affect production of chips and other goods.",
+          "narration": "Leaders of the world's largest economies are meeting in Miami for a two day G20 summit. The New York Times reports the talks are expected to be dominated by concern that President Trump will impose more tariffs on China, Canada and the European Union. Trump and Chinese leader Xi Jinping are scheduled to meet, though the White House is lowering expectations. Rare earth metals are a key issue. Some now cost more than one hundred times their price in China, and shortages could threaten production of advanced chips. The outcome could affect prices and supply chains worldwide.",
+          "key_figure": "100x",
+          "key_figure_label": "rare-earth price versus China",
+          "location": "Miami",
+          "photo_query": "world flags at conference",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-47027437?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-g20-doral-miami.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
+              "url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+              "published": "2026-12-14T14:39:48+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What to Expect From Trump and Xi’s Next Meeting",
+              "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+              "published": "2026-12-14T13:29:57+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+              "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+              "published": "2026-12-14T19:18:48+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+              "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+              "published": "2026-12-14T15:25:22+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trade wars, real wars and the economics of the G20",
+              "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T15:44:55+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "A Market Downturn Could Change the Math for New Retirees",
+              "url": "https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975?mod=rss_markets_main",
+              "published": "2026-12-14T10:53:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "BP Agrees Deal Worth up to $3.6bn to Sell Its Last North Sea Business",
+          "summary": "BP has agreed to sell its final interests in the North Sea in a deal worth up to $3.6bn (£2.8bn), ending about 60 years in the region where it pioneered offshore drilling. The British company said it is seeking to streamline and focus its operations, with Sky News reporting it is pursuing more lucrative opportunities elsewhere. The BBC said the move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+          "key_facts": [
+            "The deal is worth up to $3.6bn, or £2.8bn.",
+            "It covers BP's last remaining North Sea business.",
+            "BP has operated in the North Sea for about 60 years."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Selling the North Sea business lets the company streamline and focus on more lucrative opportunities elsewhere.",
+              "held_by": "BP, as reported by Sky News and the New York Times"
+            },
+            {
+              "viewpoint": "The exit raises questions about the future of Britain's oil and gas industry and national energy strategy.",
+              "held_by": "Participants in the UK energy debate, as described by the BBC"
+            }
+          ],
+          "framing_note": "Sky News stressed the 'up to' value and BP's pursuit of better returns; the New York Times highlighted BP's history as an offshore pioneer; the BBC focused on implications for UK energy policy.",
+          "unknowns": [
+            "The identity and plans of the buyer were not detailed in the supplied excerpts.",
+            "How much of the 'up to' $3.6bn value depends on contingent payments."
+          ],
+          "why_it_matters": "The sale could affect UK oil and gas jobs, domestic energy production and the direction of British energy policy.",
+          "narration": "BP is leaving the North Sea. The British energy company has agreed to sell its final interests there in a deal worth up to three point six billion dollars, or about two point eight billion pounds. It ends roughly sixty years in a region where BP pioneered offshore drilling. The company says it wants to streamline and focus on more lucrative opportunities elsewhere. The BBC notes the move is likely to reopen debate about Britain's energy strategy and the future of its oil and gas industry. The sale could matter for jobs and domestic energy supply.",
+          "key_figure": "$3.6bn",
+          "key_figure_label": "maximum deal value",
+          "location": "North Sea",
+          "photo_query": "offshore oil platform at sea",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/09/1920x1080/skynews-bp-etap-oil-oil-platform_7360207.jpg?20261029133455",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-11194813?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a2e5f7cf?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/09/1920x1080/skynews-bp-etap-oil-oil-platform_7360207.jpg?20261029133455",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+              "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+              "published": "2026-12-14T14:02:51+00:00"
+            },
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "BP strikes deal worth up to $3.6bn to exit North Sea",
+              "url": "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589",
+              "published": "2026-12-14T05:39:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+              "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T12:31:22+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "What's happening with BP's sell-off in the North Sea?",
+              "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T14:38:35+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Energy & Utilities Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a2e5f7cf?mod=rss_markets_main",
+              "published": "2026-12-14T17:23:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Financing Concerns Grow for AI Data Center Companies Known as Neoclouds",
+          "summary": "Young AI infrastructure companies known as neoclouds appear increasingly at risk as concerns rise over their financing, the New York Times reported on Monday. A MarketWatch-cited analyst cut his estimates for Nvidia's future revenue, saying the chip maker could be at higher risk because its neocloud partners face financing challenges. JPMorgan's global M&A chief Charlie Bouckaert told CNBC that AI infrastructure spending will likely hit 'maximum velocity' in 2027 before plateauing. The Wall Street Journal said worries over the AI trade contributed to Monday's stock decline.",
+          "key_facts": [
+            "Neocloud companies face rising questions about their financing.",
+            "An analyst cut revenue estimates for Nvidia, citing partners' financing struggles.",
+            "JPMorgan's M&A chief expects AI infrastructure spending to peak in pace in 2027, then plateau.",
+            "AI-related worries weighed on US stocks on Monday."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage came from center and lean-left outlets: the New York Times focused on risks to neoclouds, MarketWatch on the knock-on risk to Nvidia, CNBC on a bank executive's spending forecast, and the Wall Street Journal on market effects and new chip-backed financing.",
+          "unknowns": [
+            "How many neocloud companies face serious financing shortfalls.",
+            "How much Nvidia's revenue could be affected."
+          ],
+          "why_it_matters": "Strains in AI infrastructure financing could affect major technology stocks widely held in retirement and investment accounts.",
+          "narration": "Questions are mounting over how artificial intelligence data centers are being paid for. The New York Times reports that young AI infrastructure companies, known as neoclouds, appear increasingly at risk as concerns rise over their financing. One analyst cut his revenue estimates for chip maker Nvidia, saying its neocloud partners are struggling to raise money. Separately, JPMorgan's global mergers chief told CNBC that AI infrastructure spending will likely reach its fastest pace in twenty twenty seven before leveling off. These worries helped push stocks lower Monday, with possible effects on many investors' portfolios.",
+          "key_figure": "2027",
+          "key_figure_label": "projected AI spending peak",
+          "location": "United States",
+          "photo_query": "data center server racks",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-70107432?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-73221399?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797266414&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-70107432?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+              "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+              "published": "2026-12-14T21:25:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+              "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+              "published": "2026-12-14T14:35:08+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+              "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+              "published": "2026-12-14T16:04:09+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Your Hot Growth Stocks Are Officially in the Bargain Bin",
+              "url": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
+              "published": "2026-12-14T11:31:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+              "published": "2026-12-14T21:24:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "2027 Will Be the Year of the Chip-Backed Bond",
+              "url": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
+              "published": "2026-12-14T10:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Fed Governor Lisa Cook Faces Closed-Door Hearing as Justice Department Declines to Bring Case",
+          "summary": "Federal Reserve Governor Lisa Cook faced a closed-door hearing on Monday conducted by three deputies of President Trump, who has been trying to fire her over accusations of mortgage fraud, the New York Times reported. CNBC reported that the Justice Department, slated to attend the hearing, is not pursuing a case against her. CNBC also said the matter, which tested former Fed Chair Jerome Powell, is now likely to confront current chair Kevin Warsh.",
+          "key_facts": [
+            "Cook faced a closed-door hearing on Monday.",
+            "The inquiry is being conducted by three Trump administration officials.",
+            "The Justice Department is not pursuing a case against Cook, according to CNBC.",
+            "President Trump has sought to remove Cook from the Fed board."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Accusations of mortgage fraud against Cook justify her removal from the Fed board.",
+              "held_by": "President Trump and his administration"
+            }
+          ],
+          "framing_note": "The story was covered by lean-left outlets CNBC and the New York Times; the Times described the accusations as unproven and Cook as 'targeted by Trump,' while CNBC focused on the absence of a DOJ case and implications for Warsh.",
+          "unknowns": [
+            "The outcome of the hearing and any decision on Cook's position.",
+            "Cook's response at the hearing was not described in the supplied coverage."
+          ],
+          "why_it_matters": "The case bears on how independent the Federal Reserve is from the White House, which can influence interest-rate expectations.",
+          "narration": "Federal Reserve Governor Lisa Cook faced a closed door hearing on Monday. The New York Times reports it was run by three deputies of President Trump, who has been trying to fire her over accusations of mortgage fraud. The administration says those accusations justify removing her. The Times describes them as unproven, and CNBC reports that the Justice Department, which was due to attend, is not pursuing a case against her. CNBC adds the matter now falls to Fed chair Kevin Warsh. The case could test how independent the central bank is from the White House.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "Federal Reserve style building columns",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108312839-1779916005755-gettyimages-2277860304-COOK_STANFORD.jpeg?v=1797252154&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/14/multimedia/14DC-FED-COOK-zfpw/14DC-FED-COOK-zfpw-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108312839-1779916005755-gettyimages-2277860304-COOK_STANFORD.jpeg?v=1797252154&w=1920&h=1080",
+            "credit": "CNBC Economy",
+            "article_url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+              "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+              "published": "2026-12-14T14:21:00+00:00"
+            },
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+              "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+              "published": "2026-12-14T13:08:20+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+              "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+              "published": "2026-12-14T17:38:50+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-6",
+          "headline": "Cyberattacks Hit Financial Firms, Retailers and Government Agencies",
+          "summary": "A series of cyber incidents affected organizations in the US and UK on Monday. MarketWatch reported retirement-services company Athene is the latest victim of sweeping cyberattacks compromising personal data, with targets ranging from state unemployment systems to NASA, while the New York Post reported that hackers exploited a Microsoft vulnerability and used AI to breach 80 government agencies. In the UK, investment firm AJ Bell said it had identified a security incident, and fashion retailer New Look took its website and app offline after a 'cyber incident' during peak Christmas trading.",
+          "key_facts": [
+            "Athene reported a cyberattack compromising personal data.",
+            "Hackers exploited a Microsoft vulnerability to breach 80 government agencies, according to data cited by the New York Post.",
+            "AJ Bell is contacting customers affected by a security incident.",
+            "New Look took its website and app offline after a cyber incident."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post emphasized the use of AI and quoted experts' alarm; MarketWatch described the attacks as sweeping; UK outlets Sky News and the BBC reported company-specific incidents without linking them to a broader campaign.",
+          "unknowns": [
+            "Whether the incidents are connected or carried out by the same actors.",
+            "How many customers' personal data was compromised."
+          ],
+          "why_it_matters": "The breaches may expose customers' personal and financial data and disrupt retail sales and public services.",
+          "narration": "A string of cyberattacks hit companies and governments on both sides of the Atlantic. MarketWatch reports retirement services company Athene is the latest victim of attacks compromising personal data, with targets ranging from state unemployment systems to NASA. The New York Post reports hackers exploited a Microsoft software flaw and used artificial intelligence to breach eighty government agencies. In Britain, investment firm AJ Bell said it found a security incident, and retailer New Look took its website and app offline during the Christmas rush. It is not yet clear whether the attacks are linked.",
+          "key_figure": "80",
+          "key_figure_label": "government agencies breached",
+          "location": "Global",
+          "photo_query": "padlock on computer keyboard",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-63732754?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-new-look-website_7432958.png?20261214122802",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/new-look-website-and-app-goes-offline-after-cyber-incident-13623737",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-63732754?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+              "url": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+              "published": "2026-12-14T20:25:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
+              "url": "https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/",
+              "published": "2026-12-14T17:53:23+00:00"
+            },
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "New Look website and app goes offline after 'cyber incident'",
+              "url": "https://news.sky.com/story/new-look-website-and-app-goes-offline-after-cyber-incident-13623737",
+              "published": "2026-12-14T11:57:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+              "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T17:52:09+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Should India's bank customers be worried about their money?",
+              "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-13T23:34:11+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "Geopolitics & World",
+      "short_title": "World",
+      "overview": "The G20 summit at President Trump's resort near Miami was the day's main stage: Vladimir Putin told leaders by video that Russia did not invade Ukraine, and Trump and Xi Jinping set out opposing views on tariffs and trade. Elsewhere, Israel's new government ordered a state inquiry into the 7 October 2023 attack, Russia announced holiday ceasefires in Ukraine, the conflict with Iran widened, and an earthquake killed dozens in northwest China.",
+      "intro_narration": "Coming up: Putin addresses the G20 by video, Trump and Xi clash over trade, Israel opens an October seventh inquiry, Russia announces holiday ceasefires, the Iran conflict widens, and an earthquake hits China.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Putin tells G20 by video that Russia did not invade Ukraine, drawing rebukes from European leaders",
+          "summary": "Speaking by video link to the G20 summit in Doral, Florida, on Monday, Russian President Vladimir Putin said the nearly five-year war in Ukraine was about \"self-determination\" rather than an invasion. He criticised Western sanctions and said Russia was ready to work with Ukraine, the US and Europe on a settlement. British Prime Minister Andy Burnham urged him to \"end killing now\". US President Donald Trump, the summit host, answered European criticism by saying \"it takes two to tango\" and that Ukraine also had a responsibility to end the war.",
+          "key_facts": [
+            "Putin addressed the G20 remotely and said the war is not an invasion of Ukraine by Russia.",
+            "Putin criticised Western sanctions and said Russia is ready to work with Ukraine, the US and Europe.",
+            "Burnham publicly challenged Putin, and the UK said it is \"almost certain\" Russia's FSB carried out a cyberattack on its energy sector in June.",
+            "Trump said Ukraine shares responsibility for ending the war.",
+            "Russian Foreign Minister Sergei Lavrov was absent from the summit family photo."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The conflict concerns self-determination, not an invasion, and Western sanctions are harmful; Russia is open to working with Ukraine, the US and Europe on a settlement.",
+              "held_by": "Vladimir Putin"
+            },
+            {
+              "viewpoint": "Russia's invasion is illegal and the killing must stop, and Russia should not be welcomed back onto the international stage while it strikes Ukraine's power grid.",
+              "held_by": "UK Prime Minister Andy Burnham and Ukrainian President Volodymyr Zelensky"
+            },
+            {
+              "viewpoint": "Both sides must take responsibility for a deal, and leaders should be respectful toward Putin at the summit.",
+              "held_by": "US President Donald Trump"
+            }
+          ],
+          "framing_note": "France 24, The Hill and the BBC all led with Putin's denial of an invasion, with The Hill and France 24 calling the war an invasion in their own voice. The New York Post and Fox News focused on Burnham's pledge to confront Putin and Trump's call for respect, while HuffPost emphasised Trump pressing Zelensky to \"make a deal\".",
+          "unknowns": [
+            "Whether Putin's stated readiness to negotiate will lead to any new talks.",
+            "What response the UK will make to the cyberattack it attributes to Russia."
+          ],
+          "why_it_matters": "Divisions among the world's largest economies over Russia shape the future of sanctions, energy policy and any peace process in Ukraine.",
+          "narration": "Vladimir Putin addressed the G20 summit in Florida by video on Monday. He told leaders that Russia's nearly five-year war in Ukraine is about self-determination, not an invasion. He criticised Western sanctions and said Moscow is ready to work with Ukraine, America and Europe. Britain's Prime Minister Andy Burnham told him to end the killing now, and Britain separately blamed Russian intelligence for a cyberattack on its energy sector. Ukraine's president warned against welcoming Russia back. The host, Donald Trump, said it takes two to tango. The split could shape sanctions and peace efforts.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Doral, Florida",
+          "photo_query": "conference room video screen",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348613369103-e1797270568760.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/6c299cd6-f7f7-11f1-8d86-83105f3b55ed/w:1024/p:16x9/EN-20261214-203257-203455-CS-01.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 9,
+            "right": 6
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T19:35:45+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Putin defends invasion of Ukraine in video message to G20",
+              "url": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/",
+              "published": "2026-12-14T18:13:10+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+              "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+              "published": "2026-12-14T20:07:37+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+              "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+              "published": "2026-12-14T17:00:49+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Live: ‘It takes two to tango’: Trump pushes back on G20 attacks on Putin over Ukraine",
+              "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+              "published": "2026-12-14T16:21:06+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+              "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+              "published": "2026-12-14T21:26:33+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "G20 Summit: Russian FM absent from family photo",
+              "url": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
+              "published": "2026-12-14T18:39:13+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+              "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+              "published": "2026-12-14T02:56:14+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump expects world leaders to be ‘respectful’ to Putin at G20 after UK prime minister’s threat to confront Russian president",
+              "url": "https://nypost.com/2026/12/14/us-news/president-trump-expects-world-leaders-to-be-respectful-to-vladimir-putin-at-g20/",
+              "published": "2026-12-14T14:55:06+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky warns G20 leaders against welcoming Putin back to international stage",
+              "url": "https://thehill.com/policy/international/6278297-zelensky-g20-leaders-warning-putin-trump-2026/",
+              "published": "2026-12-14T14:19:18+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Zelenskyy Warns Partners Against Welcoming Russia Back As Trump Presses Him To 'Make A Deal'",
+              "url": "https://www.huffpost.com/entry/russia-ukraine-war-zelenskyy-warns-partners_n_6b1edf22e4b0ae36ddeb82e1",
+              "published": "2026-12-13T18:16:03+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+              "published": "2026-12-14T09:03:21+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump convenes G20 session with global leaders",
+              "url": "https://thehill.com/homenews/administration/6278319-watch-live-donald-trump-g20-plenary-session-miami/",
+              "published": "2026-12-14T14:40:05+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+              "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+              "published": "2026-12-14T20:25:31+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "UK ‘almost certain’ Russia behind energy cyber attack in June, officials say",
+              "url": "https://nypost.com/2026/12/14/world-news/uk-almost-certain-russia-behind-energy-cyber-attack-in-june-officials-say/",
+              "published": "2026-12-14T14:53:23+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "U.K. Accuses Russia of Cyberattack Against Energy Sector",
+              "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews",
+              "published": "2026-12-14T15:57:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+              "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+              "published": "2026-12-13T21:15:05+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Putin claims world’s ‘most powerful’ nuclear-capable missiles are now on ‘combat duty’ after years of delays",
+              "url": "https://nypost.com/2026/12/13/world-news/putin-claims-sarmat-nuclear-capable-missiles-are-now-on-combat-duty/",
+              "published": "2026-12-13T23:04:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Trump and Xi set out opposing positions on tariffs as US signs trade deals at G20",
+          "summary": "At the G20 leaders' summit in Miami on Monday, President Trump defended his global tariffs, while Chinese President Xi Jinping warned against protectionism without naming the US. Brazil's President Lula criticised trade barriers and the US-led focus on industrial overcapacity. On the sidelines, the US said Vietnam would cut tariffs on American industrial goods to zero, and Trump said he would sign a trade deal with India; Trump and Xi are due to meet on Tuesday.",
+          "key_facts": [
+            "Trump defended tariffs, saying businesses that build in the United States pay no tariff.",
+            "Xi urged addressing trade imbalances through cooperation as China faces scrutiny over its trade surplus.",
+            "US Trade Representative Jamieson Greer said Vietnam will reduce tariffs on US industrial goods to zero.",
+            "Trump confirmed he would sign a trade deal with India and said he hopes to send more US oil to China.",
+            "Trump and Xi are scheduled to meet on Tuesday."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tariffs reward companies that produce in the United States, and bilateral deals are opening markets to American goods.",
+              "held_by": "President Trump and US Trade Representative Jamieson Greer"
+            },
+            {
+              "viewpoint": "Protectionism harms global growth, and trade imbalances should be addressed through greater cooperation rather than barriers.",
+              "held_by": "Chinese President Xi Jinping"
+            },
+            {
+              "viewpoint": "Trade barriers and the push against so-called overcapacity reflect failures of the international system.",
+              "held_by": "Brazilian President Lula da Silva"
+            }
+          ],
+          "framing_note": "The South China Morning Post framed the day as competing visions between Trump and Xi and gave most space to Chinese and Brazilian critiques, while The Hill and the Washington Examiner focused on the US deals with Vietnam and India. The New York Times highlighted Europe's concern about Chinese imports, and The Hill noted Vietnam's approval of a Trump Tower in Hanoi ahead of the visit.",
+          "unknowns": [
+            "The detailed terms of the India and Vietnam agreements.",
+            "Whether the Trump-Xi meeting will produce an oil or wider trade deal."
+          ],
+          "why_it_matters": "Tariff decisions between the US, China and their trading partners affect consumer prices, export industries and global growth forecasts.",
+          "narration": "Trade dominated the first G20 session in Miami. President Trump defended his global tariffs, saying companies that build in America pay nothing. China's Xi Jinping warned against protectionism and called for cooperation on trade imbalances, without naming Washington. Brazil's President Lula also attacked trade barriers. On the sidelines, America's trade representative said Vietnam will cut tariffs on American industrial goods to zero, and Trump said he will sign a deal with India. He and Xi meet on Tuesday. The outcome could affect prices and exports far beyond the two countries.",
+          "key_figure": "0%",
+          "key_figure_label": "Vietnam tariffs on US goods",
+          "location": "Miami",
+          "photo_query": "cargo containers at port",
+          "images": [
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/15/06d386b2-4c31-45dc-8abd-b1de499d6695_9668255d.jpg?itok=ycZROjpI&v=1797281519",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348604078712-e1797271096548.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348646567869.jpg?resize=1200,683",
+              "credit": "Washington Examiner",
+              "article_url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/15/06d386b2-4c31-45dc-8abd-b1de499d6695_9668255d.jpg?itok=ycZROjpI&v=1797281519",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 7,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+              "published": "2026-12-14T20:52:05+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Xi Jinping warns G20 against protectionism as China faces scrutiny over trade surplus",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378062/xi-jinping-warns-g20-against-protectionism-china-faces-scrutiny-over-trade-surplus",
+              "published": "2026-12-14T19:21:17+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Brazil echoes China in dismissing US overcapacity agenda at G20 as Mexico avoids clash",
+              "url": "https://www.scmp.com/news/china/article/3378064/brazil-echoes-china-dismissing-us-overcapacity-agenda-g20-mexico-avoids-clash",
+              "published": "2026-12-14T19:56:58+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Vietnam dropping tariffs on US industrial goods",
+              "url": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/",
+              "published": "2026-12-14T18:10:41+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump to sign trade deal with India following months of tense negotiations",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/",
+              "published": "2026-12-14T20:18:35+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump seeks oil deal with China",
+              "url": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+              "published": "2026-12-14T21:15:23+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
+              "url": "https://thehill.com/homenews/administration/6279418-watch-live-donald-trump-g-20-bilateral-meetings-erdogan-lam-modi/",
+              "published": "2026-12-14T18:51:21+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Xi Warns Europe Not to Try to Cut China Out",
+              "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+              "published": "2026-12-14T12:40:46+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+              "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+              "published": "2026-12-14T10:19:54+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Vietnam announces Trump Tower Hanoi approval",
+              "url": "https://thehill.com/policy/international/6278303-vietnam-announces-trump-tower-hanoi-approval/",
+              "published": "2026-12-14T15:37:32+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+              "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+              "published": "2026-12-14T21:26:33+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+              "published": "2026-12-13T22:01:49+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Daily on Energy: Trump floats energy deals in Miami",
+              "url": "https://www.washingtonexaminer.com/daily-on-energy/4833942/daily-on-energy-trump-floats-energy-deals-miami/",
+              "published": "2026-12-14T20:30:17+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Israel's new government approves state inquiry into 7 October 2023 attack",
+          "summary": "Israel's cabinet, led by new Prime Minister Gadi Eisenkot, on Monday unanimously approved a state commission of inquiry into the security and policy failures around the Hamas-led attack of 7 October 2023, fulfilling a campaign pledge. Former Prime Minister Benjamin Netanyahu had refused to set up such an inquiry, which will in part examine his actions in office. The decision follows weekend protests in Tel Aviv by thousands of right-wing demonstrators against the new government, and comes ahead of Eisenkot's planned visit to President Trump in Florida next week.",
+          "key_facts": [
+            "The cabinet approved the state commission of inquiry unanimously.",
+            "The 7 October 2023 attack was the deadliest in Israel's history and sparked the war in Gaza.",
+            "The inquiry will examine intelligence failures and, according to reports, Netanyahu's actions and Qatari funds that reached Hamas.",
+            "Netanyahu's Likud party criticised the plan.",
+            "Eisenkot will meet Trump at Mar-a-Lago next week on his first trip abroad as prime minister."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "An independent state inquiry is needed to establish accountability for the failures that enabled the attack, and was a central campaign promise.",
+              "held_by": "Prime Minister Gadi Eisenkot and his government"
+            },
+            {
+              "viewpoint": "The plan is objectionable, and the new government should be opposed; Netanyahu has told supporters \"we've only just begun\".",
+              "held_by": "Benjamin Netanyahu, the Likud party and right-wing protesters"
+            }
+          ],
+          "framing_note": "NPR, the Wall Street Journal and the New York Times framed the inquiry as a break with Netanyahu, while Fox News highlighted that it will examine Qatari funds to Hamas and the New York Post emphasised Likud's criticism. Fox News and HuffPost covered the violent end to the Tel Aviv protest, including police using a water cannon on Itamar Ben-Gvir.",
+          "unknowns": [
+            "Who will sit on the commission and how long it will take.",
+            "The specific grounds of Likud's objection to the inquiry."
+          ],
+          "why_it_matters": "The inquiry's findings could shape Israeli security policy and political accountability, at a time of street protests against the new government.",
+          "narration": "Israel's new government has ordered a state commission of inquiry into the Hamas-led attack of October seventh, twenty twenty-three. The cabinet of Prime Minister Gadi Eisenkot approved it unanimously on Monday, fulfilling a campaign pledge. Former Prime Minister Benjamin Netanyahu had refused such an inquiry, and it will examine his actions in office. The government says accountability is overdue. Netanyahu's Likud party criticised the plan, and thousands of his supporters protested in Tel Aviv over the weekend. Eisenkot meets President Trump in Florida next week. The findings could reshape Israeli security policy.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Israel",
+          "photo_query": "Jerusalem government building",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2009c2a9a1c9.07130579.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/israel-inquiry-october-7-failures-hamas/",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-19766046?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 7,
+            "center": 7,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T16:03:02+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+              "url": "https://thehill.com/policy/international/israel-inquiry-october-7-failures-hamas/",
+              "published": "2026-12-14T19:11:47+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+              "published": "2026-12-14T12:42:40+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+              "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+              "published": "2026-12-14T19:07:40+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Israel’s new prime minister announces October 7 investigation",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+              "published": "2026-12-14T16:02:31+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+              "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+              "published": "2026-12-14T14:04:03+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel’s new government approves Oct. 7 state inquiry; Likud blasts plan",
+              "url": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
+              "published": "2026-12-14T10:41:52+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Israel’s New Government Moves Quickly to Break With Netanyahu",
+              "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews",
+              "published": "2026-12-14T16:46:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+              "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+              "published": "2026-12-13T19:47:41+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Netanyahu Says 'We've Only Just Begun' After Protest Ends In Violence",
+              "url": "https://www.huffpost.com/entry/netanyahu-israel-protests_n_6b1f73b0e4b06df78a80f406",
+              "published": "2026-12-14T04:48:26+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
+              "url": "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
+              "published": "2026-12-14T01:18:27+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump to host new Israeli PM in Florida next week",
+              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T05:17:58+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
+              "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
+              "published": "2026-12-13T20:26:00+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T10:55:44+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+              "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+              "published": "2026-12-14T20:14:38+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Former Israeli FM unloads on his successor for reopening Ireland embassy",
+              "url": "https://nypost.com/2026/12/14/world-news/former-israeli-fm-unloads-on-his-successor-for-reopening-ireland-embassy/",
+              "published": "2026-12-14T18:24:55+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Will the West’s ‘reset’ with Israel mean any change?",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
+              "published": "2026-12-14T19:14:43+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+              "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+              "published": "2026-12-14T10:24:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Russia announces three 48-hour holiday ceasefires in Ukraine",
+          "summary": "Russia's Defence Ministry said on Monday that its forces will observe three 48-hour ceasefires ordered by President Putin over the Christmas and New Year holidays, including 24 to 26 December and 31 December to 2 January. Moscow warned it would respond if Kyiv continued fighting. The announcement came as the United Nations reported that civilians killed and injured in Ukraine-controlled territory had risen 76 percent compared with the same period last year.",
+          "key_facts": [
+            "Russia announced three 48-hour pauses, totalling six days if observed.",
+            "The pauses cover Western Christmas and the New Year holiday.",
+            "Russia said it would respond if Ukraine kept fighting during the pauses.",
+            "UN figures show civilian casualties in Ukraine-controlled areas up 76 percent year on year."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The ceasefires are a holiday gesture that Russia will honour, provided Ukraine does the same.",
+              "held_by": "Russian Defence Ministry"
+            },
+            {
+              "viewpoint": "Short pauses do not address continuing strikes on civilians and energy infrastructure, and broader peace efforts remain stalled.",
+              "held_by": "Ukrainian officials and critics cited in coverage"
+            }
+          ],
+          "framing_note": "The BBC and South China Morning Post focused on the ceasefire dates, while France 24 paired the news with UN casualty figures. The New York Post noted the announcement came hours after a strike killed three people including a teacher, and Al Jazeera placed 'ceasefire' in quotation marks and stressed that peace efforts are stalled.",
+          "unknowns": [
+            "Whether Ukraine has agreed to observe the pauses.",
+            "The exact dates of the third ceasefire were not given in all reports."
+          ],
+          "why_it_matters": "If observed, the pauses could bring brief relief to civilians during winter, though they do not change the status of peace talks.",
+          "narration": "Russia says it will pause fighting in Ukraine over the holidays. The Defence Ministry announced three forty-eight-hour ceasefires, ordered by President Putin, covering Christmas and the New Year. If observed, that means six days of respite. Moscow warned it would respond if Kyiv keeps fighting. The announcement came as the United Nations said civilian casualties in Ukrainian-controlled areas are up seventy-six percent on last year. Critics note the pauses are short and that wider peace efforts remain stalled. Whether Ukraine will match the pauses has not been confirmed.",
+          "key_figure": "76%",
+          "key_figure_label": "rise in civilian casualties",
+          "location": "Ukraine",
+          "photo_query": "snowy Ukrainian village",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/528a9ffc-f7cd-11f1-ab93-2733bb4eb9ba/w:1280/p:16x9/AP26347349567783.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/15/19a6ab5a-3cca-4768-9805-6b55049f75bd_f8183217.jpg?itok=1NDwy0HD&v=1797273161",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T16:23:19+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Russia confirms three holiday ceasefires in Ukraine",
+              "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+              "published": "2026-12-14T15:12:51+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+              "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+              "published": "2026-12-14T15:31:27+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russia says it will observe Ukraine cease-fire for Western Christmas",
+              "url": "https://nypost.com/2026/12/14/world-news/russia-will-observe-temporary-ceasefire-on-ukraine-for-christmas/",
+              "published": "2026-12-14T15:25:45+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
+              "published": "2026-12-14T18:34:30+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Iran says it struck Kuwait air base used by US forces as Trump threatens defence bill veto",
+          "summary": "Iranian state media said on Monday that Iran carried out a drone attack on the Ali Al Salem Air Base in Kuwait, which is used by US forces, describing the target as a command centre for American drones. President Trump said he may veto the annual defence authorisation bill if Congress restricts US military operations against Iran, after the House passed its fourth war powers resolution. Separately, Saudi Crown Prince Mohammed bin Salman urged leaders to secure freedom of navigation in the Strait of Hormuz, and India said sailors were missing after an attack on a UAE-flagged vessel off Oman.",
+          "key_facts": [
+            "Iran's IRNA agency said a drone targeted a command-and-control centre at Ali Al Salem Air Base in Kuwait.",
+            "The House has passed its fourth war powers resolution on Iran.",
+            "Trump said he may veto the defence bill if it restricts operations against Iran.",
+            "The EU sanctioned an Iranian Revolutionary Guard cyber unit over hacks of supermarkets.",
+            "Germany's Ifo Institute cut growth forecasts, citing inflation linked to the Iran war."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Congress should not restrict the president's military options against Iran, and the job of dealing with Iran must be finished.",
+              "held_by": "President Trump and Secretary of State Marco Rubio"
+            },
+            {
+              "viewpoint": "Congress must assert its war powers and place limits on military operations against Iran.",
+              "held_by": "Democratic lawmakers including Senator Tammy Duckworth"
+            },
+            {
+              "viewpoint": "The base targeted supports what it called American oil smuggling.",
+              "held_by": "Iranian state media"
+            }
+          ],
+          "framing_note": "The Hill and the New York Post reported the Kuwait strike as an Iranian claim, with the Post describing it as escalating tensions. Al Jazeera focused on shipping and the UAE vessel, while the Wall Street Journal stressed the economic toll and Iran's wider covert campaign against the West.",
+          "unknowns": [
+            "Whether the Kuwait drone attack caused damage or casualties.",
+            "Who attacked the UAE-flagged vessel and the fate of the missing sailors.",
+            "Whether Congress will include Iran restrictions in the final defence bill."
+          ],
+          "why_it_matters": "The conflict's reach into Gulf shipping and bases affects oil prices, inflation in Europe and the balance of war powers in Washington.",
+          "narration": "The conflict with Iran is spreading across the Gulf. Iranian state media say a drone struck an air base in Kuwait used by American forces. In Washington, President Trump said he may veto the annual defence bill if Congress restricts military action against Iran. The House has now passed four war powers resolutions, and Democrats say Congress must set limits. Saudi Arabia's crown prince called for safe passage through the Strait of Hormuz. India says sailors are missing after an attack on a ship off Oman. The fighting is already weighing on oil and inflation.",
+          "key_figure": "4",
+          "key_figure_label": "House war powers resolutions",
+          "location": "Kuwait",
+          "photo_query": "military air base runway",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22232607647690-e1797260130132.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-15618205?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/Iran-073935.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22232607647690-e1797260130132.jpg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 7,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran claims attack on Kuwait base used by US forces",
+              "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+              "published": "2026-12-14T14:57:12+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
+              "url": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
+              "published": "2026-12-14T08:09:25+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says he may veto any defense bill with Iran restrictions",
+              "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+              "published": "2026-12-14T13:14:29+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Duckworth: I don't take Rubio seriously at all",
+              "url": "https://thehill.com/homenews/senate/6279039-tammy-duckworth-marco-rubio-iran-war-restrictions/",
+              "published": "2026-12-14T17:08:58+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Saudi crown prince calls for securing freedom of navigation in Strait of Hormuz",
+              "url": "https://thehill.com/policy/international/6279336-saudi-mohammad-bin-salman-strait-of-hormuz-iran-war-freedom/",
+              "published": "2026-12-14T19:09:49+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "India says sailors missing after attack on UAE boat near Oman",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+              "published": "2026-12-14T16:42:25+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+              "published": "2026-12-14T17:15:12+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+              "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+              "published": "2026-12-14T18:44:48+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
+              "url": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c?mod=rss_worldnews",
+              "published": "2026-12-14T10:51:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+              "url": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c?mod=rss_worldnews",
+              "published": "2026-12-14T01:00:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Iraq Surge Has Lessons for Iran War",
+              "url": "https://www.wsj.com/opinion/iraq-surge-has-lessons-for-iran-war-35feb68d?mod=rss_worldnews",
+              "published": "2026-12-14T18:12:00+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+              "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+              "published": "2026-12-14T18:51:56+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Earthquake in China's Gansu province kills more than 60",
+          "summary": "An earthquake struck a rural area of Gansu province in northwest China, collapsing stone houses and damaging thousands of homes, according to state media. Reported death tolls range from at least 61 to at least 62, with more than 120 injured, and rescuers worked in sub-freezing temperatures. President Xi Jinping called for an \"all-out\" rescue effort, the Xinhua news agency reported.",
+          "key_facts": [
+            "The quake hit a rural area of Gansu province in northwest China.",
+            "At least 61 people were killed, with some outlets reporting 62.",
+            "More than 120 people were injured, according to state media.",
+            "Rescue efforts took place in freezing conditions."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage was consistent in substance, but outlets differed on figures: the BBC, France 24 and Fox News reported 61 deaths while NPR, the New York Times and the New York Post reported 62, and the New York Times gave the magnitude as 5.4 while the New York Post gave 5.8. Fox News said 41 people remained trapped, while NPR reported the search was largely complete.",
+          "unknowns": [
+            "The final death toll.",
+            "The quake's exact magnitude, reported as 5.4 or 5.8.",
+            "How many people remain trapped."
+          ],
+          "why_it_matters": "Thousands of residents in a remote region face winter without safe housing, testing China's disaster response.",
+          "narration": "An earthquake has killed more than sixty people in Gansu province in northwest China. State media report more than one hundred and twenty injured, and stone houses collapsed across a rural area. Rescuers worked through freezing temperatures to reach people trapped under rubble. Reports differ slightly. Some outlets put the death toll at sixty-one, others at sixty-two, and the reported magnitude ranges from five point four to five point eight. President Xi Jinping called for an all-out rescue effort. Thousands of damaged homes leave families exposed to winter cold.",
+          "key_figure": "62",
+          "key_figure_label": "reported deaths",
+          "location": "Gansu, China",
+          "photo_query": "rubble of collapsed house",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/a0da6182-f7d8-11f1-b336-79671445f994/w:1024/p:16x9/Thumb-China-01.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x3200+0+0/resize/4265x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg",
+              "credit": "NPR World",
+              "article_url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+              "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T15:03:43+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Earthquake in northwestern China kills scores",
+              "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+              "published": "2026-12-14T16:15:30+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+              "published": "2026-12-14T06:46:24+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Earthquake in Northwest China Kills at Least 62",
+              "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+              "published": "2026-12-14T13:28:09+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+              "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+              "published": "2026-12-14T10:15:09+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "At least 62 dead after 5.8 magnitude earthquake strikes northwest China",
+              "url": "https://nypost.com/2026/12/13/world-news/strong-earthquake-in-northwest-china-kills-at-least-37/",
+              "published": "2026-12-14T02:49:46+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech & Science",
+      "short_title": "Tech",
+      "overview": "Washington's response to allegations that advanced Nvidia chips were diverted to China widened, with new export-control legislation, calls for testimony and questions about federal oversight, alongside a separate bipartisan bill to expand government visibility into frontier AI models. Elsewhere, Microsoft and Meta recovered from an overnight outage, researchers reported firmware-level Android malware, the EPA prepared to close a decades-old web archive, and Google and OpenAI expanded AI agents that act on users' behalf.",
+      "intro_narration": "Tech and science today: Congress steps up its response to the Nvidia chip affair, a new bill on frontier AI oversight, an overnight Microsoft and Meta outage, hidden Android malware, and new AI agents.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Lawmakers expand inquiries into alleged diversion of Nvidia chips to China",
+          "summary": "Members of Congress from both parties stepped up scrutiny on December 13 and 14 over allegations that advanced Nvidia chips were smuggled or diverted to China, amid reports of an extramarital affair between Nvidia CEO Jensen Huang and Alice Huang, a former executive at Singapore-based Megaspeed who is accused of being a Chinese intelligence asset. Senator Josh Hawley introduced a bill to block AI chip exports and investments in Chinese AI, and Senator John Kennedy said Treasury Secretary Scott Bessent and Secretary of State Marco Rubio may be asked to testify. Representative Jim Himes said he plans to request a Rubio memo that reportedly warned officials about the affair, while Trade Representative Jamieson Greer dismissed concerns about Chinese retaliation over tightened export controls.",
+          "key_facts": [
+            "Senator Josh Hawley introduced legislation to block China's access to U.S. AI chips and bar investment in Chinese AI.",
+            "Senator John Kennedy said Scott Bessent and Marco Rubio may be asked to testify about the diversion of Nvidia chips to China.",
+            "Representative Jim Himes plans to ask for a Rubio memo that reportedly warned administration officials about Huang's affair.",
+            "Alice Huang, a former Megaspeed executive, is accused of being a Chinese intelligence asset.",
+            "U.S. Trade Representative Jamieson Greer said China routinely retaliates and played down the concern."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Federal authorities, including the FBI, should have done more to investigate, and there is bipartisan agreement that a significant course correction is needed.",
+              "held_by": "Representative Sam Liccardo, Democrat of California"
+            },
+            {
+              "viewpoint": "Congress should cut off China's access to U.S. AI chips and investment and hear from cabinet officials about how chips were diverted.",
+              "held_by": "Republican Senators Josh Hawley and John Kennedy"
+            },
+            {
+              "viewpoint": "Tightened export controls are warranted, and the risk of Chinese retaliation is a familiar pattern that should not deter U.S. action.",
+              "held_by": "U.S. Trade Representative Jamieson Greer"
+            }
+          ],
+          "framing_note": "The Hill covered the story through a series of lawmaker and official statements focused on congressional action, while the New York Times framed it around consequences for Europe, describing suspicions heightened by evidence of lax U.S. oversight. Right-leaning outlets in this set did not cover the story.",
+          "unknowns": [
+            "The volume of chips allegedly diverted and how they reached China.",
+            "What the reported Rubio memo says and who received it.",
+            "Responses from Nvidia, Jensen Huang or Megaspeed are not included in the reports.",
+            "Whether Bessent or Rubio will be called to testify."
+          ],
+          "why_it_matters": "New restrictions on AI chip exports could affect Nvidia's business, global chip supply and U.S.-China trade relations, with knock-on effects for Europe.",
+          "narration": "Pressure is building in Washington over allegations that advanced Nvidia chips were diverted to China. Reports have linked Nvidia's chief executive, Jensen Huang, to an affair with a former executive of a Singapore company who is accused of being a Chinese intelligence asset. Republican Senator Josh Hawley introduced a bill to block AI chip exports to China. Senator John Kennedy said the Treasury and State secretaries may be asked to testify. Democrats questioned why the FBI did not do more. The trade representative dismissed fears of Chinese retaliation. The outcome could reshape chip trade with China.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2024/11/liccardosam_111424gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2024/11/liccardosam_111424gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Democratic rep asks why FBI wasn't on Huang's case",
+              "url": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+              "published": "2026-12-14T21:08:50+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+              "url": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+              "published": "2026-12-14T20:03:56+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "GOP senator: Rubio, Bessent may be asked for Nvidia testimony",
+              "url": "https://thehill.com/homenews/senate/6278472-john-kennedy-bessent-rubio-nvidia-testimon/",
+              "published": "2026-12-14T14:48:24+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Greer waves off concern about China retaliation with export controls",
+              "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
+              "published": "2026-12-13T21:47:17+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Himes plans to ask for Rubio memo about Huang's affair",
+              "url": "https://thehill.com/homenews/house/6277381-himes-rubio-memo/",
+              "published": "2026-12-13T17:22:16+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+              "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+              "published": "2026-12-13T16:23:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Bipartisan Senate bill would let Commerce Department pause rollout of some AI models",
+          "summary": "Senators Jim Banks, a Republican from Indiana, and Andy Kim, a Democrat from New Jersey, introduced the Frontier Model Visibility Act on Monday, December 14. The bill would strengthen the Commerce Department's oversight of new AI models, including the power to temporarily halt the testing or rollout of certain models. It would also place new requirements on large frontier AI developers.",
+          "key_facts": [
+            "The bill is called the Frontier Model Visibility Act.",
+            "It is sponsored by Senators Jim Banks and Andy Kim, one Republican and one Democrat.",
+            "It would allow the Commerce Department to temporarily halt testing or rollout of certain AI models.",
+            "Requirements would apply to large frontier AI developers."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill reported the bill in this set, focusing on its bipartisan sponsorship and the new Commerce Department powers.",
+          "unknowns": [
+            "The full set of obligations the bill would impose on developers.",
+            "How AI companies and other lawmakers respond to the proposal.",
+            "Whether the bill has a path to a vote."
+          ],
+          "why_it_matters": "If enacted, the measure could give a federal agency power to delay the release of advanced AI products used by businesses and consumers.",
+          "narration": "Two senators from opposite parties want the government to have a closer look at the most powerful AI systems. Republican Jim Banks and Democrat Andy Kim introduced a bill on Monday called the Frontier Model Visibility Act. It would expand the Commerce Department's oversight of new AI models. It would also give the department power to temporarily halt the testing or release of certain models. Large developers of advanced AI would face new requirements. Reaction from the industry has not been reported. If passed, the bill could affect when new AI tools reach the public.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "server room data center",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+              "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+              "published": "2026-12-14T18:45:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Microsoft Azure, Instagram and Facebook restored after overnight outage",
+          "summary": "Microsoft's Azure cloud platform and Meta's Instagram and Facebook experienced a brief outage shortly before midnight on Sunday, December 13, and were back online Monday. Downdetector recorded more than 34,000 problem reports for Instagram and more than 7,000 for Facebook. Ars Technica reported that tooling and permissions issues delayed Microsoft's automated recovery, a month after the company declared a \"Code Red\".",
+          "key_facts": [
+            "Instagram drew more than 34,000 problem reports on Downdetector.",
+            "Facebook drew more than 7,000 reports.",
+            "Microsoft's Azure platform was also affected.",
+            "Services were restored by Monday."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill focused on the scale of user reports and the restoration of service, while Ars Technica emphasized Microsoft's reliability record, noting the outage came a month after it declared a \"Code Red\".",
+          "unknowns": [
+            "Whether the Microsoft and Meta disruptions shared a single cause.",
+            "How many businesses relying on Azure were affected."
+          ],
+          "why_it_matters": "Outages at major cloud and social platforms can disrupt communication and the many businesses that rely on them.",
+          "narration": "Instagram, Facebook and Microsoft's Azure cloud service went down briefly late on Sunday night before being restored on Monday. The outage tracking site Downdetector logged more than thirty-four thousand reports of problems with Instagram and more than seven thousand with Facebook. According to Ars Technica, tooling and permissions issues slowed Microsoft's automated recovery. The site noted the outage came a month after Microsoft declared an internal Code Red. It is not clear whether the two companies' problems were linked. Many businesses depend on these platforms every day.",
+          "key_figure": "34,000+",
+          "key_figure_label": "Instagram outage reports",
+          "location": "Global",
+          "photo_query": "smartphone with error screen",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26251852568437-e1792605866718.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6278382-meta-apps-microsoft-experience-overnight-outage/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26251852568437-e1792605866718.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6278382-meta-apps-microsoft-experience-overnight-outage/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Meta apps, Microsoft experience overnight outage",
+              "url": "https://thehill.com/policy/technology/6278382-meta-apps-microsoft-experience-overnight-outage/",
+              "published": "2026-12-14T15:30:46+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+              "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+              "published": "2026-12-14T19:47:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Kaspersky reports firmware malware on more than 220,000 Android devices",
+          "summary": "Researchers at the security firm Kaspersky say malware called Keenadu has been found on more than 220,000 Android devices. According to the researchers, the malware can remain dormant for months on new devices and, because it is embedded in firmware, cannot be removed with a factory reset.",
+          "key_facts": [
+            "The malware is named Keenadu.",
+            "More than 220,000 Android devices are affected, according to Kaspersky.",
+            "It can lie dormant for months on new devices.",
+            "A factory reset does not remove it because it sits in the firmware."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News reported this finding in this set, relying on Kaspersky's research.",
+          "unknowns": [
+            "Which device makers or models are affected.",
+            "How the malware entered device firmware.",
+            "What data, if any, has been taken."
+          ],
+          "why_it_matters": "Malware built into new devices limits what owners can do to protect themselves and raises questions about supply-chain security.",
+          "narration": "Security researchers at Kaspersky say they have found hidden malware on more than two hundred twenty thousand Android devices. The malware, called Keenadu, can stay inactive for months on brand new phones and tablets. Because it is built into the device's firmware, a factory reset does not remove it. The reports do not say which manufacturers or models are affected, or how the code got there. Malware that ships on new devices leaves ordinary users with few ways to protect themselves.",
+          "key_figure": "220,000+",
+          "key_figure_label": "Android devices affected",
+          "location": "Global",
+          "photo_query": "Android phone on table",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/android-phone-photo-2.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/android-phone-photo-2.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Hidden malware found on more than 220,000 Android devices",
+              "url": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+              "published": "2026-12-13T16:45:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "EPA prepares to close its searchable web archive on December 31",
+          "summary": "The Environmental Protection Agency is preparing to shut down its searchable web archive on December 31, according to researchers and public health advocates who are pushing to keep it online. They say tens of thousands of historical records spanning about 30 years are at risk. Plans to sunset the archive as a cost-saving measure date back to 2022, under the Biden administration.",
+          "key_facts": [
+            "The archive is set to close on December 31.",
+            "It holds roughly 30 years of environmental records.",
+            "Researchers and advocates say tens of thousands of records are at risk.",
+            "A plan to retire the archive to save money was first made in 2022."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The archive is a valuable public record, and closing it would put tens of thousands of historical documents at risk.",
+              "held_by": "Researchers and public health advocates"
+            },
+            {
+              "viewpoint": "Retiring the archive would save money, the rationale given when the plan was first drawn up.",
+              "held_by": "The EPA under the Biden administration in 2022"
+            }
+          ],
+          "framing_note": "Only The Verge reported the story in this set, centering the concerns of researchers and advocates and noting that the plan originated under the Biden administration.",
+          "unknowns": [
+            "Whether the records will be preserved elsewhere.",
+            "The EPA's current explanation for the closure."
+          ],
+          "why_it_matters": "Researchers, journalists and communities use historical environmental records to study pollution and public health.",
+          "narration": "The Environmental Protection Agency is preparing to close its searchable web archive at the end of the year. That is according to researchers and public health advocates, who are campaigning to keep it online. They say tens of thousands of records covering about thirty years could be lost. The idea of retiring the archive is not new. A plan to do so to save money was drawn up in twenty twenty-two, under the Biden administration. It is not yet clear whether the records will be kept somewhere else.",
+          "key_figure": "30 years",
+          "key_figure_label": "of environmental records",
+          "location": "United States",
+          "photo_query": "archive boxes on shelves",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The EPA is about to pull the plug on 30 years of environmental records",
+              "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+              "published": "2026-12-14T20:48:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Google and OpenAI expand AI agents that operate apps for users",
+          "summary": "Google began rolling out a free Gemini Agent on Monday, December 14, working in a single continuous chat across mobile, web, macOS and Windows. The same day, OpenAI released Skydive, an upgrade to ChatGPT's macOS app that uses its new GPT-6.1 Terra model to click through apps, which the company says completes tasks in a fraction of the time a human would take. Apple, meanwhile, released iOS 27.3 with expanded Siri AI features but delayed two always-listening Apple Watch features, Siri Recap and Live Rewind, citing customer and community feedback.",
+          "key_facts": [
+            "Google's Gemini Agent is free and works across mobile, web, macOS and Windows.",
+            "OpenAI's Skydive runs on its GPT-6.1 Terra model in the ChatGPT macOS app.",
+            "OpenAI says Skydive completes tasks in a fraction of the time a human takes.",
+            "Apple delayed Siri Recap and Live Rewind while expanding Siri AI in iOS 27.3."
+          ],
+          "perspectives": [],
+          "framing_note": "The Verge framed Google's move as catching up to Meta's Muse agent and attributed OpenAI's speed claims to the company, while Ars Technica focused on the product's features. Coverage came only from left-leaning technology outlets in this set.",
+          "unknowns": [
+            "Independent testing of OpenAI's speed claims.",
+            "When Apple will release the delayed features."
+          ],
+          "why_it_matters": "AI tools that can act directly on people's computers could change how everyday tasks are done, and they raise questions about control and privacy.",
+          "narration": "The race to build AI assistants that act on your behalf picked up on Monday. Google began rolling out a free Gemini Agent that works in one continuous chat on phones, the web and desktop computers. OpenAI released an upgrade for ChatGPT on Mac, called Skydive, that can click through apps. The company claims it finishes tasks far faster than a person. Apple expanded Siri's AI features but delayed two always-listening watch features after feedback. These tools could change how people use their devices.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "laptop on desk",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The free Gemini Agent begins rolling out in Gemini app today",
+              "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+              "published": "2026-12-14T17:00:04+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "published": "2026-12-14T19:00:00+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Gemini AI is getting a Muse-like agentic makeover",
+              "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+              "published": "2026-12-14T17:00:00+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Apple’s iOS 27.3 update expands Siri AI",
+              "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+              "published": "2026-12-14T18:32:19+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Apple is delaying Siri Recap and Live Rewind",
+              "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+              "published": "2026-12-14T18:16:12+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/11/liccardosam_111424gn01_w.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "The European Union's latest sanctions on Russia extend to sport, barring Russian athletes from competing under their national flag in member states, while Manchester City began its appeal against a finding that it breached Premier League financial rules. Elsewhere, Frederic Vasseur resigned as Ferrari team principal, the WNBA released a record 50-game 2027 schedule, the NFL suspended Detroit's Chuck Clark and a report said Afghan cricketers could be blocked from English domestic competitions.",
+      "intro_narration": "In sport: new European Union sanctions reach Russian athletes, Manchester City's appeal begins, Ferrari loses its team boss, the WNBA unveils a longer season, and the NFL suspends a Lions safety.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "EU sanctions bar Russian athletes from competing under national flag in member states",
+          "summary": "The European Union agreed further sanctions against Russia on 14 December 2026 that include barring Russian athletes from competing under their country's flag in EU member states, BBC Sport reported. Deutsche Welle reported that the measures also cover the anthem and other national symbols, and that they do not by themselves rule out Russian participation in the men's ice hockey championship in Germany, though a Russian team there could not use national symbols.",
+          "key_facts": [
+            "The EU agreed a further package of sanctions against Russia.",
+            "The measures bar Russian athletes from competing under the Russian flag in EU member states.",
+            "According to DW, the sanctions do not rule out Russian participation in the men's ice hockey championship in Germany, but without national symbols."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport framed the measure as a ban on Russian athletes competing under their flag, while DW emphasised that participation itself is not ruled out and used the upcoming ice hockey championship in Germany as its example. Neither excerpt reports a response from Russian officials or sports bodies.",
+          "unknowns": [
+            "How member states and sports federations will implement and enforce the measures.",
+            "Whether Russian teams will actually be admitted to specific events such as the ice hockey championship in Germany.",
+            "The response of Russian authorities and international sports bodies."
+          ],
+          "why_it_matters": "The measures could change how international competitions are staged in EU countries and on what terms Russian athletes can take part.",
+          "narration": "The European Union has agreed further sanctions against Russia, and this package reaches into sport. Under the new measures, Russian athletes would be barred from competing under their country's flag in European Union member states. Deutsche Welle reports the rules also cover the anthem and other national symbols. However, the sanctions do not by themselves rule out Russian participation in events, including the men's ice hockey championship in Germany. A Russian team there could not use its flag or national symbols. The move could affect how host countries and federations stage events across Europe.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "European Union",
+          "photo_query": "flags outside European building",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/79832121_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "EU sanctions include Russian athlete bans",
+              "url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T14:44:38+00:00"
+            },
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "EU sanctions bar Russia's flag and anthem at sports events",
+              "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-14T16:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Manchester City appeal against Premier League financial rules verdict begins in London",
+          "summary": "Manchester City's appeal against an independent commission's verdict that the club breached Premier League financial rules began in central London on 14 December 2026. The club's case is led by Lord Pannick KC, who said he was confident. Sky Sports pundit Gary Neville said the uncertainty must be affecting City's players.",
+          "key_facts": [
+            "An independent commission found that Manchester City breached Premier League financial rules.",
+            "City's appeal against that verdict began in central London on 14 December.",
+            "Lord Pannick KC is leading City's legal case and said he was confident."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The club's legal team says it is confident the appeal against the commission's verdict will succeed.",
+              "held_by": "Manchester City, through lawyer Lord Pannick KC"
+            },
+            {
+              "viewpoint": "The club breached Premier League financial rules, as set out in its verdict.",
+              "held_by": "Independent commission"
+            }
+          ],
+          "framing_note": "BBC Sport and Sky Sports both led on Lord Pannick's confidence, while Sky also carried Gary Neville's comments on the effect on players; The Athletic folded the appeal into its weekend Premier League roundup. Coverage was otherwise consistent.",
+          "unknowns": [
+            "How long the appeal hearing will last and when a decision is expected.",
+            "What sanctions, if any, would follow if the verdict is upheld."
+          ],
+          "why_it_matters": "The outcome tests how the Premier League's financial rules are enforced and could affect the standing of one of England's leading clubs.",
+          "narration": "Manchester City's appeal against a ruling that it broke Premier League financial rules has begun in central London. An independent commission had found the club in breach of those rules. City's case is led by the lawyer Lord Pannick, who said he was confident. Sky Sports pundit Gary Neville said the uncertainty must be affecting City's players. No timetable for a decision was given in early reports. The case matters beyond one club, because it tests how the league's financial rules are enforced across English football.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "London",
+          "photo_query": "football stadium empty seats",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/09/1600x900/skysports-premier-league-trophy_7361300.jpg?20260925172954&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/IEu1esvJw712_ASrChXUeg5V9_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/IEu1esvJw712/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City lawyer Pannick 'confident' as appeal begins",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T12:46:18+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'I’m always confident' - Lord Pannick KC leads Man City appeal",
+              "url": "https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+              "published": "2026-12-14T14:27:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gary Neville: Man City players must be affected by guilty verdict",
+              "url": "https://www.skysports.com/football/news/12040/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad",
+              "published": "2026-12-14T15:05:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Premier League live updates: Reaction as Arsenal win, Man Utd lose, Liverpool draw, Man City appeal set to begin",
+              "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/IEu1esvJw712/",
+              "published": "2026-12-14T19:46:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Frederic Vasseur resigns as Ferrari Formula One team principal",
+          "summary": "Frederic Vasseur resigned as Ferrari team principal with immediate effect on 14 December 2026, after what BBC Sport described as a difficult season. Sky Sports reported that Ferrari is now searching for its sixth team principal in 13 years. No successor was named in the reports.",
+          "key_facts": [
+            "Vasseur resigned as Ferrari team principal with immediate effect.",
+            "Ferrari is seeking its sixth team principal in 13 years.",
+            "No replacement has been announced."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport tied the resignation to a difficult season, while Sky Sports focused on possible successors and the turnover in the role. Coverage was consistent on the facts.",
+          "unknowns": [
+            "Who will replace Vasseur.",
+            "The specific reasons behind the resignation beyond the team's season."
+          ],
+          "why_it_matters": "A change at the top of one of Formula One's biggest teams could shape its preparations for the coming season.",
+          "narration": "Frederic Vasseur has resigned as team principal of Ferrari's Formula One team, with immediate effect. The BBC said the decision follows a difficult season for the Italian team. Sky Sports noted that Ferrari is now looking for its sixth team principal in thirteen years, in what it called the sport's most scrutinised job. No successor has been named. The departure leaves one of Formula One's best known teams without a leader for now, and the choice of replacement could shape how the team prepares for next season.",
+          "key_figure": "6th",
+          "key_figure_label": "team principal in 13 years",
+          "location": "Maranello",
+          "photo_query": "Formula One car pit lane",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/f1/news/12040/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Vasseur resigns as Ferrari team boss after difficult season",
+              "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T10:08:56+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Who could replace Vasseur at Ferrari?",
+              "url": "https://www.skysports.com/f1/news/12040/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+              "published": "2026-12-14T15:53:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "WNBA releases 2027 schedule with 50-game regular season",
+          "summary": "The WNBA released its 2027 schedule on 14 December 2026, with all 15 teams playing 50 regular-season games, the most in league history. The Athletic reported that more games will be played in larger arenas and that the season opens with the Houston Comets against the New York Liberty. CBS Sports highlighted a Caitlin Clark versus Angel Reese meeting on opening weekend.",
+          "key_facts": [
+            "All 15 WNBA teams will play 50 regular-season games in 2027.",
+            "It is the longest regular season in league history.",
+            "The Athletic reported more games will be held at larger arenas."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports emphasised the Clark-Reese opening weekend matchup, The Athletic the Comets-Liberty opener and larger venues, and the New York Post focused on implications for the Liberty. Coverage was consistent on the core facts.",
+          "unknowns": [],
+          "why_it_matters": "A longer schedule means more games for fans and broadcasters and a heavier workload for players.",
+          "narration": "The WNBA has released its schedule for twenty twenty-seven, and it is the longest regular season the league has played. All fifteen teams will play fifty games each. The Athletic reports that more games will be staged in larger arenas, and that the season opens with the Houston Comets against the New York Liberty. CBS Sports highlighted a meeting between Caitlin Clark and Angel Reese on opening weekend. The New York Post looked at what the schedule means for the Liberty. More games mean more for fans and broadcasters, and more demands on players.",
+          "key_figure": "50",
+          "key_figure_label": "regular-season games per team",
+          "location": "United States",
+          "photo_query": "basketball arena court lights",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/14/5e0fd905-882b-44b9-9273-d537ba876947/thumbnail/1200x675/2fc63cc96f9750af78ffab9413d1e4c7/reese-clark-getty.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/wnba/news/2027-wnba-schedule-released-angel-reese-caitlin-clark-finals-rematch/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14145037/GettyImages-2297475224-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7863748/2026/12/14/wnba-2027-regular-season-schedule-release-comets-liberty/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ouwn9ncaj-1797280303328.jpg?quality=75&strip=all&1797262346&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/14/sports/liberty-2027-schedule-takeaways-subplots-of-longest-wnba-season-ever/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/14/5e0fd905-882b-44b9-9273-d537ba876947/thumbnail/1200x675/2fc63cc96f9750af78ffab9413d1e4c7/reese-clark-getty.png",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/wnba/news/2027-wnba-schedule-released-angel-reese-caitlin-clark-finals-rematch/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "2027 WNBA schedule released: Everything to know, including Caitlin Clark vs. Angel Reese on opening weekend",
+              "url": "https://www.cbssports.com/wnba/news/2027-wnba-schedule-released-angel-reese-caitlin-clark-finals-rematch/",
+              "published": "2026-12-14T20:13:10+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "WNBA releases 2027 schedule, including Houston Comets vs. New York Liberty opener",
+              "url": "https://www.nytimes.com/athletic/7863748/2026/12/14/wnba-2027-regular-season-schedule-release-comets-liberty/",
+              "published": "2026-12-14T20:14:50+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Liberty 2027 schedule takeaways: All the subplots of longest WNBA season ever",
+              "url": "https://nypost.com/2026/12/14/sports/liberty-2027-schedule-takeaways-subplots-of-longest-wnba-season-ever/",
+              "published": "2026-12-14T21:00:25+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "NFL suspends Lions safety Chuck Clark one game for punching Titans player",
+          "summary": "The NFL suspended Detroit Lions safety Chuck Clark for one game after he was ejected for punching Tennessee Titans offensive lineman JC Latham during Detroit's win on Sunday. Teammates held Clark back when he tried to charge back onto the field, and he has since apologised. Unless he wins an appeal, he will miss Detroit's next game against the Minnesota Vikings.",
+          "key_facts": [
+            "Clark was ejected for punching Titans lineman JC Latham.",
+            "The NFL suspended him for one game.",
+            "Clark apologised after the incident.",
+            "Unless overturned on appeal, he will miss the Lions' game against the Vikings."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post noted Latham had lost his helmet when struck, CBS Sports used stronger language saying Clark 'lost his mind', and Sky Sports led on his apology. The Athletic emphasised the appeal route and the next fixture.",
+          "unknowns": [
+            "Whether Clark will appeal and whether an appeal would succeed."
+          ],
+          "why_it_matters": "The suspension removes a starting defender from the Lions for a divisional game late in the season.",
+          "narration": "The NFL has suspended Detroit Lions safety Chuck Clark for one game. Clark was ejected from Sunday's win over the Tennessee Titans after punching offensive lineman J C Latham. The New York Post reported that Latham had lost his helmet. Teammates held Clark back when he tried to run back onto the field. Clark has since apologised. Unless he wins an appeal, he will miss Detroit's next game, against division rival Minnesota. The Lions are also without both starting offensive tackles because of injuries, adding pressure on the squad late in the season.",
+          "key_figure": "1 game",
+          "key_figure_label": "suspension length",
+          "location": "Detroit",
+          "photo_query": "American football helmet on field",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-detroit-lions-nfl_7432845.jpg?20261214110124&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/nfl/news/12040/13623693/chuck-clark-punch-detroit-lions-safety-apologises-after-being-ejected-for-striking-tennessee-titans-lineman-jc-latham",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/14/7551fec7-8e56-4fac-ad90-1bbd33582626/thumbnail/1200x675/1449d99acbe8700f25376473ceebc547/lions.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/UDyxI5ApuSMw_fGdJERINoHag_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-14-results-standings/UDyxI5ApuSMw/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-detroit-lions-nfl_7432845.jpg?20261214110124&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/nfl/news/12040/13623693/chuck-clark-punch-detroit-lions-safety-apologises-after-being-ejected-for-striking-tennessee-titans-lineman-jc-latham",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Lions star Clark apologises for punching Titans lineman Latham",
+              "url": "https://www.skysports.com/nfl/news/12040/13623693/chuck-clark-punch-detroit-lions-safety-apologises-after-being-ejected-for-striking-tennessee-titans-lineman-jc-latham",
+              "published": "2026-12-14T11:08:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "NFL suspends Lions' Chuck Clark for throwing punch, rushing field after ejection vs. Titans",
+              "url": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+              "published": "2026-12-14T20:56:38+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NFL news live updates: Detroit's Chuck Clark suspended after ejection; latest analysis, reaction to Week 14",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-14-results-standings/UDyxI5ApuSMw/",
+              "published": "2026-12-14T21:20:04+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Lions safety Chuck Clark suspended 1 game after ejection, outburst vs. Titans",
+              "url": "https://www.nytimes.com/athletic/7862888/2026/12/14/chuck-clark-suspended-lions-safety/",
+              "published": "2026-12-14T20:38:38+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "NFL suspends Lions’ Chuck Clark for punching Titans’ JC Latham",
+              "url": "https://nypost.com/2026/12/14/sports/nfl-suspends-lions-chuck-clark-for-punching-titans-jc-latham/",
+              "published": "2026-12-14T20:46:07+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "With Blake Miller's knee injury, Lions will be without both starting offensive tackles",
+              "url": "https://www.nytimes.com/athletic/7863680/2026/12/14/lions-blake-miller-offensive-line-injuries-sewell/",
+              "published": "2026-12-14T19:42:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-6",
+          "headline": "Afghanistan cricketers could be barred from English domestic competitions",
+          "summary": "Afghanistan players could be blocked from playing in domestic English cricket competitions, BBC Sport reported on 14 December 2026. According to the report, the possible restriction is a response to the England and Wales Cricket Board's stance on the Afghanistan Premier League. No final decision was reported.",
+          "key_facts": [
+            "Afghan players could be blocked from English domestic competitions.",
+            "The possible move is linked to the ECB's stance on the Afghanistan Premier League.",
+            "No final decision has been reported."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered this story among the supplied outlets, and its excerpt does not detail the positions of the boards involved.",
+          "unknowns": [
+            "What the ECB's stance on the Afghanistan Premier League is.",
+            "Which body would impose the restriction and when.",
+            "How many players and competitions would be affected."
+          ],
+          "why_it_matters": "Any restriction could affect players' careers and the teams that sign them, and strain relations between cricket boards.",
+          "narration": "Afghanistan's cricketers could be blocked from playing in English domestic competitions, according to the BBC. The report says the possible restriction is a response to the England and Wales Cricket Board's stance on the Afghanistan Premier League. The initial report did not set out the details of that stance, or which body would impose any block. No final decision has been reported. If it goes ahead, the move could affect players' careers and the teams that sign them, and it points to a dispute between cricket authorities over domestic leagues.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "England",
+          "photo_query": "cricket bat and ball on grass",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Afghan players may be barred from English cricket",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-14T14:28:57+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 380,
+    "failed_sources": {
+      "France 24 Sport": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/sport/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "skipped_topics": {}
+  }
+}
