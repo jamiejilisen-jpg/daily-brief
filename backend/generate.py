@@ -32,7 +32,7 @@ import images
 from fetch import Article, fetch_all
 from sources import LANGUAGES, REGIONS, SOURCES, TOPIC_FOCUS, TOPIC_TITLES, TOPICS, lean_bucket, region_of
 
-MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-opus-5-5")
+MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-sonnet-5-5")  # about half the price of Opus
 # Writing the briefing is the hard part; translating finished text is not, so it runs on
 # a much cheaper model and falls back to MODEL if that one declines or fails.
 DRAFT_EFFORT = os.environ.get("DAILY_BRIEF_EFFORT", "medium")

@@ -90,7 +90,7 @@ ANTHROPIC_API_KEY=... python generate.py --out ../docs
 python -m pytest -q tests
 ```
 
-Settings via environment variables: `DAILY_BRIEF_MODEL` (default `claude-opus-5-5`), `DAILY_BRIEF_STORIES` (stories per topic, default 5).
+Settings via environment variables: `DAILY_BRIEF_MODEL` (default `claude-sonnet-5-5`; `claude-opus-5-5` writes a little better at about twice the price), `DAILY_BRIEF_STORIES` (stories per topic, default 5).
 
 ## Cost
 
