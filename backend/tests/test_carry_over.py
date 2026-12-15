@@ -66,3 +66,23 @@ def test_missing_index_is_harmless(tmp_path):
 def test_base_url_from_github_repository(monkeypatch):
     monkeypatch.setenv("GITHUB_REPOSITORY", "JamieJilisen-jpg/daily-brief")
     assert carry_over.default_base_url() == "https://jamiejilisen-jpg.github.io/daily-brief"
+
+
+def test_news_site_photos_are_removed(tmp_path):
+    from carry_over import strip_site
+    photo = {"url": "https://news.example/p.jpg", "kind": "news"}
+    ours = {"url": "images/x/a.jpg", "kind": "ai"}
+    ed = {"topics": [{"image": photo, "stories": [
+        {"id": "a", "images": [photo], "image": photo},
+        {"id": "b", "images": [ours], "image": ours},
+    ]}]}
+    (tmp_path / "intl/en/editions").mkdir(parents=True)
+    (tmp_path / "intl/en/edition.json").write_text(json.dumps(ed))
+    (tmp_path / "intl/en/editions/old.json").write_text(json.dumps(ed))
+    (tmp_path / "intl/en/editions/index.json").write_text(json.dumps({"editions": ["old"]}))
+    assert strip_site(tmp_path) == 4
+    for f in ("edition.json", "editions/old.json"):
+        e = json.loads((tmp_path / "intl/en" / f).read_text())
+        a, b = e["topics"][0]["stories"]
+        assert a["images"] == [] and a["image"] is None and e["topics"][0]["image"] is None
+        assert b["image"] == ours

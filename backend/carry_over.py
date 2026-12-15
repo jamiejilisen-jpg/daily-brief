@@ -81,6 +81,50 @@ def carry_over(site: Path, base_url: str, keep: int, get=httpx.get, channel: str
     return carried
 
 
+def is_own_image(image: dict | None) -> bool:
+    """Our own pictures (AI illustrations) live on this website; news-site photos have a full URL."""
+    url = (image or {}).get("url", "")
+    return bool(url) and not url.startswith(("http://", "https://"))
+
+
+def strip_outside_photos(edition: dict) -> int:
+    """Removes news-site photos from an edition (we only show our own illustrations,
+    otherwise the designed card). Returns how many were removed."""
+    removed = 0
+    for topic in edition.get("topics", []):
+        if topic.get("image") and not is_own_image(topic["image"]):
+            topic["image"] = None
+            removed += 1
+        for story in topic.get("stories", []):
+            images = story.get("images") or []
+            kept = [i for i in images if is_own_image(i)]
+            removed += len(images) - len(kept)
+            if story.get("image") and not is_own_image(story["image"]):
+                removed += 0 if story["image"] in images else 1
+                story["image"] = None
+            story["images"] = kept
+            if story.get("image") is None and kept:
+                story["image"] = kept[0]
+    return removed
+
+
+def strip_site(site: Path) -> int:
+    """Runs strip_outside_photos over every edition file on the site."""
+    total = 0
+    for path in list(site.rglob("edition.json")) + list(site.rglob("editions/*.json")):
+        if path.name == "index.json":
+            continue
+        try:
+            edition = json.loads(path.read_text())
+        except (OSError, ValueError):
+            continue
+        n = strip_outside_photos(edition)
+        if n:
+            path.write_text(json.dumps(edition, ensure_ascii=False, indent=2))
+            total += n
+    return total
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", default="../site")
@@ -88,10 +132,11 @@ def main() -> int:
     parser.add_argument("--channel", default="", help="e.g. intl/en (empty: the site root)")
     parser.add_argument("--base-url", default=default_base_url())
     args = parser.parse_args()
-    if not args.base_url:
-        print("No base URL (set --base-url or GITHUB_REPOSITORY); skipping.")
-        return 0
-    carry_over(Path(args.site), args.base_url.rstrip("/"), args.keep, channel=args.channel)
+    site = Path(args.site)
+    if args.base_url:
+        carry_over(site, args.base_url.rstrip("/"), args.keep, channel=args.channel)
+    removed = strip_site(site)
+    print(f"Removed {removed} news-site photo(s); only our own illustrations are published.")
     return 0  # never fail the deploy over older audio
 
 
