@@ -253,9 +253,9 @@ def main() -> int:
         other = json.loads(other_path.read_text(encoding="utf-8"))
         for topic in other["topics"]:
             for story in topic["stories"]:
-                if pictures.get(story["id"]):
-                    story["images"] = pictures[story["id"]]
-                    story["image"] = pictures[story["id"]][0]
+                # Same picture as the original story; never a news-site photo.
+                story["images"] = pictures.get(story["id"]) or []
+                story["image"] = story["images"][0] if story["images"] else None
             topic["image"] = next((s["image"] for s in topic["stories"] if s.get("image")), None)
         save(other, other_path)
     return 0  # never fail the edition over illustrations
