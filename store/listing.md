@@ -13,10 +13,10 @@ Neutral news, read aloud
 Primary: News · Secondary: Magazines & Newspapers
 
 ## Promotional text (170)
-Three times a day: the stories that matter in markets, world affairs and tech, read aloud in about 4 minutes per topic. Balanced sources, clear perspectives, no spin.
+Three times a day: the stories that matter in politics, the world, markets, tech and sport, read aloud in minutes. Balanced sources, clear perspectives, no spin.
 
 ## Description (4,000)
-Daily Brief gives you the news without the noise. Three times a day you get the most important stories in Markets & Economy, Geopolitics & World, and Tech & Science, read aloud by two presenters while you swipe, with live captions and images.
+Daily Brief gives you the news without the noise. Three times a day you get the most important stories in General news, Politics, Sport, Markets, World and Tech, read aloud by two presenters while you swipe, with live captions and illustrations.
 
 BALANCED BY DESIGN
 • Every story is built from reporting by outlets across the political spectrum and from several countries.
@@ -25,7 +25,7 @@ BALANCED BY DESIGN
 • "How outlets framed it" shows what different outlets emphasize.
 
 NEWS IN MINUTES
-• About 4 minutes per topic. Swipe to the next story, or let it play on by itself.
+• About 3 minutes per section, 5 stories each. Swipe to the next story, or let it play on by itself.
 • Fresh editions in the morning, at midday and in the evening. Scroll down for earlier editions.
 • Live captions in the style you like, and reading speeds from 0.75× to 1.5×.
 
@@ -36,16 +36,16 @@ THE FULL STORY WHEN YOU WANT IT
 
 MAKE IT YOURS
 • Scroll back through earlier editions
-• Choose which topics and regions you follow
-• Read in English or Dutch: choose when you first open the app
+• Choose which sections you follow
+• International news in English or Dutch, plus Dutch news from the Netherlands: choose when you first open the app
 
-Summaries are written by AI from the linked reporting and can contain mistakes; always check the original sources. Images are labeled when they are AI illustrations.
+Every story is marked as an AI summary: it is written by AI from the linked reporting and can contain mistakes, so check the original sources for important decisions. All images are AI illustrations, not photos of the actual events.
 
 Terms of Use: https://jamiejilisen-jpg.github.io/daily-brief/terms.html
 Privacy policy: https://jamiejilisen-jpg.github.io/daily-brief/privacy.html
 
 ## Keywords (100, comma-separated, no spaces needed)
-news,neutral,unbiased,balanced,briefing,audio,podcast,headlines,world,markets,economy,tech,summary
+news,neutral,unbiased,balanced,briefing,audio,headlines,politics,world,markets,sport,tech,nieuws
 
 ## URLs
 - Support URL: https://jamiejilisen-jpg.github.io/daily-brief/support.html
@@ -62,11 +62,11 @@ First release.
 - Sign-in required: No
 - Contact: your name, phone number and the contact email
 - Notes:
-  "Daily Brief is a news briefing app. Editions are generated three times a day on our server: an AI model (Anthropic's Claude) writes short, neutral summaries from public RSS reporting by outlets across the political spectrum, each story linking to and crediting its sources; Google Cloud Text-to-Speech reads them aloud. No account is needed and there are no in-app purchases in this version. Publishers can ask us to remove content via the support page."
+  "Daily Brief is a news briefing app. Editions are generated three times a day on our server: an AI model (Anthropic's Claude) writes short, neutral summaries from public RSS reporting by outlets across the political spectrum, each story linking to and crediting its sources; Google Cloud Text-to-Speech reads them aloud and every story is labeled as an AI summary; illustrations are AI-generated and labeled. No account is needed and there are no in-app purchases in this version. Publishers can ask us to remove content via the support page."
 
 ## App Privacy (App Store Connect → App Privacy)
 - "Do you or your third-party partners collect data from this app?" → **No, we do not collect data from this app.**
-  (Purchases go through Apple; saved stories and settings stay on the device; there is no analytics or ads SDK.)
+  (Saved stories and settings stay on the device; there is no analytics or ads SDK.)
 
 ## Age rating questionnaire
 News can describe violence and conflict, so answer:
@@ -82,7 +82,8 @@ News can describe violence and conflict, so answer:
 - Horror/fear themes: None
 - Unrestricted web access: **No** (links open in Safari)
 - User-generated content: No
-Expected result: 12+ (Apple shows the result; accept it).
+Newer questionnaire items (if shown): advertising No, messaging/chat No, parental controls No, age assurance No, health or wellness topics No.
+Expected result: 13+ (12+ in older versions). Apple shows the result; accept it.
 
 ## Availability
 All countries except **China mainland** (it requires an AI-content filing and a security assessment we do not have).
