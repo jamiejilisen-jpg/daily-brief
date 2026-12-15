@@ -274,6 +274,7 @@ private struct MetaRow: View {
                 .padding(.horizontal, 7)
                 .padding(.vertical, 3)
                 .background(.white.opacity(0.2), in: Capsule())
+            AILabel()
             if shown != nil, let figure = story.keyFigure {
                 // The designed card shows the key number; on a photo, show it as a chip.
                 Text(figure)
@@ -388,5 +389,20 @@ private struct RailIcon: View {
                 .font(.caption2.weight(.semibold))
         }
         .foregroundStyle(.white)
+    }
+}
+
+/// Required disclosure (EU AI Act): the story text is written by AI.
+struct AILabel: View {
+    var body: some View {
+        Label("AI summary", systemImage: "sparkles")
+            .font(.caption2.weight(.bold))
+            .foregroundStyle(.white)
+            .padding(.horizontal, 7)
+            .padding(.vertical, 3)
+            .background(.white.opacity(0.2), in: Capsule())
+            .overlay(Capsule().strokeBorder(.white.opacity(0.35), lineWidth: 0.5))
+            .fixedSize()
+            .accessibilityLabel("Summary written by AI")
     }
 }

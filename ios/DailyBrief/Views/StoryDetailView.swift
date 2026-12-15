@@ -15,11 +15,14 @@ struct StoryDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 10) {
-                    if let title = topicTitle ?? TopicStyle.title(topicID) {
-                        Text(title.uppercased())
-                            .font(.caption.weight(.bold))
-                            .tracking(0.8)
-                            .foregroundStyle(accent)
+                    HStack(spacing: 8) {
+                        if let title = topicTitle ?? TopicStyle.title(topicID) {
+                            Text(title.uppercased())
+                                .font(.caption.weight(.bold))
+                                .tracking(0.8)
+                                .foregroundStyle(accent)
+                        }
+                        AILabel()
                     }
                     Text(story.headline)
                         .font(.title2.weight(.heavy))
