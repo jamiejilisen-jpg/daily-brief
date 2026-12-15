@@ -19,7 +19,8 @@ APP="$PWD/build/screenshots/DailyBrief.app"
 BUNDLE=com.jamiejilisen.dailybrief
 
 xcrun simctl boot "$DEVICE" 2>/dev/null || true
-open -a Simulator
+# Simulator.app lives inside Xcode, not in /Applications.
+open "$(xcode-select -p)/Applications/Simulator.app" 2>/dev/null || open -a Simulator || true
 xcrun simctl bootstatus "$DEVICE" -b >/dev/null
 xcrun simctl status_bar "$DEVICE" override --time "9:41" --batteryState charged --batteryLevel 100 \
   --cellularBars 4 --wifiBars 3 --dataNetwork wifi
