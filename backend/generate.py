@@ -45,7 +45,7 @@ PRICES = {
     "claude-sonnet-5-5": (2.0, 10.0, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.01),  # prompts up to 100k tokens
 }
-STORIES_PER_TOPIC = int(os.environ.get("DAILY_BRIEF_STORIES", "6"))
+STORIES_PER_TOPIC = int(os.environ.get("DAILY_BRIEF_STORIES", "5"))
 # ~150 spoken words per minute: 6 stories x ~90 words + intro is about 3.5-4 minutes per topic.
 NARRATION_WORDS = os.environ.get("DAILY_BRIEF_NARRATION_WORDS", "80-100")
 ARCHIVE_EDITIONS = 90  # three editions a day, about a month
