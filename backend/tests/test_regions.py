@@ -20,7 +20,7 @@ def test_every_topic_has_feeds_titles_and_a_region():
             assert region_of(topic) == region
             assert set(TOPIC_TITLES[topic]) == {"en", "nl"}
             assert any(s.topic == topic for s in SOURCES), topic
-    assert TOPICS["nl-news"] == "Nederland" and TOPICS["markets"] == "Markets & Economy"
+    assert TOPICS["nl-news"] == "Algemeen" and TOPICS["markets"] == "Markets"
 
 
 def story_draft(ids):
@@ -39,7 +39,7 @@ def dutch_topic():
 
 def test_dutch_topic_uses_dutch_titles_and_blindspot_text():
     topic = dutch_topic()
-    assert (topic["title"], topic["short_title"]) == ("Nederland", "Nederland")
+    assert (topic["title"], topic["short_title"]) == ("Algemeen", "Algemeen")
     assert topic["stories"][0]["id"] == "nl-news-1"
     assert topic["stories"][0]["blindspot"] == generate.BLINDSPOTS["nl"]["single"]
 
@@ -71,7 +71,7 @@ def test_translation_replaces_words_but_keeps_sources_and_pictures(monkeypatch):
         en = generate.translate_edition(None, edition, "en", pool)
     t = en["topics"][0]; s = t["stories"][0]
     assert (en["language"], en["channel"], en["edition_label"]) == ("en", "nl-en", "Evening edition")
-    assert (t["title"], t["short_title"]) == ("The Netherlands", "Netherlands")
+    assert (t["title"], t["short_title"]) == ("General", "General")
     assert (s["headline"], s["key_figure"], s["location"]) == ("Cabinet presents plan", "4.5%", "The Hague")
     assert s["blindspot"] == generate.BLINDSPOTS["en"]["single"]
     assert s["sources"] == topic["stories"][0]["sources"] and s["images"] == topic["stories"][0]["images"]

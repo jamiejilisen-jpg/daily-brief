@@ -30,7 +30,7 @@ from pydantic import BaseModel
 
 import images
 from fetch import Article, fetch_all
-from sources import LANGUAGES, REGIONS, SOURCES, TOPIC_TITLES, TOPICS, lean_bucket, region_of
+from sources import LANGUAGES, REGIONS, SOURCES, TOPIC_FOCUS, TOPIC_TITLES, TOPICS, lean_bucket, region_of
 
 MODEL = os.environ.get("DAILY_BRIEF_MODEL", "claude-opus-5-5")
 # Writing the briefing is the hard part; translating finished text is not, so it runs on
@@ -147,7 +147,7 @@ You receive a list of recent articles (headline + short excerpt) from outlets of
 
 Your job:
 1. Group articles that report the same event or development.
-2. Choose the {n} most significant stories for the topic "{topic}". Significance means real-world consequence and breadth of impact, not outrage, celebrity or how many outlets ran it. Prefer stories reported by several outlets, but include an important single-outlet story if warranted.
+2. Choose the {n} most significant stories for the topic "{topic}". {focus} Significance means real-world consequence and breadth of impact, not outrage, celebrity or how many outlets ran it. Prefer stories reported by several outlets, but include an important single-outlet story if warranted.
 3. Write each story to these standards:
    - headline: plain and factual, no adjectives that judge, no question headlines, no clickbait.
    - summary: 2-4 sentences covering what happened, who, where and when. Use only information present in the supplied articles; do not add facts from memory. Put numbers in context where the articles allow.
@@ -195,7 +195,7 @@ def draft_topic(
     `earlier` holds headlines already covered in an earlier edition today."""
     language = LANGUAGES[REGIONS[region_of(topic_id)]["language"]]
     system = SYSTEM_PROMPT.format(n=STORIES_PER_TOPIC, topic=TOPICS[topic_id], words=NARRATION_WORDS,
-                                  language=language)
+                                  language=language, focus=TOPIC_FOCUS.get(topic_id, ""))
     user = f"Topic: {TOPICS[topic_id]}\nArticles ({len(articles)}):\n\n{format_articles(articles)}\n\n"
     if earlier:
         listed = "\n".join(f"- {h}" for h in earlier)

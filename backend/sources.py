@@ -29,19 +29,44 @@ LANGUAGES = {"en": "English", "nl": "Dutch"}
 
 # "translate_to": extra languages the region is published in. Dutch news is Dutch-only.
 REGIONS = {
-    "intl": {"language": "en", "topics": ["markets", "world", "tech", "sport"], "translate_to": ["nl"]},
-    "nl": {"language": "nl", "topics": ["nl-news", "nl-economy", "nl-sport"], "translate_to": []},
+    "intl": {"language": "en", "topics": ["general", "politics", "sport", "markets", "world", "tech"],
+             "translate_to": ["nl"]},
+    "nl": {"language": "nl", "topics": ["nl-news", "nl-politics", "nl-sport", "nl-economy"], "translate_to": []},
 }
 
 # Full and short (tab) titles per language.
 TOPIC_TITLES = {
-    "markets": {"en": ("Markets & Economy", "Markets"), "nl": ("Markten & Economie", "Markten")},
-    "world": {"en": ("Geopolitics & World", "World"), "nl": ("Geopolitiek & Wereld", "Wereld")},
-    "tech": {"en": ("Tech & Science", "Tech"), "nl": ("Tech & Wetenschap", "Tech")},
+# Topics with the same short title share one tab in the app (e.g. Dutch and international sport).
+    "general": {"en": ("General", "General"), "nl": ("Algemeen", "Algemeen")},
+    "politics": {"en": ("Politics", "Politics"), "nl": ("Politiek", "Politiek")},
     "sport": {"en": ("Sport", "Sport"), "nl": ("Sport", "Sport")},
-    "nl-news": {"en": ("The Netherlands", "Netherlands"), "nl": ("Nederland", "Nederland")},
-    "nl-economy": {"en": ("Dutch Economy", "NL Economy"), "nl": ("Economie", "Economie")},
+    "markets": {"en": ("Markets", "Markets"), "nl": ("Markten", "Markten")},
+    "world": {"en": ("World", "World"), "nl": ("Wereld", "Wereld")},
+    "tech": {"en": ("Tech", "Tech"), "nl": ("Tech", "Tech")},
+    "nl-news": {"en": ("General", "General"), "nl": ("Algemeen", "Algemeen")},
+    "nl-politics": {"en": ("Politics", "Politics"), "nl": ("Politiek", "Politiek")},
     "nl-sport": {"en": ("Sport", "Sport"), "nl": ("Sport", "Sport")},
+    "nl-economy": {"en": ("Markets", "Markets"), "nl": ("Markten", "Markten")},
+}
+
+# What each topic covers, so topics don't repeat each other's stories.
+TOPIC_FOCUS = {
+    "general": "This is the general section: the day's most important news that is not mainly about "
+               "politics, the economy, international relations, technology or sport, such as society, "
+               "health, crime and justice, weather, disasters, transport and culture.",
+    "politics": "Cover government, elections, parliaments and policy, mainly in the United States and "
+                "the United Kingdom. International diplomacy belongs to the World section.",
+    "markets": "Cover markets, companies, the economy and economic policy.",
+    "world": "Cover international affairs: diplomacy, conflicts and major events between or in other countries.",
+    "tech": "Cover technology and science.",
+    "sport": "Cover sport.",
+    "nl-news": "Dit is de algemene rubriek over Nederland: het belangrijkste binnenlandse nieuws dat niet "
+               "vooral over politiek, economie of sport gaat, zoals samenleving, zorg, misdaad en "
+               "rechtspraak, weer, verkeer en cultuur.",
+    "nl-politics": "Behandel de Nederlandse politiek: kabinet, Tweede en Eerste Kamer, partijen, "
+                   "verkiezingen, gemeenten en beleid.",
+    "nl-economy": "Behandel de Nederlandse economie, bedrijven, geldzaken en de beurs.",
+    "nl-sport": "Behandel sport, met nadruk op Nederlandse sporters en competities.",
 }
 
 # Title of each topic in its region's own language (used when writing the briefing).
@@ -56,6 +81,29 @@ def region_of(topic: str) -> str:
     return next(r for r, cfg in REGIONS.items() if topic in cfg["topics"])
 
 SOURCES: list[Source] = [
+    # --- General (top stories) ---
+    Source("BBC Top Stories", "https://feeds.bbci.co.uk/news/rss.xml", "general", "center", "UK"),
+    Source("Sky News", "https://feeds.skynews.com/feeds/rss/home.xml", "general", "center", "UK"),
+    Source("DW Top Stories", "https://rss.dw.com/rdf/rss-en-top", "general", "center", "EU"),
+    Source("France 24", "https://www.france24.com/en/rss", "general", "center", "EU"),
+    Source("NYT Home", "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", "general", "lean_left", "US"),
+    Source("NPR News", "https://feeds.npr.org/1001/rss.xml", "general", "lean_left", "US"),
+    Source("CBS News", "https://www.cbsnews.com/latest/rss/main", "general", "lean_left", "US"),
+    Source("Fox News", "https://moxie.foxnews.com/google-publisher/latest.xml", "general", "right", "US"),
+    Source("New York Post", "https://nypost.com/feed/", "general", "lean_right", "US"),
+    Source("The Telegraph", "https://www.telegraph.co.uk/news/rss.xml", "general", "lean_right", "UK"),
+    Source("Washington Examiner", "https://www.washingtonexaminer.com/feed", "general", "right", "US"),
+    # --- Politics ---
+    Source("The Hill Politics", "https://thehill.com/homenews/feed/", "politics", "center", "US"),
+    Source("BBC Politics", "https://feeds.bbci.co.uk/news/politics/rss.xml", "politics", "center", "UK"),
+    Source("Sky News Politics", "https://feeds.skynews.com/feeds/rss/politics.xml", "politics", "center", "UK"),
+    Source("Politico", "https://rss.politico.com/politics-news.xml", "politics", "lean_left", "US"),
+    Source("NYT Politics", "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml", "politics", "lean_left", "US"),
+    Source("CBS Politics", "https://www.cbsnews.com/latest/rss/politics", "politics", "lean_left", "US"),
+    Source("Fox News Politics", "https://moxie.foxnews.com/google-publisher/politics.xml", "politics", "right", "US"),
+    Source("New York Post Politics", "https://nypost.com/politics/feed/", "politics", "lean_right", "US"),
+    Source("Washington Examiner Politics", "https://www.washingtonexaminer.com/section/politics/feed", "politics", "right", "US"),
+    Source("The Telegraph Politics", "https://www.telegraph.co.uk/politics/rss.xml", "politics", "lean_right", "UK"),
     # --- Markets & economy ---
     Source("WSJ Markets", "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", "markets", "center", "US"),
     Source("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories", "markets", "center", "US"),
@@ -110,17 +158,24 @@ SOURCES: list[Source] = [
     # --- Netherlands (Dutch-language). Lean labels are approximate: there is no AllSides
     # equivalent for Dutch media, so these follow common Dutch media-landscape descriptions.
     Source("NOS Binnenland", "https://feeds.nos.nl/nosnieuwsbinnenland", "nl-news", "center", "NL"),
-    Source("NOS Politiek", "https://feeds.nos.nl/nosnieuwspolitiek", "nl-news", "center", "NL"),
     Source("NU.nl", "https://www.nu.nl/rss/Algemeen", "nl-news", "center", "NL"),
     Source("RTL Nieuws", "https://www.rtlnieuws.nl/rss.xml", "nl-news", "center", "NL"),
     Source("AD Binnenland", "https://www.ad.nl/binnenland/rss.xml", "nl-news", "center", "NL"),
     Source("De Telegraaf", "https://www.telegraaf.nl/nieuws/rss", "nl-news", "lean_right", "NL"),
     Source("EW", "https://www.ewmagazine.nl/feed/", "nl-news", "right", "NL"),
     Source("de Volkskrant", "https://www.volkskrant.nl/nieuws-achtergrond/rss.xml", "nl-news", "lean_left", "NL"),
-    Source("Trouw", "https://www.trouw.nl/politiek/rss.xml", "nl-news", "lean_left", "NL"),
     Source("NRC", "https://www.nrc.nl/rss/", "nl-news", "lean_left", "NL"),
     Source("Het Parool", "https://www.parool.nl/voorpagina/rss.xml", "nl-news", "left", "NL"),
     # --- Dutch economy ---
+    # --- Dutch politics ---
+    Source("NOS Politiek", "https://feeds.nos.nl/nosnieuwspolitiek", "nl-politics", "center", "NL"),
+    Source("NU.nl Politiek", "https://www.nu.nl/rss/Politiek", "nl-politics", "center", "NL"),
+    Source("AD Politiek", "https://www.ad.nl/politiek/rss.xml", "nl-politics", "center", "NL"),
+    Source("RTL Nieuws Politiek", "https://www.rtlnieuws.nl/nieuws/politiek/rss.xml", "nl-politics", "center", "NL"),
+    Source("EW Politiek", "https://www.ewmagazine.nl/politiek/feed/", "nl-politics", "right", "NL"),
+    Source("de Volkskrant Politiek", "https://www.volkskrant.nl/politiek/rss.xml", "nl-politics", "lean_left", "NL"),
+    Source("Trouw Politiek", "https://www.trouw.nl/politiek/rss.xml", "nl-politics", "lean_left", "NL"),
+    Source("Het Parool Politiek", "https://www.parool.nl/politiek/rss.xml", "nl-politics", "left", "NL"),
     Source("NOS Economie", "https://feeds.nos.nl/nosnieuwseconomie", "nl-economy", "center", "NL"),
     Source("NU.nl Economie", "https://www.nu.nl/rss/Economie", "nl-economy", "center", "NL"),
     Source("FD", "https://fd.nl/?rss", "nl-economy", "center", "NL"),

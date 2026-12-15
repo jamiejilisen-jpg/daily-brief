@@ -8,7 +8,8 @@ enum TopicStyle {
         guard let id = topicID else { return nil }
         if id.contains("sport") { return "sport" }
         if id.contains("economy") || id == "markets" { return "markets" }
-        if id == "nl-news" { return "nl" }
+        if id.contains("politics") { return "politics" }
+        if id == "nl-news" || id == "general" { return "general" }
         return id
     }
 
@@ -18,7 +19,8 @@ enum TopicStyle {
         case "world": [Color(red: 0.10, green: 0.16, blue: 0.45), Color(red: 0.04, green: 0.06, blue: 0.18)]
         case "tech": [Color(red: 0.33, green: 0.10, blue: 0.45), Color(red: 0.08, green: 0.05, blue: 0.20)]
         case "sport": [Color(red: 0.50, green: 0.12, blue: 0.12), Color(red: 0.14, green: 0.04, blue: 0.06)]
-        case "nl": [Color(red: 0.55, green: 0.28, blue: 0.04), Color(red: 0.14, green: 0.07, blue: 0.03)]
+        case "general": [Color(red: 0.55, green: 0.28, blue: 0.04), Color(red: 0.14, green: 0.07, blue: 0.03)]
+        case "politics": [Color(red: 0.12, green: 0.30, blue: 0.42), Color(red: 0.04, green: 0.08, blue: 0.14)]
         default: [Color(white: 0.2), Color(white: 0.05)]
         }
     }
@@ -29,7 +31,8 @@ enum TopicStyle {
         case "world": "globe.europe.africa.fill"
         case "tech": "cpu"
         case "sport": "sportscourt"
-        case "nl": "building.columns"
+        case "general": "newspaper.fill"
+        case "politics": "building.columns"
         default: "newspaper"
         }
     }
@@ -41,7 +44,8 @@ enum TopicStyle {
         case "world": Color(red: 0.70, green: 0.76, blue: 1.0)
         case "tech": Color(red: 0.86, green: 0.72, blue: 1.0)
         case "sport": Color(red: 1.0, green: 0.68, blue: 0.62)
-        case "nl": Color(red: 1.0, green: 0.78, blue: 0.48)
+        case "general": Color(red: 1.0, green: 0.78, blue: 0.48)
+        case "politics": Color(red: 0.62, green: 0.86, blue: 1.0)
         default: Color.white.opacity(0.75)
         }
     }
@@ -49,12 +53,15 @@ enum TopicStyle {
     /// English fallback titles, for saved stories from before topics carried their own.
     static func title(_ topicID: String?) -> String? {
         switch topicID {
-        case "markets": "Markets & Economy"
-        case "world": "Geopolitics & World"
-        case "tech": "Tech & Science"
+        case "general": "General"
+        case "politics": "Politics"
+        case "markets": "Markets"
+        case "world": "World"
+        case "tech": "Tech"
         case "sport": "Sport"
-        case "nl-news": "The Netherlands"
-        case "nl-economy": "Dutch Economy"
+        case "nl-news": "Algemeen"
+        case "nl-politics": "Politiek"
+        case "nl-economy": "Markten"
         case "nl-sport": "Sport"
         default: nil
         }

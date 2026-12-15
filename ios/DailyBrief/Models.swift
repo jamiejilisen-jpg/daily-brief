@@ -68,7 +68,8 @@ struct Topic: Codable, Hashable, Identifiable {
     let image: StoryImage?
     let stories: [Story]
 
-    /// The tab label: "Markets", "Sport"... Both sport topics share the "Sport" tab.
+    /// The tab label: "Markets", "Politiek"... Topics with the same label (Dutch and
+    /// international sport, for example) share one tab.
     var tabTitle: String {
         if id.hasSuffix("sport") { return "Sport" }
         return shortTitle ?? title.components(separatedBy: " ").first ?? title

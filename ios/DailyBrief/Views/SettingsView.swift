@@ -8,6 +8,7 @@ struct SettingsView: View {
     @Environment(SavedStore.self) private var saved
     @Environment(SubscriptionStore.self) private var subscriptions
     @Environment(\.dismiss) private var dismiss
+    @AppStorage(ReaderSettings.welcomeDoneKey) private var welcomeDone = true
 
     @AppStorage(ReaderSettings.speedKey) private var speed = 1.0
     @AppStorage(ReaderSettings.autoAdvanceKey) private var autoAdvance = true
@@ -69,6 +70,10 @@ struct SettingsView: View {
                             id: \.id) { region in
                         Toggle(regionLabel(region.id, region.name), isOn: regionBinding(region.id))
                             .disabled(isOnlyRegion(region.id))
+                    }
+                    Button("Show the welcome page again") {
+                        welcomeDone = false
+                        dismiss()
                     }
                 } header: {
                     Text("News")
