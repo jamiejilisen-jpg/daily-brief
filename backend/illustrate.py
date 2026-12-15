@@ -3,7 +3,8 @@
     python illustrate.py --site ../site      # updates site/edition.json, writes site/images/...
 
 Runs only when GEMINI_API_KEY is set (a key from Google AI Studio); otherwise the edition
-keeps its photos. Illustrations replace photos from news websites, which avoids using
+keeps its photos. With the key set, a story whose illustration fails gets no photo at all
+(the app shows its designed card), never a news-site photo. Illustrations replace photos from news websites, which avoids using
 publishers' copyrighted images.
 
 Rules for every image: an editorial illustration (clearly not a photo) of the story's
@@ -195,6 +196,9 @@ def illustrate(edition: dict, site: Path, generator, reuse: dict[str, str] | Non
             if jpeg is None:
                 jpeg = to_jpeg(generator.generate(prompt_for(story)))
         except Exception as exc:
+            # No news-site photos as a fallback: the app shows its designed card instead.
+            story["images"] = []
+            story["image"] = None
             return story["id"], f"{type(exc).__name__}: {exc}"[:200]
         rel = (folder / f"{story['id']}.jpg").as_posix()
         (site / rel).write_bytes(jpeg)

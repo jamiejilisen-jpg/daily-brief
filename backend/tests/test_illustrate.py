@@ -51,10 +51,10 @@ def test_illustrations_replace_photos_and_are_phone_sized(tmp_path):
     assert not any("Setting: Global" in p for p in gen.prompts)
 
 
-def test_failed_illustration_keeps_the_photo(tmp_path):
+def test_failed_illustration_shows_the_card_not_a_news_photo(tmp_path):
     e = illustrate.illustrate(edition(), tmp_path, FakeGenerator(fail_for=("parliament",)))
     s2 = e["topics"][0]["stories"][1]
-    assert s2["image"]["kind"] == "news"
+    assert s2["image"] is None and s2["images"] == []
     assert list(e["diagnostics"]["failed_illustrations"]) == ["world-2"]
 
 
