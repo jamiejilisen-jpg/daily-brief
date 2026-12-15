@@ -99,6 +99,10 @@ class Gemini:
                 print(f"  Aspect ratio {self.aspect} not accepted; using 1:1.", file=sys.stderr)
                 self.aspect = "1:1"
                 continue
+            if resp.status_code == 402:  # no credit left on the key's billing account
+                self.stopped = f"Google image billing needs attention (402): {resp.text[:400]}"
+                print(f"  ! {self.stopped}", file=sys.stderr)
+                raise RuntimeError(self.stopped)
             if resp.status_code == 429:
                 detail = resp.text[:600]
                 lowered = detail.lower()

@@ -505,7 +505,9 @@ def apply_translation(topic: dict, text: TopicText, target: str) -> dict:
     return translated
 
 
-def translate_edition(client, edition: dict, target: str, pool: ThreadPoolExecutor) -> dict:
+def translate_edition(client, edition: dict, target: str, pool: ThreadPoolExecutor) -> dict | None:
+    """The edition in another language. Topics that could not be translated are left out
+    (never published in the wrong language); None if nothing was translated."""
     source = edition["language"]
     futures = [pool.submit(translate_topic, client, t, source, target) for t in edition["topics"]]
     topics, kept_original = [], []
@@ -517,9 +519,12 @@ def translate_edition(client, edition: dict, target: str, pool: ThreadPoolExecut
             text = None
         if text is None:
             kept_original.append(topic["id"])
-            topics.append(topic)
         else:
             topics.append(apply_translation(topic, text, target))
+    if not topics:
+        print(f"  ! nothing translated to {target}; keeping the previous {edition['region']}-{target} edition",
+              file=sys.stderr)
+        return None
     names = edition_names(datetime.fromisoformat(edition["generated_at"]), target)
     return {
         **edition,
@@ -529,7 +534,7 @@ def translate_edition(client, edition: dict, target: str, pool: ThreadPoolExecut
         "translated_from": source,
         "methodology": METHODOLOGY[target],
         "topics": topics,
-        "diagnostics": {**edition.get("diagnostics", {}), "untranslated_topics": kept_original},
+        "diagnostics": {**edition.get("diagnostics", {}), "untranslated_topics_left_out": kept_original},
     }
 
 
@@ -625,9 +630,9 @@ def main() -> int:
                     "skipped_topics": {t: r for t, r in skipped.items() if t in REGIONS[region]["topics"]},
                 },
             }
-            editions = [edition] + [
-                translate_edition(client, edition, target, pool) for target in REGIONS[region]["translate_to"]
-            ]
+            translations = [translate_edition(client, edition, target, pool)
+                            for target in REGIONS[region]["translate_to"]]
+            editions = [edition] + [t for t in translations if t]
             for e in editions:
                 write_edition(e, channel_dir(out, region, e["language"]))
                 print(f"Wrote {e['channel']} {e['edition_label']} {e['edition_id']} "

@@ -78,15 +78,28 @@ def test_translation_replaces_words_but_keeps_sources_and_pictures(monkeypatch):
     assert edition["topics"][0]["stories"][0]["headline"] == "Kabinet presenteert plan"  # original untouched
 
 
-def test_failed_translation_keeps_original_topic(monkeypatch):
+def test_failed_translation_is_never_published_in_the_wrong_language(monkeypatch):
     topic = dutch_topic()
     edition = {"date": "d", "edition_id": "e", "generated_at": "2026-12-09T05:00:00+00:00", "region": "nl",
                "language": "nl", "channel": "nl-nl", "topics": [topic], "diagnostics": {}}
     monkeypatch.setattr(generate, "translate_topic", lambda *a: (_ for _ in ()).throw(RuntimeError("x")))
     with ThreadPoolExecutor(1) as pool:
+        assert generate.translate_edition(None, edition, "en", pool) is None  # keep the previous edition
+
+    second = json.loads(json.dumps(topic))
+    second["id"] = "nl-sport"
+    edition["topics"] = [topic, second]
+    calls = iter([RuntimeError("x"), None])
+    def flaky(client, t, source, target):
+        result = next(calls)
+        if isinstance(result, Exception):
+            raise result
+        return generate.TopicText(overview="o", intro_narration="i", stories=[])
+    monkeypatch.setattr(generate, "translate_topic", flaky)
+    with ThreadPoolExecutor(1) as pool:
         en = generate.translate_edition(None, edition, "en", pool)
-    assert en["topics"][0]["stories"][0]["headline"] == "Kabinet presenteert plan"
-    assert en["diagnostics"]["untranslated_topics"] == ["nl-news"]
+    assert [t["id"] for t in en["topics"]] == ["nl-sport"]
+    assert en["diagnostics"]["untranslated_topics_left_out"] == ["nl-news"]
 
 
 def test_dutch_voices_follow_the_presenters(monkeypatch):
