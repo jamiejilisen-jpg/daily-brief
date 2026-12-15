@@ -154,7 +154,7 @@ struct StoryPage: View {
             }
             .foregroundStyle(.white)
             .padding(.horizontal, 16)
-            .padding(.bottom, 40)
+            .padding(.bottom, recordingMode ? 40 : 108)   // clears the bottom bar
         }
     }
 }

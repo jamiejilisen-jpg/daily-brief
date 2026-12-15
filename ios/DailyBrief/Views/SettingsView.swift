@@ -4,6 +4,8 @@ import SwiftUI
 /// Reader settings: listening, captions, photos, topics, saved stories and app info.
 struct SettingsView: View {
     let topics: [Topic]
+    var edition: Edition? = nil
+    @State private var showingAbout = false
 
     @Environment(SavedStore.self) private var saved
     @Environment(SubscriptionStore.self) private var subscriptions
@@ -146,6 +148,9 @@ struct SettingsView: View {
                 }
 
                 Section("About") {
+                    Button { showingAbout = true } label: {
+                        Label("About Daily Brief", systemImage: "info.circle")
+                    }
                     LabeledContent("Version", value: Self.version)
                         .contentShape(Rectangle())
                         .onTapGesture {
@@ -164,6 +169,7 @@ struct SettingsView: View {
                         .foregroundStyle(.secondary)
                 }
             }
+            .sheet(isPresented: $showingAbout) { AboutView(edition: edition) }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

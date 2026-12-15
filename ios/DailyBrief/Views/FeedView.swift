@@ -77,13 +77,18 @@ struct FeedView: View {
                     currentTopicID: currentTab,
                     isSample: store.edition?.isSample ?? false,
                     updatedAt: store.edition?.generatedDate,
-                    savedCount: saved.items.count,
-                    onSelectTopic: { topicID in jumpToTopic(topicID) },
-                    onShowSaved: { showingSaved = true },
-                    onShowList: { showingList = true },
-                    onShowSettings: { showingSettings = true },
-                    onShowAbout: { showingAbout = true }
+                    onSelectTopic: { topicID in jumpToTopic(topicID) }
                 )
+
+                VStack {
+                    Spacer()
+                    BottomBar(
+                        savedCount: saved.items.count,
+                        onShowList: { showingList = true },
+                        onShowSaved: { showingSaved = true },
+                        onShowSettings: { showingSettings = true }
+                    )
+                }
                 }
             }
 
@@ -173,7 +178,7 @@ struct FeedView: View {
                 .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingSettings, onDismiss: { narrator.resume() }) {
-            SettingsView(topics: allTopics)
+            SettingsView(topics: allTopics, edition: store.edition)
                 .environment(saved)
                 .environment(subscriptions)
                 .onAppear { narrator.pause() }
@@ -335,24 +340,11 @@ private struct TopBar: View {
     let currentTopicID: String?
     let isSample: Bool
     let updatedAt: Date?
-    let savedCount: Int
     let onSelectTopic: (String) -> Void
-    let onShowSaved: () -> Void
-    let onShowList: () -> Void
-    let onShowSettings: () -> Void
-    let onShowAbout: () -> Void
 
     var body: some View {
         VStack(spacing: 6) {
             HStack(spacing: 0) {
-                Button(action: onShowSaved) {
-                    Image(systemName: savedCount > 0 ? "bookmark.fill" : "bookmark")
-                        .frame(width: 44, height: 44)
-                }
-                .accessibilityLabel("Saved stories, \(savedCount)")
-
-                Spacer(minLength: 4)
-
                 // Scrolls sideways when you follow more topics than fit.
                 ScrollViewReader { proxy in
                     ScrollView(.horizontal) {
@@ -382,19 +374,8 @@ private struct TopBar: View {
                     }
                 }
 
-                Spacer(minLength: 4)
-
-                Menu {
-                    Button(action: onShowList) { Label("Show as list", systemImage: "list.bullet") }
-                    Button(action: onShowSaved) { Label("Saved stories", systemImage: "bookmark") }
-                    Button(action: onShowSettings) { Label("Settings", systemImage: "gearshape") }
-                    Button(action: onShowAbout) { Label("About Daily Brief", systemImage: "info.circle") }
-                } label: {
-                    Image(systemName: "ellipsis.circle")
-                        .frame(width: 44, height: 44)
-                }
-                .accessibilityLabel("More")
             }
+            .frame(height: 44)
             .font(.title3)
             .foregroundStyle(.white)
             .padding(.horizontal, 8)
@@ -446,5 +427,57 @@ private struct UpdatedLabel: View {
         withAnimation(.easeIn(duration: 0.2)) { visible = true }
         try? await Task.sleep(for: Self.showFor)
         withAnimation(.easeOut(duration: 0.6)) { visible = false }
+    }
+}
+
+/// Floating glass pill at the bottom: the full list, saved stories and settings.
+private struct BottomBar: View {
+    let savedCount: Int
+    let onShowList: () -> Void
+    let onShowSaved: () -> Void
+    let onShowSettings: () -> Void
+
+    var body: some View {
+        HStack(spacing: 0) {
+            item("List", icon: "list.bullet", action: onShowList)
+            item("Saved", icon: savedCount > 0 ? "bookmark.fill" : "bookmark", action: onShowSaved)
+                .overlay(alignment: .topTrailing) {
+                    if savedCount > 0 {
+                        Text("\(savedCount)")
+                            .font(.caption2.weight(.bold))
+                            .foregroundStyle(.black)
+                            .padding(.horizontal, 5)
+                            .frame(minWidth: 17, minHeight: 17)
+                            .background(Color(red: 1, green: 0.84, blue: 0.04), in: Capsule())
+                            .offset(x: -18, y: 2)
+                            .accessibilityHidden(true)
+                    }
+                }
+            item("Settings", icon: "gearshape.fill", action: onShowSettings)
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 8)
+        .frame(maxWidth: 300)
+        .background(.ultraThinMaterial.opacity(0.9), in: Capsule())
+        .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.5))
+        .environment(\.colorScheme, .dark)
+        .shadow(color: .black.opacity(0.35), radius: 12, y: 4)
+        .padding(.bottom, 6)
+    }
+
+    private func item(_ title: LocalizedStringKey, icon: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(spacing: 3) {
+                Image(systemName: icon)
+                    .font(.system(size: 19, weight: .semibold))
+                    .frame(height: 24)
+                Text(title)
+                    .font(.caption2.weight(.semibold))
+            }
+            .foregroundStyle(.white)
+            .frame(maxWidth: .infinity, minHeight: 48)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 }
