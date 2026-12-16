@@ -1,0 +1,2711 @@
+{
+  "date": "2026-12-17",
+  "edition_id": "2026-12-17-0013",
+  "edition_label": "Morning edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-16T23:13:10+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Public-service funding, the justice system and public health featured today: the UK set out a new household BBC fee and a grooming gangs inquiry heard testimony, while a cattle virus infected humans for the first time and a UN position in Syria was hit. A UK terror plotter was sentenced and measles data showed more adult cases in the US.",
+      "intro_narration": "Today's general briefing covers the UK's proposed new BBC funding model, testimony at the grooming gangs inquiry, a cattle virus found in humans, UN peacekeepers killed in Syria, and a terror sentence.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "UK government proposes new household BBC fee of £150 from 2028",
+          "summary": "The UK government set out a plan to replace the BBC licence fee with a charge on every household, at £150 a year, which is £30 less than the current fee. The culture secretary presented the proposals, which would take effect in 2028 when the BBC's new Royal Charter begins. BBC director general Matt Brittin welcomed the plan and said the corporation needed to reinvent how it serves the public.",
+          "key_facts": [
+            "The proposed fee is £150 a year, £30 below the current licence fee.",
+            "All households would be required to pay under the overhauled system.",
+            "Changes would start in 2028 with the new Royal Charter.",
+            "BBC director general Matt Brittin welcomed the plan."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The plan lowers the cost and secures stable funding for public broadcasting, and the BBC should reinvent how it serves audiences.",
+              "held_by": "UK government and BBC leadership"
+            },
+            {
+              "viewpoint": "A levy applying to every household regardless of use is hard to justify, and the public will need convincing to accept it.",
+              "held_by": "Critics cited in coverage"
+            }
+          ],
+          "framing_note": "BBC outlets focus on cost, who pays and the political difficulty of selling the change, including a BBC Verify analysis of its income. The Washington Examiner stresses that the levy applies regardless of whether people use BBC services.",
+          "unknowns": [
+            "How much money the BBC will receive under the new system.",
+            "Whether the proposals will win political and public support."
+          ],
+          "why_it_matters": "Every UK household would pay for BBC funding from 2028, and the broadcaster's income and services could change.",
+          "narration": "The UK government has proposed a new way to fund the BBC. From 2028, every household would pay a fee of one hundred and fifty pounds a year. That is thirty pounds less than the current licence fee. BBC director general Matt Brittin welcomed the plan and said the corporation must reinvent how it serves the public. Critics argue a charge on all households, whether or not they use the BBC, will be a tough sell. Details of the BBC's income are still being examined.",
+          "key_figure": "£150",
+          "key_figure_label": "proposed annual BBC fee",
+          "location": "United Kingdom",
+          "photo_query": "television living room evening",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350542093041-1.jpg?resize=1200,683",
+              "credit": "Washington Examiner",
+              "article_url": "https://www.washingtonexaminer.com/news/world/4836549/uk-reduced-bbc-license-fee-streaming-tax/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "New BBC licence fee plan for every household set out by culture secretary",
+              "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T21:27:42+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "What does the new BBC funding plan mean for you?",
+              "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T16:00:47+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "How much money will the BBC get from the new licence fee?",
+              "url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T17:30:17+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+              "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T15:19:45+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Messy politics of funding the BBC far from over",
+              "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T16:01:41+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "How much will the new BBC licence fee cost and who will pay?",
+              "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T15:56:17+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "right",
+              "region": "US",
+              "title": "UK unveils reduced BBC license fee after scrapping streaming tax",
+              "url": "https://www.washingtonexaminer.com/news/world/4836549/uk-reduced-bbc-license-fee-streaming-tax/",
+              "published": "2026-12-16T21:35:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Grooming gangs inquiry hears officials feared race riots",
+          "summary": "An inquiry into grooming gangs in the UK heard from former detective and whistleblower Maggie Oliver. She said people in positions of power \"ran a mile\" from such cases because they feared race riots in the streets. The testimony was given on Wednesday.",
+          "key_facts": [
+            "Maggie Oliver is a former police officer and whistleblower.",
+            "She told the inquiry authorities \"ran a mile\" from the issue.",
+            "She cited fear of race riots as a reason for failings."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News report Oliver's evidence in near identical terms, with both quoting the phrase \"ran a mile\".",
+          "unknowns": [
+            "Whether the inquiry will test her account against that of other officials."
+          ],
+          "why_it_matters": "The inquiry's findings could shape how police and councils handle child sexual exploitation cases.",
+          "narration": "An inquiry into grooming gangs in the UK has heard that fear of unrest shaped how cases were handled. Former detective and whistleblower Maggie Oliver told the hearing that people in positions of power ran a mile from the issue. She said they feared race riots in the streets. The evidence was given on Wednesday. The inquiry continues to examine how authorities responded to the abuse of children.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "London",
+          "photo_query": "courtroom exterior",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6abd/live/0edcc160-f97e-11f1-be5f-ddde268a644a.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-maggieoliver-police_7434846.png?20261216184724",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/people-in-power-feared-race-riots-in-streets-over-grooming-gangs-cases-inquiry-hears-13624557",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6abd/live/0edcc160-f97e-11f1-be5f-ddde268a644a.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+              "url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T20:24:22+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "People in power feared 'race riots in streets' over grooming gangs cases, inquiry hears",
+              "url": "https://news.sky.com/story/people-in-power-feared-race-riots-in-streets-over-grooming-gangs-cases-inquiry-hears-13624557",
+              "published": "2026-12-16T18:37:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Cattle virus Shamonda infects humans for the first time",
+          "summary": "A virus that circulates in European cattle has infected humans for the first time, according to DW. One person died in France in October. Antibodies have since been found in five blood donors in Germany.",
+          "key_facts": [
+            "One person died in France in October.",
+            "Antibodies were found in five blood donors in Germany.",
+            "This is the first known human infection."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW covered this in the supplied articles.",
+          "unknowns": [
+            "How the virus spread to humans.",
+            "How widespread infection is."
+          ],
+          "why_it_matters": "Health authorities may need to monitor the virus for further human cases.",
+          "narration": "A virus that normally circulates in European cattle has infected humans for the first time. One person died in France in October. Since then, antibodies to the virus have been found in five blood donors in Germany. That suggests other people may have been exposed. It is not yet clear how the virus passed to humans or how widespread infection is.",
+          "key_figure": "5",
+          "key_figure_label": "German donors with antibodies",
+          "location": "France and Germany",
+          "photo_query": "cattle herd in field",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/79732913_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/79732913_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Shamonda: A cattle virus has infected humans for the first time",
+              "url": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-16T17:42:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria",
+          "summary": "Four Nepalese UN peacekeepers were killed when Israeli artillery hit a UN position in the Golan Heights area of southern Syria. The Israeli military said the fire hit \"inadvertently\" and expressed regret. Syria called it a \"blatant attack\".",
+          "key_facts": [
+            "Four Nepalese peacekeepers died.",
+            "The position was near Mount Hermon in the Golan Heights.",
+            "Israel's military said it was unintended and began a probe."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The shell hit by mistake and the incident is under investigation.",
+              "held_by": "Israeli military"
+            },
+            {
+              "viewpoint": "The strike was a blatant attack.",
+              "held_by": "Syrian government"
+            }
+          ],
+          "framing_note": "Outlets quote the Israeli account of an inadvertent hit; DW also gives Syria's characterisation, and Fox News headlines it as a mistake.",
+          "unknowns": [
+            "Findings of the Israeli military probe."
+          ],
+          "why_it_matters": "The deaths raise questions about the safety of UN personnel in the region.",
+          "narration": "Four Nepalese UN peacekeepers were killed when Israeli artillery hit a UN position in southern Syria. The Israeli military said the shell struck inadvertently and expressed regret. It has opened a probe. Syria called the strike a blatant attack. The post was near Mount Hermon in the Golan Heights. The incident raises concerns about the safety of UN personnel in the area.",
+          "key_figure": "4",
+          "key_figure_label": "peacekeepers killed",
+          "location": "Golan Heights, Syria",
+          "photo_query": "UN peacekeepers vehicle",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80245772_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/8888b332-f985-11f1-85d1-c96e65c7c051/w:1280/p:16x9/2026-12-16T182248Z-2072233984-RC229PAKT2EL-RTRMADP-3-SYRIA-SECURITY-ISRAEL-UN.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T20:46:34+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+              "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-16T16:30:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+              "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+              "published": "2026-12-16T20:13:49+00:00"
+            },
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+              "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+              "published": "2026-12-16T22:36:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Man who plotted terror attacks jailed for 20 years in UK",
+          "summary": "Ilyas Akhtar was jailed for 20 years for plotting terror attacks. A court heard his preparations had \"reached an advanced stage and were near completion\".",
+          "key_facts": [
+            "Ilyas Akhtar received a 20-year sentence.",
+            "The court heard his plans were near completion."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered this in the supplied articles.",
+          "unknowns": [
+            "Details of the intended targets are not given in the excerpt."
+          ],
+          "why_it_matters": "The case shows the scale of counter-terrorism work by UK authorities.",
+          "narration": "A man who plotted terror attacks in the UK has been jailed for twenty years. Ilyas Akhtar's preparations had reached an advanced stage and were near completion, a court heard. The sentence was handed down on Wednesday.",
+          "key_figure": "20 years",
+          "key_figure_label": "prison sentence",
+          "location": "United Kingdom",
+          "photo_query": "court gavel",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man who plotted terror attacks jailed for 20 years",
+              "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T18:44:57+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+        "credit": "BBC Top Stories",
+        "article_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "The BBC's move to a mandatory £150 household fee dominated UK politics, while in Washington the Supreme Court issued several rulings and orders and the Senate prepared to question Commerce Secretary Howard Lutnick on chip exports. Congress also faced a year-end crunch on defense and college sports legislation.",
+      "intro_narration": "Today in politics: a new BBC funding plan in the UK, Supreme Court decisions on Alabama maps and transgender athletes, the Lutnick hearing on chip exports, and a stalled defense bill in Congress.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "UK government sets out £150 mandatory household fee to fund the BBC",
+          "summary": "Prime minister Andy Burnham announced a mandatory £150 fee for all UK households to fund the BBC, replacing the current £180 TV licence. Reform UK's Robert Jenrick said his party would abolish the fee, calling it unfair. A former culture secretary predicted the plan would be 'incredibly unpopular', and BBC coverage reported some Labour MPs were frustrated by how it was rolled out.",
+          "key_facts": [
+            "The new fee would be £150 per household, £30 below the current £180 licence fee.",
+            "The fee would be mandatory for all UK households.",
+            "Reform UK says it would abolish the fee.",
+            "Some Labour MPs have criticised the rollout."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A mandatory flat fee provides a clear and cheaper way to fund the BBC than the current licence.",
+              "held_by": "Prime minister Andy Burnham's government"
+            },
+            {
+              "viewpoint": "A compulsory fee on every household is unfair and should be abolished.",
+              "held_by": "Reform UK, per Robert Jenrick"
+            }
+          ],
+          "framing_note": "All the coverage supplied comes from the BBC, which reports on its own funding; it stresses the price cut, Labour unease over the rollout and Reform's opposition. Excerpts do not show views from other outlets.",
+          "unknowns": [
+            "How the fee would be enforced and whether there would be exemptions.",
+            "Whether it will win parliamentary support."
+          ],
+          "why_it_matters": "The change would alter what every UK household pays for the BBC and how the broadcaster is funded.",
+          "narration": "The UK government has announced a new way to pay for the BBC. Prime minister Andy Burnham says every household will pay a mandatory one hundred and fifty pounds a year. That replaces the one hundred and eighty pound TV licence. Reform UK says it would scrap the fee, calling it unfair. A former culture secretary said the plan would be incredibly unpopular, and some Labour MPs are unhappy with how it was announced. The change would affect every household in the country and the broadcaster's budget.",
+          "key_figure": "£150",
+          "key_figure_label": "proposed annual BBC fee",
+          "location": "United Kingdom",
+          "photo_query": "television in living room",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC Politics",
+            "article_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+              "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T16:01:41+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Some Labour MPs frustrated by how BBC funding plan rolled out",
+              "url": "https://www.bbc.co.uk/news/articles/cwm2m3m333j1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T18:19:44+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Reform UK would abolish BBC licence fee, says Jenrick",
+              "url": "https://www.bbc.co.uk/news/videos/c9zr5dx58e38o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T11:09:46+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "BBC plan 'going to be incredibly unpopular', says former culture secretary",
+              "url": "https://www.bbc.co.uk/news/videos/ckedq3p61x5wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T08:52:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "Supreme Court tosses Alabama map ruling, declines transgender athlete case, takes up gun magazine and Carroll cases",
+          "summary": "The Supreme Court wiped out lower-court rulings, including a finding that Alabama's 2023 congressional map intentionally discriminated against Black voters. It declined to intervene in a transgender athlete policy dispute, with Justices Alito and Thomas dissenting. It also agreed to hear a state gun magazine limit case and the Justice Department's appeal of the $83.3 million E. Jean Carroll judgment against President Trump.",
+          "key_facts": [
+            "The court vacated lower-court rulings in three cases over Alabama's congressional maps.",
+            "Alito and Thomas dissented from the refusal to take the transgender athlete case.",
+            "The court will weigh whether states can restrict magazines holding more than 10 rounds.",
+            "The Carroll case involves an $83.3 million defamation judgment."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The court should have heard the Title IX case to protect a girl who alleges assault by a transgender wrestler.",
+              "held_by": "Justices Alito and Thomas"
+            }
+          ],
+          "framing_note": "Fox News highlighted the Alito and Thomas dissent; the New York Post framed the Alabama ruling as a win for Republicans; CBS reported the decisions in more neutral terms.",
+          "unknowns": [
+            "How the court will ultimately rule on the magazine and Carroll cases.",
+            "Effect of the Alabama order on the maps used in future elections."
+          ],
+          "why_it_matters": "The decisions bear on congressional district lines, gun laws and the legal exposure of the president.",
+          "narration": "The Supreme Court issued a series of orders. It threw out lower-court rulings that found Alabama's congressional map discriminated against Black voters. Republicans in the state welcomed that. The court declined to step into a transgender athlete case, and Justices Alito and Thomas dissented. It also agreed to decide whether states can ban magazines holding more than ten rounds, and to review the Justice Department's appeal of an eighty-three million dollar judgment against President Trump in the E. Jean Carroll case.",
+          "key_figure": "$83.3M",
+          "key_figure_label": "Carroll defamation judgment",
+          "location": "Washington, D.C.",
+          "photo_query": "Supreme Court building exterior",
+          "images": [
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/07/01/644e0177-c508-435f-8a6b-346c8616b556/thumbnail/1200x630/9a2af038314d1c26b92be509e8f57f9b/gettyimages-2256086174.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/alito-thomas.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/ALABAMA-REDISTRICING.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/16/us-news/supreme-court-tosses-rulings-against-alabamas-congressional-maps-in-win-for-gop/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/07/01/644e0177-c508-435f-8a6b-346c8616b556/thumbnail/1200x630/9a2af038314d1c26b92be509e8f57f9b/gettyimages-2256086174.jpg",
+            "credit": "CBS Politics",
+            "article_url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Supreme Court won't intervene in fight over transgender athlete policy",
+              "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+              "published": "2026-12-16T17:53:05+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Supreme Court tosses finding that Alabama map was discriminatory",
+              "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
+              "published": "2026-12-16T17:05:29+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+              "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+              "published": "2026-12-16T16:10:31+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Supreme Court to decide whether states can ban large gun magazines",
+              "url": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/",
+              "published": "2026-12-16T15:50:29+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Alito, Thomas rip Supreme Court over ‘refusal to protect’ girl who alleges assault by trans wrestler",
+              "url": "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler",
+              "published": "2026-12-16T15:55:32+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Supreme Court tosses rulings against Alabama’s congressional maps in win for GOP",
+              "url": "https://nypost.com/2026/12/16/us-news/supreme-court-tosses-rulings-against-alabamas-congressional-maps-in-win-for-gop/",
+              "published": "2026-12-16T17:22:02+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Supreme Court to hear Trump DOJ’s appeal of $83M defamation verdict in E. Jean Carroll case",
+              "url": "https://nypost.com/2026/12/16/us-news/supreme-court-to-hear-trump-dojs-appeal-of-83-million-defamation-verdict-in-e-jean-carroll-case/",
+              "published": "2026-12-16T17:07:52+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Lutnick to face Senate Banking Committee over chip export controls",
+          "summary": "Commerce Secretary Howard Lutnick is due to testify Thursday before the Senate Banking Committee on AI chip diversion to China. He has defended his agency's record on export controls in social media posts. Senators are expected to ask about Cantor ties to an AI firm in Asia, and the Senate Intelligence Committee leaders asked for years of intelligence documents on the diversion.",
+          "key_facts": [
+            "The hearing is scheduled for Thursday.",
+            "Lutnick has publicly defended his record on enforcing chip export controls.",
+            "Intelligence Committee leaders requested documents on chip diversion.",
+            "NYT reports the Nvidia issue and AI differences are straining Trump's approach to China."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The agency and Lutnick have enforced export controls properly.",
+              "held_by": "Howard Lutnick"
+            },
+            {
+              "viewpoint": "Senators want answers on diversion of chips and on Cantor's ties to an Asian AI firm.",
+              "held_by": "Senators from the Banking and Intelligence committees"
+            }
+          ],
+          "framing_note": "The Hill described Lutnick as defiant, CBS focused on the Cantor questions and intelligence request, and the NYT placed the issue in the context of US-China relations.",
+          "unknowns": [
+            "How much AI technology was diverted to China.",
+            "What Lutnick will say about Cantor."
+          ],
+          "why_it_matters": "How export controls are enforced affects US technology policy and relations with China.",
+          "narration": "Commerce Secretary Howard Lutnick faces the Senate Banking Committee on Thursday. Senators want to know how well the government has stopped advanced AI chips from reaching China. Lutnick has fiercely defended his agency's record. Senators are also expected to ask about ties between his former firm Cantor and an AI company in Asia. Separately, Senate Intelligence Committee leaders have asked for years of intelligence on the diversion. The issue also complicates President Trump's approach to China.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington, D.C.",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/lutnickhoward_042326gn02_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/35505f1b-c04b-45b1-8db6-4e36bb47d7dd/thumbnail/1200x630g2/b4902ba6dd95a4efae2e3b55e7ddf039/gettyimages-2308748650.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/lutnickhoward_042326gn02_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Lutnick takes defiant tone as he prepares to face Senate",
+              "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+              "published": "2026-12-16T23:05:55+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senators expected to press Lutnick on Cantor ties to AI firm in Asia",
+              "url": "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
+              "published": "2026-12-16T13:48:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senate panel seeks years' worth of intel on tech diversion to China",
+              "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+              "published": "2026-12-16T11:00:02+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+              "published": "2026-12-16T14:45:28+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "House passes college sports bill; defense bill stalls as Congress nears recess",
+          "summary": "The House passed a revised college sports bill on a second try, giving the NCAA antitrust protection, but a provision capping non-citizen athletes on rosters complicates its path in the Senate. Fox News reported that the $1.15 trillion defense bill is stalled by GOP holdouts, with Speaker Mike Johnson having until Jan. 3. Surveillance authority under FISA Section 702 is also pending.",
+          "key_facts": [
+            "The House approved the college sports measure after rejecting an earlier version.",
+            "The bill includes a cap on non-citizen students on rosters.",
+            "The defense bill is valued at $1.15 trillion.",
+            "Democrats take control of the House and Senate in the new year, per NYT."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill and NYT stress Senate uncertainty over the sports bill; Fox News frames the broader pile-up as setbacks for Speaker Johnson.",
+          "unknowns": [
+            "Whether the Senate will act before the session ends.",
+            "Whether the defense bill passes by Jan. 3."
+          ],
+          "why_it_matters": "The outcome affects college athletes' pay rules and military pay raises.",
+          "narration": "Congress is running short of time. The House passed a revised college sports bill that would regulate the money in the field and give the NCAA antitrust protection. But a late provision capping non-citizen athletes complicates its path in the Senate. Meanwhile a one point one five trillion dollar defense bill is stalled by Republican holdouts, leaving military pay raises in limbo. Speaker Mike Johnson has until January third to revive it.",
+          "key_figure": "$1.15T",
+          "key_figure_label": "stalled defense bill",
+          "location": "Capitol Hill",
+          "photo_query": "US Capitol dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cruzted_091426gn02_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/sports-gaming/6286165-roster-international-student-cap/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-collegesports-zqmf/15dc-collegesports-zqmf-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/03/19/ceb8dbb7-0a52-47b6-a55f-91e5d8d6e040/thumbnail/1200x630/73371ad39a3ca9bc08ad365bc9a71c1d/gettyimages-2205903175.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cruzted_091426gn02_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/sports-gaming/6286165-roster-international-student-cap/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "House GOP surprise provision puts college sports bill in Senate jeopardy",
+              "url": "https://thehill.com/policy/sports-gaming/6286165-roster-international-student-cap/",
+              "published": "2026-12-16T22:02:40+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+              "published": "2026-12-16T01:49:03+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "House passes sweeping college sports overhaul on 2nd try",
+              "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+              "published": "2026-12-16T01:47:23+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Reporter’s Notebook: Three bills test Congress as time runs out amid Christmas crunch",
+              "url": "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch",
+              "published": "2026-12-16T19:07:18+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
+              "url": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
+              "published": "2026-12-16T16:51:51+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Justice Department sues Houston over order limiting police cooperation with ICE",
+          "summary": "The Trump administration sued Houston and Mayor John Whitmire, claiming his executive order limiting police cooperation with ICE conflicts with federal law. The New York Post noted the order came after Democrats' strong November midterm results, including in Texas. Separately, federal officials criticised Santa Ana, California, for restricting ICE from city property.",
+          "key_facts": [
+            "The lawsuit targets Houston and Mayor Whitmire.",
+            "The order limits Houston police involvement in immigration enforcement.",
+            "Santa Ana voted 6-0 to restrict ICE from city property."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The local limits conflict with federal law and are unenforceable.",
+              "held_by": "Trump administration"
+            },
+            {
+              "viewpoint": "Cities may decide how local police resources are used in immigration enforcement.",
+              "held_by": "Houston and Santa Ana officials, as reflected in their orders"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post covered this; the supplied excerpts from centre and left-leaning outlets did not include it, and the Post tied the order to the midterm results.",
+          "unknowns": [
+            "How courts will rule on the federal claim."
+          ],
+          "why_it_matters": "The suit tests how far cities can limit cooperation with federal immigration enforcement.",
+          "narration": "The Trump administration has sued Houston and Mayor John Whitmire over an executive order limiting city police cooperation with immigration agents. The administration argues the order conflicts with federal law. The mayor's order came after Democrats did well in the November midterms, including in Texas. Federal officials also criticised Santa Ana, California, which voted six to zero to bar immigration agents from city property. Courts will now weigh how far cities can go.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Houston",
+          "photo_query": "city hall building",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/houston-shooting-investigation.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-6i7corl3a-1797451967377.jpg?quality=75&strip=all&1797434032&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/16/us-news/houston-sued-by-doj-after-limiting-police-cooperation-with-ice/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/houston-shooting-investigation.jpg",
+            "credit": "Fox News Politics",
+            "article_url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
+              "url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+              "published": "2026-12-16T19:32:17+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Houston sued by DOJ after mayor’s order limiting police cooperation with ICE",
+              "url": "https://nypost.com/2026/12/16/us-news/houston-sued-by-doj-after-limiting-police-cooperation-with-ice/",
+              "published": "2026-12-16T20:37:07+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Feds tear into California city after bringing in sweeping bans against ICE: ‘Unenforceable’",
+              "url": "https://nypost.com/2026/12/16/us-news/santa-ana-bans-ice-agents-from-city-owned-properties/",
+              "published": "2026-12-16T20:13:41+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
+        "credit": "BBC Politics",
+        "article_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "College football's playoff eligibility ruling, the Women's Champions League league-phase finale and Carabao Cup quarter-finals led the day in sport. Commonwealth Games and NBA expansion decisions also shaped the agenda.",
+      "intro_narration": "Today in sport: a College Football Playoff eligibility ruling, the Women's Champions League line-up, Liverpool and Palace into the Carabao Cup semi-finals, NBA expansion, and the 2030 Commonwealth Games sports.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "College Football Playoff says Texas Tech must forfeit if ineligible quarterback plays",
+          "summary": "The College Football Playoff said after a meeting on Wednesday that Texas Tech will forfeit its game against Miami if quarterback Thomas Castellanos plays while ineligible. Miami would advance to the quarterfinals. Yahoo Sports reported that a Kentucky appeals court ruled Castellanos ineligible on Tuesday.",
+          "key_facts": [
+            "The CFP met on Wednesday and sided with the NCAA on Castellanos' eligibility.",
+            "A Kentucky appeals court ruled him ineligible on Tuesday.",
+            "If he plays, Texas Tech forfeits and Miami advances to the quarterfinals."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports and Yahoo Sports report the same decision in similar terms; CBS stresses the CFP siding with the NCAA, Yahoo the court ruling.",
+          "unknowns": [
+            "Whether Castellanos will play or the case will see further legal action."
+          ],
+          "why_it_matters": "The ruling could decide which team reaches the playoff quarterfinals and shows how courts and governing bodies interact on athlete eligibility.",
+          "narration": "The College Football Playoff says Texas Tech will forfeit its game against Miami if quarterback Thomas Castellanos plays while ineligible. The committee met on Wednesday and sided with the NCAA on his eligibility. A Kentucky appeals court ruled him ineligible on Tuesday. If he plays, Miami would move on to the quarterfinals. It is not yet clear whether Castellanos will take the field or whether further legal steps will follow. The decision could shape who reaches the next round of the playoff.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "American football stadium empty",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/16/fa954f5f-3933-41c1-a941-56b20e2ca22c/thumbnail/1200x675/d9b1f4ca7dcc5927652930f7dd7e073e/tommy-castellanos-1.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/0d53f40122eeab5cd63388520aafb3a775db53649826675126561edeedb74bdc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa99eb5cd-c591-4fea-9890-48a1c400f750",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-says-texas-tech-will-forfeit-miami-game-if-thomas-castellanos-plays-while-ineligible-230145595.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/16/fa954f5f-3933-41c1-a941-56b20e2ca22c/thumbnail/1200x675/d9b1f4ca7dcc5927652930f7dd7e073e/tommy-castellanos-1.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
+              "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+              "published": "2026-12-16T23:03:12+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "College Football Playoff says Texas Tech will forfeit Miami game if Thomas Castellanos plays while ineligible",
+              "url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-says-texas-tech-will-forfeit-miami-game-if-thomas-castellanos-plays-while-ineligible-230145595.html",
+              "published": "2026-12-16T23:01:45+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Women's Champions League league phase ends with Bayern beating Barcelona",
+          "summary": "The Women's Champions League league phase finished on Wednesday. Bayern Munich beat reigning champions Barcelona 4-2, and Chelsea won 4-0 at OH Leuven to take an automatic quarter-final place. Arsenal won 6-1 at Inter Milan with a hat-trick from Alessia Russo, and Manchester City won 3-0 against Austria Wien but go into the play-offs.",
+          "key_facts": [
+            "Bayern beat Barcelona 4-2, with Klara Buhl scoring twice by the 18th minute.",
+            "Chelsea finished third and qualified automatically for the quarter-finals.",
+            "Arsenal and Manchester City go into the knockout play-offs.",
+            "The Athletic lists Lyon, Bayern, Barcelona and Chelsea as the top four."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent; Sky Sports focuses on English clubs, while CBS Sports and The Athletic lead with Bayern's win.",
+          "unknowns": [],
+          "why_it_matters": "The standings decide which clubs reach the quarter-finals directly and which must play an extra round.",
+          "narration": "The Women's Champions League league phase ended on Wednesday. Bayern Munich beat reigning champions Barcelona four to two, with Klara Buhl scoring twice early on. Chelsea won four nil in Belgium and secured a quarter-final place. Arsenal won six to one at Inter Milan, with a hat-trick from Alessia Russo. Manchester City won three nil against Austria Wien but still drop into the play-offs. Lyon, Bayern, Barcelona and Chelsea finished in the top four.",
+          "key_figure": "4-2",
+          "key_figure_label": "Bayern beat Barcelona",
+          "location": "Europe",
+          "photo_query": "women's football match floodlights",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/16/eb344b87-bb43-4fad-ae04-fd88afe8847c/thumbnail/1200x675/b1a36f457dbf657dede2d591a93b9a7e/gettyimages-2310239824.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/soccer/news/klara-buhl-leads-bayern-to-surprise-4-2-win-over-barcelona-to-close-league-phase-of-womens-champions-league/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16171253/GettyImages-2310223817-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7868740/2026/12/16/womens-champions-league-lyon-bayern-barcelona-chelsea/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+              "url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+              "published": "2026-12-16T22:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+              "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+              "published": "2026-12-16T22:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+              "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+              "published": "2026-12-16T22:00:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Klara Buhl leads Bayern to surprise 4-2 win over Barcelona to close league phase of Women's Champions League",
+              "url": "https://www.cbssports.com/soccer/news/klara-buhl-leads-bayern-to-surprise-4-2-win-over-barcelona-to-close-league-phase-of-womens-champions-league/",
+              "published": "2026-12-16T22:44:23+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Women's Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here's what's next",
+              "url": "https://www.nytimes.com/athletic/7868740/2026/12/16/womens-champions-league-lyon-bayern-barcelona-chelsea/",
+              "published": "2026-12-16T22:29:28+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Liverpool and Crystal Palace reach Carabao Cup semi-finals",
+          "summary": "Liverpool beat Bournemouth 4-2 at Anfield in the Carabao Cup quarter-finals, with Victor Munoz scoring twice. Crystal Palace beat Sunderland 1-0 through a goal from Quinten Timber. Both clubs advance to the semi-finals.",
+          "key_facts": [
+            "Liverpool won 4-2 against Bournemouth at Anfield.",
+            "Victor Munoz scored twice for Liverpool.",
+            "Crystal Palace beat Sunderland 1-0.",
+            "The Athletic noted Liverpool scored four goals before the hour mark."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky Sports and The Athletic cover the matches consistently; The Athletic adds tactical and player detail.",
+          "unknowns": [
+            "The semi-final draw and fixtures were not given in the articles."
+          ],
+          "why_it_matters": "The wins keep both clubs in contention for a major domestic trophy.",
+          "narration": "Liverpool and Crystal Palace are into the Carabao Cup semi-finals. At Anfield, Liverpool beat Bournemouth four to two, with Victor Munoz scoring twice. The Athletic noted that all four Liverpool goals came before the hour mark, though Bournemouth fought back after the break. Palace beat Sunderland one nil through a strike from Quinten Timber. It was their first back-to-back victories since September, according to Sky Sports. Both clubs now wait for the semi-final draw.",
+          "key_figure": "4-2",
+          "key_figure_label": "Liverpool beat Bournemouth",
+          "location": "Anfield, Liverpool",
+          "photo_query": "football stadium at night",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-quinten-timber-crystal-palace_7435027.jpg?20261216214650&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/pO2BsT6tiQsn_sGDuMBXk8Nqo_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/liverpool-vs-bournemouth-live-updates-carabao-cup-score-result/pO2BsT6tiQsn/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-quinten-timber-crystal-palace_7435027.jpg?20261216214650&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+              "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+              "published": "2026-12-16T21:36:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+              "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+              "published": "2026-12-16T21:57:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Liverpool held off second-half Bournemouth comeback to book Carabao Cup semi-final place",
+              "url": "https://www.nytimes.com/athletic/live-blogs/liverpool-vs-bournemouth-live-updates-carabao-cup-score-result/pO2BsT6tiQsn/",
+              "published": "2026-12-16T23:05:10+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Liverpool 4 Bournemouth 2: Munoz's No9 audition, Nyoni's classy finish, McConnell's night to shine",
+              "url": "https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/",
+              "published": "2026-12-16T21:52:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "NBA to vote on Las Vegas expansion team next week, Seattle to follow",
+          "summary": "The NBA will vote next week on a Las Vegas expansion team, with a Seattle decision to follow, The Athletic reported. A group led by Nancy Walton Laurie will bid $13bn for the Las Vegas team and arena, while the Seattle franchise will likely be priced at $8bn.",
+          "key_facts": [
+            "The NBA votes on Las Vegas next week.",
+            "The Las Vegas bid is $13bn including an arena.",
+            "The Seattle franchise will likely cost $8bn."
+          ],
+          "perspectives": [],
+          "framing_note": "The Athletic is the only outlet in this set covering the expansion, in a live-updates blog and a news report.",
+          "unknowns": [
+            "The outcome of the votes and the timing of the Seattle decision."
+          ],
+          "why_it_matters": "Approval would add two teams to the league and bring professional basketball to two cities.",
+          "narration": "The NBA is set to vote next week on adding a Las Vegas expansion team, with a decision on Seattle to follow. The Athletic reports that a group led by Nancy Walton Laurie will bid thirteen billion dollars for the Las Vegas team and its arena. The Seattle franchise will likely go for eight billion dollars. Neither vote has yet taken place. Approval would add two new teams to the league.",
+          "key_figure": "$13bn",
+          "key_figure_label": "Las Vegas team and arena bid",
+          "location": "Las Vegas",
+          "photo_query": "basketball arena court empty",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16162035/2023-12-10T005103Z_1695228580_MT1USATODAY22073290_RTRMADP_3_NBA-IN-SEASON-TOURNAMENT-INDIANA-PACERS-AT-LOS-ANGELES-LAKERS-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7868663/2026/12/16/nba-expansion-las-vegas-vote-seattle-team/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16162035/2023-12-10T005103Z_1695228580_MT1USATODAY22073290_RTRMADP_3_NBA-IN-SEASON-TOURNAMENT-INDIANA-PACERS-AT-LOS-ANGELES-LAKERS-scaled.jpg",
+            "credit": "The Athletic",
+            "article_url": "https://www.nytimes.com/athletic/7868663/2026/12/16/nba-expansion-las-vegas-vote-seattle-team/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA to vote on Las Vegas expansion team next week, Seattle decision to follow",
+              "url": "https://www.nytimes.com/athletic/7868663/2026/12/16/nba-expansion-las-vegas-vote-seattle-team/",
+              "published": "2026-12-16T21:28:03+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA season live updates: Latest on expansion as Las Vegas, Seattle franchises move closer to formal approval",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+              "published": "2026-12-16T23:00:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Five sports confirmed for 2030 Commonwealth Games in Ahmedabad",
+          "summary": "Archery, badminton, shooting, squash and wrestling have been confirmed for the 2030 Commonwealth Games in Ahmedabad, BBC Sport reported. The full programme will be announced next year.",
+          "key_facts": [
+            "The Games are scheduled for 2030 in Ahmedabad.",
+            "Five sports are confirmed: archery, badminton, shooting, squash and wrestling.",
+            "The full line-up will be announced next year."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covers this in the supplied articles.",
+          "unknowns": [
+            "The full list of sports and the schedule."
+          ],
+          "why_it_matters": "The line-up determines which athletes and national teams can compete at the Games.",
+          "narration": "Five sports have been confirmed for the 2030 Commonwealth Games in Ahmedabad. They are archery, badminton, shooting, squash and wrestling. BBC Sport reports that the full line-up will be announced next year. Until then, it remains unclear which other sports will join them. The programme decides which athletes and national teams get the chance to compete at the Games.",
+          "key_figure": "5",
+          "key_figure_label": "sports confirmed so far",
+          "location": "Ahmedabad, India",
+          "photo_query": "athletics stadium India",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9ee0/live/60bceec0-f95f-11f1-9ec6-e95abe20823b.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9ee0/live/60bceec0-f95f-11f1-9ec6-e95abe20823b.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Five sports added to Ahmedabad Commonwealth Games",
+              "url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T15:05:52+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://sportshub.cbsistatic.com/i/r/2026/12/16/fa954f5f-3933-41c1-a941-56b20e2ca22c/thumbnail/1200x675/d9b1f4ca7dcc5927652930f7dd7e073e/tommy-castellanos-1.jpg",
+        "credit": "CBS Sports",
+        "article_url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "US stocks rebounded as tech shares recovered and the dollar hit a near two-year high, though the S&P 500 is still on course for a fourth straight monthly loss. Federal prosecutors released findings on bank account closures and narrowed a probe into companies tied to Mark Walter, while Google agreed a record settlement over AI tools for children.",
+      "intro_narration": "Today in markets: stocks rebound on tech, the dollar climbs, prosecutors report on debanking, Google settles over AI and children, and a probe into Mark Walter's firms narrows.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US stocks rise as tech rebounds; S&P 500 heads for fourth monthly loss",
+          "summary": "US stocks closed higher on Dec. 16, regaining part of the losses from earlier in the week as technology shares recovered. The Nasdaq composite led the gains, rising about 1.5% in one report, and Micron shares jumped. MarketWatch noted the S&P 500 is down about 5% this month and on pace for losses in each of the last four months of a year for the first time since 1941.",
+          "key_facts": [
+            "All three major US indexes rose, led by the Nasdaq composite",
+            "The Nasdaq was up about 1.5% in WSJ's midday report",
+            "Positive tech news eased broader concerns about artificial intelligence",
+            "The S&P 500 is down around 5% in December so far"
+          ],
+          "perspectives": [],
+          "framing_note": "WSJ stressed the daily rebound and easing AI worries, while MarketWatch placed the day in a weaker monthly and historical context and focused on analyst cautions about AI-related risk.",
+          "unknowns": [
+            "Whether the rebound will hold given continuing investor worries about AI"
+          ],
+          "why_it_matters": "Swings in technology shares affect retirement and investment accounts and reflect investor uncertainty about the scale of AI spending.",
+          "narration": "US stocks rose on Wednesday, winning back some of the losses from earlier in the week. Technology shares led the way. The Nasdaq composite gained about one and a half percent in one report, and chipmaker Micron jumped. Positive moves in the tech sector eased some broader worries about artificial intelligence. Even so, MarketWatch reports the S&P 500 is down about five percent this month. It is on pace for losses in each of the last four months of a year, which has not happened since nineteen forty-one.",
+          "key_figure": "-5%",
+          "key_figure_label": "S&P 500 December change",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-97681715?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Bounce Back After Two-Day Decline",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+              "published": "2026-12-16T09:58:07+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Tech Stocks Bounce Back",
+              "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+              "published": "2026-12-16T21:13:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main",
+              "published": "2026-12-16T21:41:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Rise as Tech Bounces Back",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+              "published": "2026-12-16T19:19:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+              "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+              "published": "2026-12-16T21:41:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+              "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+              "published": "2026-12-16T21:54:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Dollar reaches highest level in almost two years",
+          "summary": "The US dollar is at its highest level in almost two years, according to the Wall Street Journal, which links the rally to enthusiasm around artificial intelligence and has dubbed it the 'chipdollar'. WSJ said the dollar rally continued on Wednesday.",
+          "key_facts": [
+            "The dollar is at its highest in almost two years",
+            "WSJ ties the rally to AI-related investment",
+            "The rally continued on Dec. 16"
+          ],
+          "perspectives": [],
+          "framing_note": "Only the Wall Street Journal covered the currency move in the supplied articles, so no comparison is possible.",
+          "unknowns": [
+            "How long the dollar's gains will last",
+            "How much of the move is driven by AI as opposed to other factors"
+          ],
+          "why_it_matters": "A stronger dollar makes imports and foreign travel cheaper for Americans but can squeeze US exporters and weigh on companies earning abroad.",
+          "narration": "The US dollar has climbed to its highest level in almost two years. The Wall Street Journal links the rally to the boom in artificial intelligence, and has nicknamed it the chipdollar. The rally continued on Wednesday. A stronger dollar can make imports and foreign travel cheaper for Americans. It can also pressure US exporters and companies that earn money overseas. The Journal was the only supplied outlet to cover the move, so other explanations were not available.",
+          "key_figure": "~2-year high",
+          "key_figure_label": "US dollar level",
+          "location": "United States",
+          "photo_query": "US dollar banknotes close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-90396704?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-90396704?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Dollar Is On an AI-Fueled Bull Run",
+              "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+              "published": "2026-12-16T17:55:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Tech Stocks Bounce Back",
+              "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+              "published": "2026-12-16T21:13:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "US prosecutor says JPMorgan and Capital One cut off customers over beliefs but broke no laws",
+          "summary": "US Attorney Jeanine Pirro released a report detailing cases in which banks allegedly closed customers' accounts for political or religious reasons. CNBC said she accused JPMorgan Chase and Capital One of debanking Donald Trump and others but said no laws were broken. WSJ reported that Trump officials signalled an end to debanking probes, and the NYT said records suggest JPMorgan closed Trump's accounts in 2021 after the Jan. 6 riot.",
+          "key_facts": [
+            "Pirro's report details alleged account closures over political or religious beliefs",
+            "Prosecutors said no federal law was broken",
+            "The NYT said the closures of Trump's accounts date to 2021",
+            "WSJ said the probes into big banks appear to be ending"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Banks cut off customers over their political or religious views, which the report describes as improper even if not illegal.",
+              "held_by": "US Attorney Jeanine Pirro, as reported by CNBC and WSJ"
+            }
+          ],
+          "framing_note": "CNBC's headline stressed Pirro's criticism of the banks, while the NYT focused on the finding that no law was broken and on the January 6 context. WSJ emphasised the end of the probes.",
+          "unknowns": [
+            "The banks' own responses are not included in the supplied excerpts",
+            "Whether any regulatory follow-up will occur"
+          ],
+          "why_it_matters": "The outcome shapes how banks may handle account closures and how regulators treat claims of politically motivated debanking.",
+          "narration": "US Attorney Jeanine Pirro has released a report on so-called debanking. It details cases where banks allegedly cut off customers for political or religious reasons. CNBC reports she accused JPMorgan Chase and Capital One of debanking Donald Trump and others, but said no laws were broken. The New York Times says records suggest JPMorgan closed Trump's accounts in twenty twenty-one, after the January sixth riot. The Wall Street Journal says officials signalled an end to the investigations. The banks' responses were not included in the excerpts.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "bank building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-87604495?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108572284-1797439863914-Pirro_Trump.jpg?v=1797444741&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-jpmorgan-trump-wvcf/16biz-jpmorgan-trump-wvcf-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-87604495?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+              "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+              "published": "2026-12-16T22:49:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+              "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+              "published": "2026-12-16T23:12:09+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+              "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+              "published": "2026-12-16T21:27:10+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Google to pay record $1 billion in FTC settlement over AI tools for children",
+          "summary": "Google agreed to pay $1 billion in what outlets called a record settlement with the Federal Trade Commission over AI tools aimed at children and schools. Under the deal, schools will be able to opt out of AI search tools and still use Google's search engine. BBC described this as a major reversal from Google's announcement in November.",
+          "key_facts": [
+            "The settlement is $1 billion and described as a record",
+            "Schools will be able to opt out of AI search tools",
+            "Schools can use search even if they ban AI",
+            "Google had earlier offered no way to turn off the AI chatbot in search"
+          ],
+          "perspectives": [],
+          "framing_note": "BBC stressed the reversal and the phrase 'pushing' AI tools, while the New York Post detailed the criticism Google faced over default settings. WSJ covered it briefly in a newsletter.",
+          "unknowns": [
+            "Whether Google admitted wrongdoing is not stated in the excerpts",
+            "Implementation timing for school opt-outs"
+          ],
+          "why_it_matters": "The deal sets a precedent for how technology companies introduce AI tools to children and schools.",
+          "narration": "Google has agreed to pay one billion dollars in what is described as a record settlement with the Federal Trade Commission. The case concerns artificial intelligence tools used by children and schools. Schools will be able to opt out of the AI search features, and still use Google's search engine. The BBC calls that a major reversal from Google's announcement in November. The New York Post notes Google had faced criticism for offering no way to turn off the AI chatbot in search. Details of any admission were not given.",
+          "key_figure": "$1bn",
+          "key_figure_label": "record FTC settlement",
+          "location": "United States",
+          "photo_query": "children using laptops classroom",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-46518239?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/google-ftc-schools-settlement.jpg?quality=75&strip=all&1797419435&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-46518239?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+              "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
+              "published": "2026-12-16T22:28:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Google to let schools opt out of AI search engine tools, will pay $1B in historic FTC settlement",
+              "url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
+              "published": "2026-12-16T16:56:15+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+              "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T21:15:58+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Prosecutors narrow criminal probe of Dodgers owner Mark Walter's companies",
+          "summary": "Federal prosecutors told three insurers and Guggenheim Partners they are no longer targets in an investigation that authorities said is ongoing, according to WSJ and the NYT. The probe examines whether Walter and his businesses committed fraud by concealing connections while borrowing billions from insurers he controls. WSJ later reported Walter and TWG Global are in talks to resolve the probe.",
+          "key_facts": [
+            "Three insurers and Guggenheim Partners are no longer targets",
+            "The investigation is described as ongoing",
+            "The NYT said his investment conglomerate does not appear to have received a similar letter",
+            "Walter and TWG Global are in talks to resolve the probe, per WSJ"
+          ],
+          "perspectives": [],
+          "framing_note": "WSJ called the letter a reprieve, while the NYT emphasised that the narrowing did not appear to cover Walter's investment conglomerate.",
+          "unknowns": [
+            "The terms of any resolution",
+            "Whether TWG Global remains a target"
+          ],
+          "why_it_matters": "The outcome bears on the insurers and financial firms linked to Walter and on scrutiny of related-party lending.",
+          "narration": "Federal prosecutors have narrowed a criminal investigation into companies tied to Mark Walter, the owner of the Dodgers. Three insurers and Guggenheim Partners are no longer targets, though authorities told the firms the probe is ongoing. The investigation looks at whether Walter and his businesses concealed connections while borrowing billions from insurers he controls. The Wall Street Journal reports Walter and TWG Global are in talks to resolve the case. The New York Times notes his investment conglomerate does not appear to have received a similar letter.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "federal courthouse exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-68083599?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-Walter-DOJ-kbfp/16biz-Walter-DOJ-kbfp-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-68083599?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+              "url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+              "published": "2026-12-16T17:08:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
+              "url": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+              "published": "2026-12-16T11:46:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+              "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+              "published": "2026-12-16T18:43:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+              "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
+              "published": "2026-12-16T22:28:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "A large Russia-Ukraine prisoner exchange and the close of the G20 summit in Florida, where Ukraine dominated talks, led the international news. Elsewhere, Israeli fire killed UN peacekeepers in Syria, tension between Iran and the US over a naval blockade continued, and Canada's spy chief pointed to Iran over attacks in Toronto.",
+      "intro_narration": "Today in world news: the largest prisoner swap of the Ukraine war, the G20 summit's close, Israeli fire on UN peacekeepers in Syria, Iran's blockade standoff, and Canada's claims about Iran.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Russia and Ukraine carry out largest prisoner exchange of the war, with US envoys present",
+          "summary": "Russia and Ukraine exchanged prisoners of war in Belarus over two days, in what outlets describe as the largest such swap since the war began. US envoys Jared Kushner and Steve Witkoff attended and called it a sign of progress in talks to end the war. Reported totals differ between outlets.",
+          "key_facts": [
+            "The exchange took place in Belarus on Tuesday and Wednesday.",
+            "Kushner and Witkoff attended the swap.",
+            "The first stage on Tuesday saw 500 prisoners released by each side, per NPR.",
+            "It is described as the largest exchange since the war began."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The swap is a sign of progress in talks to end the war.",
+              "held_by": "US envoys Kushner and Witkoff, as reported by the Wall Street Journal"
+            }
+          ],
+          "framing_note": "BBC and NPR report over 2,000 prisoners, while the New York Post cites 3,404 and also a 1,000-troop exchange. The New York Post emphasises photos of emaciated Ukrainian prisoners, while the Wall Street Journal stresses the diplomatic framing.",
+          "unknowns": [
+            "The final total of prisoners exchanged, as outlets report different figures.",
+            "Whether the swap leads to wider progress in peace talks."
+          ],
+          "why_it_matters": "The exchange reunites families and may indicate whether negotiations to end the nearly five-year war can advance.",
+          "narration": "Russia and Ukraine have carried out the largest prisoner exchange of the war. The swap took place in Belarus over Tuesday and Wednesday. BBC and NPR report more than two thousand prisoners, though the New York Post gives a higher figure, so totals are not settled. American envoys Jared Kushner and Steve Witkoff attended, and said it showed progress in talks to end the war. For the families involved, it means long-awaited reunions. It may also show whether wider negotiations can move forward.",
+          "key_figure": "2,000+",
+          "key_figure_label": "prisoners swapped, per BBC",
+          "location": "Belarus",
+          "photo_query": "prisoners exchange bus border",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-41896280?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
+              "credit": "NPR World",
+              "article_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T14:22:58+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+              "url": "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews",
+              "published": "2026-12-16T20:48:00+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+              "published": "2026-12-16T06:48:18+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Harrowing photos reveal pale, emaciated Ukrainian POWs during exchange — in stark contrast to Russians",
+              "url": "https://nypost.com/2026/12/16/world-news/freed-ukraine-pows-return-pale-emaciated-in-1000-troop-exchange-with-russia/",
+              "published": "2026-12-16T21:40:07+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Steve Witkoff, Jared Kushner announce ‘breakthrough’ Russia-Ukraine prisoner exchange",
+              "url": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/",
+              "published": "2026-12-16T11:00:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "G20 summit in Florida closes with Ukraine dominating talks and Trump saying Putin wants a deal",
+          "summary": "The two-day G20 summit at Trump's Doral resort in Miami ended Tuesday. President Trump said he believes Russian President Putin wants a deal to end the war but does not believe Ukraine's Zelensky does. Zelensky told Reuters he would step down if it ended the war. There was little progress on AI regulation, and Canada's Mark Carney said trade talks with the US made no progress.",
+          "key_facts": [
+            "The summit was held at Trump National Doral Miami.",
+            "Trump said he believed Putin wanted a deal and did not believe Zelensky did, adding he may be wrong.",
+            "Trump and Xi dined together after the summit; Beijing said Trump was willing to export more chips to China.",
+            "Secretary of State Rubio described his talks with Russian Foreign Minister Lavrov as mostly casual and social."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Putin is ready for a deal while Zelensky is stalling progress.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "Trump appears to be a defender of Putin; the presence of Russian officials is a concern.",
+              "held_by": "Rep. Don Bacon, and the Wall Street Journal editorial board"
+            },
+            {
+              "viewpoint": "He would step down if it meant Russia ended the war, with security guarantees.",
+              "held_by": "Ukrainian President Zelensky"
+            }
+          ],
+          "framing_note": "The Hill and BBC focus on Trump's remarks on Ukraine, while the New York Times stresses Europe's reduced role. Fox News links Zelensky's remarks to Trump's push for elections.",
+          "unknowns": [
+            "Whether the summit leads to concrete movement on peace talks.",
+            "What chip export changes, if any, will follow Trump's comments to Xi."
+          ],
+          "why_it_matters": "Positions set at the summit may shape peace negotiations, US-China technology trade and relations between the US and its allies.",
+          "narration": "The G20 summit in Florida has ended, with Ukraine at the center of the talks. President Trump said he believes Vladimir Putin wants a deal, but does not believe Volodymyr Zelensky does, adding that he may be wrong. Zelensky said he would step down if that ended the war. Critics, including Republican Congressman Don Bacon, said Trump seemed to defend Putin. There was little progress on artificial intelligence rules. The outcome could shape peace talks and relations between Washington and its allies.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Miami",
+          "photo_query": "summit meeting room flags",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-82713401?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab87cc71dbdd5.42576001-e1797450168443.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6285620-wsj-criticizes-trump-lavrov-g20/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 13,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T10:02:36+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart",
+              "url": "https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887?mod=rss_worldnews",
+              "published": "2026-12-16T18:16:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump officials 'yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle': WSJ editorial board",
+              "url": "https://thehill.com/policy/international/6285620-wsj-criticizes-trump-lavrov-g20/",
+              "published": "2026-12-16T19:49:58+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Carney: No progress on trade talks at G20",
+              "url": "https://thehill.com/policy/international/6285172-carney-us-trade-talks-stalled/",
+              "published": "2026-12-16T18:42:56+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "G20 declaration uses 'super intelligence' term 'out of respect' for presidency",
+              "url": "https://thehill.com/policy/technology/6285316-trump-ai-rebranded-super-intelligence/",
+              "published": "2026-12-16T18:17:42+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Rubio defends Lavrov chat after Russia shares photos",
+              "url": "https://thehill.com/policy/international/6284727-rubio-lavrov-g20-dinner-photos/",
+              "published": "2026-12-16T16:05:07+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump told Xi US 'willing to export more chips to China,' Beijing says",
+              "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
+              "published": "2026-12-16T16:00:07+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Bacon: Trump 'seems to be a defender of Putin'",
+              "url": "https://thehill.com/homenews/house/6284067-don-bacon-donald-trump-vladimir-putin-russia-ukraine-war-g20/",
+              "published": "2026-12-16T14:21:38+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky says he'd be willing to step down if it would end war",
+              "url": "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/",
+              "published": "2026-12-16T12:53:35+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+              "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/",
+              "published": "2026-12-16T00:23:44+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says Putin wants to make a deal, Zelensky doesn't",
+              "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
+              "published": "2026-12-15T23:44:17+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Witkoff, Kushner won't say if they agree with Putin's G20 spin",
+              "url": "https://thehill.com/homenews/administration/6283055-witkoff-kushner-russia-invasion-ukraine-g20/",
+              "published": "2026-12-15T21:22:05+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+              "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+              "published": "2026-12-16T12:21:39+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+              "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+              "published": "2026-12-16T10:11:10+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+              "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+              "published": "2026-12-15T23:18:47+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Zelensky says he would be willing to step down if Russia ends war",
+              "url": "https://nypost.com/2026/12/16/world-news/zelensky-says-he-would-be-willing-to-step-down-as-ukraine-president-if-russia-ends-war/",
+              "published": "2026-12-16T11:32:06+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Xi Jinping leaves for China from Miami as G20 summit concludes",
+              "url": "https://www.scmp.com/news/us/diplomacy/article/3378376/xi-jinping-leaves-china-miami-g20-summit-concludes",
+              "published": "2026-12-16T16:07:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Israeli fire kills UN peacekeepers in southern Syria",
+          "summary": "Israeli artillery fire hit a UN facility in southern Syria on Wednesday, killing peacekeepers. Israel said the shell was fired inadvertently, and Prime Minister Gadi Eisenkot expressed regret and ordered an investigation. Syria called it a dangerous escalation.",
+          "key_facts": [
+            "The strike hit a UN facility in southern Syria.",
+            "Israel's military said it fired the shell inadvertently.",
+            "Eisenkot expressed regret and ordered an investigation.",
+            "A UN Security Council vote on the UNDOF mandate is upcoming."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike was a mistake, regretted, and will be investigated.",
+              "held_by": "Israel's government and military"
+            },
+            {
+              "viewpoint": "The strike is a dangerous escalation.",
+              "held_by": "Syria's government"
+            }
+          ],
+          "framing_note": "The New York Times says four were killed, while the South China Morning Post cites two Nepalese peacekeepers and 12 injured. Al Jazeera links the incident to the upcoming UNDOF vote.",
+          "unknowns": [
+            "The final death toll, as outlets report two or four dead.",
+            "The result of the Israeli investigation."
+          ],
+          "why_it_matters": "The incident tests Israel's new government and could affect the UN force that monitors the Syria-Israel line.",
+          "narration": "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing peacekeepers. Reports differ on the toll. The New York Times says four were killed, while the South China Morning Post reports two Nepalese peacekeepers died. Israel said the shell was fired inadvertently. Prime Minister Gadi Eisenkot expressed regret and ordered an investigation. Syria called the strike a dangerous escalation. It comes before a UN Security Council vote on the peacekeeping mandate in the area.",
+          "key_figure": "4",
+          "key_figure_label": "peacekeepers killed, per UN via NYT",
+          "location": "Southern Syria",
+          "photo_query": "UN peacekeepers vehicle",
+          "images": [
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/17/b4a710a6-c2fc-48af-a0bf-d3d068007ae0_06b99d17.jpg?itok=i2isKTx0&v=1797443280",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2014-08-28T120000Z_2127640487_GM1EA8S1F1901_RTRMADP_3_SYRIA-CRISIS-BORDER-FIGHTING-1797455802.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/17/b4a710a6-c2fc-48af-a0bf-d3d068007ae0_06b99d17.jpg?itok=i2isKTx0&v=1797443280",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+              "published": "2026-12-16T21:15:50+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+              "published": "2026-12-16T20:08:52+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+              "published": "2026-12-16T16:47:45+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Iran says it will 'neutralize' US naval blockade as energy shortages hit the country",
+          "summary": "Iran's Supreme National Security Council head said the armed forces have orders to break the US blockade of ports around the Strait of Hormuz and could target US aircraft. Separately, the New York Times reports severe energy shortages are shutting schools, factories and businesses in Iran. Fox News cites experts who say overseas funds could keep Tehran afloat until spring.",
+          "key_facts": [
+            "Iran said its military has orders to neutralize the US blockade.",
+            "The US blockade covers ports in the Strait of Hormuz.",
+            "Iran faces severe energy shortfalls amid the war.",
+            "The Pentagon approved the first conscientious objector discharge of the Iran war."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The blockade will be broken and US forces can be targeted.",
+              "held_by": "Iranian officials"
+            },
+            {
+              "viewpoint": "The blockade is increasing economic pressure on Tehran.",
+              "held_by": "US-aligned experts cited by Fox News"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post stress the military threats and the blockade deadline, while the New York Times focuses on domestic energy shortages.",
+          "unknowns": [
+            "Whether Iran will act on its threats.",
+            "How long Iran's overseas funds can sustain its economy."
+          ],
+          "why_it_matters": "Confrontation near the Strait of Hormuz could affect shipping and energy markets.",
+          "narration": "Iran says its armed forces have orders to neutralize the American naval blockade of ports around the Strait of Hormuz, and warns it could target US aircraft. Meanwhile, the New York Times reports severe energy shortages are closing schools, factories and businesses in Iran. Fox News cites experts who say funds held abroad could sustain Tehran until spring. The standoff matters because the strait is a key route for global shipping and energy supplies.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Strait of Hormuz",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6a9d925ab7c779.00562205.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/hormuz-sunset.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6a9d925ab7c779.00562205.jpeg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+              "published": "2026-12-16T14:54:06+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+              "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+              "published": "2026-12-16T14:15:48+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+              "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
+              "published": "2026-12-16T01:58:26+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iranian military ready to ‘neutralize’ US blockade, attack aircraft, security chief warns",
+              "url": "https://nypost.com/2026/12/16/world-news/iranian-military-ready-to-neutralize-us-blockade-attack-aircraft-security-chief-warns/",
+              "published": "2026-12-16T21:25:57+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Air Force officer gets first conscientious objector discharge in Iran war",
+              "url": "https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war/",
+              "published": "2026-12-16T16:52:35+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+              "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+              "published": "2026-12-16T21:04:10+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Canada's spy chief links Toronto attacks, including shooting at US consulate, to Iran",
+          "summary": "The head of the Canadian Security Intelligence Service, Dan Rogers, pointed to Iran over attacks on synagogues, Jewish businesses and the US consulate in Toronto. He said the shooting bore hallmarks of Iranian tradecraft and that suspected lethal operations linked to Iran's intelligence agency had been disrupted. Investigations are continuing.",
+          "key_facts": [
+            "Attacks targeted synagogues, Jewish businesses and the US consulate in Toronto.",
+            "Rogers cited hallmarks of Iranian tradecraft.",
+            "Canada says it disrupted suspected lethal operations linked to Iran's intelligence agency.",
+            "Investigations continue."
+          ],
+          "perspectives": [],
+          "framing_note": "The Wall Street Journal and New York Times report the claims consistently; the excerpts do not include a response from Iran.",
+          "unknowns": [
+            "Formal attribution and evidence.",
+            "Iran's response."
+          ],
+          "why_it_matters": "The claims could strain Canada-Iran relations and raise security concerns for targeted communities.",
+          "narration": "Canada's spy chief says attacks in Toronto bear signs of Iranian involvement. Dan Rogers, director of the Canadian Security Intelligence Service, pointed to shootings at synagogues, Jewish businesses and the US consulate. He said the consulate shooting had hallmarks of Iranian tradecraft, and that Canada had disrupted suspected lethal operations linked to Iran's intelligence agency. Investigations are continuing. The excerpts include no response from Tehran. The claims could affect Canada's relations with Iran and security for communities that were targeted.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Toronto",
+          "photo_query": "Toronto skyline",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-28407279?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-iran-fbjw/16int-canada-iran-fbjw-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-28407279?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’",
+              "url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews",
+              "published": "2026-12-16T21:57:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+              "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+              "published": "2026-12-16T22:23:28+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Technology news was dominated by US regulatory and legal action on artificial intelligence, including a Google settlement with the FTC over AI search in schools and a lawsuit by four states against advanced AI development. Meta rolled out teen safety changes, and a Nvidia probe widened amid chip export scrutiny.",
+      "intro_narration": "In Tech today: Google settles with the FTC over AI in schools, four states sue to halt advanced AI, Meta adds teen controls, and scrutiny of Nvidia and chip exports grows.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Google settles with FTC, will let schools opt out of AI search features",
+          "summary": "The Federal Trade Commission said Wednesday it had reached a settlement with Google that requires a $1 billion payment and a version of Search without AI features for schools. The FTC complaint alleged Google enabled Gemini-powered AI search by default in school-focused products. Google said administrators will soon be able to choose a version of Search without AI overviews.",
+          "key_facts": [
+            "The FTC announced the settlement on Wednesday.",
+            "Google will pay $1 billion.",
+            "School administrators will be able to choose a Search version without AI features.",
+            "The FTC complaint said AI search was enabled by default in school products."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill and The Verge describe the terms of the settlement and the policy reversal, while Ars Technica frames it as Google giving in to parents' demands. The excerpts do not include Google's own account beyond its blog post.",
+          "unknowns": [
+            "Whether Google admitted wrongdoing is not stated in the excerpts.",
+            "The timing of the school opt-out rollout is described only as soon."
+          ],
+          "why_it_matters": "Schools and parents gain a way to keep AI search features away from students, and the payment sets a reference point for regulators of AI in education products.",
+          "narration": "Google has settled with the Federal Trade Commission over AI search in schools. The agency said Wednesday that Google will pay one billion dollars. The FTC's complaint alleged Google switched on AI features powered by its Gemini chatbot by default in school products. Under the deal, administrators will be able to choose a version of Search without those AI features. Google announced the change in a blog post. The outcome gives schools more control, and it may guide how regulators treat AI tools aimed at children.",
+          "key_figure": "$1bn",
+          "key_figure_label": "Google settlement payment",
+          "location": "United States",
+          "photo_query": "student using laptop classroom",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/02/699c96f4020048.14742453-e1797449195834.jpeg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/02/699c96f4020048.14742453-e1797449195834.jpeg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Google settles with FTC, will let schools opt out of AI mode",
+              "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+              "published": "2026-12-16T19:28:40+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+              "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+              "published": "2026-12-16T17:49:10+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Google scraps plan to force schools to allow AI summaries to use search",
+              "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+              "published": "2026-12-16T18:20:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Four states sue AI companies to block development of advanced AI",
+          "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire filed a lawsuit Wednesday against leading AI companies. The state attorneys general argue executives have not adequately restrained their models and that the technology poses an existing and imminent threat to citizens. They are asking a court to block development of advanced AI. Separately, OpenAI's Sam Altman and Greg Brockman pitched Congress on a new federal agency to prevent harms from the most powerful AI systems.",
+          "key_facts": [
+            "The suit was filed Wednesday by four state attorneys general.",
+            "It seeks to block development of advanced AI.",
+            "OpenAI's co-founders visited Capitol Hill on Tuesday to propose a federal AI agency."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tech executives have failed to sufficiently control their models, and advanced AI is an existing and imminent threat to residents.",
+              "held_by": "The four state attorneys general"
+            },
+            {
+              "viewpoint": "A new federal agency should ensure the most powerful AI systems do not cause harm.",
+              "held_by": "OpenAI"
+            }
+          ],
+          "framing_note": "Only The Hill's excerpts cover the lawsuit and OpenAI's proposal; other outlets in this set did not report them. The AI companies' responses to the suit are not included.",
+          "unknowns": [
+            "Which companies are named as defendants is not stated in the excerpt.",
+            "How the court will respond is unknown.",
+            "Whether Congress will act on the OpenAI proposal is unknown."
+          ],
+          "why_it_matters": "The case and the proposal show growing pressure over who should oversee advanced AI, which could affect how it is developed and deployed.",
+          "narration": "Four states have sued leading AI companies to try to stop the development of advanced AI. Rhode Island, Kentucky, New Mexico and New Hampshire filed the case Wednesday. Their attorneys general say executives have not done enough to rein in their models, and call the technology an existing and imminent threat. On Tuesday, OpenAI's Sam Altman and Greg Brockman urged Congress to create a federal agency focused on preventing harms from the most powerful systems. The debate over who oversees AI is intensifying.",
+          "key_figure": "4",
+          "key_figure_label": "states suing AI companies",
+          "location": "United States",
+          "photo_query": "courthouse columns exterior",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1481cb50b950.40446679-e1797435458186.jpeg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1481cb50b950.40446679-e1797435458186.jpeg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "States sue to stop advanced AI development",
+              "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+              "published": "2026-12-16T15:49:39+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "OpenAI pitches Congress on federal, international AI panel",
+              "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/",
+              "published": "2026-12-15T20:44:25+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction",
+              "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+              "published": "2026-12-16T18:33:35+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate Democrats unveil bill to tax AI data centers",
+              "url": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
+              "published": "2026-12-15T22:00:30+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Meta introduces teen screen-break reminders and parental feed controls after settlement",
+          "summary": "Meta has launched changes for US teenagers, including reminders to take breaks from scrolling and partial parental control over feeds. The New York Times says the changes follow an agreement with states in August. The BBC links them to an $18 billion settlement.",
+          "key_facts": [
+            "Teens will be reminded to take screen breaks.",
+            "Parents will be able to partly control their teens' feeds.",
+            "The changes follow a settlement with US states."
+          ],
+          "perspectives": [],
+          "framing_note": "The BBC highlights the settlement's $18 billion size, while the New York Times calls it a landmark settlement and focuses on the reminders. Neither excerpt includes criticism or Meta's own statement.",
+          "unknowns": [
+            "How much control parents will have is described only as partial.",
+            "The excerpts do not say how effective the changes will be."
+          ],
+          "why_it_matters": "Millions of US teenagers and their parents will see new default tools on how social media feeds are used.",
+          "narration": "Meta has started rolling out new features for teenagers in the United States. Teens will be told to take breaks from scrolling, and parents will be able to partly control what appears in their feeds. The New York Times says the changes follow an agreement with states reached in August. The BBC reports it as an eighteen billion dollar settlement. The excerpts do not say how effective the tools will prove to be.",
+          "key_figure": "$18bn",
+          "key_figure_label": "reported Meta settlement",
+          "location": "United States",
+          "photo_query": "teenager using smartphone",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/business/META-TEENS-1-02/META-TEENS-1-02-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Meta launches changes for teens in US following $18bn settlement",
+              "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T13:31:55+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+              "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+              "published": "2026-12-16T20:57:22+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Nvidia faces New York probe as lawmakers press for intelligence on chip diversions to China",
+          "summary": "New York Attorney General Letitia James has opened a probe into whether Nvidia's board knew about CEO Jensen Huang's extramarital affair with a woman accused of ties to Chinese intelligence, a source told The Hill. Fox News reports Huang told Congress of more affairs with foreign nationals than first disclosed. Senators Tom Cotton and Mark Warner asked the DNI for intelligence since 2020 on diversion of advanced chips to China, and China said Trump and Xi agreed to cooperate on chips.",
+          "key_facts": [
+            "James's office subpoenaed Nvidia last month, according to The Hill.",
+            "Fox News reports Huang told Congress of additional affairs, citing reports.",
+            "Cotton and Warner requested all intelligence since January 2020 on chip diversions to China.",
+            "China says Trump and Xi agreed to cooperate on chips."
+          ],
+          "perspectives": [],
+          "framing_note": "Fox News focuses on the personal disclosures and blackmail risk, The Hill on the legal probe and the bipartisan Senate request, and Ars Technica on the Trump-Xi chip claim. Several claims rely on anonymous sources or Chinese officials.",
+          "unknowns": [
+            "The New York probe rests on a source and is not confirmed on the record.",
+            "The Fox News account is reported as hearsay.",
+            "The terms of any US-China chip cooperation have not been confirmed by the US side in the excerpts."
+          ],
+          "why_it_matters": "The matter touches corporate governance at a major chipmaker and US debate over export controls on advanced semiconductors.",
+          "narration": "Nvidia is facing scrutiny on several fronts. According to a source, New York's attorney general has opened a probe into whether the board knew about chief executive Jensen Huang's affair with a woman accused of ties to Chinese intelligence. Fox News reports Huang told Congress of further affairs. Meanwhile, Senators Tom Cotton and Mark Warner want intelligence on chip diversions to China. China says Trump and Xi agreed to cooperate on chips. Some details remain unconfirmed.",
+          "key_figure": "2020",
+          "key_figure_label": "start of requested intelligence",
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26295563083918-e1793719847740.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26295563083918-e1793719847740.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "New York attorney general opens probe into Nvidia scandal",
+              "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+              "published": "2026-12-16T18:12:04+00:00"
+            },
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+              "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women",
+              "published": "2026-12-16T12:47:29+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Cotton, Warner ask DNI for intelligence on semiconductor diversions going back to 2020",
+              "url": "https://thehill.com/homenews/senate/6284438-senate-probes-gpu-diversion-china/",
+              "published": "2026-12-16T15:05:47+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+              "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+              "published": "2026-12-16T15:14:56+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Dow closes below where it began 2026 as Texas chip expansion and AI data center tax proposal emerge",
+          "summary": "The Dow Jones Industrial Average closed at 47,713.51 on Tuesday, nearly 670 points below its level on the first trading day of 2026. Separately, the New York Times reports TSMC and Samsung have planned new Texas facilities as part of efforts to move more chipmaking into the US. Senators Elizabeth Warren and Lisa Blunt Rochester unveiled a bill to tax AI data centers' energy use.",
+          "key_facts": [
+            "The Dow closed at 47,713.51 on Tuesday.",
+            "The Dow is nearly 670 points below its January 2 close.",
+            "TSMC and Samsung have planned expansions in Texas.",
+            "The Tax AI Data Centers Act was proposed by two Senate Democrats."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A tax on AI data centers' energy use would fund investment in workers and families.",
+              "held_by": "Sens. Warren and Blunt Rochester"
+            }
+          ],
+          "framing_note": "The Hill reports market and legislative items in brief, while the New York Times frames the Texas expansion as a milestone in domestic chip manufacturing. Industry responses to the data center tax are not included.",
+          "unknowns": [
+            "Details of the TSMC and Samsung facilities are not given in the excerpt.",
+            "The bill's prospects are unknown.",
+            "The Hill's excerpt does not give the cause of the market drop beyond investors pulling back."
+          ],
+          "why_it_matters": "Market weakness, chip manufacturing investment and proposed data center taxes all bear on the cost and location of the technology build-out.",
+          "narration": "The Dow ended Tuesday at forty-seven thousand seven hundred thirteen, nearly six hundred seventy points below where it started the year, as investors pulled back. In technology policy, TSMC and Samsung have planned expansions in Texas, part of a push to bring more chip production to the United States. And two Senate Democrats, Elizabeth Warren and Lisa Blunt Rochester, proposed a tax on the energy use of AI data centers to invest in workers and families.",
+          "key_figure": "47,713.51",
+          "key_figure_label": "Dow close Tuesday",
+          "location": "United States",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26167736673701-e1793812660485.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/business/6284289-dow-falls-below-start-year/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26167736673701-e1793812660485.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/business/6284289-dow-falls-below-start-year/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Dow drop wipes out gains for year",
+              "url": "https://thehill.com/business/6284289-dow-falls-below-start-year/",
+              "published": "2026-12-16T15:14:42+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+              "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+              "published": "2026-12-16T22:37:16+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate Democrats unveil bill to tax AI data centers",
+              "url": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
+              "published": "2026-12-15T22:00:30+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/02/699c96f4020048.14742453-e1797449195834.jpeg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 584,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
