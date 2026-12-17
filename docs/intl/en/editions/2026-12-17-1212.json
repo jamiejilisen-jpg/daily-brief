@@ -1,0 +1,2453 @@
+{
+  "date": "2026-12-17",
+  "edition_id": "2026-12-17-1212",
+  "edition_label": "Midday edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-17T11:12:46+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Today's general news is led by the NYPD and federal response to a fatal subway attack in New York, a critical NHS blood shortage, and the Met Office's finding that 2026 will be the UK's warmest year on record. Also covered are Poundland's rescue and the Wimbledon school crash trial.",
+      "intro_narration": "In general news: a federal and city response to subway violence in New York, critically low NHS blood stocks, a record warm year in the UK, Poundland's rescue, and a school crash trial.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "NYC police and federal prosecutors step up subway security after fatal attack",
+          "summary": "New York police said they will deploy 200 additional officers in the subway after the killing of chef Jacky Liang. Federal officials announced they will use federal law to prosecute violent subway attacks, under a plan FBI Director Kash Patel called Operation Safe Passage. The moves follow several fatal attacks and growing safety concerns.",
+          "key_facts": [
+            "200 additional NYPD officers will be deployed in the subway.",
+            "Police Commissioner Jessica Tisch and federal officials announced federal charges on Wednesday.",
+            "Jacky Liang was killed in an attack; the New York Post says three young suspects are involved.",
+            "Five teenagers have separately been charged over the beating death of a homeless man, the Post reports."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Federal prosecutors should be sent in to target violent repeat offenders and restore safety in the subway.",
+              "held_by": "FBI Director Kash Patel, as reported by Fox News"
+            },
+            {
+              "viewpoint": "Commuters want to travel without fear; she voiced her own subway fears while opposing a National Guard deployment as the solution.",
+              "held_by": "Rep. Alexandria Ocasio-Cortez, as reported by the New York Post"
+            }
+          ],
+          "framing_note": "NYT and NPR-style coverage centres on police deployment and the use of federal law; Fox News stresses the federal crackdown and an alleged Asian hate attack; the New York Post highlights further teen violence and a political dispute over the National Guard.",
+          "unknowns": [
+            "How long the added deployments and federal approach will last.",
+            "Outcomes of the pending criminal cases."
+          ],
+          "why_it_matters": "The measures affect the safety and policing of a transit system used by millions of New Yorkers daily.",
+          "narration": "New York is stepping up subway security after the killing of chef Jacky Liang. Police said they will deploy 200 more officers. Federal officials said prosecutors will use federal law to charge violent attacks in the system. FBI Director Kash Patel called the effort Operation Safe Passage. Congresswoman Alexandria Ocasio-Cortez, who opposed sending the National Guard, said working people want to travel without fear. The announcements follow several fatal attacks and growing worries about safety for the millions who ride the subway each day.",
+          "key_figure": "200",
+          "key_figure_label": "extra NYPD subway officers",
+          "location": "New York City",
+          "photo_query": "subway platform commuters",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-indictments-subway1-ghpb/16met-indictments-subway1-ghpb-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/8e55ce9a-ingraham-villalta.png",
+              "credit": "Fox News",
+              "article_url": "https://www.foxnews.com/media/army-veteran-spin-kicked-boston-subway-assailant-describes-fighting-alleged-asian-hate-attack",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152437641.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post",
+              "article_url": "https://nypost.com/2026/12/17/us-news/aoc-retells-subway-fears-after-jacky-liang-murder/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-indictments-subway1-ghpb/16met-indictments-subway1-ghpb-mediumSquareAt3X-v2.jpg",
+            "credit": "NYT Home",
+            "article_url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+              "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+              "published": "2026-12-17T04:50:15+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
+              "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+              "published": "2026-12-16T21:22:49+00:00"
+            },
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "Army veteran who spin-kicked Boston subway assailant describes fighting off alleged Asian hate attack",
+              "url": "https://www.foxnews.com/media/army-veteran-spin-kicked-boston-subway-assailant-describes-fighting-alleged-asian-hate-attack",
+              "published": "2026-12-17T10:49:39+00:00"
+            },
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
+              "url": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+              "published": "2026-12-17T07:53:33+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "AOC recounts her own subway fears after opposing National Guard solution in wake of Jacky Liang fatal beating",
+              "url": "https://nypost.com/2026/12/17/us-news/aoc-retells-subway-fears-after-jacky-liang-murder/",
+              "published": "2026-12-17T10:01:41+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Five NY teens charged with beating homeless man to death – weeks after Jacky Liang murder",
+              "url": "https://nypost.com/2026/12/17/us-news/five-ny-teens-charged-with-murdering-binghamton-homeless-man-peter-bennedum/",
+              "published": "2026-12-17T07:02:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "NHS warns of 'critically low' blood stocks",
+          "summary": "Health chiefs have warned that blood stocks in England's NHS are critically low. They said pre-planned operations may have to be cancelled as a result.",
+          "key_facts": [
+            "The warning was issued by health chiefs on Wednesday.",
+            "Pre-planned operations may be cancelled.",
+            "Stocks are described as critically low."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News among the supplied outlets covered this story.",
+          "unknowns": [
+            "How many operations could be affected.",
+            "How quickly stocks can be restored."
+          ],
+          "why_it_matters": "Patients waiting for planned surgery could face delays if stocks do not recover.",
+          "narration": "The NHS is warning that its blood stocks are critically low. Health chiefs said pre-planned operations may have to be cancelled if supplies do not recover. The warning was reported by Sky News. It is not yet clear how many operations could be affected or how fast stocks can be rebuilt. For patients waiting for planned surgery, the shortage could mean delays. Donors are the only source of blood for hospitals, so supplies depend on people giving.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "England",
+          "photo_query": "blood donation bags hospital",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-blood-donation_7435131.jpg?20261217071555",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/operations-could-be-cancelled-due-to-critically-low-blood-stocks-health-chiefs-warn-13624681",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-blood-donation_7435131.jpg?20261217071555",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/operations-could-be-cancelled-due-to-critically-low-blood-stocks-health-chiefs-warn-13624681",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "NHS facing 'critically low' blood stocks",
+              "url": "https://news.sky.com/story/operations-could-be-cancelled-due-to-critically-low-blood-stocks-health-chiefs-warn-13624681",
+              "published": "2026-12-17T06:55:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Met Office says 2026 will be UK's warmest year on record",
+          "summary": "The Met Office said 2026 will be the UK's warmest year on record, with two weeks left. It is expected to beat the record average annual temperature set last year, making it the second record in a row.",
+          "key_facts": [
+            "The Met Office made the announcement on Wednesday.",
+            "2026 is expected to beat the record set in 2025.",
+            "About two weeks of the year remain."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News report the finding consistently; Sky says 'hottest' and the BBC says 'warmest'.",
+          "unknowns": [],
+          "why_it_matters": "Consecutive record years point to a continuing warming trend that bears on energy use, farming and infrastructure planning.",
+          "narration": "The Met Office says 2026 will be the warmest year on record in the United Kingdom. With about two weeks left, the forecaster expects the average annual temperature to beat the record set last year. That would make it the second record year in a row. The finding is a data release rather than a matter of dispute. Consecutive records matter for planning in energy, farming and infrastructure.",
+          "key_figure": "2nd",
+          "key_figure_label": "record year in a row",
+          "location": "United Kingdom",
+          "photo_query": "thermometer winter sun landscape",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/08/1920x1080/skynews-sunrise-glastonbury-tor_7320320.jpg?20260813090338",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "2026 will end up as UK's warmest year on record, Met Office says",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T00:51:09+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "This year will be the UK's hottest ever, Met Office says",
+              "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+              "published": "2026-12-17T03:29:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Poundland rescued in last-minute deal saving over 10,000 jobs",
+          "summary": "Poundland has been rescued in a last-minute deal that will save more than 10,000 jobs, after weeks of uncertainty. The retailer has about 600 stores in the UK and Ireland. Its new owner pledged £50m to rebuild its supply base in coming weeks.",
+          "key_facts": [
+            "More than 10,000 jobs are saved.",
+            "Poundland has about 600 stores in the UK and Ireland.",
+            "The new owner pledged £50m of investment."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC leads with the jobs saved; Sky News focuses on the new owner's investment pledge and plea for consumer backing.",
+          "unknowns": [
+            "Whether all stores will stay open.",
+            "The new owner's long-term plans."
+          ],
+          "why_it_matters": "The deal protects thousands of jobs and a discount retailer used by many households.",
+          "narration": "Poundland has been rescued in a last-minute deal. More than ten thousand jobs will be saved. The discount retailer has about six hundred stores in the UK and Ireland, and faced weeks of uncertainty. Its new owner has pledged fifty million pounds to rebuild a supply base he described as decimated, and urged shoppers to back his vision. Details of the long-term plan, and the fate of individual stores, are not yet clear.",
+          "key_figure": "10,000+",
+          "key_figure_label": "jobs saved",
+          "location": "UK and Ireland",
+          "photo_query": "discount store shopfront high street",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/10/1920x1080/skynews-poundland-sheffield_7372627.jpg?20261010073001",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T11:10:50+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Poundland saviour pledges £50m investment to rebuild discounter",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798",
+              "published": "2026-12-17T10:08:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Woman denies killing two girls in Wimbledon school crash",
+          "summary": "A woman has denied killing two eight-year-old girls in a car crash on the grounds of a primary school in Wimbledon. The case was reported by Sky News.",
+          "key_facts": [
+            "Two eight-year-old girls died.",
+            "The crash happened in the grounds of a primary school.",
+            "The woman denies killing them."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News among the supplied outlets reported this; the excerpt gives limited detail.",
+          "unknowns": [
+            "Trial details and timetable.",
+            "The circumstances of the crash."
+          ],
+          "why_it_matters": "The case will test in court how responsibility is assigned for a fatal school-grounds collision.",
+          "narration": "A woman has denied killing two eight-year-old girls in a car crash on the grounds of a primary school in Wimbledon. Sky News reported the plea. The case now moves through the courts, where the circumstances of the crash will be examined. As the matter is before a court, the woman's denial stands and no verdict has been reached.",
+          "key_figure": "2",
+          "key_figure_label": "girls aged eight killed",
+          "location": "Wimbledon, London",
+          "photo_query": "primary school gates",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-claire-freemantle-wimbledon_7435348.jpg?20261217105838",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/woman-denies-killing-two-girls-in-wimbledon-school-crash-13615508",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-claire-freemantle-wimbledon_7435348.jpg?20261217105838",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/woman-denies-killing-two-girls-in-wimbledon-school-crash-13615508",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Woman denies killing two girls in Wimbledon school crash",
+              "url": "https://news.sky.com/story/woman-denies-killing-two-girls-in-wimbledon-school-crash-13615508",
+              "published": "2026-12-17T00:01:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-indictments-subway1-ghpb/16met-indictments-subway1-ghpb-mediumSquareAt3X-v2.jpg",
+        "credit": "NYT Home",
+        "article_url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "President Trump vetoed the Epstein files bill despite near-unanimous congressional votes, and the House extended FISA Section 702 while rejecting the defense policy bill a third time. In the UK, Prime Minister Andy Burnham published his 10-year plan.",
+      "intro_narration": "Today in politics: Trump vetoes the Epstein files bill, the House extends surveillance powers but rejects the defense bill again, Burnham unveils his ten-year plan, and a House ethics panel targets Henry Cuellar.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Trump vetoes Epstein files bill minutes before deadline",
+          "summary": "President Trump vetoed the Epstein Files Transparency Act II late Wednesday, about 20 minutes before a midnight deadline after which it would have become law without his signature. The bill passed the House 419-4 and the Senate by unanimous consent earlier this month. The House is expected to consider its next step.",
+          "key_facts": [
+            "The bill passed the House 419-4.",
+            "The Senate passed it by unanimous consent.",
+            "The bill had awaited the president's signature since Dec. 2.",
+            "The veto was read on the House floor shortly before the midnight deadline."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill and the New York Post both report the veto and the vote margins; the Post stresses the last-minute timing. The excerpts supplied give no stated reasons for the veto.",
+          "unknowns": [
+            "The president's stated reasons for the veto were not in the supplied excerpts.",
+            "Whether Congress will attempt an override is unconfirmed."
+          ],
+          "why_it_matters": "The veto sets up a clash with Congress over whether more files tied to Jeffrey Epstein are released.",
+          "narration": "President Trump has vetoed the Epstein Files Transparency Act II. The veto was read on the House floor about twenty minutes before a midnight deadline, after which the bill would have become law without his signature. The House had passed it four hundred nineteen to four. The Senate passed it unanimously. The bill had waited on his desk since December second. The House is now weighing its response, so the fight over the legislation's fate is not over.",
+          "key_figure": "419-4",
+          "key_figure_label": "House vote on bill",
+          "location": "Washington, D.C.",
+          "photo_query": "US Capitol building at dusk",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/epstein_files_senate_dems_022626gn05_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152441097.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/7b4fb852-bff2-4757-ab22-0feb09268ad2/thumbnail/1200x630/e2b7d40e5243ea230ed500be07f6a1e9/takeoutfull121626.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/video/121626-the-takeout-with-major-garrett/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/epstein_files_senate_dems_022626gn05_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump vetoes Epstein files bill at the last minute",
+              "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+              "published": "2026-12-17T04:42:32+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+              "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/",
+              "published": "2026-12-17T05:26:08+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "12/16: The Takeout with Major Garrett",
+              "url": "https://www.cbsnews.com/video/121626-the-takeout-with-major-garrett/",
+              "published": "2026-12-16T22:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "House extends FISA 702 surveillance powers to June 2027 and rejects defense bill again",
+          "summary": "The House voted 333-88 to extend Section 702 of the Foreign Intelligence Surveillance Act until June 17, 2027, after Democrats reached a deal with the White House on disclosing how Justice Department settlement funds have been used for payments to allies. Separately, the House rejected the $1.15 trillion National Defense Authorization Act 205-216, its third failed vote, which The Hill described as the bill's near-certain death in the lower chamber.",
+          "key_facts": [
+            "The FISA 702 extension passed 333-88 and runs to June 17, 2027.",
+            "Democrats secured a White House commitment to disclose use of Justice Department settlement funds.",
+            "The NDAA failed 205-216; four Democrats voted yes and 15 Republicans voted no."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The extension is a bipartisan compromise that keeps the surveillance program running while adding transparency on settlement payments.",
+              "held_by": "House leadership and Democrats who negotiated the deal, as reported by The Hill"
+            }
+          ],
+          "framing_note": "The Hill gives vote details on both measures; Fox News's Reporter's Notebook framed the week as a series of setbacks for Speaker Mike Johnson.",
+          "unknowns": [
+            "Whether any version of the defense bill will be revived before the session ends is unclear."
+          ],
+          "why_it_matters": "The vote keeps warrantless foreign-intelligence collection in place for six months, while the failed defense bill leaves annual military policy and funding authorizations unresolved.",
+          "narration": "The House voted three hundred thirty-three to eighty-eight to extend the warrantless surveillance program known as FISA Section seven oh two until June seventeenth, twenty twenty-seven. Democrats backed it after a deal for the White House to disclose how it has used Justice Department settlement funds to pay allies. Separately, the House rejected the one point one five trillion dollar defense policy bill for a third time, two hundred five to two hundred sixteen. The Hill described that as the bill's near-certain death in the House.",
+          "key_figure": "333-88",
+          "key_figure_label": "FISA extension vote",
+          "location": "Washington, D.C.",
+          "photo_query": "US Capitol dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Top-Johnson_120926_AP_J-Scott-Applewhite.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/capitol-hill-holiday-christmas-tree.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Top-Johnson_120926_AP_J-Scott-Applewhite.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
+              "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+              "published": "2026-12-17T03:41:09+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "House votes to extend FISA 702 after Democrats strike deal",
+              "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+              "published": "2026-12-17T03:36:41+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+              "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+              "published": "2026-12-17T02:52:12+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "A last-ditch attempt for the NDAA in the House",
+              "url": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
+              "published": "2026-12-17T00:27:10+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Reporter’s Notebook: Three bills test Congress as time runs out amid Christmas crunch",
+              "url": "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch",
+              "published": "2026-12-16T19:07:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Prime Minister Burnham publishes 10-year 'Hope for Britain' plan",
+          "summary": "Prime Minister Andy Burnham unveiled a 10-year plan called Hope for Britain on Thursday. BBC reports say it includes free bus fares for some teenagers, a 60p-a-mile cap on long-distance train fares, fast-track compulsory purchase orders against landlords who fail to fix properties, and measures on housing and water.",
+          "key_facts": [
+            "The plan is titled Hope for Britain and covers 10 years.",
+            "It includes free bus fares for some teens.",
+            "It includes a 60p-a-mile price cap on long-distance train journeys.",
+            "Fast-track compulsory purchase orders target landlords who fail to fix properties."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC coverage focuses on the policy contents, describing the plan as claiming to create a 'clear vision'. Sky News's podcast asks whether it is 'hype or hope'. The supplied excerpts include no opposition responses.",
+          "unknowns": [
+            "Costs, funding and delivery timetable were not in the supplied excerpts.",
+            "Opposition party responses are not included."
+          ],
+          "why_it_matters": "The plan could affect transport costs, rental housing standards and water policy for households across the UK.",
+          "narration": "Prime Minister Andy Burnham has published a ten-year plan called Hope for Britain. According to the BBC, it promises free bus fares for some teenagers and a sixty pence a mile cap on long-distance train journeys. It also includes fast-track compulsory purchase orders against landlords who fail to fix their properties, with announcements on housing and water. The government says it sets out a clear vision. Sky News framed the debate as hype or hope. Costs were not detailed in the reports.",
+          "key_figure": "60p",
+          "key_figure_label": "per-mile rail fare cap",
+          "location": "United Kingdom",
+          "photo_query": "intercity train at station platform",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/08/1920x1080/skynews-pasaa-sam-and-anne_7332493.png?20260827102415",
+              "credit": "Sky News Politics",
+              "article_url": "https://news.sky.com/story/hype-or-hope-burnhams-10-year-plan-13624472",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg",
+            "credit": "BBC Politics",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "PM promises free bus fares for some teens as part of 10-year plan",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T11:08:55+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "At a glance: What's in Andy Burnham's 10 year plan?",
+              "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T10:48:50+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "What we know about Andy Burnham's 10-year plan",
+              "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T07:10:05+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Landlords who fail to fix properties face fast-track seizure",
+              "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T14:34:08+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Burnham unveils 'plan to turn Britain around'",
+              "url": "https://www.bbc.co.uk/news/videos/cm0jxx77jv70o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T09:23:26+00:00"
+            },
+            {
+              "name": "Sky News Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Hype or hope? Burnham's 10-year plan",
+              "url": "https://news.sky.com/story/hype-or-hope-burnhams-10-year-plan-13624472",
+              "published": "2026-12-17T08:01:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "House ethics panel finds Rep. Cuellar accepted $600,000 in impermissible gifts",
+          "summary": "A House ethics subcommittee charged Rep. Henry Cuellar, a Texas Democrat, with violating House rules, finding he accepted more than $600,000 from foreign interests. It recommended censure and a fine of more than $600,000. President Trump had pardoned Cuellar of bribery charges in the matter, and Cuellar won re-election in November.",
+          "key_facts": [
+            "The subcommittee found Cuellar accepted impermissible gifts.",
+            "It recommended censure and a fine above $600,000.",
+            "Trump pardoned him of related bribery charges.",
+            "Cuellar won re-election in November."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post highlights the pardon by a Republican president and payments to Cuellar's wife; NYT and CBS describe the subcommittee findings and recommended penalties more directly.",
+          "unknowns": [
+            "Whether the full House will vote on censure and the fine is unconfirmed.",
+            "Cuellar's response was not in the supplied excerpts."
+          ],
+          "why_it_matters": "The case tests how Congress enforces its own ethics rules when criminal charges have been removed by a pardon.",
+          "narration": "A House ethics subcommittee has charged Texas Democrat Henry Cuellar with violating House rules. It found he accepted more than six hundred thousand dollars in impermissible gifts from foreign interests. The panel recommended censure and a fine of more than six hundred thousand dollars. President Trump had pardoned Cuellar of bribery charges in the matter, and Cuellar won re-election in November. It is not yet clear whether the full House will vote on the penalties, and his response was not in the reports.",
+          "key_figure": "$600,000",
+          "key_figure_label": "recommended fine, at least",
+          "location": "Washington, D.C.",
+          "photo_query": "congressional hearing room",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-cuellar-clpm/16dc-cuellar-clpm-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/d2106362-e566-4e14-a1a0-0fd18f4c9939/thumbnail/1200x630/a63b62eb85d3711b573b2168d6beb573/gettyimages-2305219976.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/Henry-Cuellar-pardon-comp-.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/16/us-news/trump-pardoned-dem-rep-henry-cuellar-faces-censure-600k-plus-fine-over-foreign-payments-to-wife/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-cuellar-clpm/16dc-cuellar-clpm-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+              "published": "2026-12-16T23:14:06+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
+              "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+              "published": "2026-12-16T22:21:13+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump-pardoned Dem Rep. Henry Cuellar faces censure, $600K-plus fine over foreign payments to wife",
+              "url": "https://nypost.com/2026/12/16/us-news/trump-pardoned-dem-rep-henry-cuellar-faces-censure-600k-plus-fine-over-foreign-payments-to-wife/",
+              "published": "2026-12-16T20:38:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "State Department cable warned of large-scale Nvidia chip diversion ahead of Lutnick testimony",
+          "summary": "A State Department cable from about six months ago, reviewed by CBS News, warned of systemic or industrial-scale smuggling of Nvidia AI chips to China and said evidence indicated at least $1.2 billion of chips and hardware had been diverted. Officials in Taiwan reportedly blamed the Commerce Department for failing to police it. Commerce Secretary Howard Lutnick is due to testify before the Senate Thursday.",
+          "key_facts": [
+            "The cable is about six months old.",
+            "It cites evidence of at least $1.2 billion of chips and hardware diverted to China.",
+            "CBS and the New York Post report Blackwell Ultra chips were among those identified.",
+            "Lutnick testifies before the Senate on Thursday."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Lutnick did not close loopholes that let advanced chips reach China.",
+              "held_by": "Sen. Jim Banks, Republican of Indiana, as quoted by the New York Post"
+            }
+          ],
+          "framing_note": "CBS News broke the cable details; the New York Post stresses GOP criticism and Wall Street lobbying, and NYT notes Lutnick's reception from Republicans. Lutnick's response was not in the excerpts.",
+          "unknowns": [
+            "Lutnick's response to the cable's claims is not in the supplied excerpts.",
+            "The $1.2 billion figure is from the cable's evidence and has not been independently verified in these reports."
+          ],
+          "why_it_matters": "The hearing bears on how effectively the U.S. restricts advanced AI chip exports to China, with consequences for national security policy and technology companies.",
+          "narration": "A State Department cable from about six months ago warned of industrial-scale smuggling of Nvidia artificial intelligence chips to China, CBS News reports. It cites evidence that at least one point two billion dollars of chips and hardware had been diverted. Officials in Taiwan reportedly blamed the Commerce Department for failing to police exports. Republican Senator Jim Banks says Commerce Secretary Howard Lutnick did not close loopholes. Lutnick testifies before the Senate on Thursday, and his response to the cable is not yet known.",
+          "key_figure": "$1.2bn",
+          "key_figure_label": "chips reportedly diverted",
+          "location": "Washington, D.C.",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152413081.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/16/us-news/state-dept-officials-warned-ai-chips-were-being-smuggled-to-china-at-industrial-scale-report/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-lutnick-cbhz/16dc-lutnick-cbhz-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
+            "credit": "CBS Politics",
+            "article_url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+              "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+              "published": "2026-12-17T00:32:09+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
+              "url": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+              "published": "2026-12-17T00:15:52+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report",
+              "url": "https://nypost.com/2026/12/16/us-news/state-dept-officials-warned-ai-chips-were-being-smuggled-to-china-at-industrial-scale-report/",
+              "published": "2026-12-17T04:54:54+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China",
+              "url": "https://nypost.com/2026/12/16/us-news/gop-sharpens-knives-ahead-of-howard-lutnick-senate-hearing-over-ai-chip-loopholes-that-enriched-china/",
+              "published": "2026-12-16T23:36:10+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+              "url": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/",
+              "published": "2026-12-16T22:57:04+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+              "published": "2026-12-16T21:10:11+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Lutnick takes the hot seat",
+              "url": "https://www.politico.com/video/2026/12/17/lutnick-takes-the-hot-seat-2257094",
+              "published": "2026-12-17T10:45:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "12/16: CBS Evening News",
+              "url": "https://www.cbsnews.com/video/121626-cbs-evening-news/",
+              "published": "2026-12-16T23:30:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/epstein_files_senate_dems_022626gn05_w.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Sport today featured a basketball trade and a scoring record in the NBA, a PSG title in the Intercontinental Cup, and cricket Tests in South Africa and Australia. Off the field, coverage looked at Manchester City's financial case and at the Pakistan Super League's recruitment of foreign players.",
+      "intro_narration": "In sport: Luka Doncic sets a Lakers scoring record, the Nuggets trade Aaron Gordon to the Clippers, Paris Saint-Germain retain the Intercontinental Cup, and two cricket Tests get under way.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Doncic scores 31 in first quarter as Lakers beat Timberwolves",
+          "summary": "Luka Doncic scored 31 points in the first quarter of the Los Angeles Lakers' game at the Minnesota Timberwolves on Wednesday, a franchise record, in his return to the court. The Lakers built an early 20-point lead, which the short-handed Timberwolves erased, but the Lakers won. The Athletic described it as a record night.",
+          "key_facts": [
+            "Doncic scored 31 points in the first quarter at Target Center in Minneapolis.",
+            "The total is a Lakers franchise record for a quarter, per the New York Post.",
+            "The Lakers led by 20 early, and the Timberwolves erased the lead.",
+            "The Lakers won the game."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post covered the game in several pieces, including the record start, the blown lead and a giant banner outside the Lakers' arena. The Athletic put the record in a wider NBA live blog.",
+          "unknowns": [],
+          "why_it_matters": "The performance adds to the debate over this season's NBA Most Valuable Player award and to the Lakers' standing in the Western Conference.",
+          "narration": "Luka Doncic made history on Wednesday night. Returning to the court, he scored thirty-one points in the first quarter against the Minnesota Timberwolves. That is a Los Angeles Lakers franchise record, according to the New York Post. The Lakers built a twenty-point lead early on. The short-handed Timberwolves erased it. The Lakers still won. The Athletic called it a record night. The Lakers also unveiled a giant banner for Doncic outside their arena. His start adds to talk of his case for Most Valuable Player.",
+          "key_figure": "31",
+          "key_figure_label": "first-quarter points, Lakers record",
+          "location": "Minneapolis",
+          "photo_query": "basketball player shooting arena",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-nd29xy0y8-1797487607750.jpg?quality=75&strip=all&1797469637&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/17/sports/lakers-survive-blowing-20-point-lead-in-win-over-timberwolves/",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/8sp43nAc6JqU_rlKEzx9Mlr2w_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-nd29xy0y8-1797487607750.jpg?quality=75&strip=all&1797469637&w=1200",
+            "credit": "New York Post Sports",
+            "article_url": "https://nypost.com/2026/12/17/sports/lakers-survive-blowing-20-point-lead-in-win-over-timberwolves/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Lakers survive blowing another 20-point lead as Luka Doncic makes NBA history",
+              "url": "https://nypost.com/2026/12/17/sports/lakers-survive-blowing-20-point-lead-in-win-over-timberwolves/",
+              "published": "2026-12-17T06:08:42+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Luka Doncic makes Lakers history with hot start against Timberwolves",
+              "url": "https://nypost.com/2026/12/16/sports/luka-doncic-makes-lakers-history-against-timberwolves/",
+              "published": "2026-12-17T03:58:33+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA season live updates: Dončić’s record night as Lakers win, Nuggets trade Aaron Gordon to Clippers, expansion moves closer",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+              "published": "2026-12-17T11:01:32+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Lakers unveil giant banner outside of arena to celebrate Luka Doncic",
+              "url": "https://nypost.com/2026/12/16/sports/lakers-unveil-giant-banner-outside-of-arena-to-celebrate-luka-doncic/",
+              "published": "2026-12-17T03:51:14+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Chris Finch makes his feelings about Luka Doncic’s MVP case clear",
+              "url": "https://nypost.com/2026/12/16/sports/what-timberwolves-coach-chris-finch-really-thinks-of-luka-doncics-season/",
+              "published": "2026-12-17T03:52:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Nuggets trade Aaron Gordon to Clippers in multi-player deal",
+          "summary": "The Denver Nuggets agreed to trade forward Aaron Gordon to the Los Angeles Clippers on Wednesday night, according to ESPN's reporting cited by the New York Post. The Clippers would send Rui Hachimura, Derrick Jones Jr. and Kris Dunn to Denver. The Clippers would also receive Zeke Nnaji, a Cavaliers 2031 first-round pick and another asset.",
+          "key_facts": [
+            "Gordon goes from Denver to the Clippers.",
+            "Hachimura, Jones Jr. and Dunn go to Denver.",
+            "Zeke Nnaji and a Cavaliers 2031 first-round pick are also in the deal."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The trade shows Denver going all in on this season with no exit strategy, while the Clippers gain a valuable asset.",
+              "held_by": "CBS Sports"
+            },
+            {
+              "viewpoint": "The Clippers are selling on the season in a roster reset.",
+              "held_by": "New York Post"
+            }
+          ],
+          "framing_note": "CBS Sports graded the deal and focused on Denver's contention and Nikola Jokic's possible free agency. The New York Post framed it as a Clippers roster reset.",
+          "unknowns": [
+            "Whether the trade has been formally completed is not stated in the excerpts."
+          ],
+          "why_it_matters": "The move changes the makeup of two Western Conference contenders and affects their plans for the rest of the season.",
+          "narration": "The Denver Nuggets have agreed to trade forward Aaron Gordon to the Los Angeles Clippers. Going to Denver are Rui Hachimura, Derrick Jones Junior and Kris Dunn. The Clippers also receive Zeke Nnaji and a Cavaliers first-round pick in twenty thirty-one. CBS Sports says Denver is going all in on this season, with Nikola Jokic's possible free agency looming. The New York Post says the Clippers are selling on their season. The deal reshapes two Western Conference teams.",
+          "key_figure": "2031",
+          "key_figure_label": "year of first-round pick",
+          "location": "Denver and Los Angeles",
+          "photo_query": "basketball arena empty seats",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/17/76b0039a-969d-413c-8581-27caa995cb2e/thumbnail/1200x675/97088d0d888d08644b5c12ab472a1827/aaron-gordon-getty.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/nbabclncnncc.jpg?quality=75&strip=all&1797460937&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/16/sports/clippers-nuggets-blockbuster-trade-rui-hachimura-aaron-gordon/",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/8sp43nAc6JqU_rlKEzx9Mlr2w_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/17/76b0039a-969d-413c-8581-27caa995cb2e/thumbnail/1200x675/97088d0d888d08644b5c12ab472a1827/aaron-gordon-getty.png",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
+              "url": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
+              "published": "2026-12-17T05:25:31+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Clippers trade former Laker to Nuggets in blockbuster deal for Aaron Gordon, picks in roster reset",
+              "url": "https://nypost.com/2026/12/16/sports/clippers-nuggets-blockbuster-trade-rui-hachimura-aaron-gordon/",
+              "published": "2026-12-17T03:42:35+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA season live updates: Dončić’s record night as Lakers win, Nuggets trade Aaron Gordon to Clippers, expansion moves closer",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+              "published": "2026-12-17T11:01:32+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Paris Saint-Germain beat Mamelodi Sundowns to retain Intercontinental Cup",
+          "summary": "Paris Saint-Germain beat South Africa's Mamelodi Sundowns 2-0 on Wednesday to win the FIFA Intercontinental Cup for a second successive year. France 24's preview noted that no African club has ever won the competition.",
+          "key_facts": [
+            "PSG won 2-0.",
+            "It is their second successive Intercontinental Cup.",
+            "No African club has won the competition."
+          ],
+          "perspectives": [],
+          "framing_note": "Only France 24 Sport covered it in the supplied articles, with a preview stressing the Sundowns' underdog bid and a report on PSG's win.",
+          "unknowns": [],
+          "why_it_matters": "The result extends PSG's run of trophies and leaves African clubs still without a title in the competition.",
+          "narration": "Paris Saint-Germain have kept the FIFA Intercontinental Cup. They beat South Africa's Mamelodi Sundowns two nil on Wednesday. It is their second successive title in the competition. Before the match, France 24 noted that no African club has ever won it. The Sundowns had hoped to change that. The result leaves that record unchanged.",
+          "key_figure": "2-0",
+          "key_figure_label": "PSG win over Sundowns",
+          "location": "Global",
+          "photo_query": "football trophy stadium lights",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/493fee70-f97b-11f1-b40e-216aed18483f/w:1280/p:16x9/a1cc2312981833df3d4a40de3c7d22ea1e7a285a.jpg",
+              "credit": "France 24 Sport",
+              "article_url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/493fee70-f97b-11f1-b40e-216aed18483f/w:1280/p:16x9/a1cc2312981833df3d4a40de3c7d22ea1e7a285a.jpg",
+            "credit": "France 24 Sport",
+            "article_url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "PSG see off Sundowns to retain Intercontinental Cup",
+              "url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
+              "published": "2026-12-16T18:05:33+00:00"
+            },
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "PSG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
+              "url": "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
+              "published": "2026-12-16T07:12:28+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "New Zealand 50s lead early, then Starc strikes on day one in Adelaide",
+          "summary": "New Zealand made a confident start on the first day of the second Test against Australia in Adelaide. Tom Latham and Devon Conway scored half-centuries. Mitchell Starc then took wickets in consecutive overs in the evening session to bring Australia back into the contest.",
+          "key_facts": [
+            "The second Test is in Adelaide.",
+            "Latham and Conway each scored half-centuries.",
+            "Starc took wickets in consecutive overs."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage in the supplied excerpts is limited to BBC Sport's scorecard and Sky Sports' report, with a consistent account.",
+          "unknowns": [
+            "The final first-day score is not given in the excerpts."
+          ],
+          "why_it_matters": "The opening day sets the tone for a Test series between two leading cricket nations.",
+          "narration": "The second Test between Australia and New Zealand began in Adelaide. New Zealand started well. Tom Latham and Devon Conway both scored half-centuries. Then Mitchell Starc struck. He took wickets in consecutive overs in the evening session and pulled some momentum back for Australia. Sky Sports reported that New Zealand had been in control until then. The match continues.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Adelaide",
+          "photo_query": "cricket stadium day game",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-australia-bowler_7435117.jpg?20261217063130&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-australia-bowler_7435117.jpg?20261217063130&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "New Zealand in control until Starc strikes for Australia",
+              "url": "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide",
+              "published": "2026-12-17T09:30:00+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australia v New Zealand - second Test scorecard",
+              "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T00:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Pakistan Super League signs foreign players as it rivals the IPL",
+          "summary": "The Pakistan Super League's chief executive told BBC Sport that its big-money signings are sustainable and part of a plan to become the biggest league in the world. DW reported that the league is luring top foreign T20 players away from the Indian Premier League, long the preferred destination.",
+          "key_facts": [
+            "The PSL chief executive spoke to BBC Sport.",
+            "He said the signings are sustainable.",
+            "DW says the PSL is attracting foreign talent from the IPL."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The big-money signings are sustainable and part of a plan to build the world's biggest league.",
+              "held_by": "Pakistan Super League chief executive"
+            }
+          ],
+          "framing_note": "BBC Sport framed it as a question about what is happening at the PSL and gave the league's view. DW framed it as players being poached from the IPL.",
+          "unknowns": [
+            "Financial details of the signings are not given in the excerpts.",
+            "The IPL's response is not covered."
+          ],
+          "why_it_matters": "A shift in where leading players choose to play could change the finances and balance of global T20 cricket.",
+          "narration": "The Pakistan Super League says it is aiming high. Its chief executive told BBC Sport that big-money signings are sustainable. He said they are part of a plan to build the biggest league in the world. DW reports that the league is now luring top foreign Twenty20 players away from the Indian Premier League, which long had first pick. The excerpts give no financial details. No response from the Indian league is included.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Pakistan",
+          "photo_query": "cricket ball and bat",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/502e/live/cdd77200-f973-11f1-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80240071_6.jpg",
+              "credit": "DW Sports",
+              "article_url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-sports-1027-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/502e/live/cdd77200-f973-11f1-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T08:47:00+00:00"
+            },
+            {
+              "name": "DW Sports",
+              "lean": "center",
+              "region": "EU",
+              "title": "Cricket: Why IPL players are being poached by Pakistan",
+              "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-sports-1027-rdf",
+              "published": "2026-12-16T14:03:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-nd29xy0y8-1797487607750.jpg?quality=75&strip=all&1797469637&w=1200",
+        "credit": "New York Post Sports",
+        "article_url": "https://nypost.com/2026/12/17/sports/lakers-survive-blowing-20-point-lead-in-win-over-timberwolves/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "Central bank decisions in Europe, a record year for dealmaking and a court order over Iranian assets drew attention as stock futures pointed higher after a tech rebound. A new export-chip dispute and a senate vote on Chinese vehicles also featured in the day's coverage.",
+      "intro_narration": "In Markets: the Bank of England and ECB are expected to raise rates, global dealmaking nears a record, a court orders Clearstream to surrender Iranian assets, and the Senate votes on Chinese cars.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Bank of England and ECB expected to raise rates on Thursday",
+          "summary": "Markets expect quarter-point rate rises from the Bank of England and the European Central Bank on Thursday, according to CNBC. That would take their key rates to 4.25% and 2.75%. European indexes had fallen heavily over the week on interest-rate-hike expectations and AI-trade fears, WSJ reported, and bond yields rose ahead of the decisions.",
+          "key_facts": [
+            "Quarter-point hikes are expected from both banks on Thursday",
+            "Expected rates: 4.25% for the Bank of England, 2.75% for the ECB",
+            "US Treasury and European government bond yields rose on Thursday morning",
+            "European indexes opened higher after heavy weekly losses"
+          ],
+          "perspectives": [],
+          "framing_note": "CNBC frames the decisions as European banks following the Fed, while WSJ concentrates on market reaction in bonds and equities. NYT separately notes Christine Lagarde is preparing to leave the ECB.",
+          "unknowns": [
+            "The actual decisions had not been announced in the supplied articles"
+          ],
+          "why_it_matters": "Higher policy rates can raise borrowing costs for households and businesses and affect bond and stock prices.",
+          "narration": "Europe's two biggest central banks decide on interest rates on Thursday. Markets expect the Bank of England and the European Central Bank to each raise rates by a quarter point. That would take them to four point two five percent and two point seven five percent. CNBC says they are following the Federal Reserve. Bond yields rose in the United States and Europe ahead of the decisions, while European stocks opened higher after a week of heavy losses. Higher rates can raise borrowing costs for households and companies.",
+          "key_figure": "4.25%",
+          "key_figure_label": "expected Bank of England rate",
+          "location": "Europe",
+          "photo_query": "central bank building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-59413584?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108243682-17660765522025-12-18t164547z_2096923420_rc23jiae5pf5_rtrmadp_0_britain-boe.jpeg?v=1766076616&w=1920&h=1080",
+              "credit": "CNBC Economy",
+              "article_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-59413584?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CNBC Economy",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+              "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+              "published": "2026-12-17T00:01:01+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+              "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+              "published": "2026-12-17T09:46:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "European Indexes Open Higher on Tech Rebound",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
+              "published": "2026-12-17T08:45:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Global dealmaking reaches $5.6 trillion in 2026, driven by AI megadeals",
+          "summary": "Global mergers and acquisitions value reached $5.61 trillion in 2026, its second-highest level on record, WSJ reported. Large AI and technology deals lifted the total even as the number of transactions declined.",
+          "key_facts": [
+            "Deal value was $5.61 trillion in 2026",
+            "It is the second-highest level on record",
+            "The number of transactions fell"
+          ],
+          "perspectives": [],
+          "framing_note": "Only WSJ reported this in the supplied articles, so no comparison of coverage is possible.",
+          "unknowns": [],
+          "why_it_matters": "Concentration of value in a few megadeals shows where capital is flowing, while fewer transactions point to weaker activity among smaller companies.",
+          "narration": "Global dealmaking has surged this year. The Wall Street Journal reports that merger and acquisition value reached five point six one trillion dollars in 2026. That is the second-highest total on record. The increase was driven by a wave of artificial intelligence and technology megadeals. At the same time, the number of transactions fell. So the total was lifted by a smaller number of very large deals. The figures show where corporate money is concentrated, and where it is not.",
+          "key_figure": "$5.61tn",
+          "key_figure_label": "global M&A value, 2026",
+          "location": "Global",
+          "photo_query": "business handshake office skyline",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-86965187?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-86965187?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+              "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=rss_markets_main",
+              "published": "2026-12-17T10:05:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Court orders Clearstream to surrender $1.98 billion in Iranian assets",
+          "summary": "A US district court in New York ruled that Deutsche Boerse's Clearstream must move $1.98 billion in Iranian assets, plus accrued interest, to a US settlement fund. The money is to pay judgment creditors, WSJ reported.",
+          "key_facts": [
+            "Amount is $1.98 billion plus accrued interest",
+            "Ruling came from a US district court in New York",
+            "Funds go to a settlement fund for judgment creditors"
+          ],
+          "perspectives": [],
+          "framing_note": "Only WSJ covered the ruling in the supplied articles; it gives no response from Clearstream or Iran.",
+          "unknowns": [
+            "Whether Clearstream will appeal",
+            "Responses from Clearstream, Deutsche Boerse and Iran"
+          ],
+          "why_it_matters": "The ruling shows how US courts can reach assets held at overseas financial institutions.",
+          "narration": "A United States court has ordered Clearstream, the settlement arm of Deutsche Boerse, to hand over one point nine eight billion dollars in Iranian assets. The district court in New York said the money, along with accrued interest, must go into a United States settlement fund. That fund will pay judgment creditors. The Wall Street Journal did not include responses from Clearstream or Iran. It is not yet clear whether the ruling will be appealed. The case shows how American courts can reach assets held abroad.",
+          "key_figure": "$1.98bn",
+          "key_figure_label": "Iranian assets ordered surrendered",
+          "location": "New York",
+          "photo_query": "financial district building New York",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-71273063?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-71273063?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
+              "url": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
+              "published": "2026-12-17T08:35:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Senate passes bill banning Chinese connected vehicles through at least 2042",
+          "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries, CNBC reported. The measure bans Chinese automakers in the US through at least 2042.",
+          "key_facts": [
+            "Senate passed the bill",
+            "It covers connected vehicles and related technology tied to foreign adversaries",
+            "The ban runs through at least 2042"
+          ],
+          "perspectives": [],
+          "framing_note": "Only CNBC reported it in the supplied articles, with little detail on supporters' or opponents' arguments.",
+          "unknowns": [
+            "Whether the House will act on the bill",
+            "Whether it will be signed into law"
+          ],
+          "why_it_matters": "It could shape which carmakers and technologies are available to US consumers and the competitive position of domestic manufacturers.",
+          "narration": "The Senate has passed a bill to restrict Chinese automakers in the United States. CNBC reports the measure covers connected vehicles and technology tied to China and other foreign adversaries. The restrictions would last through at least twenty forty-two. The excerpt does not say whether the House will act or when the bill could become law. If enacted, it could affect which carmakers and technologies reach American drivers, and how domestic manufacturers compete.",
+          "key_figure": "2042",
+          "key_figure_label": "ban lasts through at least",
+          "location": "United States",
+          "photo_query": "cars on assembly line",
+          "images": [
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
+            "credit": "CNBC",
+            "article_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+              "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+              "published": "2026-12-17T00:52:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Nvidia faces scrutiny over chips reaching China and Huang disclosures",
+          "summary": "BBC reported senators are expected to question Commerce Secretary Howard Lutnick on when his department learned Nvidia chips were reaching China. BBC also reported Chief Executive Jensen Huang admitted more encounters to members of Congress, weeks after being reinstated. Separately, WSJ said Beijing reported that Trump told President Xi he was willing to export more chips to China.",
+          "key_facts": [
+            "Senators are expected to press Lutnick on when the department knew of chips reaching China",
+            "BBC says Huang was reinstated as CEO weeks ago",
+            "Beijing said Trump told Xi he was willing to export more chips to China",
+            "MarketWatch reported a New York attorney general investigation"
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and MarketWatch emphasize the personal scandal and investor risk; NYT focuses on weak enforcement of chip export rules; WSJ links chips to the market rebound. The export claim is attributed to Beijing.",
+          "unknowns": [
+            "Whether Trump's reported willingness to export more chips is confirmed by the US",
+            "Outcome of the New York investigation"
+          ],
+          "why_it_matters": "Chip export policy and Nvidia's governance affect a major part of the stock market and US-China trade.",
+          "narration": "Nvidia is under pressure on several fronts. The BBC reports senators are expected to ask Commerce Secretary Howard Lutnick when his department learned that advanced chips were reaching China. The BBC also reports chief executive Jensen Huang made further admissions to Congress. MarketWatch cites a New York attorney general investigation. Meanwhile Beijing says President Trump told President Xi he was willing to export more chips. That claim is not confirmed in these reports. The outcome matters for chip markets and trade.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-63949548?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-67150469?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T00:18:13+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T02:23:09+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+              "published": "2026-12-16T22:46:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stock Futures Rise, Putting Major Indexes Back on Course for 2026 Gains",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?mod=rss_markets_main",
+              "published": "2026-12-17T09:41:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+              "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+              "published": "2026-12-17T10:03:23+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-59413584?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "The Philippine Senate convicted Vice President Sara Duterte in an impeachment trial, while the EU and India signed a major trade pact and Cuba announced a prisoner release amid US pressure. Elsewhere, Ebola response problems in Congo and a Haiti gang offensive drew concern.",
+      "intro_narration": "In world news: the Philippine Senate convicts its vice president, the EU and India sign a trade deal, Cuba announces prisoner releases, Ebola nears Kinshasa, and civilians flee Haiti's gang offensive.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+          "summary": "The Philippine Senate voted to convict Vice President Sara Duterte on a charge of amassing unexplained wealth. NYT reports she is likely to be ousted, and Al Jazeera says the conviction bars her from running for president in 2028, when she was seen as a frontrunner. Al Jazeera's reports give differing vote counts.",
+          "key_facts": [
+            "The Senate voted to convict Vice President Sara Duterte.",
+            "The charge concerned unexplained wealth, according to NYT.",
+            "Al Jazeera says the conviction bars her from the 2028 presidential race.",
+            "Al Jazeera reports of the tally differ: 14 of 20 senators in one, 15 of 20 in another."
+          ],
+          "perspectives": [],
+          "framing_note": "NYT stresses her powerful political family and likely removal; Al Jazeera focuses on the vote count and the effect on the 2028 race, and its own reports differ on the tally. No excerpt includes Duterte's response.",
+          "unknowns": [
+            "The exact vote tally, which differs between reports",
+            "Whether and how Duterte will respond or challenge the outcome"
+          ],
+          "why_it_matters": "The outcome removes a leading figure from the 2028 presidential contest and reshapes Philippine politics.",
+          "narration": "The Philippine Senate has convicted Vice President Sara Duterte in an impeachment trial. The charge was amassing unexplained wealth. The New York Times says she is likely to be removed from office. Al Jazeera reports the conviction bars her from running for president in 2028, when she was seen as a frontrunner. Reports differ on the exact vote count, with fourteen or fifteen of twenty senators cited. The ruling reshapes the race for the country's top job. The excerpts did not include a response from Duterte.",
+          "key_figure": "14 of 20",
+          "key_figure_label": "senators backing conviction, per one report",
+          "location": "Manila",
+          "photo_query": "Philippine Senate building exterior",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797502841.jpg?resize=1920%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+            "credit": "NYT World",
+            "article_url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+              "published": "2026-12-17T09:59:35+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+              "published": "2026-12-17T10:20:52+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Philippines votes to impeach Vice President Sara Duterte",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+              "published": "2026-12-17T09:35:43+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+              "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+              "published": "2026-12-17T09:04:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "EU and India sign trade agreement after two decades of talks",
+          "summary": "The European Union and India signed a trade agreement they have called the 'mother of all deals'. WSJ says it would lower or scrap tariffs on most products traded between the two, but still needs consent from the European Parliament. France 24 says both sides are seeking to reduce dependence on the US and China.",
+          "key_facts": [
+            "The deal was signed on Wednesday.",
+            "It has been two decades in the making, per France 24.",
+            "It still needs European Parliament consent, per WSJ.",
+            "It covers electrical equipment, autos, textiles and agrifood, per France 24."
+          ],
+          "perspectives": [],
+          "framing_note": "WSJ emphasizes tariff cuts and the approval step; France 24 stresses the geopolitical motive of reducing reliance on the US and China.",
+          "unknowns": [
+            "Whether the European Parliament will consent",
+            "When tariff cuts would take effect"
+          ],
+          "why_it_matters": "It could lower trade costs between two of the world's largest markets and shift supply chains.",
+          "narration": "The European Union and India have signed a trade agreement that both sides call the mother of all deals. It has taken two decades to negotiate. The Wall Street Journal reports it would lower or scrap tariffs on the vast majority of products shipped between the two regions. France 24 says it covers sectors such as autos, textiles, electrical equipment and food. It still needs consent from the European Parliament. Both sides want to reduce their dependence on the United States and China.",
+          "key_figure": "20 years",
+          "key_figure_label": "time spent negotiating",
+          "location": "India and EU",
+          "photo_query": "container ship port cranes",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-63656216?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/deb98bd6-f99a-11f1-82c3-b345180e84f4/w:1280/p:16x9/capture-1e1ded3b.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-63656216?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "EU, India Sign ‘Mother of All Deals’ to Boost Trade",
+              "url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
+              "published": "2026-12-16T17:29:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "EU, India sign 'mother of all trade deals'",
+              "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+              "published": "2026-12-16T21:56:57+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Cuba says it will release more than 700 prisoners as US pressure grows",
+          "summary": "Cuba said it is releasing more than 700 prisoners ahead of Christmas, including some political detainees. BBC reports that opposition media had confirmed only a handful of releases so far. NPR links the move to rising US pressure and speculation about possible military action, while DW reports the US allegedly pressed Cuban leaders to go into exile.",
+          "key_facts": [
+            "Cuba announced the release of more than 700 prisoners.",
+            "The announcement came ahead of Christmas.",
+            "Opposition media confirmed only a handful of releases so far, per BBC.",
+            "The US has increased pressure on Cuba, per NPR."
+          ],
+          "perspectives": [],
+          "framing_note": "NPR frames the release as a diplomatic overture under US pressure; BBC highlights that few releases are verified; DW raises the question of US military intervention.",
+          "unknowns": [
+            "How many prisoners have actually been freed",
+            "Whether the US allegedly pressed Cuban leaders to go into exile or face military action, which is not confirmed"
+          ],
+          "why_it_matters": "The standoff could affect Cuba's political prisoners and regional stability.",
+          "narration": "Cuba says it is releasing more than seven hundred prisoners ahead of Christmas, including some political detainees. The BBC reports that opposition media have confirmed only a handful of releases so far. NPR describes the move as a diplomatic overture as United States pressure grows and speculation rises about possible military action. DW reports the US allegedly pressed Cuban leaders to go into exile. Those allegations are not confirmed. The outcome matters for prisoners and their families, and for regional stability.",
+          "key_figure": "700+",
+          "key_figure_label": "prisoners Cuba says it will free",
+          "location": "Cuba",
+          "photo_query": "Havana street old cars",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80227008_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081561",
+              "credit": "NPR World",
+              "article_url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+              "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T17:45:34+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+              "published": "2026-12-17T09:21:11+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+              "published": "2026-12-16T23:35:16+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Could US President Trump push for military intervention in Cuba?",
+              "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-16T17:22:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Ebola outbreak response falters in Congo as virus moves toward Kinshasa",
+          "summary": "NYT reports health officials are racing to stop Ebola travelling down the Congo River to Kinshasa, a city of about 17 million, but efforts are faltering. In the town of Bafwasende the response effectively collapsed after a nurse was killed and a new treatment center was firebombed, per NYT. Aid workers and medical staff have left and suspected patients are being turned away.",
+          "key_facts": [
+            "Kinshasa has about 17 million people.",
+            "In Bafwasende a nurse was killed and a treatment center firebombed.",
+            "Aid and medical staff have left the town.",
+            "Suspected patients are being turned away."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, so no comparison is possible.",
+          "unknowns": [
+            "Number of cases so far",
+            "Whether the virus has reached Kinshasa"
+          ],
+          "why_it_matters": "Spread to a megacity would be far harder to contain and could affect millions of people.",
+          "narration": "Health officials in Congo are racing to stop an Ebola outbreak from travelling down the Congo River to Kinshasa, a city of about seventeen million people. The New York Times reports those efforts are faltering. In the town of Bafwasende, the response effectively collapsed after a nurse was killed and a new treatment center was firebombed. Aid workers and medical staff have left, and suspected patients are being turned away. Officials warn the outbreak could spread toward the capital.",
+          "key_figure": "17 million",
+          "key_figure_label": "people in Kinshasa",
+          "location": "Congo",
+          "photo_query": "Congo River boats",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
+            "credit": "NYT World",
+            "article_url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+              "published": "2026-12-17T10:03:49+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How the Ebola Response Collapsed in This Congolese Town",
+              "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
+              "published": "2026-12-17T10:10:42+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Thousands flee Haiti's Carrefour as anti-gang offensive struggles",
+          "summary": "NYT reports a large anti-gang offensive in Carrefour has failed to protect its half million civilians, and thousands are fleeing by sea. A separate NYT piece says El Salvador's troops are fighting gangs in Haiti, and that the offensive has driven at least 16,000 people from their homes. It has made El Salvador's president a hero for some.",
+          "key_facts": [
+            "Carrefour has about half a million civilians.",
+            "At least 16,000 people have been displaced, per NYT.",
+            "Many are fleeing by sea at risk to their lives.",
+            "El Salvador's troops are involved in the offensive."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The offensive against gangs is a hero's effort to restore order.",
+              "held_by": "Supporters of El Salvador's president, per NYT"
+            },
+            {
+              "viewpoint": "The offensive has failed to protect civilians and displaced thousands.",
+              "held_by": "Critics and displaced residents, per NYT"
+            }
+          ],
+          "framing_note": "Only the New York Times covered this in the supplied articles; it stresses civilian harm alongside the offensive's popularity with some.",
+          "unknowns": [
+            "Whether the offensive can retake territory",
+            "Final number of people displaced"
+          ],
+          "why_it_matters": "Mass displacement deepens Haiti's humanitarian crisis and could push more people to flee by sea.",
+          "narration": "In Haiti, a large offensive against gangs in the city of Carrefour has failed to protect its half million civilians, according to the New York Times. Many are risking their lives to flee by sea. The Times reports the operation, involving troops from El Salvador, has driven at least sixteen thousand people from their homes. Some see El Salvador's president as a hero for the effort. Others point to the harm to civilians. The displacement deepens Haiti's humanitarian crisis.",
+          "key_figure": "16,000",
+          "key_figure_label": "people driven from homes",
+          "location": "Carrefour, Haiti",
+          "photo_query": "fishing boats crowded sea",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+            "credit": "NYT World",
+            "article_url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+              "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+              "published": "2026-12-16T20:51:08+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+              "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+              "published": "2026-12-16T19:04:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "Israel's new prime minister Eisenkot condemns attacks on Arabs at Jerusalem protests",
+          "summary": "NYT reports that Prime Minister Gadi Eisenkot blamed Tuesday's violence in Jerusalem during anti-government protests on 'poisonous incitement'. It says his predecessor Benjamin Netanyahu has spent weeks demonizing Arab-led parties. Fox News reports Eisenkot is due to meet Trump at Mar-a-Lago later this month.",
+          "key_facts": [
+            "Eisenkot is Israel's prime minister.",
+            "Violence against Arabs occurred at protests in Jerusalem on Tuesday.",
+            "Eisenkot cited 'poisonous incitement'.",
+            "He is due to meet Trump later this month, per Fox News."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The violence resulted from incitement against Arab citizens.",
+              "held_by": "Gadi Eisenkot, per NYT"
+            },
+            {
+              "viewpoint": "Netanyahu has demonized Arab-led parties, per NYT's account.",
+              "held_by": "NYT reporting on Netanyahu's campaign"
+            }
+          ],
+          "framing_note": "NYT centers the domestic political conflict; Fox News focuses on the upcoming meeting with Trump. Al Jazeera covers the new ministers' past statements on Gaza.",
+          "unknowns": [
+            "Who carried out the attacks",
+            "Netanyahu's response"
+          ],
+          "why_it_matters": "Domestic tensions in Israel could shape its government's agenda and its talks with Washington.",
+          "narration": "Israel's new prime minister, Gadi Eisenkot, has condemned attacks on Arabs during anti-government protests in Jerusalem on Tuesday. He blamed the violence on poisonous incitement. The New York Times says his predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties. Fox News reports Eisenkot will meet President Trump at Mar-a-Lago later this month. Al Jazeera has examined past remarks by Israel's new ministers on Gaza. The unrest may shape the government's agenda.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Jerusalem",
+          "photo_query": "Jerusalem old city skyline",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/eisenkot-huckabee.png",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1babcb-1796975563.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+            "credit": "NYT World",
+            "article_url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+              "published": "2026-12-17T03:24:27+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+              "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+              "published": "2026-12-16T23:14:34+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+              "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+              "published": "2026-12-17T09:07:21+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+        "credit": "NYT World",
+        "article_url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Regulators in Europe took aim at social media design, with TikTok fined €1.9bn, while hacking incidents, AI use by recruiters and courts, and the UK's record temperatures also drew coverage. Smaller product and research stories included Apple's Vision Pro supply and Chinese AI firms' reaction to chip limits.",
+      "intro_narration": "Today in Tech: TikTok's €1.9 billion fine, US and China talks on chips, Chinese AI firms facing export limits, a wave of cyberattacks in Australia, and the UK's record-warm year.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "TikTok fined €1.9bn and ordered to stop 'addictive features'",
+          "summary": "TikTok has been fined €1.9bn and told to stop what the decision calls addictive features, BBC Technology reported on December 17. The company said it strongly disagreed with the decision and would appeal.",
+          "key_facts": [
+            "The fine is €1.9bn.",
+            "TikTok has been told to stop 'addictive features'.",
+            "TikTok said it strongly disagrees and will appeal."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The decision is wrong and will be challenged on appeal.",
+              "held_by": "TikTok"
+            }
+          ],
+          "framing_note": "Only BBC Technology among the supplied articles covered this, and its excerpt is brief; it gives TikTok's response but little on the regulator's reasoning.",
+          "unknowns": [
+            "Which authority issued the fine is not stated in the excerpt.",
+            "Which features are targeted and the compliance deadline are not given.",
+            "The outcome of the appeal."
+          ],
+          "why_it_matters": "The ruling could change how apps design features such as feeds for users, and shows regulators are willing to impose large penalties on design choices.",
+          "narration": "TikTok has been fined one point nine billion euros and told to stop what the decision describes as addictive features. The BBC reported the penalty on Wednesday. TikTok said it strongly disagrees with the decision and will appeal. The articles supplied do not say which features are affected or when any changes would be required. The case matters because it targets how apps are designed, not only what content they carry, and the appeal could take some time to resolve.",
+          "key_figure": "€1.9bn",
+          "key_figure_label": "TikTok fine",
+          "location": "Europe",
+          "photo_query": "smartphone social media apps",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T11:04:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "China says Trump and Xi agreed to 'cooperate' on chips as Lutnick faces Senate questions",
+          "summary": "China said President Donald Trump and Xi Jinping agreed to cooperate on chips, with Ars Technica reporting the US president offered to export more semiconductors. Commerce Secretary Howard Lutnick is defending his agency's record on export controls ahead of a Senate Banking Committee hearing on Thursday.",
+          "key_facts": [
+            "China's account says the two leaders agreed to cooperate on chips.",
+            "Ars Technica reports Trump offered to export more semiconductors.",
+            "Lutnick faces the Senate Banking Committee on Thursday.",
+            "The Hill says he is defending his agency's enforcement record."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The Commerce Department has enforced chip export controls properly, and criticism is unfounded.",
+              "held_by": "Howard Lutnick, Commerce Secretary"
+            },
+            {
+              "viewpoint": "Senators are asking for scrutiny of how advanced chips reach China.",
+              "held_by": "Senate Banking Committee members, per The Hill"
+            }
+          ],
+          "framing_note": "Ars Technica relays China's account and links it to scrutiny over the Nvidia affair; The Hill centers Lutnick's defiant tone; NYT focuses on Chinese firms' difficulty getting chips.",
+          "unknowns": [
+            "The US has not confirmed China's description of the agreement in the supplied articles.",
+            "Which chips would be covered is unclear."
+          ],
+          "why_it_matters": "Export rules decide which companies can buy advanced AI chips, affecting chipmakers, AI developers and US-China relations.",
+          "narration": "China says President Trump and Xi Jinping agreed to cooperate on chips. Ars Technica reports the US president offered to export more semiconductors. The claim comes from the Chinese side, and the articles do not show a US confirmation. Meanwhile, Commerce Secretary Howard Lutnick is defending his agency's record on export controls before questioning by the Senate Banking Committee on Thursday. Critics want closer scrutiny of how advanced chips reach China. The outcome affects chipmakers, AI developers and relations between the two countries.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "US and China",
+          "photo_query": "semiconductor wafer close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/lutnickhoward_042326gn02_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/lutnickhoward_042326gn02_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+              "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+              "published": "2026-12-16T15:14:56+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Lutnick takes defiant tone as he prepares to face Senate",
+              "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+              "published": "2026-12-16T23:05:55+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+              "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+              "published": "2026-12-17T02:54:58+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Chinese AI companies voice concern over US chip export restrictions",
+          "summary": "The New York Times reports that businesspeople in China's AI industry lament new US restrictions on chip exports. It says domestic chip design and manufacturing are falling short, leaving some firms fearing they will become what one phrase called 'cannon fodder'.",
+          "key_facts": [
+            "New US restrictions limit exports of chips to China.",
+            "NYT says Chinese domestic chip design and manufacture fall short.",
+            "The report draws on Chinese businesspeople."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this angle among the supplied articles; other outlets focus on US politics around chip controls.",
+          "unknowns": [
+            "How many firms are affected and how severely is not stated in the excerpt."
+          ],
+          "why_it_matters": "Limits on chip access can shape the pace of AI development in China and the competitive position of companies on both sides.",
+          "narration": "Chinese AI companies say new US limits on chip exports are hurting them. The New York Times reports that businesspeople in China see their own chip design and manufacturing as falling short of what they need. One phrase used describes a fear of becoming cannon fodder in the technology race. The excerpt does not say how many firms are affected. The restrictions could influence how quickly AI develops in China and how US and Chinese companies compete.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "China",
+          "photo_query": "data center server racks",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
+            "credit": "NYT Technology",
+            "article_url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+              "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+              "published": "2026-12-17T02:54:58+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Australian organisations hit by cyber incidents; Woolworths sites to stay down until next year",
+          "summary": "Woolworths, the Australian retailer, said its hacked websites will be down until next year, BBC Technology reported. Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+          "key_facts": [
+            "Woolworths' hacked websites will be offline until next year.",
+            "Dozens of Australian organisations have faced cyber incidents in recent weeks."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Technology covered this in the supplied articles. The New York Times ran separate pieces on AI-assisted hacking and personal data protection.",
+          "unknowns": [
+            "The cause and scale of the attacks are not stated.",
+            "Whether the incidents are linked is not confirmed.",
+            "What customer data was affected."
+          ],
+          "why_it_matters": "Extended outages at a major retailer can disrupt online shopping during the holiday season and raise questions about data security.",
+          "narration": "Woolworths, one of Australia's biggest retailers, says its hacked websites will stay offline until next year. The BBC reports that dozens of Australian organisations have faced cyber-security incidents in recent weeks. The articles do not say who was behind the attacks, whether they are linked, or what customer data may be affected. The disruption falls in the busy holiday shopping period, and it adds to concern about how well large organisations can protect their systems.",
+          "key_figure": "Dozens",
+          "key_figure_label": "Australian organisations hit",
+          "location": "Australia",
+          "photo_query": "cyber security padlock screen",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+              "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-16T07:42:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Met Office expects 2026 to be UK's warmest year on record",
+          "summary": "The Met Office said 2026 is expected to be the UK's hottest year on record, beating the previous record average annual temperature for the second year running. It said hotter summers, more frequent heatwaves and more record-breaking temperatures should be expected in coming years.",
+          "key_facts": [
+            "2026 is expected to set a UK record for average annual temperature.",
+            "It would be the second year in a row a record is broken.",
+            "The Met Office expects more heatwaves and hotter summers."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Science coverage is consistent across its two reports; no other supplied outlet covered the story.",
+          "unknowns": [
+            "The final figure will depend on the remainder of December."
+          ],
+          "why_it_matters": "Repeated record years inform planning for health, energy demand, farming and infrastructure.",
+          "narration": "The Met Office says 2026 is expected to be the warmest year on record in the United Kingdom. It would beat the record average annual temperature for the second year in a row. The forecaster says people should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years. The final result will depend on the rest of December. The trend matters for planning in health, energy, farming and infrastructure.",
+          "key_figure": "2nd",
+          "key_figure_label": "record year in a row",
+          "location": "UK",
+          "photo_query": "thermometer summer heat sky",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Science",
+              "article_url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Science",
+            "article_url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "2026 will be UK's hottest year on record",
+              "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T07:12:25+00:00"
+            },
+            {
+              "name": "BBC Science",
+              "lean": "center",
+              "region": "UK",
+              "title": "2026 expected to be UK's warmest year on record, Met Office says",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-17T00:51:09+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-6",
+          "headline": "Russian recruiters used US AI and social media tools to lure foreigners to fight in Ukraine",
+          "summary": "Ars Technica reports that US tech firms found Russian recruiters using their AI and social media tools to lure foreigners to fight in Ukraine. The excerpt does not give the number of people recruited or the specific companies.",
+          "key_facts": [
+            "US tech firms identified Russian recruiters using their tools.",
+            "The recruitment targeted foreigners for the war in Ukraine.",
+            "Both AI and social media tools were used."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this in the supplied articles, and the excerpt is brief.",
+          "unknowns": [
+            "How many people were recruited.",
+            "Which companies and tools were involved.",
+            "What action the firms took."
+          ],
+          "why_it_matters": "It shows how widely available AI tools can be used for recruitment in armed conflicts, raising questions about platform enforcement.",
+          "narration": "Ars Technica reports that US technology firms found Russian recruiters using their AI and social media tools to attract foreigners to fight in Ukraine. The excerpt does not say how many people were recruited or which companies were involved. The finding raises questions about how platforms detect and stop misuse of their tools in wartime. Details on any action taken by the firms were not included in the supplied reporting.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Russia and Ukraine",
+          "photo_query": "laptop social media recruitment",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+              "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+              "published": "2026-12-16T18:47:34+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+        "credit": "BBC Technology",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 595,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
