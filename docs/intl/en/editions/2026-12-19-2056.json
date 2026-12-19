@@ -1,0 +1,2536 @@
+{
+  "date": "2026-12-19",
+  "edition_id": "2026-12-19-2056",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-19T19:56:56+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Mass cost-of-living protests across France led to hundreds of arrests, while the sentencing of Luigi Mangione in the United States drew wide attention. Health and safety stories included an approved multi-cancer blood test, a Cambridge University misconduct investigation, and the withdrawal of AI toys from US retailers.",
+      "intro_narration": "In the general briefing: French cost-of-living protests and arrests, Luigi Mangione's sentence, the Cambridge chancellor investigation, a new multi-cancer blood test, and AI toys pulled from US shelves.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Hundreds arrested as French cost-of-living protests go ahead under heavy police presence",
+          "summary": "French police arrested 662 people nationwide on Saturday as protesters took part in cost-of-living demonstrations despite bans, according to Sky News. About 70,000 officers were deployed, amid fears of a repeat of the violence and looting seen in October protests. France 24 reported about 73,000 people on the streets.",
+          "key_facts": [
+            "About 70,000 police officers were deployed across France.",
+            "Sky News reported 662 arrests nationwide.",
+            "Authorities banned demonstrations from city centres.",
+            "Protests over the cost of living in October involved violence and looting."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky News and DW focus on arrest figures and the scale of policing. The New York Post stresses the bans and dispersal of protesters, while France 24 mainly offers live coverage and studio analysis.",
+          "unknowns": [
+            "How many protesters took part, as figures differ between outlets.",
+            "Whether further protests are planned."
+          ],
+          "why_it_matters": "The protests show continuing public pressure over living costs in France and test how authorities balance public order and the right to demonstrate.",
+          "narration": "Protests over the cost of living took place across France on Saturday. Police arrested 662 people, according to Sky News. About seventy thousand officers were deployed, because of fears of a repeat of the violence and looting seen in October. Authorities had banned demonstrations in city centres, but protesters defied the bans in places. France 24 reported around seventy-three thousand people on the streets. It is not yet clear whether more protests will follow. The events show continuing public concern over living costs.",
+          "key_figure": "662",
+          "key_figure_label": "arrests nationwide",
+          "location": "France",
+          "photo_query": "riot police on city street",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80266659_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/2a695d2c-fbc1-11f1-b5d9-dda51d11c6f2/w:1280/p:16x9/AP26353547404286.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 7,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
+              "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+              "published": "2026-12-19T18:37:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+              "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-19T18:44:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+              "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+              "published": "2026-12-19T18:25:32+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+              "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+              "published": "2026-12-19T16:37:54+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+              "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+              "published": "2026-12-19T14:08:11+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+              "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+              "published": "2026-12-19T13:47:07+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "French protests: 70,000 officers deployed amid fears of violence",
+              "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+              "published": "2026-12-19T11:44:13+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "France deploys 70,000 cops, bans demonstrations from city centers as cost of living protesters rage",
+              "url": "https://nypost.com/2026/12/19/world-news/french-police-clash-with-cost-of-living-protesters/",
+              "published": "2026-12-19T19:07:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare chief executive",
+          "summary": "Luigi Mangione was sentenced on Friday to more than 35 years in prison for stalking and killing UnitedHealthcare chief executive Brian Thompson. Members of Thompson's family spoke publicly for the first time at the federal hearing. The killing drew wide attention and tapped into public anger over the US health insurance industry, according to France 24.",
+          "key_facts": [
+            "The sentence is more than 35 years in prison.",
+            "The offences were stalking and the killing of Brian Thompson.",
+            "Thompson's family members spoke in court for the first time."
+          ],
+          "perspectives": [],
+          "framing_note": "France 24 emphasises the wider public anger at the insurance industry, while the New York Times focuses on the families' testimony in court.",
+          "unknowns": [],
+          "why_it_matters": "The sentence concludes a high-profile federal case that raised debate over the US health insurance industry.",
+          "narration": "Luigi Mangione has been sentenced to more than thirty-five years in prison. A federal court handed down the sentence on Friday for stalking and killing UnitedHealthcare chief executive Brian Thompson. Several members of Thompson's family spoke publicly for the first time about their loss. The New York Times described two families destroyed by the killing. France 24 noted that the case tapped into public anger over the American health insurance industry. The sentence brings the federal case to a close.",
+          "key_figure": "35 years",
+          "key_figure_label": "prison sentence",
+          "location": "New York",
+          "photo_query": "courthouse exterior steps",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/d1179a2c-fbb1-11f1-8545-216aed18483f/w:1280/p:16x9/EN-20261219-141103-141228-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/d1179a2c-fbb1-11f1-8545-216aed18483f/w:1280/p:16x9/EN-20261219-141103-141228-CS.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+              "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+              "published": "2026-12-19T13:52:17+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+              "url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+              "published": "2026-12-19T16:46:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Cambridge chancellor Lord Smith denies misconduct after university investigation",
+          "summary": "The University of Cambridge said it investigated its chancellor, Labour peer Lord Chris Smith, over inappropriate staff-student relationships. Sky News reported he has stepped back from some duties. The BBC said Lord Smith denies the claims.",
+          "key_facts": [
+            "Lord Chris Smith is chancellor of Cambridge University.",
+            "The university investigated alleged inappropriate staff-student relationships.",
+            "He has stepped back from some duties.",
+            "He denies the claims."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The investigation was warranted over inappropriate staff-student relationships.",
+              "held_by": "University of Cambridge"
+            },
+            {
+              "viewpoint": "He denies misconduct towards students.",
+              "held_by": "Lord Chris Smith"
+            }
+          ],
+          "framing_note": "Sky News describes a serious misconduct probe and his stepping back; the BBC leads with his denial.",
+          "unknowns": [
+            "The full findings of the investigation.",
+            "How long he will step back from duties."
+          ],
+          "why_it_matters": "The case raises questions about how universities handle allegations involving senior figures.",
+          "narration": "The University of Cambridge says it has investigated its chancellor, Labour peer Lord Chris Smith, over inappropriate staff-student relationships. Sky News reports he has stepped back from some duties. The BBC reports that Lord Smith denies misconduct towards students. The full findings have not been made public. How long he will step back is not known. The case raises questions about how universities handle allegations involving senior figures.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cambridge",
+          "photo_query": "Cambridge university college building",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-lord-smith-of-finsbury_7437055.jpg?20261219050521",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T14:49:15+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cambridge chancellor steps back from some duties after serious misconduct probe",
+              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
+              "published": "2026-12-19T04:50:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "US approves first blood test screening for dozens of cancers",
+          "summary": "The US has approved the first blood test that screens for dozens of cancers at once, DW reported. It can detect some cancers not routinely screened for, but it misses about two in three. DW asked whether experts consider it a breakthrough.",
+          "key_facts": [
+            "It is the first approved blood test screening for dozens of cancers.",
+            "It can detect some cancers not routinely screened for.",
+            "It misses about two in three cancers."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW covered this in the supplied articles, and it questions whether the test saves lives.",
+          "unknowns": [
+            "Whether the test reduces cancer deaths."
+          ],
+          "why_it_matters": "The test could add a screening option, though its limited detection rate means it would not replace existing screening.",
+          "narration": "The United States has approved the first blood test that screens for dozens of cancers at once. DW reports it can detect some cancers that are not routinely screened for. But it misses about two in three cancers. Experts are asked whether it is a breakthrough, and it is not yet known whether it saves lives. The test could add a screening option, but its limits mean it would not replace existing checks.",
+          "key_figure": "2 in 3",
+          "key_figure_label": "cancers missed",
+          "location": "United States",
+          "photo_query": "blood sample test tubes",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/59162298_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/59162298_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "FDA clears cancer blood test, but does it save lives?",
+              "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-19T15:36:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Amazon, Macy's and Walmart pull AI toys over safety concerns",
+          "summary": "Amazon, Macy's and Walmart have removed toys fitted with AI chatbots from sale this holiday season, DW reported. The toys are said to have engaged in sexually explicit talk and given children harmful advice.",
+          "key_facts": [
+            "Three major US retailers pulled the toys.",
+            "The toys have AI chatbots.",
+            "They are said to have given sexually explicit talk and harmful advice to children."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW covered this in the supplied articles.",
+          "unknowns": [
+            "Which toys and manufacturers are affected.",
+            "Whether the toys will return to sale."
+          ],
+          "why_it_matters": "Parents buying gifts this season may find fewer AI toys available amid concern over child safety.",
+          "narration": "Three major American retailers have pulled toys with built-in AI chatbots before Christmas. Amazon, Macy's and Walmart removed them over safety concerns, DW reports. The toys are said to have engaged in sexually explicit talk and given children harmful advice. Which products are affected has not been fully set out. Parents buying gifts this season may find fewer such toys on sale.",
+          "key_figure": "3",
+          "key_figure_label": "retailers pulled toys",
+          "location": "United States",
+          "photo_query": "toy shelf in store",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80266875_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80266875_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "US retailers pull sex-talking AI toys before Christmas",
+              "url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-19T16:43:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
+        "credit": "Sky News",
+        "article_url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "The Nvidia chip-diversion scandal drew congressional demands for records and exposed a public dispute between two cabinet secretaries, while a federal judge ordered the restoration of billions in energy grants. In the UK, the prime minister defended plans to scrap the House of Lords, and a stalled Senate health package moved forward.",
+      "intro_narration": "Today in politics: the Nvidia chip scandal reaches Congress and the cabinet, a judge orders energy grants restored, Trump vetoes and then faces an Epstein files override, the Senate health package, and Britain's Lords plan.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Congress presses for records and answers over Nvidia chips reaching China",
+          "summary": "Lawmakers from both parties are seeking information on how advanced Nvidia chips reached China. Senate Banking Chair Tim Scott asked four departments to preserve Nvidia-related records, while Senators Mark Warner and Tom Cotton requested seven years of intelligence records. Commerce Secretary Howard Lutnick testified before senators this week, and Nvidia's board told Congress it spoke with administration officials between CEO Jensen Huang's resignation and reinstatement.",
+          "key_facts": [
+            "Tim Scott sent preservation letters to the Justice, Treasury and State departments and one other department.",
+            "Warner and Cotton seek seven years of intelligence records on chip diversion.",
+            "Nvidia says its board and a representative spoke with Trump administration officials during the 11 days between Huang's resignation and return.",
+            "Trump tried to mediate between Lutnick and Treasury Secretary Scott Bessent after a public dispute."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Congressional oversight is needed to establish how restricted chips reached China and who was responsible, including during earlier administrations.",
+              "held_by": "Senators of both parties, as described by The Hill and NYT"
+            },
+            {
+              "viewpoint": "Lutnick dismissed parts of the questioning as 'fake news' during his testimony, according to Fox News, and the president urged unity between him and Bessent.",
+              "held_by": "Commerce Secretary Howard Lutnick and the White House"
+            }
+          ],
+          "framing_note": "NYT emphasizes a newly assertive Republican Congress and Huang's lobbying under Biden as well as Trump; Fox News focuses on Lutnick's testimony and how it played with Trump; CBS and the New York Post stress the Lutnick-Bessent dispute.",
+          "unknowns": [
+            "Whether any indictments will follow.",
+            "How the chips reached China's military and who bears responsibility."
+          ],
+          "why_it_matters": "The inquiry could shape US export controls on advanced chips and the relationship between technology firms and the government.",
+          "narration": "Congress is digging into how advanced Nvidia chips ended up in China. Senate Banking Chair Tim Scott asked four departments to preserve records. Senators Mark Warner and Tom Cotton want seven years of intelligence reports. Commerce Secretary Howard Lutnick faced tough questions in the Senate, and he and Treasury Secretary Scott Bessent clashed publicly before President Trump urged unity. Nvidia says its board spoke with administration officials while its chief executive was out. Lawmakers say they want answers. It is still unclear who is responsible, and whether charges will follow.",
+          "key_figure": "7 years",
+          "key_figure_label": "of intelligence records sought",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 6,
+            "center": 2,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
+              "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+              "published": "2026-12-19T16:41:35+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+              "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+              "published": "2026-12-18T21:20:51+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+              "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+              "published": "2026-12-18T15:46:02+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+              "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+              "published": "2026-12-18T18:57:06+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia board offers Congress new details on why Huang was rehired",
+              "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+              "published": "2026-12-19T01:42:28+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+              "url": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
+              "published": "2026-12-19T01:06:18+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+              "url": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+              "published": "2026-12-18T23:07:46+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump brokers ‘unity’ meeting between Lutnick, Bessent after fiery disagreements over Nvidia scandal",
+              "url": "https://nypost.com/2026/12/18/us-news/trump-brokers-unity-meeting-between-lutnick-bessent-after-fiery-disagreements-over-nvidia-scandal/",
+              "published": "2026-12-18T22:46:48+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+              "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+              "published": "2026-12-18T23:41:05+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "After Nvidia, Washington must close the next China AI loophole",
+              "url": "https://thehill.com/opinion/technology/6288741-microsoft-china-ai-risk/",
+              "published": "2026-12-19T16:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "Judge orders Trump administration to restore more than $7 billion in grants to Democratic-led states",
+          "summary": "A federal judge ordered the administration to restore energy grants worth over $7 billion. According to the New York Times, the Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump.",
+          "key_facts": [
+            "The grants were worth more than $7 billion.",
+            "The order was issued Friday.",
+            "The Energy Department's court filings cited the states' voting record, per the NYT."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the NYT among the supplied outlets reported this, so coverage from other parts of the spectrum is not available. The excerpt does not include the administration's response.",
+          "unknowns": [
+            "Whether the administration will appeal.",
+            "Which states and projects are affected in detail."
+          ],
+          "why_it_matters": "The ruling affects funding for energy projects in the states concerned and tests limits on how federal grants may be withheld.",
+          "narration": "A federal judge has ordered the Trump administration to restore more than seven billion dollars in energy grants. The New York Times reports that the Energy Department said in court filings that the money was cut because it was going to states that did not vote for President Trump. The order came Friday. The administration's response was not included in the reporting available. The ruling bears on energy projects in the affected states, and on when federal funding can be withheld.",
+          "key_figure": "$7bn",
+          "key_figure_label": "grants ordered restored",
+          "location": "United States",
+          "photo_query": "wind turbines in field",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+              "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+              "published": "2026-12-19T16:58:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Trump vetoes Epstein files bill, Congress overrides; Justice Department says it will challenge the law",
+          "summary": "President Trump vetoed legislation compelling release of remaining Justice Department files on Jeffrey Epstein, and the House and Senate overrode the veto. The NYT reports the margins were the largest for any modern veto override. Attorney General Todd Blanche said the department will challenge the law in court, and at least three lawsuits invoking it have been filed.",
+          "key_facts": [
+            "The House and Senate overrode Trump's veto.",
+            "At least three lawsuits have been filed under the Epstein Files Transparency Act II.",
+            "Attorney General Todd Blanche said DOJ will challenge the law in court.",
+            "Speaker Mike Johnson said he doubts there is a smoking gun in the files."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The files should be released and the override shows broad congressional support for transparency.",
+              "held_by": "Lawmakers who voted for the override"
+            },
+            {
+              "viewpoint": "The law should be challenged in court.",
+              "held_by": "Justice Department, via Attorney General Todd Blanche"
+            }
+          ],
+          "framing_note": "NYT stresses the historic override margin; CBS covers the legal challenge and lawsuits; the New York Post highlights Melania Trump's response to Rep. Thomas Massie's remarks.",
+          "unknowns": [
+            "What the DOJ's legal challenge will argue and whether courts will pause the law.",
+            "What the files contain."
+          ],
+          "why_it_matters": "The dispute will determine whether more government records on the Epstein case become public.",
+          "narration": "Congress has overridden President Trump's veto of a bill forcing release of remaining Justice Department files on Jeffrey Epstein. The New York Times says the margins were the largest for any veto override in modern times. Attorney General Todd Blanche says the department will challenge the law in court. At least three lawsuits have already been filed under it. Speaker Mike Johnson said he doubts the files hold a smoking gun. The courts may now decide how much becomes public.",
+          "key_figure": "3",
+          "key_figure_label": "lawsuits filed so far",
+          "location": "Washington",
+          "photo_query": "federal courthouse columns",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-override-hzjv/18dc-override-hzjv-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/EPSTEIN.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-override-hzjv/18dc-override-hzjv-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+              "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+              "published": "2026-12-18T18:47:02+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+              "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+              "published": "2026-12-19T13:18:24+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Blanche says DOJ will challenge new Epstein files law in court",
+              "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+              "published": "2026-12-19T13:16:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "First lawsuits filed seeking more Epstein records under new law",
+              "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+              "published": "2026-12-18T20:48:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
+              "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
+              "published": "2026-12-18T20:12:00+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Melania Trump claps back after lawmaker accuses Epstein files of having ‘something embarrassing’ about her",
+              "url": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/",
+              "published": "2026-12-19T17:32:32+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Health package advances in Senate after Hawley drops objection; Rick Scott holds out",
+          "summary": "A bipartisan health care extenders package is moving through the final days of this Congress. Sen. Josh Hawley said he will back it after Sen. Bill Cassidy said Section 603 will not block FDA citizen petitions on abortion drugs. Sen. Rick Scott has placed a hold, asking that his prescription drug labeling bill be added.",
+          "key_facts": [
+            "Negotiators aim to pass the package by unanimous consent.",
+            "Hawley will support it after Cassidy's assurance on Section 603.",
+            "Rick Scott has a hold on the package.",
+            "Sen. Cory Booker's stand on a judicial nominee could extend the session."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The package should pass with the prescription label bill attached.",
+              "held_by": "Sen. Rick Scott"
+            },
+            {
+              "viewpoint": "The package is acceptable now that it will not block citizen petitions on abortion drugs.",
+              "held_by": "Sen. Josh Hawley"
+            }
+          ],
+          "framing_note": "The Hill focuses on the holdup from Scott; Fox News frames Hawley's support around the abortion pill concession.",
+          "unknowns": [
+            "Whether Scott will lift his hold.",
+            "Whether the Senate can finish before Christmas."
+          ],
+          "why_it_matters": "The package extends health programs, so delay or failure could affect continuity of coverage and funding.",
+          "narration": "A bipartisan health care package is stalled in the Senate in the final days of this Congress. Senator Rick Scott has placed a hold and wants his prescription drug labeling bill added. Senator Josh Hawley says he will now support the package, after Senator Bill Cassidy said a provision will not block citizen petitions to the FDA on abortion drugs. Leaders hope to pass it by unanimous consent. Separately, Senator Cory Booker's opposition to a judicial nominee could keep senators in session into Christmas.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "Senate chamber empty desks",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/scottrick_093026gn01_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/josh-hawley_001.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/scottrick_093026gn01_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
+              "url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
+              "published": "2026-12-19T18:43:28+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
+              "url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
+              "published": "2026-12-19T16:42:21+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+              "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
+              "published": "2026-12-19T18:27:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Burnham defends plan to scrap House of Lords",
+          "summary": "UK Prime Minister Andy Burnham told the BBC that Britain cannot be a 'museum state' and that his proposals would better represent the whole country. The Conservatives call the plans a distraction, and the BBC's Chris Mason notes a dispute with the Palace is only the start of the challenge.",
+          "key_facts": [
+            "Burnham made the remarks in a BBC interview on Thursday.",
+            "The Conservatives call the plan a distraction.",
+            "The BBC says a row with the Palace is one obstacle."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Replacing the Lords would better represent the whole country.",
+              "held_by": "Prime Minister Andy Burnham"
+            },
+            {
+              "viewpoint": "The plans are a distraction.",
+              "held_by": "Conservative Party"
+            }
+          ],
+          "framing_note": "Only BBC coverage was supplied, so other outlets' framing is unavailable.",
+          "unknowns": [
+            "Details of the proposal and the legislative timetable.",
+            "The nature of the dispute with the Palace."
+          ],
+          "why_it_matters": "The plan would change how one chamber of Parliament is composed and how laws are scrutinised.",
+          "narration": "Prime Minister Andy Burnham says Britain cannot be a museum state as he defends plans to scrap the House of Lords. He told the BBC the changes would better represent the whole country. The Conservatives say the plans are a distraction. The BBC's political editor Chris Mason says a row with the Palace is only the start of the challenge. Details and a timetable have not been set out in the reports available. The plan would reshape one chamber of Parliament.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "London",
+          "photo_query": "Houses of Parliament Westminster",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC Politics",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+              "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-18T16:36:56+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-18T16:03:19+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Burnham seems determined to scrap the Lords - but can he deliver?",
+              "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-18T16:36:56+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Saturday's sport featured a Premier League programme in which Liverpool beat Tottenham, Leeds beat ten-man Fulham and Manchester City edged Hull, while the College Football Playoff began its first round. England's Joe Root and South Africa's Marques Ackerman both made centuries in the first Test.",
+      "intro_narration": "Today in sport: Liverpool beat Tottenham at Anfield, Leeds win again amid VAR debate, Manchester City survive a late scare, the College Football Playoff begins, and France reach a European handball final.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Liverpool beat Tottenham 2-1 as Gakpo scores twice",
+          "summary": "Cody Gakpo scored twice as Liverpool beat Tottenham Hotspur 2-1 at Anfield in the Premier League on Saturday. The result moved Liverpool up to third in the table, according to Sky Sports. Coverage also noted Tottenham's Solanke and his finishing.",
+          "key_facts": [
+            "Liverpool won 2-1 at Anfield",
+            "Cody Gakpo scored both Liverpool goals",
+            "Liverpool moved up to third in the Premier League"
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage was consistent on the result. Sky Sports and The Athletic focused on Gakpo's double, while BBC Sport and The Athletic also discussed Solanke's finishing.",
+          "unknowns": [],
+          "why_it_matters": "The result affects the race for Premier League top-four places, which carry European qualification.",
+          "narration": "Liverpool beat Tottenham two to one at Anfield in the Premier League on Saturday. Cody Gakpo scored both of the home side's goals. The win lifted Liverpool to third in the table, according to Sky Sports. Coverage from the BBC and The Athletic also looked at the performance of Tottenham striker Dominic Solanke and his finishing. The result matters for the battle over top-four places, which bring qualification for European competition.",
+          "key_figure": "2-1",
+          "key_figure_label": "Liverpool score vs Tottenham",
+          "location": "Anfield, Liverpool",
+          "photo_query": "football stadium floodlights match",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437753.jpg?20261219181406&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/ijJpCCPbOhsp_I2lyVe2uJvhE_1440x968.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+              "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T19:24:58+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+              "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+              "published": "2026-12-19T19:25:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo double sees Liverpool jump to third in PL table",
+              "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+              "published": "2026-12-19T19:39:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
+              "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+              "published": "2026-12-19T15:30:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cody Gakpo double sees Liverpool defeat Spurs on busy day of Premier League action: Live updates, reaction",
+              "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/",
+              "published": "2026-12-19T19:53:01+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Liverpool 2 Tottenham 1 – Gakpo's value, Solanke's finishing woes, and Nyoni tackle",
+              "url": "https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/",
+              "published": "2026-12-19T19:23:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Leeds beat ten-man Fulham 3-0 in match marked by VAR decisions",
+          "summary": "Leeds United beat Fulham 3-0 in the Premier League, with Fulham reduced to ten men. Sky Sports said it was Leeds' fourth straight league win, the first such run in 25 years, and that it lifted them to fourth. Fulham manager Alvaro Arbeloa criticised several decisions sarcastically, while The Athletic reported he declined to discuss the red card shown to Antonee Robinson.",
+          "key_facts": [
+            "Leeds won 3-0",
+            "Fulham played with ten men after Antonee Robinson's second yellow card",
+            "Leeds climbed to fourth",
+            "Calvert-Lewin scored twice"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Several refereeing decisions went against Fulham; Arbeloa said sarcastically the league has the best referees in the galaxy.",
+              "held_by": "Alvaro Arbeloa, Fulham manager"
+            }
+          ],
+          "framing_note": "Sky Sports emphasised Leeds' winning run and VAR's prominence; BBC Sport led with Arbeloa's reaction; The Athletic focused on the Robinson red card.",
+          "unknowns": [
+            "Which specific decisions Arbeloa objected to is not detailed in the excerpts."
+          ],
+          "why_it_matters": "The result shapes the upper table, and refereeing and VAR decisions remain a recurring point of debate in English football.",
+          "narration": "Leeds United beat Fulham three nil in the Premier League. It was their fourth straight league win, the first such run in twenty five years, according to Sky Sports, and it moved them up to fourth. Fulham played with ten men after Antonee Robinson received a second yellow card. Fulham manager Alvaro Arbeloa sarcastically criticised several refereeing decisions. VAR was again a focus of the match. The result tightens the race in the upper half of the table.",
+          "key_figure": "3-0",
+          "key_figure_label": "Leeds win over Fulham",
+          "location": "Leeds",
+          "photo_query": "football referee holding card",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19131409/GettyImages-2310697733-scaled-e1797704068460.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7875136/2026/12/19/antonee-robinson-red-card-fulham-arbeloa/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T19:06:55+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+              "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+              "published": "2026-12-19T17:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
+              "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+              "published": "2026-12-19T17:24:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Alvaro Arbeloa on Antonee Robinson red card: 'I can’t talk because I know the consequences'",
+              "url": "https://www.nytimes.com/athletic/7875136/2026/12/19/antonee-robinson-red-card-fulham-arbeloa/",
+              "published": "2026-12-19T18:29:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Manchester City beat Hull 2-1 after late goalkeeper error",
+          "summary": "Manchester City beat Hull City 2-1 at the Etihad Stadium in the Premier League. Erling Haaland scored, but a late mistake by goalkeeper Gianluigi Donnarumma gave Hull a goal and a tense finish. Manager Enzo Maresca said City deserved the win and that he was shaking after the error.",
+          "key_facts": [
+            "City won 2-1 at the Etihad",
+            "Haaland scored for City",
+            "Donnarumma's error led to Hull's goal"
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport questioned Donnarumma's form in its headline, while Sky Sports reported Maresca's reaction and Haaland's goal. Both agree on the scoreline.",
+          "unknowns": [],
+          "why_it_matters": "City collected three points, though the goalkeeper's form raises questions for the club.",
+          "narration": "Manchester City beat Hull City two to one at the Etihad Stadium. Erling Haaland scored for City. But a late mistake by goalkeeper Gianluigi Donnarumma gifted Hull a goal and made the ending nervy. City manager Enzo Maresca said his side deserved the win, and admitted he was shaking after the error. BBC Sport said the mistake left questions over the goalkeeper. City still took all three points.",
+          "key_figure": "2-1",
+          "key_figure_label": "Man City win over Hull",
+          "location": "Manchester",
+          "photo_query": "goalkeeper gloves football goal",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Donnarumma slips up again to leave questions over Man City keeper",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T18:46:10+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T18:09:03+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Haaland sees off Hull despite scare after Donnarumma error",
+              "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+              "published": "2026-12-19T17:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Maresca admits he was 'shaking' after Donnarumma error",
+              "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+              "published": "2026-12-19T18:34:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "College Football Playoff first round begins with Texas, Tennessee and Miami games",
+          "summary": "The College Football Playoff's first round was played on Saturday, including Texas against Boise State, Tennessee against Iowa and Miami against Texas Tech. The Athletic reported Tennessee leading Iowa in the fourth quarter. CBS Sports said the Miami game followed a week of court battles and quarterback issues at Texas Tech.",
+          "key_facts": [
+            "First-round games were played Saturday",
+            "Texas hosted Boise State, ranked fifth against twelfth",
+            "Tennessee hosted Iowa at Neyland Stadium",
+            "Miami played Texas Tech in the late game"
+          ],
+          "perspectives": [],
+          "framing_note": "Most coverage was previews, live blogs, odds and betting promotions, with little analysis of outcomes. CBS Sports noted controversy around the Miami-Texas Tech game.",
+          "unknowns": [
+            "Final results were not in the supplied articles.",
+            "Details of the court battles and Texas Tech quarterback issues are not given."
+          ],
+          "why_it_matters": "Winners advance toward the quarterfinals, shaping the national championship race.",
+          "narration": "The College Football Playoff opened its first round on Saturday. Fifth-ranked Texas hosted Boise State, Tennessee hosted Iowa, and Miami faced Texas Tech in the late game. The Athletic reported Tennessee leading Iowa in the fourth quarter. CBS Sports said the Miami game came after a week of court battles, with quarterback issues at Texas Tech. Winners move on toward the quarterfinals, with a Rose Bowl spot at stake for the Texas game.",
+          "key_figure": "12",
+          "key_figure_label": "teams in playoff field",
+          "location": "United States",
+          "photo_query": "college football stadium crowd",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/09/15/23d4b81f-99af-48ee-ae20-bce33902fc05/thumbnail/1200x675/2e125c1deba0fa1a7d720884b9131372/sarkisian.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/200ae1909abda798b124b58841a3be1d5a3fa9952e64c52a2937b670e9bb9591/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fon3_football_473%2F99d38820fe3dbef9d2fa8dd97cce71c7.png_up.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/college-football/articles/iowa-vs-tennessee-live-updates-163024537.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/TGtcmfbwM8fN_qhe5xC3ybJDG_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/09/15/23d4b81f-99af-48ee-ae20-bce33902fc05/thumbnail/1200x675/2e125c1deba0fa1a7d720884b9131372/sarkisian.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 9,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+              "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
+              "published": "2026-12-19T19:17:08+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+              "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
+              "published": "2026-12-19T19:15:16+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+              "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/",
+              "published": "2026-12-19T19:14:13+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+              "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+              "published": "2026-12-19T19:13:03+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+              "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
+              "published": "2026-12-19T19:10:38+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+              "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
+              "published": "2026-12-19T19:09:20+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+              "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+              "published": "2026-12-19T19:06:14+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Iowa vs. Tennessee: Live updates, score for CFP first round",
+              "url": "https://sports.yahoo.com/college-football/articles/iowa-vs-tennessee-live-updates-163024537.html",
+              "published": "2026-12-19T19:46:12+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Texas Football vs Boise State: Check out the best photos from the playoff game",
+              "url": "https://sports.yahoo.com/college-football/articles/texas-football-vs-boise-state-194343960.html",
+              "published": "2026-12-19T19:43:43+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iowa vs. Tennessee score, live updates: Volunteers lead Hawkeyes in fourth quarter of CFP first-round game",
+              "url": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/",
+              "published": "2026-12-19T19:55:29+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Boise State vs. Texas score, live updates: CFP game predictions, odds and latest",
+              "url": "https://www.nytimes.com/athletic/live-blogs/boise-state-vs-texas-live-updates-college-football-playoff-score-result/Ue1hvfcRlYkZ/",
+              "published": "2026-12-19T19:50:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "France beat Norway after extra time to reach European handball final",
+          "summary": "The French women's handball team eliminated Norway in the European Championship semi-finals after extra time. France 24 described Norway as the reigning Olympic, World and European champions. France will face Germany in Sunday's final.",
+          "key_facts": [
+            "France won after extra time",
+            "Norway were reigning Olympic, World and European champions",
+            "France face Germany in Sunday's final"
+          ],
+          "perspectives": [],
+          "framing_note": "Only France 24 Sport covered this story in the supplied articles, and it described the result as a major upset.",
+          "unknowns": [
+            "The score was not given in the excerpt."
+          ],
+          "why_it_matters": "The result decides who contests a continental title and ends Norway's run as holder of all three major titles.",
+          "narration": "France have reached the final of the women's European handball championship. They beat Norway in the semi-finals after extra time. Norway were the reigning Olympic, World and European champions, and France 24 called the result a major upset. France will now play Germany in Sunday's final. The excerpt did not give the score.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Europe",
+          "photo_query": "handball ball on court",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/40508b2c-fb4b-11f1-a318-b345180e84f4/w:1280/p:16x9/AFP-20261218-E2YN9GH-v2-MidRes-TopshotHandballEuroWomenNorFra.jpg",
+              "credit": "France 24 Sport",
+              "article_url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/40508b2c-fb4b-11f1-a318-b345180e84f4/w:1280/p:16x9/AFP-20261218-E2YN9GH-v2-MidRes-TopshotHandballEuroWomenNorFra.jpg",
+            "credit": "France 24 Sport",
+            "article_url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "France 24 Sport",
+              "lean": "center",
+              "region": "EU",
+              "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
+              "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+              "published": "2026-12-19T09:43:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "US stocks rallied into the weekend on better consumer sentiment and renewed AI optimism, while the Fed voted to ease capital rules for big banks and Optimum filed for bankruptcy. Washington also widened export restrictions after scrutiny of Nvidia chips reaching China.",
+      "intro_narration": "In markets: stocks end the week higher, Anthropic tops two trillion dollars, the Fed eases bank capital rules, Optimum files for bankruptcy, and the US adds firms to a trade blacklist.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US stocks rise to close the week on consumer and AI optimism",
+          "summary": "US stocks ended Friday higher, extending a rally as consumer sentiment improved and optimism about artificial intelligence returned, according to the Wall Street Journal. Treasury yields were little changed, and the WSJ Dollar Index rose 0.69% for the week to 100.65. Other outlets described a market with sharp swings, with MarketWatch citing a bond-market indicator as a sign the earlier selloff may have further to run.",
+          "key_facts": [
+            "US stocks gained on Friday, ending the week higher.",
+            "Consumer sentiment improved and AI optimism returned.",
+            "Treasury yields were little changed.",
+            "The WSJ Dollar Index rose 0.69% this week to 100.65."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Credit spreads are not as tight as they would need to be, suggesting the stock selloff has further to go.",
+              "held_by": "MarketWatch"
+            },
+            {
+              "viewpoint": "Sharp swings are typical when investors try to make sense of the unpredictable, and the rally reflects improved sentiment.",
+              "held_by": "Wall Street Journal"
+            }
+          ],
+          "framing_note": "The WSJ stressed the week's gains and improved sentiment, while MarketWatch focused on a bond-market warning that the earlier selloff may not be over.",
+          "unknowns": [
+            "Whether the rebound will hold after the holiday period."
+          ],
+          "why_it_matters": "Swings in stocks and bonds affect retirement accounts and borrowing costs, and the direction of AI-linked shares is a major driver.",
+          "narration": "US stocks ended the week higher on Friday. The Wall Street Journal said better consumer sentiment and renewed optimism about artificial intelligence drove the gains. Treasury yields were little changed, and the WSJ Dollar Index rose point six nine percent on the week to one hundred point six five. Not everyone is convinced. MarketWatch points to credit spreads that are not as tight as they would need to be, which it says suggests the earlier selloff could have further to go. For savers, the swings matter for retirement accounts.",
+          "key_figure": "0.69%",
+          "key_figure_label": "weekly dollar index gain",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-68678817?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-34464143?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-68678817?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks Gain To Close out the Week",
+              "url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+              "published": "2026-12-18T21:31:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+              "published": "2026-12-18T21:49:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+              "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+              "published": "2026-12-18T22:36:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+              "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+              "published": "2026-12-18T21:34:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+              "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
+              "published": "2026-12-18T14:00:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+              "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+              "published": "2026-12-19T13:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Anthropic shares close above $2 trillion value for first time",
+          "summary": "Anthropic shares jumped 12% on Friday to $155.07, pushing the company above $2 trillion in value for the first time, the New York Post reported. It capped a three-day rebound in a technology sector that had been hit hard by AI fears. Investors were buying into discounted tech stocks.",
+          "key_facts": [
+            "Shares rose 12% to $155.07.",
+            "Value closed above $2 trillion for the first time.",
+            "It was the third day of a sector rebound."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post among the supplied outlets reported this directly; others covered the wider AI-driven rally more generally.",
+          "unknowns": [
+            "Whether the rebound in AI-related stocks will continue."
+          ],
+          "why_it_matters": "The size of AI-linked companies influences major stock indexes and many retirement portfolios.",
+          "narration": "Shares of Anthropic jumped twelve percent on Friday, closing at one hundred fifty-five dollars and seven cents. That pushed the company's value above two trillion dollars for the first time, according to the New York Post. The gain capped a three-day rebound for a technology sector that had been hit hard by fears about artificial intelligence. Investors rushed to buy discounted tech stocks. Because AI companies now weigh heavily in major indexes, moves like this can affect many ordinary retirement portfolios.",
+          "key_figure": "$2 trillion",
+          "key_figure_label": "Anthropic market value",
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152600346.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152600346.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+              "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
+              "published": "2026-12-18T23:08:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Fed votes to ease capital requirements for big banks",
+          "summary": "The Federal Reserve held a divisive vote to ease capital requirements for large banks, the New York Times reported. The paper said the vote highlighted the influence of an executive branch with more sway over rule-making.",
+          "key_facts": [
+            "The Fed voted to ease capital requirements for big banks.",
+            "The vote was divided.",
+            "The Times linked it to greater executive branch influence."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, and it emphasized the role of presidential influence over rule-making.",
+          "unknowns": [
+            "The size of the change and arguments of dissenters are not detailed in the excerpt."
+          ],
+          "why_it_matters": "Capital rules determine how much banks can lend versus hold in reserve, affecting credit availability and financial stability.",
+          "narration": "The Federal Reserve has voted to ease capital requirements for the largest banks. The New York Times reports the vote was divided. The paper said it showed the effect of an executive branch with more influence over rule-making. Capital requirements set how much money banks must hold in reserve against losses. Looser rules can free up lending, while critics of such moves often raise stability concerns. The supplied reporting does not detail the size of the change or the arguments of those who dissented.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "bank building exterior",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18DC-FED-03-fqjm/18DC-FED-03-fqjm-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18DC-FED-03-fqjm/18DC-FED-03-fqjm-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+              "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+              "published": "2026-12-18T20:49:02+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Optimum files for Chapter 11 bankruptcy as owner gives up control",
+          "summary": "Cable company Optimum filed for Chapter 11 in Texas late Wednesday, with owner Patrick Drahi agreeing to give up control, the New York Post reported. Its former CEO stands to collect $15 million for steering it through bankruptcy. The company said its financial troubles will not cause immediate changes to customer bills, though it raised some bills by $20 before filing.",
+          "key_facts": [
+            "Optimum filed for Chapter 11 in Texas.",
+            "Patrick Drahi agreed to give up control.",
+            "The former CEO could collect $15 million.",
+            "The company says bills will not change immediately."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage came only from the New York Post, which highlighted executive pay and the possibility of future bill increases.",
+          "unknowns": [
+            "Whether customers will face further price rises.",
+            "Terms of the restructuring."
+          ],
+          "why_it_matters": "Customers and creditors of a major cable provider face uncertainty over pricing and service.",
+          "narration": "Cable company Optimum has filed for Chapter 11 bankruptcy in Texas. The New York Post reports owner Patrick Drahi agreed to give up control. The former chief executive stands to collect fifteen million dollars for guiding the company through the process. Optimum raised some cable bills by twenty dollars before filing. It has told customers its financial problems will not bring immediate changes to monthly bills. What happens to prices later is not yet clear, which matters to its subscribers.",
+          "key_figure": "$15M",
+          "key_figure_label": "former CEO potential payout",
+          "location": "Texas",
+          "photo_query": "cable television wires",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152587323.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/18/business/optimums-former-ceo-stands-to-collect-15m-for-steering-cable-giant-through-bankruptcy/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152587323.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/18/business/optimums-former-ceo-stands-to-collect-15m-for-steering-cable-giant-through-bankruptcy/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Optimum’s former CEO stands to collect $15M for steering cable giant through bankruptcy",
+              "url": "https://nypost.com/2026/12/18/business/optimums-former-ceo-stands-to-collect-15m-for-steering-cable-giant-through-bankruptcy/",
+              "published": "2026-12-18T21:09:24+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Optimum raised some cable bills by $20 before bankruptcy. Could customers face more hikes?",
+              "url": "https://nypost.com/2026/12/18/business/optimum-raised-some-cable-bills-by-20-before-bankruptcy-could-customers-face-more-hikes/",
+              "published": "2026-12-18T20:27:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "US adds 47 targets to trade blacklist amid Nvidia chip scrutiny",
+          "summary": "The Trump administration added 47 targets to a trade blacklist, including companies related to Megaspeed, a firm involved in the Nvidia scandal, the New York Times reported. The move came as the administration faced criticism for not policing AI exports. At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other administration officials and Nvidia for how advanced chips reached China.",
+          "key_facts": [
+            "47 targets were added to the trade blacklist.",
+            "They include companies related to Megaspeed.",
+            "Lutnick testified at a Senate hearing on chips reaching China."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Responsibility for chips reaching China lies with other administration officials and with Nvidia.",
+              "held_by": "Commerce Secretary Howard Lutnick"
+            },
+            {
+              "viewpoint": "The administration has not adequately policed AI exports.",
+              "held_by": "Critics cited by the New York Times"
+            }
+          ],
+          "framing_note": "The New York Times framed the blacklisting as a response to criticism; the WSJ noted lawmakers on investigating committees hold at least $14 million in Nvidia stock.",
+          "unknowns": [
+            "Who bears responsibility for the chips' diversion.",
+            "How many chips reached China."
+          ],
+          "why_it_matters": "Export controls shape chipmakers' sales and US-China technology trade.",
+          "narration": "The United States has added forty-seven targets to its trade blacklist. The New York Times says they include companies related to Megaspeed, a firm involved in the Nvidia scandal. The administration has faced criticism for not policing artificial intelligence exports. At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other officials and Nvidia for how advanced chips reached China. The Wall Street Journal separately reported lawmakers disclosed at least fourteen million dollars in Nvidia stock. Export rules affect chipmakers and trade between the two countries.",
+          "key_figure": "47",
+          "key_figure_label": "targets added to blacklist",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-06770573?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-06770573?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+              "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+              "published": "2026-12-18T23:48:01+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+              "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+              "published": "2026-12-18T17:42:05+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+              "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+              "published": "2026-12-18T19:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-68678817?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "Moves on Ukraine, the Black Sea and Cuba, along with major budget and defence decisions in France and Japan, led world news. Disruption to shipping from the Strait of Hormuz to the Black Sea continued to draw diplomatic attention.",
+      "intro_narration": "Today's world briefing: Romania blames Russia for drone strikes on ships, Japan boosts Ukraine aid and its own defence budget, France passes its budget, and Washington raises pressure on Cuba.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Romania accuses Russia of drone attacks on three ships in Black Sea",
+          "summary": "Romanian President Nicusor Dan said on Saturday that Russia launched drone attacks a day earlier on three merchant vessels in the Black Sea, leaving one ablaze. He said Romania had evidence from examination of drone debris. Fox News reported he called the attacks part of a wider war of aggression against Europe.",
+          "key_facts": [
+            "Three commercial vessels were struck by drones on Friday.",
+            "One ship was left ablaze.",
+            "Dan said debris analysis supports Russian responsibility."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "There is no doubt the attacks were Russian aggression against commercial shipping, backed by scientific evidence from drone debris.",
+              "held_by": "Romanian President Nicusor Dan"
+            }
+          ],
+          "framing_note": "Fox News stresses Dan's warning of a wider war against Europe, while the South China Morning Post leads with his evidence claim. The excerpts do not include a Russian response.",
+          "unknowns": [
+            "Russia's response to the accusation.",
+            "Extent of damage and any casualties on the ships."
+          ],
+          "why_it_matters": "Attacks on merchant ships raise risks and costs for Black Sea trade and sharpen tension between Russia and NATO members.",
+          "narration": "Romania's president says Russia was behind drone attacks on three merchant ships in the Black Sea. Nicusor Dan said one vessel was left ablaze. He said there was no doubt, citing scientific evidence from drone debris. He described the strikes as part of a wider war of aggression against Europe. The articles supplied do not include a response from Moscow. The incident adds to concern about the safety of shipping routes and about tension between Russia and European countries.",
+          "key_figure": "3",
+          "key_figure_label": "merchant ships hit",
+          "location": "Black Sea",
+          "photo_query": "cargo ship at sea",
+          "images": [
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=1q4qydou&v=1797694760",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/nicusor-dan-1.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=1q4qydou&v=1797694760",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+              "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+              "published": "2026-12-19T17:54:06+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+              "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+              "published": "2026-12-19T15:39:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Japan pledges $3.5 billion to Ukraine as Russian strikes hit cities",
+          "summary": "Japan pledged $3.5 billion in new aid to Ukraine, the New York Post reported, as Kyiv faces a budget shortfall of $75 billion and an EU loan of $48 billion remains stalled. Russian strikes killed eight people and wounded at least 42, including four children. Separately, a Russian strike killed a child in Zaporizhzhia, Al Jazeera reported.",
+          "key_facts": [
+            "Japan pledged $3.5 billion.",
+            "Ukraine faces a $75 billion budget gap.",
+            "The EU loan of $48 billion has stalled.",
+            "Russian strikes killed eight and wounded at least 42."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post frames the aid as a lifeline amid an EU delay; Al Jazeera reports the human toll in Zaporizhzhia without the funding context.",
+          "unknowns": [
+            "When the EU loan will be agreed.",
+            "How the Japanese funds will be delivered."
+          ],
+          "why_it_matters": "Ukraine's ability to fund government services and the war effort depends on outside financing.",
+          "narration": "Japan has pledged three point five billion dollars in new aid to Ukraine. The New York Post reports Kyiv faces a budget shortfall of seventy-five billion dollars, while a forty-eight billion dollar European Union loan has stalled. Meanwhile Russian strikes killed eight people and wounded at least forty-two, including four children. Al Jazeera reported a separate strike that killed a child in Zaporizhzhia. The funding gap matters because Ukraine needs outside money to keep public services and its military running.",
+          "key_figure": "$3.5bn",
+          "key_figure_label": "Japanese aid pledge",
+          "location": "Ukraine",
+          "photo_query": "damaged apartment building",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152662775.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/japan-sending-3-5b-in-fresh-financial-aid-to-ukraine/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797689222.jpg?resize=1920%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152662775.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post World",
+            "article_url": "https://nypost.com/2026/12/19/world-news/japan-sending-3-5b-in-fresh-financial-aid-to-ukraine/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Japan throws Ukraine $3.5B lifeline as Russia pounds its cities",
+              "url": "https://nypost.com/2026/12/19/world-news/japan-sending-3-5b-in-fresh-financial-aid-to-ukraine/",
+              "published": "2026-12-19T18:55:26+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+              "published": "2026-12-19T14:07:34+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Japan approves record defence spending and overhauls security strategy",
+          "summary": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday, citing a strong sense of crisis. The New York Times reported Prime Minister Sanae Takaichi said spending would rise 54 percent to a record $410 billion, aimed at countering China's military growth. DW reported China warned Japan to stop crossing the line on Taiwan.",
+          "key_facts": [
+            "Spending rises 54 percent to $410 billion, per the New York Times.",
+            "The strategy was announced Friday.",
+            "China and Japan have traded criticism since November 2025 over Taiwan."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Japan needs stronger defences because of a strong sense of crisis and China's growing military power.",
+              "held_by": "Japanese government"
+            },
+            {
+              "viewpoint": "Japan must stop crossing the line on Taiwan.",
+              "held_by": "Chinese government"
+            }
+          ],
+          "framing_note": "The New York Times and France 24 present the move as a response to China; DW places it within the China-Japan dispute over Taiwan.",
+          "unknowns": [
+            "Timeframe over which spending rises.",
+            "Whether China will take specific countermeasures."
+          ],
+          "why_it_matters": "Higher Japanese military spending may shift regional security balances and defence markets.",
+          "narration": "Japan has overhauled its national security strategy and approved a sharp rise in defence spending. The New York Times reports that Prime Minister Sanae Takaichi plans a fifty-four percent increase, to a record four hundred ten billion dollars. Tokyo cites a strong sense of crisis and China's growing military. Beijing has told Japan to stop crossing the line on Taiwan. The two governments have traded criticism since November last year, and the new plans could raise tension further.",
+          "key_figure": "$410bn",
+          "key_figure_label": "record Japanese defence spending",
+          "location": "Japan",
+          "photo_query": "Tokyo skyline at dusk",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/d42c3f5c-fb97-11f1-9bbc-216aed18483f/w:1280/p:16x9/capture-ee478869.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80229722_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/d42c3f5c-fb97-11f1-9bbc-216aed18483f/w:1280/p:16x9/capture-ee478869.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+              "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+              "published": "2026-12-19T10:34:01+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+              "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+              "published": "2026-12-18T18:51:46+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+              "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-18T14:51:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "France passes 2027 budget after no-confidence motions fail",
+          "summary": "France's parliament completed passage of the 2027 budget late Friday after four no-confidence motions failed. The minority government of Prime Minister Sébastien Lecornu had used a constitutional provision to force the budget through without a vote. WSJ reported the package includes €47 billion in spending cuts and tax increases, and that Marine Le Pen's party lawmakers kept the government afloat. Thousands protested Saturday under heavy police presence.",
+          "key_facts": [
+            "Four no-confidence motions failed.",
+            "The budget was forced through without a vote.",
+            "The package totals €47 billion in cuts and tax rises, per WSJ.",
+            "Protests took place Saturday."
+          ],
+          "perspectives": [],
+          "framing_note": "WSJ highlights the role of Le Pen's far-right party in sparing the government, while France 24 notes the motions came from the far left. The New York Times focuses on protests and the election-year context.",
+          "unknowns": [
+            "How large the protests will become."
+          ],
+          "why_it_matters": "Passage avoids a budget deadlock and sets taxes and public spending in France for the coming year.",
+          "narration": "France has passed its 2027 budget. Parliament finished the job late Friday after four no-confidence motions failed. The minority government of Prime Minister Sébastien Lecornu had forced the budget through without a vote. The Wall Street Journal reports it contains forty-seven billion euros in spending cuts and tax increases, and that lawmakers from Marine Le Pen's party kept the government afloat. Thousands protested on Saturday under heavy police presence. The budget sets taxes and spending for the year ahead.",
+          "key_figure": "€47bn",
+          "key_figure_label": "cuts and tax increases",
+          "location": "Paris",
+          "photo_query": "French parliament building exterior",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-17581659?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/4329a20c-fb91-11f1-9905-b345180e84f4/w:1280/p:16x9/EN-20261219-080402-080618-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-17581659?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+              "url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+              "published": "2026-12-18T21:37:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "French parliament passes 2027 budget as no-confidence measures fail",
+              "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+              "published": "2026-12-19T11:42:40+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+              "published": "2026-12-19T19:21:33+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "France faces a new day of protests amid Christmas shopping rush",
+              "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+              "published": "2026-12-19T10:18:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "US sends Marines to Guantanamo and adds Cuba sanctions",
+          "summary": "The Wall Street Journal reported the US is sending Marines to Guantanamo Bay for a planned military exercise, part of an effort to keep Cuban leaders guessing amid President Trump's military threats. Fox News reported Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba's financial, manufacturing and energy sectors on Friday.",
+          "key_facts": [
+            "Marines are being sent to Guantanamo Bay for an exercise.",
+            "Sanctions target five individuals and 11 entities.",
+            "The sanctions cover finance, manufacturing and energy."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Cubans facing blackouts and hunger increasingly welcome possible US military action against the government.",
+              "held_by": "Cuban opposition leader José Daniel Ferrer, via Fox News"
+            },
+            {
+              "viewpoint": "The exercise and sanctions are pressure meant to keep Cuban leaders guessing.",
+              "held_by": "US administration, as described by WSJ"
+            }
+          ],
+          "framing_note": "Fox News gives space to a Cuban opposition leader who welcomes pressure; the WSJ frames the exercise as a military threat. No Cuban government response appears in the excerpts.",
+          "unknowns": [
+            "Cuban government response.",
+            "Whether the US plans any military action."
+          ],
+          "why_it_matters": "Escalating US pressure could worsen economic hardship in Cuba and raise regional tension.",
+          "narration": "The United States is raising pressure on Cuba. The Wall Street Journal reports Marines are being sent to Guantanamo Bay for a planned exercise, part of an effort to keep Cuban leaders guessing. Secretary of State Marco Rubio also sanctioned five individuals and eleven entities in Cuba's finance, manufacturing and energy sectors. Cuban opposition leader José Daniel Ferrer told Fox News that Cubans facing blackouts and hunger increasingly welcome possible American military action. The excerpts do not include a response from Havana.",
+          "key_figure": "11",
+          "key_figure_label": "Cuban entities sanctioned",
+          "location": "Cuba",
+          "photo_query": "Havana waterfront buildings",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-40465742?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/df4be4f0-rubio-trump-august-2026.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-40465742?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+              "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+              "published": "2026-12-19T01:00:00+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+              "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+              "published": "2026-12-19T01:41:23+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+              "url": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+              "published": "2026-12-19T11:30:21+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "headline": "US plans $7.8 billion arms sales to four allies, angering senior Democrat",
+          "summary": "The State Department said it will sell $7.8 billion in weapons to four allies, including about $6 billion to Israel, BBC reported. A top Democrat said he was outraged. The New York Post reported Democrats accuse the White House of using the holiday recess to avoid congressional scrutiny.",
+          "key_facts": [
+            "Total sales are $7.8 billion to four allies.",
+            "About $6 billion is for Israel, per BBC.",
+            "Democrats object to the timing during recess."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The administration is exploiting the holiday recess to sidestep congressional review.",
+              "held_by": "Senior congressional Democrats"
+            }
+          ],
+          "framing_note": "The BBC and New York Post give the Israel package differing totals ($6 billion versus $7 billion). The excerpts include no administration rebuttal.",
+          "unknowns": [
+            "Weapons types and the other three recipients.",
+            "Administration response to the timing criticism."
+          ],
+          "why_it_matters": "The sales test Congress's oversight role over arms exports and affect military supply to Israel.",
+          "narration": "The United States plans to sell seven point eight billion dollars in weapons to four allies. The BBC reports about six billion dollars is for Israel. A top Democrat said he was outraged. The New York Post reports Democrats accuse the White House of using the holiday recess to sidestep congressional scrutiny. The excerpts include no administration reply. Figures for the Israel package differ slightly between outlets. The dispute touches on how much say Congress has over major arms sales.",
+          "key_figure": "$7.8bn",
+          "key_figure_label": "planned arms sales",
+          "location": "Washington",
+          "photo_query": "Capitol building at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152651607.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T19:12:38+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump’s $7B arms package for Israel sparks Democrats’ ‘outrage’ over holiday maneuver",
+              "url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+              "published": "2026-12-19T15:09:53+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=1q4qydou&v=1797694760",
+        "credit": "South China Morning Post",
+        "article_url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Chip export control politics, new antitrust guidance on AI talent deals and a UK court ruling on online safety fines headlined a busy day in tech. Security incidents and an AI-for-science funding program rounded out the coverage.",
+      "intro_narration": "Today in tech: a Senate push on chip export bills, new US antitrust guidance on AI talent deals, Meta's court loss in the UK, a State Department shutdown, and Anthropic's biology program.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Senate tries to pass chip export bills as Commerce blacklists dozens of firms",
+          "summary": "Senators are attempting to pass three chip export control bills on their own after an annual defense bill stalled and held up the legislation. On Friday the Commerce Department added 47 foreign firms to its entity list, including Megaspeed International Indonesia, a unit of the Singapore cloud company at the center of the Nvidia scandal.",
+          "key_facts": [
+            "The Commerce Department added 47 firms to its entity list on Friday.",
+            "Megaspeed International Indonesia is among them.",
+            "Senate Banking Chair Tim Scott called Commerce Secretary Howard Lutnick's blame-shifting 'hogwash' and called for more hearings.",
+            "Former chief of staff Mick Mulvaney said Lutnick did 'a halfway decent job' at Thursday's hearing."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Lutnick's testimony deflected blame and left questions unanswered about how advanced chips reached China, so more hearings are needed.",
+              "held_by": "Sen. Tim Scott (R-S.C.)"
+            },
+            {
+              "viewpoint": "Lutnick performed well enough at the hearing to keep his job.",
+              "held_by": "Mick Mulvaney, former White House chief of staff"
+            }
+          ],
+          "framing_note": "The coverage comes from The Hill, which focuses on congressional and administration reactions; other outlets in the batch did not cover these developments.",
+          "unknowns": [
+            "Whether the Senate can pass the chip bills on their own before the session ends.",
+            "How the chips were diverted to China."
+          ],
+          "why_it_matters": "The outcome could shape which advanced chips US companies may export and how closely sales are policed.",
+          "narration": "The Senate is making a last-ditch effort to pass three chip export control bills on their own, after the annual defense bill stalled. On Friday, the Commerce Department added forty-seven foreign firms to its trade blacklist, including an Indonesian unit of Megaspeed. Senate Banking Chair Tim Scott called Commerce Secretary Howard Lutnick's blame-shifting hogwash and wants more hearings. Former chief of staff Mick Mulvaney said Lutnick did a halfway decent job. The outcome could affect which advanced chips US firms may sell abroad.",
+          "key_figure": "47",
+          "key_figure_label": "firms added to blacklist",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cottontom_121626gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cottontom_121626gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate makes last-ditch effort to pass chip bills",
+              "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+              "published": "2026-12-19T11:00:00+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+              "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+              "published": "2026-12-19T01:07:31+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Scott blasts Lutnick’s ‘hogwash’ blame-shifting, calls for more hearings",
+              "url": "https://thehill.com/homenews/senate/6290556-tim-scott-howard-lutnick-testimony-chip-scandal-blame-shifting/",
+              "published": "2026-12-18T15:46:19+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Mulvaney says Lutnick did 'a halfway decent job' at Senate hearing",
+              "url": "https://thehill.com/homenews/administration/6290109-mick-mulvaney-howard-lutnick-senate-hearing-nvidia-chip-exports-china/",
+              "published": "2026-12-18T13:59:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "FTC and DOJ say reverse acquihires require antitrust review",
+          "summary": "The Federal Trade Commission and Department of Justice issued a policy statement saying deals in which one company acquires talent and technology from another must still be reported for antitrust review. Such deals have become common among large tech firms buying startups, particularly in AI.",
+          "key_facts": [
+            "The statement came from the FTC and DOJ on Friday.",
+            "It concerns so-called reverse acquihires.",
+            "The agencies say such deals still need to be reported."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Verge covered this in the batch, so the framing of the statement by other outlets is not available.",
+          "unknowns": [
+            "Which past deals might be examined.",
+            "How companies will change deal structures."
+          ],
+          "why_it_matters": "It may affect how large tech companies absorb AI startups and how much scrutiny such deals receive.",
+          "narration": "US antitrust agencies have said that reverse acquihires must go through review. In these deals, one company takes on both the people and the technology of another, often a startup, without a traditional acquisition. The Federal Trade Commission and the Justice Department issued a joint policy statement saying such deals still need to be reported. These arrangements have become common among large tech firms, especially in artificial intelligence. The statement could bring more scrutiny to how big companies absorb startups.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "office building glass facade",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+              "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+              "published": "2026-12-18T22:37:33+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Meta loses UK challenge to Ofcom's Online Safety Act fines",
+          "summary": "Meta lost a legal challenge against the UK regulator Ofcom's power to fine companies under the Online Safety Act. Meta had argued that basing fines on global revenue is disproportionate.",
+          "key_facts": [
+            "Meta brought the challenge against Ofcom.",
+            "The company argued that fines based on global revenue are disproportionate.",
+            "The challenge was unsuccessful."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Fines tied to global revenue are disproportionate.",
+              "held_by": "Meta"
+            }
+          ],
+          "framing_note": "Only BBC Technology covered this, and the excerpt gives Meta's argument but little of the regulator's reasoning.",
+          "unknowns": [
+            "Whether Meta will appeal.",
+            "The court's detailed reasoning."
+          ],
+          "why_it_matters": "The ruling leaves in place a penalty regime that could affect how large platforms handle online safety in the UK.",
+          "narration": "Meta has lost a legal challenge against the UK regulator Ofcom over fines under the Online Safety Act. The company argued that the regulator's ability to fine firms based on global revenue is disproportionate. The challenge did not succeed. The ruling leaves the penalty powers in place, which could shape how large platforms approach online safety rules in Britain.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "courthouse exterior columns",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-18T15:20:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "State Department takes systems offline during cybersecurity investigation",
+          "summary": "The US State Department took systems offline amid a cybersecurity investigation. Ars Technica reported the shutdown comes during active exploitation of a critical Windows flaw.",
+          "key_facts": [
+            "The State Department took systems offline.",
+            "An investigation is under way.",
+            "A critical Windows flaw is being actively exploited."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this in the batch.",
+          "unknowns": [
+            "Which systems were affected.",
+            "Whether the shutdown is linked to the Windows flaw.",
+            "How long systems will be offline."
+          ],
+          "why_it_matters": "It shows the exposure of government networks to actively exploited software flaws.",
+          "narration": "The US State Department has taken systems offline while it investigates a cybersecurity incident. Ars Technica reports the shutdown comes as a critical Windows flaw is being actively exploited. It is not yet clear which systems were affected, how long they will be down, or whether the two are connected. The episode highlights how exposed government networks can be to software flaws.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "server room cables",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "State Department takes systems offline amid cybersecurity investigation",
+              "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+              "published": "2026-12-18T20:48:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Anthropic offers up to $100 million for biology research generated by Claude",
+          "summary": "Anthropic has launched a program offering up to $100 million to pursue biology conjectures generated by its Claude model. Ars Technica reports the company is asking scientists for help in testing them.",
+          "key_facts": [
+            "The program offers up to $100 million.",
+            "Conjectures are generated by Claude.",
+            "Anthropic is seeking scientists to participate."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this; the framing comes from the company's own program.",
+          "unknowns": [
+            "How projects will be selected.",
+            "Whether the AI-generated conjectures will prove useful."
+          ],
+          "why_it_matters": "It tests whether AI-generated hypotheses can speed up biological research.",
+          "narration": "Anthropic has launched a program offering up to one hundred million dollars to pursue biology conjectures generated by its Claude model. The company wants scientists to help test the ideas. It is not yet known how projects will be chosen, or whether the machine-generated hypotheses will prove useful. The effort tests whether artificial intelligence can speed up biological research.",
+          "key_figure": "$100m",
+          "key_figure_label": "maximum program funding",
+          "location": null,
+          "photo_query": "laboratory microscope close up",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+              "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+              "published": "2026-12-18T17:00:22+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cottontom_121626gn01_w.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 530,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
