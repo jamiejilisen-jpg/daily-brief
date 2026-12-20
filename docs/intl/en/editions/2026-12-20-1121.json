@@ -1,0 +1,2405 @@
+{
+  "date": "2026-12-20",
+  "edition_id": "2026-12-20-1121",
+  "edition_label": "Midday edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-20T10:21:54+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "The day's general news was led by a deadly explosives factory blast in Serbia and an investigation into its cause, along with violent protests in Tel Aviv and a pause at a Chilean copper mine after a pollution spill. Weather and transport warnings ahead of Christmas and a wave of cyber-attacks in Australia also featured.",
+      "intro_narration": "Today's general briefing covers the Serbian factory explosion and its investigation, violent protests in Tel Aviv, cyber-attacks on Australian institutions, a pollution spill at a Chilean copper mine, and holiday travel weather warnings.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Serbia seeks international help to investigate deadly explosives factory blast",
+          "summary": "Serbia has asked for international assistance in investigating the December 12 explosion at the Prva Iskra explosives plant near Belgrade, which killed at least 16 people. Serbian officials have not ruled out any cause, including sabotage. The New York Times reported that US intelligence suspects Russia's military intelligence agency was responsible.",
+          "key_facts": [
+            "The blast happened on December 12 at the Prva Iskra plant near Belgrade.",
+            "At least 16 people were killed.",
+            "Casualty reports of injuries range from more than 1,700 to over 1,800.",
+            "Serbia is seeking international help with the investigation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "US intelligence suspects Russian military spies were behind the blast, according to the New York Times.",
+              "held_by": "US officials cited by the New York Times"
+            },
+            {
+              "viewpoint": "No cause has been ruled out and sabotage is among the possibilities being considered.",
+              "held_by": "Serbian officials"
+            }
+          ],
+          "framing_note": "BBC, France 24 and CBS News note Serbia's open-ended stance, while the New York Times and France 24 lead with the US suspicion of Russia. The Russia attribution rests on anonymous reporting, and outlets present it as alleged or reported.",
+          "unknowns": [
+            "The cause of the explosion has not been established.",
+            "Whether Russia was involved has not been confirmed by any official on record.",
+            "The exact number of injured differs between reports."
+          ],
+          "why_it_matters": "The outcome of the investigation could affect safety rules at explosives plants and Serbia's relations with Russia and Western countries.",
+          "narration": "Serbia has asked other countries to help investigate an explosion at the Prva Iskra explosives factory near Belgrade. The blast on December twelfth killed at least sixteen people and injured more than one thousand seven hundred. Serbian officials say they have not ruled out any cause, including sabotage. The New York Times reports that US intelligence suspects Russian military spies were behind it. That has not been confirmed on the record. The findings could shape safety rules and Serbia's ties with Moscow and the West.",
+          "key_figure": "16",
+          "key_figure_label": "people killed in blast",
+          "location": "Belgrade, Serbia",
+          "photo_query": "industrial factory ruins smoke",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/6f3dc644-fc5d-11f1-bd0f-216aed18483f/w:1280/p:16x9/capture-c3011a75.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Serbia seeks international help to investigate factory explosion",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T02:00:53+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+              "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+              "published": "2026-12-20T10:10:31+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+              "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+              "published": "2026-12-20T05:19:35+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+              "published": "2026-12-19T20:04:12+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Serbia seeks international help in explosives blast probe",
+              "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+              "published": "2026-12-20T06:37:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Violent clashes in Tel Aviv after rally against Eisenkot government",
+          "summary": "Thousands of supporters of former prime minister Benjamin Netanyahu rallied in Tel Aviv on Saturday night against the new government of Prime Minister Gadi Eisenkot. Protesters blocked the Ayalon Highway, lit fires and threw rocks and fireworks at police. About 45 people were arrested and dozens of officers were injured. Eisenkot said on Sunday his government would not surrender.",
+          "key_facts": [
+            "The rally was the largest since Eisenkot took office earlier this month.",
+            "At least 45 people were arrested.",
+            "Dozens of police officers were injured, with France 24 citing 43.",
+            "Police used water cannon and tear gas, according to Fox News."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The government will not surrender to violent pressure.",
+              "held_by": "Prime Minister Gadi Eisenkot"
+            },
+            {
+              "viewpoint": "The government should be removed, and the rally was called to demand that.",
+              "held_by": "Benjamin Netanyahu and his supporters, per DW and NYT"
+            }
+          ],
+          "framing_note": "France 24 uses the term 'riot', while NPR and CBS describe anti-government protesters. NPR adds warnings about violence targeting Arab citizens, which other outlets omit.",
+          "unknowns": [
+            "Whether further protests are planned.",
+            "The full extent of injuries and damage."
+          ],
+          "why_it_matters": "Sustained unrest could deepen political instability in Israel during the new government's first weeks.",
+          "narration": "Violence broke out in Tel Aviv on Saturday night during a large rally against Israel's new government. Supporters of former prime minister Benjamin Netanyahu blocked a major highway, lit fires and threw rocks and fireworks at police. At least forty five people were arrested, and dozens of officers were hurt. Prime Minister Gadi Eisenkot said his government would not surrender. Protesters demanded his removal. Police and authorities have also warned against violence aimed at Arab citizens. The unrest comes in the new government's first weeks.",
+          "key_figure": "45",
+          "key_figure_label": "protesters arrested",
+          "location": "Tel Aviv, Israel",
+          "photo_query": "city highway at night police",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1280/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 5,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T09:24:29+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Dozens of protesters arrested and police injured in Israel clashes",
+              "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+              "published": "2026-12-20T01:55:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+              "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-20T03:30:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+              "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+              "published": "2026-12-20T09:52:08+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+              "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+              "published": "2026-12-20T09:35:40+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+              "published": "2026-12-20T08:53:31+00:00"
+            },
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+              "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+              "published": "2026-12-20T06:27:11+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Thousands of anti-government protesters rally in Tel Aviv",
+              "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+              "published": "2026-12-20T01:06:20+00:00"
+            },
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+              "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+              "published": "2026-12-20T01:56:42+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Australia's Home Affairs department hit by cyber incident amid wave of attacks",
+          "summary": "Australia's Department of Home Affairs said it is responding to a cyber incident affecting non-core online services. It is the latest in a series of cyber-attacks in recent weeks. DW reported that the earlier attacks have disrupted banking and breached confidential data.",
+          "key_facts": [
+            "The department said the incident affects non-core online services.",
+            "It follows a string of attacks on organisations across Australia.",
+            "Earlier incidents disrupted banking and breached confidential data, according to DW."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC, Sky News and DW report the incident consistently, differing mainly in how much detail they give on earlier attacks.",
+          "unknowns": [
+            "Who is responsible for the attacks.",
+            "Whether core systems or personal data at Home Affairs were affected."
+          ],
+          "why_it_matters": "Repeated attacks on public and private bodies raise concerns about data security for people in Australia.",
+          "narration": "Australia's Home Affairs department says it is responding to a cyber incident. The department said the attack affects non-core online services. It is the latest in a series of attacks in recent weeks across the country. According to DW, earlier incidents have disrupted banking and breached confidential data. It is not yet known who is behind the attacks, or whether any sensitive information at the department was affected.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Australia",
+          "photo_query": "computer security code screen",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T05:26:43+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australia's department for national security hit by cyber attack",
+              "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+              "published": "2026-12-20T04:30:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Australia's Home Affairs Department hit in latest cyberattack",
+              "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-20T07:13:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Chile suspends Anglo American copper mine after river pollution spill",
+          "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago. Regulators have brought charges and a criminal investigation has been opened.",
+          "key_facts": [
+            "The suspension lasts 10 days.",
+            "The mine is Los Bronces, operated by Anglo American.",
+            "A river near Santiago was contaminated.",
+            "Regulatory charges and a criminal investigation followed."
+          ],
+          "perspectives": [],
+          "framing_note": "The story was reported only by DW in the supplied articles, so no comparison across outlets is possible.",
+          "unknowns": [
+            "The scale and cause of the spill.",
+            "The company's response.",
+            "Effects on drinking water supplies."
+          ],
+          "why_it_matters": "The case may affect environmental oversight of mining and water quality for communities near Santiago.",
+          "narration": "Chile has suspended operations at the Los Bronces copper mine, run by Anglo American, for ten days. Pollution spills contaminated a river near Santiago. Regulators have brought charges against the operator, and a criminal investigation is under way. Details on the size and cause of the spill have not been given in the reports available. The case may increase scrutiny of environmental controls at mines near populated areas.",
+          "key_figure": "10 days",
+          "key_figure_label": "mine suspension period",
+          "location": "Santiago, Chile",
+          "photo_query": "open pit copper mine",
+          "images": [],
+          "image": null,
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Chile suspends Anglo American copper mine after pollution spill",
+              "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-19T21:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Storms threaten holiday travel in US and UK ahead of Christmas",
+          "summary": "The US Department of Transportation warned that snow, wind and severe thunderstorms could disrupt air and road travel for millions in the central and eastern US from Tuesday. In the UK, the Met Office expects wet and windy weather early in the week, with Christmas Day forecasts described as somewhat uncertain.",
+          "key_facts": [
+            "US storms are expected from Tuesday across central and eastern areas.",
+            "The DOT advised travellers to 'pack your patience'.",
+            "The Met Office expects more wind and rain across much of the UK.",
+            "Forecasts for Christmas Day in the UK are uncertain."
+          ],
+          "perspectives": [],
+          "framing_note": "NPR and CBS focus on US travel disruption, while Sky News covers the UK forecast. Coverage is consistent in advising travellers to monitor forecasts.",
+          "unknowns": [
+            "The exact track and severity of the US storm system.",
+            "Christmas Day weather in the UK."
+          ],
+          "why_it_matters": "Travellers during one of the busiest periods of the year may face delays and cancellations.",
+          "narration": "Stormy weather could disrupt Christmas travel on both sides of the Atlantic. In the United States, the Department of Transportation says snow, wind and severe thunderstorms may snarl air and road traffic for millions from Tuesday. Officials told travellers to pack their patience. In the UK, the Met Office expects more wind and rain early in the week. Its forecast for Christmas Day is described as somewhat uncertain. Travellers are advised to check forecasts before setting out.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "US and UK",
+          "photo_query": "snowy highway traffic winter",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-christmas-shopping_7438010.jpg?20261220004108",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png",
+              "credit": "NPR News",
+              "article_url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-christmas-shopping_7438010.jpg?20261220004108",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Wet and windy start to week expected while Christmas Day 'somewhat uncertain'",
+              "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
+              "published": "2026-12-20T00:16:00+00:00"
+            },
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+              "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+              "published": "2026-12-19T22:31:42+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+              "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+              "published": "2026-12-19T21:50:38+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+        "credit": "BBC Top Stories",
+        "article_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "The 119th Congress ended in a rush of weekend votes, with the Senate passing health, surveillance and college sports bills while the defense policy bill failed. Elsewhere, President Trump vetoed the Epstein files bill and Vice President Vance faced hecklers at a Turning Point USA conference.",
+      "intro_narration": "In politics: the Senate clears a flurry of bills but sinks the defense authorization act, Trump vetoes the Epstein files bill, and Vance is heckled in Phoenix.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Senate passes health, surveillance and college sports bills but rejects defense bill in final weekend session",
+          "summary": "In weekend votes at the end of the 119th Congress, the Senate passed a bipartisan health care package, a short-term renewal of Section 702 of the Foreign Intelligence Surveillance Act and the Protect College Sports Act. A procedural vote on the $1.15 trillion National Defense Authorization Act failed 56-42, which The Hill described as the bill's near-certain death this year. The bills passed now go to President Trump.",
+          "key_facts": [
+            "The FISA Section 702 renewal passed 73-25.",
+            "The Protect College Sports Act passed 71-27 and would give the NCAA antitrust protection over enforcement of its rules.",
+            "The health package boosts price transparency, protects physician pay and reforms pharmacy middlemen practices.",
+            "The NDAA procedural vote failed 56-42, threatening a more than six-decade streak of annual bipartisan action, according to the NYT."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill reports each vote separately, while the NYT links the surveillance extension to the stalled defense bill and its break with a decades-long pattern. Fox News highlights Republican discussions on abortion-pill provisions in the health bill and Trump's shifting position on FISA.",
+          "unknowns": [
+            "Whether the defense bill can be revived in any form before the new Congress begins in January.",
+            "Whether President Trump will sign the bills sent to him."
+          ],
+          "why_it_matters": "The votes determine whether surveillance powers, health payment rules and college sports regulation take effect, and leave defense policy legislation unfinished.",
+          "narration": "The Senate worked through the weekend in the final days of the 119th Congress. It passed a bipartisan health care package, a short-term renewal of warrantless surveillance powers under Section 702, and a college sports bill giving the NCAA antitrust protection. Those bills now go to President Trump. But a procedural vote on the one point one five trillion dollar defense policy bill failed, fifty-six to forty-two, leaving it near-certain to die this year. That would break a streak of more than six decades of annual bipartisan action on the measure.",
+          "key_figure": "$1.15tn",
+          "key_figure_label": "defense bill size",
+          "location": "Washington",
+          "photo_query": "US Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142615453649-e1797753218929.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/josh-hawley_001.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142615453649-e1797753218929.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate sinks $1.15 trillion defense bill",
+              "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+              "published": "2026-12-20T08:38:03+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate passes bipartisan health care package",
+              "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+              "published": "2026-12-20T08:19:38+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate passes short-term FISA renewal measures",
+              "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+              "published": "2026-12-20T08:15:19+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate passes landmark college sports bill, sending it to Trump",
+              "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+              "published": "2026-12-20T06:48:14+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+              "published": "2026-12-20T10:05:08+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
+              "url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
+              "published": "2026-12-19T16:42:21+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump wanted FISA dead; now, his administration is trying last-ditch effort to resuscitate it",
+              "url": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+              "published": "2026-12-19T13:00:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "Trump vetoes Epstein files bill; Justice Department says it will challenge the law in court",
+          "summary": "President Trump vetoed legislation that would compel release of the remaining Justice Department files on Jeffrey Epstein, acting minutes before a midnight deadline, CBS reported. Attorney General Todd Blanche said the department plans legal challenges to the new law. The Hill's Sunday preview referred to a veto override that has rattled Trump.",
+          "key_facts": [
+            "Trump vetoed the bill minutes before the deadline.",
+            "The bill would force release of remaining Justice Department Epstein files.",
+            "Attorney General Todd Blanche said the department will challenge the law in court."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The Justice Department will contest the law in court.",
+              "held_by": "Attorney General Todd Blanche"
+            },
+            {
+              "viewpoint": "The Epstein files fight was the most consequential and successful fight against Trump.",
+              "held_by": "Rep. Ro Khanna"
+            }
+          ],
+          "framing_note": "CBS focuses on the veto and the legal challenge. The Hill, Fox News and the New York Post covered a separate dispute in which Melania Trump demanded an apology from Rep. Thomas Massie over his remarks about the files.",
+          "unknowns": [
+            "The outcome of the veto override mentioned by The Hill.",
+            "The content of the remaining files.",
+            "How courts would treat a challenge."
+          ],
+          "why_it_matters": "The dispute decides whether and when further government records on Epstein become public.",
+          "narration": "President Trump vetoed legislation that would force release of the remaining Justice Department files on Jeffrey Epstein. He acted minutes before a midnight deadline. Attorney General Todd Blanche said the department will challenge the new law in court. Supporters of the release, such as Representative Ro Khanna, have called the fight against secrecy highly consequential. The Hill also reported that a veto override is rattling the president. Separately, First Lady Melania Trump demanded an apology from Representative Thomas Massie over comments about the files. Whether more records become public remains uncertain.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "gavel and legal documents",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/SundayShows_Dec19.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/melania-trump-thomas-massie-1.png",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/SundayShows_Dec19.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+              "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+              "published": "2026-12-19T13:18:24+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Blanche says DOJ will challenge new Epstein files law in court",
+              "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+              "published": "2026-12-19T13:16:00+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
+              "url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
+              "published": "2026-12-20T00:12:45+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+              "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+              "published": "2026-12-20T00:34:13+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+              "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+              "published": "2026-12-19T19:31:13+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Melania Trump claps back after lawmaker accuses Epstein files of having ‘something embarrassing’ about her",
+              "url": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/",
+              "published": "2026-12-19T17:32:32+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "California Dem rival rips Gavin Newsom in spicy Jeffrey Epstein files takedown",
+              "url": "https://nypost.com/2026/12/19/us-news/ro-khanna-rips-gavin-newsom-in-epstein-files-takedown/",
+              "published": "2026-12-19T20:20:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Vance heckled at Turning Point USA conference in Phoenix after midterm losses",
+          "summary": "Vice President JD Vance was heckled at Turning Point USA's AmericaFest in Phoenix on Saturday while speaking about the midterms, the party's future and Charlie Kirk's legacy. He challenged a heckler to come on stage, and Fox News said the crowd chanted \"USA.\" Politico said the hostility highlighted divisions on the right as Vance weighs a 2028 bid.",
+          "key_facts": [
+            "Vance spoke at AmericaFest in Phoenix on Saturday.",
+            "He referred to a tough midterm election a month earlier.",
+            "He invoked Charlie Kirk's legacy of open debate."
+          ],
+          "perspectives": [],
+          "framing_note": "Politico says he was booed and highlights Republican divisions, while Fox News stresses his hopeful message and the crowd's \"USA\" chants. The Hill and the New York Post focus on his challenge to hecklers.",
+          "unknowns": [
+            "How widespread the dissent in the hall was.",
+            "Whether Vance will run in 2028."
+          ],
+          "why_it_matters": "The reception offers a gauge of how the Republican base views its possible next leader after midterm setbacks.",
+          "narration": "Vice President JD Vance was heckled during a speech at Turning Point USA's AmericaFest in Phoenix. Speaking a month after a tough midterm election, he talked about the party's future and the legacy of Charlie Kirk. He challenged a heckler to come on stage. Fox News said the crowd responded with chants of USA, while Politico described booing and said it exposed divisions on the right as Vance weighs a 2028 run. Border czar Tom Homan also spoke there and promised more ICE arrests next year.",
+          "key_figure": "20,000",
+          "key_figure_label": "expected attendees",
+          "location": "Phoenix",
+          "photo_query": "conference hall crowd stage",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353724376527-e1797716585779.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.politico.com/c7/6b/87c303a14d9791b4378b05ec0fd0/vance-473-7.jpg",
+              "credit": "Politico",
+              "article_url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/vance-turning-point-usa-americafest-1.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353724376527-e1797716585779.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Vance confronts hecklers at Turning Point USA conference",
+              "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+              "published": "2026-12-19T21:25:37+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "JD Vance booed and heckled at Turning Point conference",
+              "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+              "published": "2026-12-19T23:00:47+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Vance’s 2028 audition comes to a head today",
+              "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+              "published": "2026-12-19T12:00:00+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+              "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+              "published": "2026-12-19T22:32:26+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
+              "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+              "published": "2026-12-19T20:01:36+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "JD Vance challenges TPUSA heckler to on-stage debate: ‘Get your ass on up here’",
+              "url": "https://nypost.com/2026/12/19/us-news/jd-vance-heckled-repeatedly-at-tpusa-event-then-rips-disruptor-for-being-insulting-to-the-memory-of-charlie-kirk/",
+              "published": "2026-12-19T20:21:59+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+              "url": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
+              "published": "2026-12-20T04:15:50+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Border czar Tom Homan issues profane defense of Trump for his immigration crackdown: ‘Bite me’",
+              "url": "https://nypost.com/2026/12/19/us-news/border-czar-tom-homan-issues-stern-defense-of-trump-for-his-immigration-crackdown/",
+              "published": "2026-12-19T18:42:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Judge orders restoration of over $1 billion in Energy Department grants",
+          "summary": "A judge ordered the Trump administration to restore more than $1 billion in federal grants, NYT reported. The funds are part of over $7 billion in grants the Energy Department said it cut because the money was going to states that did not vote for President Trump.",
+          "key_facts": [
+            "The order covers more than $1 billion in grants.",
+            "The cuts totaled more than $7 billion, according to the NYT.",
+            "The Energy Department said the money was going to states that did not vote for Trump."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the NYT among the supplied outlets covered this ruling, so the account relies on a single source.",
+          "unknowns": [
+            "Whether the administration will appeal.",
+            "The status of the remaining grants."
+          ],
+          "why_it_matters": "The ruling affects whether funding for state projects proceeds.",
+          "narration": "A federal judge has ordered the Trump administration to restore more than one billion dollars in federal grants. The New York Times reports the money is part of over seven billion dollars in grants that the Energy Department said it cut because the funds were going to states that did not vote for President Trump. The ruling could allow projects in those states to proceed. It is not yet clear whether the administration will appeal, or what happens to the remaining grants.",
+          "key_figure": "$1bn",
+          "key_figure_label": "grants ordered restored",
+          "location": "United States",
+          "photo_query": "wind turbines and power lines",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+              "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+              "published": "2026-12-19T22:55:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Supreme Court and Justice Department dispute scope of Dobbs leak investigation",
+          "summary": "The Supreme Court is seeking to limit the scope of the Justice Department's investigation into the leak of the draft opinion that overturned Roe v. Wade, The New York Times reported on Saturday. The court sent prosecutors a memo in October concerning its clerks and other employees, and has hired outside counsel Beth Wilkinson.",
+          "key_facts": [
+            "The reports cite The New York Times.",
+            "The court sent a memo to prosecutors in October.",
+            "The court hired outside counsel Beth Wilkinson."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill and Fox News both relay the NYT report with similar facts. The Hill stresses the court raising the stakes, while Fox News stresses the lawyer hire and a secret standoff.",
+          "unknowns": [
+            "The exact limits the court wants.",
+            "How the Justice Department has responded."
+          ],
+          "why_it_matters": "The dispute tests how far executive investigators can reach into the judiciary's staff.",
+          "narration": "The Supreme Court is reportedly in a standoff with the Justice Department over the investigation into the leak of the draft opinion that overturned Roe versus Wade. The New York Times reported that the court sent prosecutors a memo in October on how its clerks and other employees are covered. The court has also hired outside counsel Beth Wilkinson. Details of the limits it seeks, and the department's response, have not been made public.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "Supreme Court building exterior",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23175687021755-e1797718683763.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/scotus-bulding-nov-2026.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23175687021755-e1797718683763.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+              "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+              "published": "2026-12-19T22:18:22+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+              "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+              "published": "2026-12-19T22:05:18+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142615453649-e1797753218929.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "The NBA punished the Milwaukee Bucks over a salary cap breach, and US Congress passed a bill on college sports rules. The Premier League, the College Football Playoff and the Adelaide Test also featured on a busy day.",
+      "intro_narration": "Today in sport: the Bucks are punished over salary cap rules, Congress passes a college sports bill, Miami edges Texas Tech in the playoff, and Manchester City and Liverpool win in the Premier League.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "NBA fines Bucks $15m and removes two first-round picks over Gary Trent Jr. signing",
+          "summary": "The NBA fined the Milwaukee Bucks $15m for breaching salary cap rules when they signed Gary Trent Jr. last year. CBS Sports and the New York Post report the team also lost two first-round picks. CBS Sports reports general manager Jon Horst was suspended until next summer and Trent's agency was fined $750,000.",
+          "key_facts": [
+            "The NBA fined the Bucks $15m (£11.7m).",
+            "The penalty relates to the signing of Gary Trent Jr. last year.",
+            "CBS Sports and the New York Post report the loss of two first-round picks.",
+            "The Athletic says the Bucks will carry over $35m in dead cap money in each of the next three seasons after this one."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport focuses on the fine. CBS Sports adds the suspension and agency fine. The New York Post highlights the Bucks' worst start in franchise history, and The Athletic examines the long-term salary cap cost.",
+          "unknowns": [
+            "The Bucks' response to the penalties is not covered in the supplied excerpts."
+          ],
+          "why_it_matters": "The penalties show how the NBA enforces cap rules and may limit the Bucks' ability to rebuild their roster.",
+          "narration": "The NBA has punished the Milwaukee Bucks for breaking salary cap rules when they signed Gary Trent Junior last year. The league fined the club fifteen million dollars. CBS Sports and the New York Post report the Bucks also lose two first-round draft picks. CBS also reports general manager Jon Horst is suspended until next summer, and Trent's agency was fined seven hundred and fifty thousand dollars. The Athletic says the club will carry more than thirty-five million dollars in dead cap money for three seasons after this one.",
+          "key_figure": "$15m",
+          "key_figure_label": "fine on Bucks",
+          "location": "Milwaukee",
+          "photo_query": "basketball arena empty seats",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/11/23/c8e94f3f-58bf-4ec5-9a23-4ef37e27fbd1/thumbnail/1200x675/ef7b7d41ead6913e8848190b1db4f94c/trent-getty-1.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20002603/GettyImages-1958531622-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7875989/2026/12/20/milwaukee-bucks-gary-trent-future/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bucks fined $15m for Trent Jr salary cap breach",
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T09:50:34+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+              "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+              "published": "2026-12-20T02:34:37+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Where does the Gary Trent Jr. punishment leave the Bucks?",
+              "url": "https://www.nytimes.com/athletic/7875989/2026/12/20/milwaukee-bucks-gary-trent-future/",
+              "published": "2026-12-20T10:01:42+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+              "url": "https://nypost.com/2026/12/19/sports/bucks-hit-with-major-penalties-over-gary-trent-jr-contract/",
+              "published": "2026-12-20T02:44:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Congress passes Protect College Sports Act, sending it to President Trump",
+          "summary": "Congress has passed the Protect College Sports Act, which now goes to President Trump for his signature. CBS Sports describes it as a historic bill. It would give college sports antitrust protections and set strict rules on name, image and likeness deals, transfers and coaches' buyouts.",
+          "key_facts": [
+            "Congress passed the Protect College Sports Act.",
+            "The bill awaits the president's signature.",
+            "It covers antitrust protection, NIL, transfers and coaches' buyouts."
+          ],
+          "perspectives": [],
+          "framing_note": "Only CBS Sports covered this in the supplied articles, and it frames the bill as historic. Details on opposing views are not in the excerpt.",
+          "unknowns": [
+            "Whether the president will sign the bill.",
+            "The specific rules and when they would take effect."
+          ],
+          "why_it_matters": "The law could change how college athletes are paid and move between schools, and how universities and conferences set rules.",
+          "narration": "Congress has passed the Protect College Sports Act, and it now goes to President Trump for his signature. CBS Sports calls the bill historic. It would give college sports protection from antitrust challenges. It would also set strict rules on name, image and likeness payments to athletes, on transfers between schools, and on coaches' contract buyouts. The supplied reports do not detail who opposes the measure or when the rules would start. If signed, the law could reshape how college athletes are paid and move between teams.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "US Capitol building",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/caae0df0-cdf4-4eeb-8f90-91d350ff3372/thumbnail/1200x675/a4c02fef75759dedb5390378d2cab995/pscs-senators-1.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/caae0df0-cdf4-4eeb-8f90-91d350ff3372/thumbnail/1200x675/a4c02fef75759dedb5390378d2cab995/pscs-senators-1.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Congress passes Protect College Sports Act: Historic bill heads to President Trump for signature",
+              "url": "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+              "published": "2026-12-20T07:56:45+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Miami beats Texas Tech in double overtime in College Football Playoff first round",
+          "summary": "Miami beat Texas Tech 35-33 in double overtime in the first round of the 12-team College Football Playoff. The Hurricanes advance to the Fiesta Bowl against second-ranked Utah. CBS Sports says Miami overcame controversial calls.",
+          "key_facts": [
+            "The score was 35-33 after double overtime.",
+            "Miami next plays Utah in the Fiesta Bowl.",
+            "Darian Mensah is Miami's quarterback.",
+            "The playoff has 12 teams."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports emphasizes controversial calls and the Fiesta Bowl quarterback matchup. The Athletic focuses on how Miami won, and the New York Post focuses on Mensah's family.",
+          "unknowns": [
+            "The details of the calls CBS Sports describes as controversial are not in the excerpts."
+          ],
+          "why_it_matters": "The result decides which team stays in the national title race and sets up the next playoff round.",
+          "narration": "Miami has beaten Texas Tech 35 to 33 in double overtime in the first round of the College Football Playoff. The Hurricanes advance to the Fiesta Bowl, where they face second-ranked Utah. CBS Sports says Miami overcame controversial calls. The Athletic describes a thrilling finish. Miami's quarterback Darian Mensah will meet Utah's Devon Dampier in a quarterback duel. The loss ends Texas Tech's season, and the team now looks ahead to offseason needs.",
+          "key_figure": "35-33",
+          "key_figure_label": "Miami double-overtime win",
+          "location": "United States",
+          "photo_query": "American football stadium night",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/6e0071d9-c2be-46e4-9e9a-17fb06cf6011/thumbnail/1200x675/418f194155ca01ff4e55da5d24ebf8bf/dampier-fiesta-1.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/college-football/news/utah-miami-fiesta-bowl-preview-odds-college-football-playoff/",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/dIsbCceLgSEI_XhIAfNdaNu8c_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/mensah.jpg?quality=75&strip=all&1797727612&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/19/sports/darian-mensah-twin-sister-red-dress-texas-tech-miami-cfp-game/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/6e0071d9-c2be-46e4-9e9a-17fb06cf6011/thumbnail/1200x675/418f194155ca01ff4e55da5d24ebf8bf/dampier-fiesta-1.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/college-football/news/utah-miami-fiesta-bowl-preview-odds-college-football-playoff/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Utah vs Miami: Fiesta Bowl preview, odds as Hurricanes survive Texas Tech in double overtime to face Utes",
+              "url": "https://www.cbssports.com/college-football/news/utah-miami-fiesta-bowl-preview-odds-college-football-playoff/",
+              "published": "2026-12-20T05:51:58+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Miami overcomes controversial calls to beat Texas Tech in wild College Football Playoff finish",
+              "url": "https://www.cbssports.com/college-football/news/miami-overcomes-controversial-calls-beat-texas-tech-college-football-playoff/",
+              "published": "2026-12-20T05:47:11+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Miami outlasted Texas Tech in double overtime of CFP first-round game",
+              "url": "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
+              "published": "2026-12-20T07:30:07+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "What's next for Texas Tech after heartbreaking loss? QB pursuit, defensive upgrades headline offseason needs",
+              "url": "https://www.cbssports.com/college-football/news/texas-tech-heartbreaking-qb-pursuit-defensive-upgrades-offseason-needs/",
+              "published": "2026-12-20T06:18:08+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Darian Mensah’s twin sister rocks red dress before Texas Tech-Miami CFP game",
+              "url": "https://nypost.com/2026/12/19/sports/darian-mensah-twin-sister-red-dress-texas-tech-miami-cfp-game/",
+              "published": "2026-12-20T02:00:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Man City and Liverpool win in Premier League as Arsenal lead by three points",
+          "summary": "Manchester City beat Hull City 2-1, with Erling Haaland scoring twice, to move within three points of leaders Arsenal. Liverpool beat Tottenham 2-1 at Anfield with two goals from Cody Gakpo to go third. Newcastle beat 10-man Brentford 4-1 and Leeds beat 10-man Fulham 3-0.",
+          "key_facts": [
+            "City's win was only their second Premier League win in two months, per BBC Sport.",
+            "Gakpo scored twice in Liverpool's 2-1 win.",
+            "Newcastle won 4-1 at Brentford.",
+            "Leeds won 3-0 and moved up to fifth."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports report the results consistently. Both stress the pressure on the top two, with Sky focusing on Gakpo's record against Spurs.",
+          "unknowns": [],
+          "why_it_matters": "The results tighten the title and Champions League race for supporters and clubs.",
+          "narration": "Manchester City and Liverpool both won in the Premier League. Erling Haaland scored twice as City beat Hull 2 to 1, moving within three points of leaders Arsenal. It was only City's second league win in two months. At Anfield, Cody Gakpo also scored twice as Liverpool beat Tottenham 2 to 1 and went third. Newcastle won 4 to 1 at Brentford, and Leeds beat Fulham 3 to nil to go fifth.",
+          "key_figure": "3 points",
+          "key_figure_label": "City behind Arsenal",
+          "location": "England",
+          "photo_query": "football stadium floodlights",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 6,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T20:17:15+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T20:00:18+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T20:00:34+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T20:00:31+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+              "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+              "published": "2026-12-19T19:25:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Gakpo double sees Liverpool jump to third in PL table",
+              "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+              "published": "2026-12-19T19:39:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "New Zealand set Australia 351 to win second Test in Adelaide",
+          "summary": "New Zealand declared on day four of the second Test in Adelaide, setting Australia a target of 351. Sky Sports says it is a record chase against New Zealand. Mitchell Starc and Alex Carey limped off with injuries.",
+          "key_facts": [
+            "The target is 351.",
+            "The match is in Adelaide.",
+            "Starc and Carey went off injured, per Sky Sports.",
+            "The match goes into its final day."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport stresses New Zealand's chance of a famous win, while Sky Sports focuses on Australia's injuries.",
+          "unknowns": [
+            "The severity of Starc's and Carey's injuries.",
+            "Whether Australia can chase the target."
+          ],
+          "why_it_matters": "The result will decide the Test and could affect both teams' series position.",
+          "narration": "New Zealand have set Australia 351 to win the second Test in Adelaide after declaring on day four. Sky Sports says it is a record chase against New Zealand. BBC Sport says the visitors are eyeing a famous win. Australia's problems grew as Mitchell Starc and Alex Carey both limped off with injuries. It is not yet clear how serious those injuries are. The match will be settled on the final day.",
+          "key_figure": "351",
+          "key_figure_label": "Australia's target",
+          "location": "Adelaide",
+          "photo_query": "cricket stadium sunny day",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-alex-carey-australia_7438089.jpg?20261220093052&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13626004/mitchell-starc-alex-carey-suffer-injury-scares-for-australia-as-new-zealand-set-hosts-record-chase-in-bid-for-second-test-victory",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "New Zealand declare to set up thrilling finish v Australia",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T09:05:24+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Starc, Carey limp off as Australia set record chase by New Zealand",
+              "url": "https://www.skysports.com/cricket/news/12040/13626004/mitchell-starc-alex-carey-suffer-injury-scares-for-australia-as-new-zealand-set-hosts-record-chase-in-bid-for-second-test-victory",
+              "published": "2026-12-20T09:13:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "Coverage this period was thin on hard market news and heavy on consumer and household finance. The more substantive items covered the effects of a record El Niño on global markets, strain on household budgets from food aid cuts and living costs, and analyst views on AI-linked stocks.",
+      "intro_narration": "In Markets today: a record El Niño disrupts global trade, food benefit cuts strain grocers and families, and holiday retailers face cost-of-living pressure. We also look at Nvidia and AI-related stocks.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Record El Niño disrupts global markets, New York Times reports",
+          "summary": "The New York Times reported that a record El Niño climate pattern is disrupting global markets. The paper said its effects will continue rippling through the economy well into the new year. The excerpt supplied gives no details on which commodities or regions are most affected.",
+          "key_facts": [
+            "The New York Times describes the El Niño as a record one.",
+            "The report says global markets are being disrupted.",
+            "The effects are expected to continue into the new year, according to the report."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times, an outlet rated lean-left, covered this in the supplied articles, so no comparison with other outlets is possible.",
+          "unknowns": [
+            "Which markets and commodities are most affected.",
+            "How large and how long the economic impact will be."
+          ],
+          "why_it_matters": "Weather-driven disruption to global markets can feed through to the prices of goods and the costs businesses face.",
+          "narration": "A record El Niño is disrupting global markets, according to The New York Times. The paper reports that the climate pattern is already affecting the economy. It says the effects will keep rippling through well into the new year. The details supplied do not say which commodities or regions are hit hardest, or how large the impact will be. Only one outlet in this set covered the story. Weather shocks of this kind can matter to ordinary people because they can influence prices and business costs.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "container ships at port",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+              "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+              "published": "2026-12-19T13:00:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Food stamp cuts strain grocers and shoppers in the US",
+          "summary": "The New York Times reported that as food stamp benefits shrank, a grocer named Mario Berlanga covered costs for customers and employees who could no longer afford groceries. The report says he is now falling behind financially himself. The article presents this as an example of wider strain after the cuts.",
+          "key_facts": [
+            "Food stamp benefits have been reduced, according to the New York Times.",
+            "Grocer Mario Berlanga has helped customers and employees afford food.",
+            "The report says he is now falling behind financially."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times, rated lean-left, covered this in the supplied set, focusing on one grocer's experience rather than policy arguments for or against the cuts.",
+          "unknowns": [
+            "The size and scope of the benefit cuts.",
+            "How widespread the effects on small grocers are."
+          ],
+          "why_it_matters": "Changes to food benefits can affect household spending and the finances of small retailers who serve lower-income customers.",
+          "narration": "The New York Times reports that cuts to food stamp benefits are putting pressure on small grocers. It profiles Mario Berlanga, who covered costs for customers and employees who could no longer afford groceries. As benefits shrank, the paper says, he began falling behind financially himself. The excerpt does not give the size of the cuts or how common his experience is. Changes to food aid can affect household budgets and the businesses that serve lower-income shoppers.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "grocery store shelves",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+              "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+              "published": "2026-12-20T10:01:38+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Cost of living weighs on UK Christmas trading and household budgets",
+          "summary": "The Scottish Retail Consortium said trading has been hit by the cost of living crisis, and a retail association described a late Christmas shopping surge as essential. BBC Business also reported that a food bank is very busy this year and that fire services see rising use of portable heaters and improvised heating.",
+          "key_facts": [
+            "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+            "A retail association calls a late shopping surge essential.",
+            "A food bank says it is incredibly busy, especially near Christmas.",
+            "A fire officer in Hull says fires involving portable heaters are rising."
+          ],
+          "perspectives": [],
+          "framing_note": "The coverage comes from BBC Business, rated center, and mixes retail trade comments with accounts of household hardship; no other outlet covered it.",
+          "unknowns": [
+            "Actual sales figures for the Christmas period.",
+            "How widespread the use of improvised heating is."
+          ],
+          "why_it_matters": "Pressure on household budgets can affect retailer revenue and increase demand for charitable and emergency services.",
+          "narration": "In the United Kingdom, the cost of living is weighing on Christmas. The Scottish Retail Consortium says trading has been hit, and a late shopping surge is seen as essential. BBC Business also reports that one food bank is incredibly busy this year. A fire officer in Hull says fires involving portable heaters are rising, and one home was heated with a barbecue. Retailers and households are both under pressure, though sales figures are not yet available.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "Christmas shoppers on high street",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Late Christmas shopping surge 'essential' says retail association",
+              "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T09:01:46+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "The food banks relieving Christmas anxiety",
+              "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T06:47:12+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "BBQ was used to heat home, fire service says",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T07:40:58+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Nvidia stock and Trump administration actions draw opinion criticism; BofA backs cybersecurity stocks",
+          "summary": "The New York Post published an opinion-style piece arguing that the Trump administration's moves involving Nvidia have hurt the company's stock price. Separately, MarketWatch reported that a BofA analyst called cybersecurity stocks a contra-AI trade, saying demand holds whether AI spending accelerates, flattens or slows.",
+          "key_facts": [
+            "The New York Post says administration actions have crippled Nvidia's stock price.",
+            "A BofA analyst says cybersecurity demand holds in different AI spending scenarios.",
+            "The analyst argues capable AI models stay in the hands of attackers."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Administration moves on Nvidia were clumsy, favored connected interests and hurt the stock, while capitalism left alone works well.",
+              "held_by": "New York Post opinion piece"
+            },
+            {
+              "viewpoint": "Cybersecurity stocks can win in almost any AI scenario because attackers will keep access to capable models.",
+              "held_by": "BofA analyst, via MarketWatch"
+            }
+          ],
+          "framing_note": "The New York Post, rated lean-right, frames Nvidia through government policy, while MarketWatch, rated center, frames AI through investment strategy. The excerpts are not about the same event.",
+          "unknowns": [
+            "The specific administration actions and the size of any stock decline.",
+            "Whether the BofA view will hold across AI spending scenarios."
+          ],
+          "why_it_matters": "Government actions and AI spending expectations can move the share prices of widely held technology companies.",
+          "narration": "Two views on AI-linked stocks. The New York Post argues in an opinion piece that Trump administration moves involving Nvidia were clumsy and have hurt its stock price. It says capitalism works well when left alone. Separately, a Bank of America analyst, cited by MarketWatch, calls cybersecurity stocks a contra-AI trade. The analyst says demand holds whether AI spending accelerates, flattens or slows. The excerpts do not give details of the administration actions or the size of any price move.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-771629?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42729153.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-771629?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+              "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
+              "published": "2026-12-20T01:39:17+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+              "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+              "published": "2026-12-19T19:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Channel 4 in talks to sell start-up stakes to raise cash",
+          "summary": "Sky News reported that Channel 4 is in talks to sell a portfolio of dozens of stakes in leading start-up companies. The sale is part of a cash-raising shake-up at the state-owned broadcaster.",
+          "key_facts": [
+            "Channel 4 is in talks to sell dozens of start-up stakes.",
+            "The move is part of a cash-raising shake-up.",
+            "Channel 4 is state-owned."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News, rated center, covered this in the supplied articles.",
+          "unknowns": [
+            "The value of the stakes.",
+            "Who the potential buyers are and whether a deal will be agreed."
+          ],
+          "why_it_matters": "The sale shows how a publicly owned broadcaster is seeking funds, which may affect its investment plans.",
+          "narration": "Channel 4 is in talks to sell a portfolio of dozens of stakes in leading start-up companies, Sky News reports. The sale is part of a cash-raising shake-up at the state-owned broadcaster. The report excerpt does not say how much the stakes are worth or who might buy them. No deal has been confirmed. The move shows how the broadcaster is looking for funds, which could shape what it can spend in future.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "television studio camera",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-channel-4-london_7437094.jpg?20261219082122",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-channel-4-london_7437094.jpg?20261219082122",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Channel 4 in talks to offload stable of start-up stakes",
+              "url": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
+              "published": "2026-12-19T08:13:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
+        "credit": "NYT Business",
+        "article_url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "Israel's political transition dominated the day, with mass protests in Tel Aviv, a new prime minister's statements on Gaza and Iran, and a contested US arms package. Elsewhere, Romania accused Russia of striking cargo ships, France saw cost-of-living protests under heavy policing, and Ukraine named a suspect in a Kyiv car bombing.",
+      "intro_narration": "Today in World: Israel's new government faces mass protests and a contested US arms sale, Romania blames Russia for ship attacks, Ukraine names a bombing suspect, and France sees more protests.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Netanyahu urges protesters to oppose new Eisenkot government as thousands rally in Tel Aviv",
+          "summary": "Thousands of people gathered in Tel Aviv on Saturday in the largest rally since Gadi Eisenkot became Israeli prime minister earlier this month. Former prime minister Benjamin Netanyahu told the crowd to fight the new government \"in the streets and everywhere\". The government warned against protest violence targeting Arab citizens.",
+          "key_facts": [
+            "The rally in Tel Aviv was on Saturday, December 19.",
+            "Gadi Eisenkot took office as prime minister earlier this month.",
+            "Netanyahu called for nationwide protests against the new government.",
+            "The government warned against violence targeting Arab citizens."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The new government is illegitimate in the eyes of its opponents and should be brought down through street protest.",
+              "held_by": "Benjamin Netanyahu and his supporters"
+            },
+            {
+              "viewpoint": "Protest must remain peaceful, and violence against Arab citizens will not be tolerated.",
+              "held_by": "Israeli government"
+            }
+          ],
+          "framing_note": "BBC and France 24 describe the rally as anti-government protest and note the warning on violence; the New York Post frames it as a rally of Netanyahu supporters against his ouster. Coverage of the facts is otherwise consistent.",
+          "unknowns": [
+            "Whether the protests will grow or spread nationwide.",
+            "How large the crowd was, as no independent figure was given."
+          ],
+          "why_it_matters": "Sustained unrest during a change of government in Israel could complicate decisions on Gaza, Iran and relations with Washington.",
+          "narration": "Thousands of people rallied in Tel Aviv on Saturday in the largest protest since Gadi Eisenkot became Israel's prime minister earlier this month. Former prime minister Benjamin Netanyahu told the crowd to fight the new government in the streets and everywhere. The government said it opposes any violence against Arab citizens during the protests. Netanyahu's supporters say the change of power should be resisted. The government says protest must stay peaceful. The unrest comes as the new leader prepares for talks with President Trump.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Tel Aviv",
+          "photo_query": "protest crowd city square",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1280/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/COMP-73649.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/netanyahu-supporters-stage-protests-across-israel-after-gadi-eisenkot-takes-over-as-pm/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+              "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-20T00:16:54+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+              "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+              "published": "2026-12-19T20:17:34+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Thousands of Netanyahu supporters take to streets across Israel in largest protest since PM’s ouster",
+              "url": "https://nypost.com/2026/12/19/world-news/netanyahu-supporters-stage-protests-across-israel-after-gadi-eisenkot-takes-over-as-pm/",
+              "published": "2026-12-19T21:57:34+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Eisenkot says Israeli forces will stay in Gaza for a long time; Hamas accuses him of disregarding ceasefire",
+          "summary": "Israeli Prime Minister Gadi Eisenkot said Israeli forces would remain in Gaza for \"a very long time\". A senior Hamas official accused him on Saturday of disregarding the ceasefire. Separately, the Israeli military said it foiled a Hamas plot in the West Bank and arrested 230 suspects.",
+          "key_facts": [
+            "Eisenkot said Israeli forces would stay in Gaza for the foreseeable future.",
+            "A senior Hamas official accused him of disregarding the ceasefire.",
+            "The IDF said it arrested 230 suspects in West Bank operations.",
+            "One report says Eisenkot is not seeking regime change in Iran ahead of a meeting with Trump."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Israeli troops must stay in Gaza to protect Israeli civilians, and counterterrorism operations will expand.",
+              "held_by": "Israeli government and military"
+            },
+            {
+              "viewpoint": "Remaining in Gaza violates the ceasefire.",
+              "held_by": "Hamas"
+            }
+          ],
+          "framing_note": "France 24 leads with the Hamas accusation over the ceasefire, while the New York Post emphasizes the West Bank arrests and Eisenkot's Iran stance. Al Jazeera frames Israel's new government as seeking an image rehabilitation while violence against Palestinians continues.",
+          "unknowns": [
+            "Details of the alleged Hamas plot were given only by the IDF.",
+            "The terms of the ceasefire and the timeline for any withdrawal."
+          ],
+          "why_it_matters": "The posture of Israel's new government affects the durability of the Gaza ceasefire and regional tensions involving Iran.",
+          "narration": "Israel's new prime minister, Gadi Eisenkot, said Israeli forces will stay in Gaza for a very long time. A senior Hamas official accused him of disregarding the ceasefire. Israel's military says it foiled a Hamas plot in the West Bank and arrested two hundred thirty suspects, and it vows to expand counterterrorism work to protect civilians. One report says Eisenkot, unlike his predecessor, is not seeking regime change in Iran. He is due to meet President Trump soon.",
+          "key_figure": "230",
+          "key_figure_label": "West Bank arrests, IDF says",
+          "location": "Gaza",
+          "photo_query": "Gaza city skyline",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/10d67120-fbb6-11f1-aac9-93f4f5b28d02/w:1280/p:16x9/capture-04216b81.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152694469.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797757555.jpg?resize=1920%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/10d67120-fbb6-11f1-aac9-93f4f5b28d02/w:1280/p:16x9/capture-04216b81.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+              "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "published": "2026-12-19T14:15:42+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel foils ‘complex’ Hamas terror plot, arrests 230 suspects in West Bank crackdown",
+              "url": "https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/",
+              "published": "2026-12-20T00:34:47+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israel’s new PM Gadi Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump summit",
+              "url": "https://nypost.com/2026/12/19/world-news/gadi-eisenkot-not-seeking-regime-change-in-iran-say-israeli-officials/",
+              "published": "2026-12-19T22:25:05+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Rhetoric vs reality: Israel’s new PR offensive",
+              "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+              "published": "2026-12-20T09:08:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "US moves ahead with $7.8bn arms sales to four allies, including Israel; Democrats object",
+          "summary": "The US State Department said it will sell $7.8bn in weapons to four allies, including about $6bn in arms to Israel. Senior Democrats said they were outraged, and accused the administration of using the holiday recess to avoid congressional scrutiny.",
+          "key_facts": [
+            "The total package to four allies is $7.8bn.",
+            "About $6bn is for Israel, according to BBC.",
+            "Senior Democrats criticised the timing during the holiday recess."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The administration is bypassing congressional scrutiny by acting during the holiday recess.",
+              "held_by": "Senior congressional Democrats"
+            },
+            {
+              "viewpoint": "The sales support US allies.",
+              "held_by": "Trump administration"
+            }
+          ],
+          "framing_note": "The BBC and the New York Post differ on the figure (about $6bn versus $7bn for Israel) and the Post stresses the holiday maneuver. Administration reasoning is little covered in the excerpts.",
+          "unknowns": [
+            "The exact value of the Israel portion, which outlets report differently.",
+            "Whether Congress will try to block the sale."
+          ],
+          "why_it_matters": "The sale tests Congress's oversight of arms transfers and affects military supplies in the Middle East.",
+          "narration": "The US State Department says it will sell seven point eight billion dollars in weapons to four allies. About six billion dollars of that is for Israel, according to the BBC. The New York Post reports seven billion. Senior Democrats say they are outraged and accuse the White House of using the holiday recess to avoid congressional scrutiny. The administration has presented the sales as support for allies. Lawmakers have not yet said whether they will try to block them.",
+          "key_figure": "$7.8bn",
+          "key_figure_label": "arms sales to four allies",
+          "location": "Washington",
+          "photo_query": "military cargo aircraft",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152651607.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T19:12:38+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump’s $7B arms package for Israel sparks Democrats’ ‘outrage’ over holiday maneuver",
+              "url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+              "published": "2026-12-19T15:09:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Romania accuses Russia of attacking three cargo ships in its Black Sea waters",
+          "summary": "Romania accused Russia of attacking three commercial vessels in its waters in the Black Sea. President Nicușor Dan blamed Russia for the drone strikes and called them part of a wider war of aggression against Europe. The BBC noted growing European concern over Russian moves against countries backing Ukraine.",
+          "key_facts": [
+            "Three cargo ships were attacked.",
+            "Romania is a Nato member.",
+            "Romania's president blamed Russia for drone strikes."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The attacks are part of a wider Russian war of aggression against Europe.",
+              "held_by": "Romanian President Nicușor Dan"
+            }
+          ],
+          "framing_note": "BBC and Fox News report the accusation similarly; Fox gives more space to the president's warning of wider war. The excerpts contain no Russian response.",
+          "unknowns": [
+            "Russia's response to the accusation.",
+            "Damage and casualties on the ships."
+          ],
+          "why_it_matters": "Attacks on shipping in a Nato member's waters raise questions about regional security and Black Sea trade.",
+          "narration": "Romania has accused Russia of attacking three cargo ships in its waters in the Black Sea. President Nicușor Dan blamed Russia for drone strikes on the vessels and called them part of a wider war of aggression against Europe. Romania is a Nato member. The BBC says concern is growing across Europe over Russian moves against countries backing Ukraine. The excerpts reviewed include no response from Moscow. The incident could affect shipping and regional security.",
+          "key_figure": "3",
+          "key_figure_label": "cargo ships attacked",
+          "location": "Black Sea, Romania",
+          "photo_query": "cargo ship at sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/nicusor-dan-1.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T17:22:40+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+              "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+              "published": "2026-12-19T17:54:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Ukraine names suspect in Kyiv car bombing that killed senior general",
+          "summary": "Ukraine said it identified a suspect in the December 11 Kyiv car bombing that killed a senior military commander and three others. Officials plan to charge the man in absentia with terrorism offences. The New York Post describes him as Russian-born and says Ukraine says he acted on Russian orders.",
+          "key_facts": [
+            "The bombing took place in Kyiv on December 11.",
+            "A senior commander and three others died.",
+            "The suspect is to be charged in absentia.",
+            "Ukrainian officials have not released his name."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The attack was organized on Russian orders.",
+              "held_by": "Ukrainian authorities, as reported by the New York Post"
+            }
+          ],
+          "framing_note": "BBC stresses that the name was withheld; the New York Post adds the Russian-born description and Russian-orders claim from Ukraine. Neither excerpt includes Russian comment.",
+          "unknowns": [
+            "The suspect's identity and whereabouts.",
+            "Independent evidence for the claim of Russian orders."
+          ],
+          "why_it_matters": "The case bears on security in Ukraine's capital and on tensions with Russia.",
+          "narration": "Ukraine says it has identified a suspect in the December eleventh car bombing in Kyiv that killed a senior general and three others. Officials plan to charge the man in absentia with terrorism offences. They have not released his name. The New York Post reports that Ukraine says he is Russian-born and acted on Russian orders. No response from Russia appears in the coverage reviewed. The case highlights security risks in the capital.",
+          "key_figure": "4",
+          "key_figure_label": "people killed in bombing",
+          "location": "Kyiv",
+          "photo_query": "Kyiv street at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152675451.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-19T15:59:59+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russian-born man charged with Ukraine bombing that killed military commander",
+              "url": "https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/",
+              "published": "2026-12-19T19:49:50+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Washington scrutiny of Nvidia over alleged chip smuggling dominated the day, with the Senate pushing export control bills. Other coverage included a methane rule proposal, a TV benchmark firmware finding, a bionic arm trial and a review of AI's year.",
+      "intro_narration": "In Tech: senators press on with chip export bills after an Nvidia smuggling scandal, plus methane rules, TV benchmark questions, a sensory bionic arm and a look back at AI's year.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Senate Banking chair asks agencies to preserve Nvidia records as chip export bills stall",
+          "summary": "Senate Banking Committee Chair Tim Scott, a South Carolina Republican, sent preservation letters on Thursday to four Trump administration departments, asking them to keep all records related to Nvidia and Megaspeed. This follows scrutiny of a chip smuggling scandal. Separately, senators are trying to pass three chip export control bills on their own after an annual defense bill stalled.",
+          "key_facts": [
+            "Tim Scott issued letters to four departments, including Justice, Treasury and State.",
+            "The letters concern records related to Nvidia and Megaspeed.",
+            "Three chip export control measures are being pushed as standalone bills.",
+            "The annual defense bill, expected to carry the measures, has stalled."
+          ],
+          "perspectives": [],
+          "framing_note": "Both reports come from The Hill and describe the matter as a national security scandal; no other outlets in this set covered it, so differing framings cannot be compared.",
+          "unknowns": [
+            "The specifics of the alleged smuggling and any role of Nvidia leadership are not detailed in the excerpts.",
+            "Whether the standalone bills can pass before the session ends."
+          ],
+          "why_it_matters": "The outcome could shape which advanced chips US companies may export and how closely such sales are policed.",
+          "narration": "The chair of the Senate Banking Committee, Republican Tim Scott, has asked four Trump administration departments to preserve all records related to Nvidia and a firm called Megaspeed. The request follows scrutiny of a chip smuggling scandal. Meanwhile, senators are trying to pass three chip export control bills on their own, after an annual defense bill that was expected to carry them stalled. The Hill reports the bills had gained momentum in recent weeks. Details of the alleged smuggling remain limited.",
+          "key_figure": "3",
+          "key_figure_label": "chip export bills pending",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
+              "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+              "published": "2026-12-19T16:41:35+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Senate makes last-ditch effort to pass chip bills",
+              "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+              "published": "2026-12-19T11:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Trump administration seeks to lock in looser methane rules for oil and gas",
+          "summary": "The Trump administration aims to finalize relaxed rules on methane emissions from oilfield infrastructure, according to Ars Technica. The outlet says the administration hopes to end a long dispute over the issue.",
+          "key_facts": [
+            "The rules concern methane emissions from oil and gas infrastructure.",
+            "Ars Technica describes the rules as lax.",
+            "The administration wants to settle a long-running dispute."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica, which leans left, covered this in the set, and it characterizes the rules as lax; the excerpt gives no view from industry or the administration.",
+          "unknowns": [
+            "The exact content and timing of the final rules.",
+            "Reactions from industry and environmental groups."
+          ],
+          "why_it_matters": "Methane rules affect emissions from a major source of warming gas and compliance costs for energy companies.",
+          "narration": "The Trump administration is moving to cement looser rules on methane emissions from oil and gas operations. Ars Technica reports the administration hopes to end a long battle over emissions from oilfield infrastructure. The outlet describes the rules as lax. The supplied reporting does not include responses from industry or environmental groups. Methane is a powerful greenhouse gas, so the rules affect both emissions and compliance costs for energy companies.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "oil field pumpjack",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump aims to cement lax methane rules for oil and gas",
+              "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+              "published": "2026-12-19T12:15:32+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Rtings finds its name in TV firmware, raising benchmark questions about LG and others",
+          "summary": "Product test site Rtings said this week it found references to its name and measurement tests in firmware of TVs from several makers, including Samsung, Hisense, TCL and LG. The Verge says it looks like LG tried to cheat on benchmarks earlier this year.",
+          "key_facts": [
+            "Rtings published a video on the finding this week.",
+            "Firmware from Samsung, Hisense, TCL and LG contained references to Rtings and its tests.",
+            "The Verge singled out LG as appearing to have cheated."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Verge covered this, and its headline is more pointed about LG than the general finding across brands.",
+          "unknowns": [
+            "Whether the firmware changed test results.",
+            "Responses from the manufacturers."
+          ],
+          "why_it_matters": "Shoppers rely on independent test scores, which could be skewed if devices detect and adapt to testing.",
+          "narration": "Product testing site Rtings says it found its own name and references to its measurement tests inside the firmware of TVs from several makers. These include Samsung, Hisense, TCL and LG. The Verge reports it looks like LG tried to cheat on benchmarks earlier this year. The excerpts do not say how the code affected test results or how the companies responded. Independent reviews guide many TV purchases, so the question matters to shoppers.",
+          "key_figure": "4",
+          "key_figure_label": "TV brands named",
+          "location": null,
+          "photo_query": "television store display wall",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+              "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+              "published": "2026-12-19T14:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Utah trial of bionic arm lets amputee sense pressure from his wife's hand",
+          "summary": "In a University of Utah trial, amputee Avi Davidson used a Star Wars-inspired bionic arm called the LUKE Arm with a nerve interface. Fox News reports he could feel pressure, including his wife's hand and while holding a strawberry.",
+          "key_facts": [
+            "The trial is at the University of Utah.",
+            "The arm connects through a nerve interface.",
+            "Participant Avi Davidson reported sensing pressure."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News Tech covered it, with a human-interest focus on the participant's experience.",
+          "unknowns": [
+            "Trial size and timeline.",
+            "When such a device could be widely available."
+          ],
+          "why_it_matters": "Restored touch could improve control and quality of life for people using prosthetic limbs.",
+          "narration": "A University of Utah trial is testing a bionic arm that lets an amputee feel touch. The device, called the LUKE Arm, is inspired by Star Wars and uses a nerve interface. Fox News reports that participant Avi Davidson could sense pressure, including from his wife's hand and while holding a strawberry. The excerpt gives no detail on the trial's size or when the technology might be available to others.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Utah",
+          "photo_query": "prosthetic hand close up",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
+              "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
+              "published": "2026-12-19T12:05:24+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "The Verge reviews a year in which AI grew more capable and public backlash grew",
+          "summary": "In an end-of-year review, The Verge's senior AI reporter Hayden Field discussed 2026 as the year AI shifted from chatbots to agents and models became markedly more capable. The outlet says public backlash also grew. A separate Verge piece argues AI could not make Grand Theft Auto VI.",
+          "key_facts": [
+            "The Verge described 2026 as the year AI moved from chatbots to agents.",
+            "It says models became more capable.",
+            "It says public backlash intensified."
+          ],
+          "perspectives": [],
+          "framing_note": "Both items come from The Verge, which leans left, and reflect its own assessment rather than reporting on a discrete event.",
+          "unknowns": [
+            "How the backlash is measured."
+          ],
+          "why_it_matters": "Shifts in AI capability and public opinion can influence products, jobs and regulation.",
+          "narration": "The Verge's year-end AI review says 2026 was when AI moved from chatbots to agents and models became markedly more capable. The outlet also says public backlash grew. In a separate piece, The Verge argues that a game as large as Grand Theft Auto VI shows the value of human craft. Both pieces are the outlet's own assessments, and the excerpts offer no polling or other data.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "robot hand keyboard",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The year AI got better, and the backlash got worse",
+              "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+              "published": "2026-12-19T15:00:00+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Of course AI can’t make GTA VI",
+              "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+              "published": "2026-12-19T14:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/scotttim_020425gn01_w.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 425,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
