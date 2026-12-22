@@ -189,7 +189,8 @@ def format_articles(articles: list[Article]) -> str:
 
 
 def draft_topic(
-    client: anthropic.Anthropic, topic_id: str, articles: list[Article], earlier: list[str] | None = None
+    client: anthropic.Anthropic, topic_id: str, articles: list[Article], earlier: list[str] | None = None,
+    themes: list[str] | None = None,
 ) -> TopicDraft | None:
     """One Claude call per topic. Returns None if the model declined.
     `earlier` holds headlines already covered in an earlier edition today."""
@@ -205,6 +206,15 @@ def draft_topic(
             "Prefer stories that are new since then. Include an earlier story again only if there "
             "is a significant new development, and then lead with what is new. When you include one "
             "again, copy its [picture: ...] text exactly as the photo_query, so it keeps its picture.\n\n"
+        )
+    if themes:
+        listed = "\n".join(f"- {t}" for t in themes)
+        user += (
+            "Pictures we already have from recent editions (each costs money to make again):\n"
+            f"{listed}\n\n"
+            "When a story's subject genuinely fits one of these, copy that text exactly as its "
+            "photo_query (and, if a location is shown, use the same location) so the picture is "
+            "reused. Never force it: if none fits well, write a new photo_query as usual.\n\n"
         )
     user += "Write the briefing for this topic."
     # Streaming avoids HTTP timeouts on long outputs. `fallbacks: "default"` lets the
@@ -576,6 +586,17 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     by_id = {a.id: a for a in fetched.articles}
 
+    # Pictures from recent editions that the writer may reuse (saves image costs).
+    themes: list[str] = []
+    try:
+        import carry_over
+        import illustrate
+        themes = illustrate.reusable_themes(
+            illustrate.picture_library(carry_over.default_base_url(), ["intl/en", "nl/nl"]))
+        print(f"{len(themes)} picture themes available for reuse.")
+    except Exception as exc:  # never block an edition over this
+        print(f"  ! picture themes unavailable: {exc}", file=sys.stderr)
+
     # Write every topic of every region at the same time.
     jobs, skipped = {}, {}
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -591,7 +612,7 @@ def main() -> int:
                     skipped[topic_id] = f"only {len(articles)} articles fetched"
                     continue
                 print(f"Writing {TOPICS[topic_id]} from {len(articles)} articles…")
-                jobs[topic_id] = pool.submit(draft_topic, client, topic_id, articles, earlier.get(topic_id))
+                jobs[topic_id] = pool.submit(draft_topic, client, topic_id, articles, earlier.get(topic_id), themes)
 
         built: dict[str, dict] = {}
         for topic_id, future in jobs.items():

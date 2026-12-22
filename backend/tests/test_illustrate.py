@@ -99,12 +99,69 @@ def test_no_key_means_no_change(tmp_path, monkeypatch):
     assert json.loads((tmp_path / "edition.json").read_text()) == edition()
 
 
-def test_repeated_story_reuses_earlier_picture(tmp_path):
+def entry(query, place="", uses=1, origin=None, url=None):
+    story = {"photo_query": query, "location": place or "Global"}
+    return {"tokens": illustrate.theme_tokens(query), "place": illustrate.place_of(story),
+            "key": illustrate.picture_key(story), "query": query, "location": place or "Global",
+            "origin": origin or f"images/{query}.jpg",
+            "url": url or f"https://site/{query}.jpg", "uses": uses}
+
+
+def test_same_theme_reuses_picture_and_remembers_origin(tmp_path):
     gen = FakeGenerator()
-    reuse = {illustrate.picture_key({"photo_query": "Harbor at dawn", "location": "Rotterdam"}): "https://site/img.jpg"}
+    library = [entry("harbor at dawn", "Rotterdam", origin="images/old/harbor.jpg", url="https://site/img.jpg")]
     fetched = []
-    e = illustrate.illustrate(edition(), tmp_path, gen, reuse, fetch=lambda u: fetched.append(u) or b"jpegbytes")
+    e = illustrate.illustrate(edition(), tmp_path, gen, library, fetch=lambda u: fetched.append(u) or b"jpegbytes")
     assert fetched == ["https://site/img.jpg"]
     assert len(gen.prompts) == 1 and "parliament building" in gen.prompts[0]
     assert e["diagnostics"]["reused_illustrations"] == 1
-    assert (tmp_path / e["topics"][0]["stories"][0]["image"]["url"]).read_bytes() == b"jpegbytes"
+    first = e["topics"][0]["stories"][0]["image"]
+    assert (tmp_path / first["url"]).read_bytes() == b"jpegbytes"
+    assert first["origin"] == "images/old/harbor.jpg" and first["kind"] == "ai"
+
+
+def test_theme_matching_rules():
+    story = lambda q, place="Global": {"photo_query": q, "location": place}
+    lib = [entry("stock exchange trading screen"), entry("oil tanker at sea"), entry("harbor crane", "Rotterdam")]
+    find = lambda q, place="Global", taken=(), library=lib: illustrate.find_reusable(story(q, place), library, set(taken))
+    assert find("stock market trading screens")["origin"] == "images/stock exchange trading screen.jpg"
+    assert find("oil rig at sea") is None                      # different object
+    assert find("tanker") is None                              # too little in common
+    assert find("harbor crane", "Antwerp") is None             # other place
+    assert find("harbor crane", "Rotterdam")["place"] == "rotterdam"
+    assert find("stock exchange trading screen", taken=["images/stock exchange trading screen.jpg"]) is None
+
+
+def test_worn_out_pictures_are_retired_but_exact_repeats_keep_theirs():
+    story = {"photo_query": "oil tanker at sea", "location": "Global"}
+    worn = [entry("oil tanker at sea", uses=illustrate.MAX_USES)]
+    assert illustrate.find_reusable({"photo_query": "oil tanker on sea", "location": "Global"}, worn, set()) is None
+    assert illustrate.find_reusable(story, worn, set()) is worn[0]
+
+
+def test_picture_library_reads_live_and_archived_editions():
+    def ed(edition_id, image_url, origin=None):
+        image = {"url": image_url, "kind": "ai", **({"origin": origin} if origin else {})}
+        return {"edition_id": edition_id, "topics": [{"stories": [
+            {"id": "s", "photo_query": "oil tanker at sea", "location": "Global", "image": image}]}]}
+    pages = {
+        "https://b/intl/en/edition.json": ed("e3", "images/e3.jpg", "images/e1.jpg"),
+        "https://b/intl/en/editions/index.json": {"editions": ["e3", "e2", "e1"]},
+        "https://b/intl/en/editions/e2.json": ed("e2", "images/e2.jpg", "images/e1.jpg"),
+        "https://b/intl/en/editions/e1.json": ed("e1", "images/e1.jpg"),
+    }
+
+    class Resp:
+        def __init__(self, data): self.data, self.status_code = data, 200 if data is not None else 404
+        def json(self): return self.data
+
+    lib = illustrate.picture_library("https://b", ["intl/en"], get=lambda url, **kw: Resp(pages.get(url)))
+    assert len(lib) == 1 and lib[0]["origin"] == "images/e1.jpg" and lib[0]["uses"] == 3
+    assert illustrate.picture_library(None, ["intl/en"]) == []
+
+
+def test_writer_gets_reusable_themes_least_used_first():
+    lib = [entry("oil tanker at sea", uses=3), entry("computer chip close up", uses=1),
+           entry("harbor crane", "Rotterdam", uses=2), entry("worn out picture", uses=illustrate.MAX_USES)]
+    themes = illustrate.reusable_themes(lib)
+    assert themes == ["computer chip close up", "harbor crane (location: Rotterdam)", "oil tanker at sea"]
