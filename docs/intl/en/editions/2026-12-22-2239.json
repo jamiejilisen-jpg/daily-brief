@@ -1,0 +1,2478 @@
+{
+  "date": "2026-12-22",
+  "edition_id": "2026-12-22-2239",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-22T21:39:32+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Severe winter weather across the US, a measles-response plan from the CDC and an arrest-linked abuse investigation in Britain led the day's general news. Courts also delivered a verdict over Maradona's death, and health officials reported a cancer cluster in California and new MERS cases in China.",
+      "intro_narration": "In the general briefing: a cross-country storm threatens US holiday travel, the CDC unveils a measles plan, six medics are convicted over Maradona's death, and a rare cancer cluster and MERS cases are reported.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Major storm hits US West Coast, threatening holiday travel nationwide",
+          "summary": "A powerful winter storm system that struck the Pacific Northwest is moving across the United States ahead of Christmas. CBS News reported forecasts suggesting about 300 million people could be affected. France 24 said Seattle received nearly a year's worth of snow in a day, with more than 500 flights cancelled or delayed.",
+          "key_facts": [
+            "More than half a million homes and businesses lost power in the Pacific Northwest, per CBS News.",
+            "France 24 reported about 470,000 customers without power in Washington state at one point.",
+            "Forecasters expect rain and snow across much of the country in the coming days."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent. CBS News and the BBC focus on holiday travel risk, while France 24 stresses the Seattle snowfall and outages.",
+          "unknowns": [
+            "How long the travel disruption and power outages will last."
+          ],
+          "why_it_matters": "Millions of people travelling for Christmas may face delays, cancellations and power loss.",
+          "narration": "A powerful winter storm that hit the Pacific Northwest is now moving across the United States, just before Christmas. CBS News says about three hundred million people could be affected. In Seattle, nearly a year's worth of snow fell in a single day, and more than five hundred flights were cancelled or delayed. More than half a million customers lost power in the region. Forecasters expect heavy rain and snow in many other states, and are urging travellers to check conditions before setting out.",
+          "key_figure": "300 million",
+          "key_figure_label": "people potentially affected",
+          "location": "United States",
+          "photo_query": "snowy highway traffic storm",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:1280/p:16x9/EN-20261222-132231-132412-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/c72633df-e786-4cdb-8a76-2440414b7806/thumbnail/1200x630/ccdf9e6d0de5fd291e9d024f35a7b58f/cbsn-fusion-massive-storm-that-pounded-west-coast-threatening-holiday-travel-across-the-country-thumbnail.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/video/massive-storm-that-pounded-west-coast-threatening-holiday-travel-across-the-country/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Severe weather threatens busy US holiday travel",
+              "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T21:24:46+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "US pacific northwest hit by snowstorm",
+              "url": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
+              "published": "2026-12-22T13:18:12+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Massive storm that pounded West Coast threatening holiday travel across the country",
+              "url": "https://www.cbsnews.com/video/massive-storm-that-pounded-west-coast-threatening-holiday-travel-across-the-country/",
+              "published": "2026-12-22T19:00:01+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+              "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+              "published": "2026-12-22T17:44:36+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "right",
+              "region": "US",
+              "title": "Daily on Energy: The Pentagon’s looming critical mineral restrictions",
+              "url": "https://www.washingtonexaminer.com/daily-on-energy/4842996/daily-on-energy-pentagon-looming-rare-earth-restrictions/",
+              "published": "2026-12-22T20:40:51+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "CDC publishes plan to regain US measles-elimination status",
+          "summary": "The Centers for Disease Control and Prevention announced a strategy to regain the measles-elimination status the United States lost in November. The plan covers preparedness, vaccination efforts and tracking outbreaks abroad. NYT said it could take years and aims to restore trust in public health, while NPR described it as short on specifics.",
+          "key_facts": [
+            "The US lost measles-elimination status in November after thousands of cases in dozens of states.",
+            "The plan includes boosting vaccination rates and monitoring outbreaks abroad."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS News and NYT report the plan's aims, while NPR stresses that it lacks detail. NYT separately reports that CDC winter campaigns barely mention vaccines.",
+          "unknowns": [
+            "How long recovery of elimination status will take.",
+            "What specific measures and funding the plan will include."
+          ],
+          "why_it_matters": "Measles control affects outbreak risk for unvaccinated children and communities.",
+          "narration": "The Centers for Disease Control and Prevention has announced a plan to regain the measles elimination status the United States lost in November. That followed thousands of cases across dozens of states. The plan focuses on preparedness, raising vaccination rates and tracking outbreaks abroad. The New York Times says it could take years. NPR describes the plan as short on specifics. Health officials say rebuilding public trust is part of the effort.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "child doctor thermometer",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
+              "credit": "NPR News",
+              "article_url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/20/b4da4d49-2c92-4227-9dbb-25be10a7d3a2/thumbnail/1200x630/d963793c2b6ee54c68a047faecf38bf4/gettyimages-2242752228.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg",
+            "credit": "NYT Home",
+            "article_url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
+              "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+              "published": "2026-12-22T16:09:59+00:00"
+            },
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "CDC releases a measles-response plan, but it's short on specifics",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+              "published": "2026-12-22T17:51:18+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "CDC announces plan to regain U.S. measles elimination status",
+              "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
+              "published": "2026-12-22T19:56:19+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter",
+              "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
+              "published": "2026-12-22T18:22:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Six members of Maradona's medical team found guilty over his death",
+          "summary": "An Argentine court convicted six members of Diego Maradona's medical team of contributing to his death. DW reported his personal doctor was sentenced to 10 years, and France 24 said sentences went up to 10 years. Maradona died in November 2020 at home near Buenos Aires while recovering from brain surgery.",
+          "key_facts": [
+            "Six medical team members were convicted.",
+            "Sentences reached up to 10 years in prison.",
+            "Maradona died in November 2020 while recovering at home from surgery for a blood clot."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage by the BBC, DW and France 24 is consistent on the verdict; DW highlights the doctor's sentence.",
+          "unknowns": [
+            "Whether the defendants will appeal."
+          ],
+          "why_it_matters": "The ruling sets a precedent for medical accountability in high-profile care.",
+          "narration": "A court in Argentina has found six members of Diego Maradona's medical team guilty of contributing to his death. His personal doctor was sentenced to ten years in prison, and sentences for the group went up to ten years. Maradona died in November twenty twenty at home near Buenos Aires, while recovering from brain surgery to remove a blood clot. Outlets reporting the verdict agree on these basic facts.",
+          "key_figure": "10 years",
+          "key_figure_label": "maximum prison sentence",
+          "location": "Buenos Aires",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/78656561_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/fd3a809e-ce87-11f1-825c-bd65831edece/w:1280/p:16x9/AP26294565079879.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Six members of Maradona's medical team guilty of contributing to his death",
+              "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T17:58:06+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Maradona's personal doctor sentenced to 10 years in prison",
+              "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-22T16:46:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
+              "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+              "published": "2026-12-22T15:46:01+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Police seek seventh suspect in Joanne Young abuse case as sixth man jailed",
+          "summary": "Police in the UK are trying to identify a seventh suspect who was recorded abusing Joanne Young. A sixth man has been jailed in the case, and detectives are appealing for information.",
+          "key_facts": [
+            "A sixth man has been jailed.",
+            "A seventh suspect remains unidentified.",
+            "Police are appealing to the public for information."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News report the same facts; the excerpts give limited detail.",
+          "unknowns": [
+            "The identity of the seventh suspect.",
+            "Details of the sentences."
+          ],
+          "why_it_matters": "The appeal depends on public help to identify a suspect in a serious abuse case.",
+          "narration": "Police in the United Kingdom are hunting for a seventh suspect in the Joanne Young abuse case. The man was recorded abusing her and has not been identified. The appeal comes as a sixth man was jailed over the case. Detectives are asking anyone with information to come forward. The BBC and Sky News both report the investigation is ongoing.",
+          "key_figure": "7",
+          "key_figure_label": "suspects in case",
+          "location": "United Kingdom",
+          "photo_query": "courthouse exterior steps",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-joanne-young-winchester-crown-court_7439884.jpg?20261222122100",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Police hunt seventh suspect in Joanne Young case",
+              "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T19:01:53+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Seventh suspect sought in Joanne Young abuse case as sixth man jailed",
+              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870",
+              "published": "2026-12-22T16:28:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Cancer cluster in Ladera Ranch and new MERS cases in China prompt health investigations",
+          "summary": "California health officials confirmed five Ladera Ranch children were diagnosed with Ewing sarcoma, 7.5 times the expected rate in Orange County, per Fox News. Separately, officials in China are investigating three MERS cases in the northwest that killed one person and sickened two.",
+          "key_facts": [
+            "Five children in Ladera Ranch were diagnosed with Ewing sarcoma.",
+            "The rate is 7.5 times the expected level for Orange County.",
+            "Three MERS cases in northwest China killed one person."
+          ],
+          "perspectives": [],
+          "framing_note": "The cancer cluster was in the supplied excerpts only from Fox News; the MERS cases were covered by NYT and the New York Post, which stresses MERS is less contagious than COVID-19.",
+          "unknowns": [
+            "The cause of the cancer cluster.",
+            "How the MERS cases emerged."
+          ],
+          "why_it_matters": "Both investigations bear on public health monitoring and local community concern.",
+          "narration": "Two health investigations are under way. In California, officials confirmed that five children in Ladera Ranch were diagnosed with Ewing sarcoma, a rare bone cancer. That is seven point five times the expected rate in Orange County. Officials do not know the cause. In northwest China, authorities are investigating three cases of MERS, one of them fatal. The New York Post notes MERS is less contagious than COVID nineteen.",
+          "key_figure": "7.5x",
+          "key_figure_label": "expected cancer rate",
+          "location": "California",
+          "photo_query": "hospital corridor medical staff",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/matteson-family.png",
+              "credit": "Fox News",
+              "article_url": "https://www.foxnews.com/health/rare-bone-cancer-cluster-confirmed-wealthy-town-leaving-state-officials-baffled",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/mers-next-covid-worried-americans-152868158.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post",
+              "article_url": "https://nypost.com/2026/12/22/world-news/expert-reveals-worst-case-scenario-for-chinese-coronavirus-outbreak-and-it-looks-nothing-like-covid-19/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/matteson-family.png",
+            "credit": "Fox News",
+            "article_url": "https://www.foxnews.com/health/rare-bone-cancer-cluster-confirmed-wealthy-town-leaving-state-officials-baffled",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled",
+              "url": "https://www.foxnews.com/health/rare-bone-cancer-cluster-confirmed-wealthy-town-leaving-state-officials-baffled",
+              "published": "2026-12-22T20:34:45+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What to Know About the Mysterious New MERS Cases in China",
+              "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+              "published": "2026-12-22T14:28:54+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Worst case for China’s mysterious ‘camel coronavirus’ outbreak revealed",
+              "url": "https://nypost.com/2026/12/22/world-news/expert-reveals-worst-case-scenario-for-chinese-coronavirus-outbreak-and-it-looks-nothing-like-covid-19/",
+              "published": "2026-12-22T21:00:19+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+        "credit": "BBC Top Stories",
+        "article_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "Politics on Tuesday was dominated by the White House's reshuffled communications team, a Georgia court ruling that narrowed a Democratic majority, and the sale of the Red Cross headquarters to the Trump library foundation. In the UK, a data theft at HMRC and the new Prime Minister's remarks on children's smartphones drew attention.",
+      "intro_narration": "Today in politics: a new White House communications director, a disputed Red Cross building sale, a Georgia election ruling, an HMRC data breach, and a Supreme Court term limits bill.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Red Cross headquarters to be sold to Trump library foundation",
+          "summary": "The Trump administration has agreed to sell the Red Cross headquarters near the White House to the Donald J. Trump Presidential Library Foundation, Trump said. Democrats have pushed back, and the Red Cross says it was not consulted before reports of the sale. Trump has said the building would provide additional office space.",
+          "key_facts": [
+            "The buyer is the Donald J. Trump Presidential Library Foundation.",
+            "NYT reports a price of $25 million; the New York Post reports a discount of about $100 million.",
+            "The Red Cross chief executive said the group was not consulted beforehand and is seeking a meeting with the administration."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The sale is a legitimate use of the property, which Trump says would provide extra office space near the White House.",
+              "held_by": "Donald Trump"
+            },
+            {
+              "viewpoint": "The deal is troubling and should face scrutiny, given the buyer and the reported price.",
+              "held_by": "Democrats, per Fox News"
+            },
+            {
+              "viewpoint": "The charity should have been consulted before the plan was made public.",
+              "held_by": "Red Cross chief executive, per NYT"
+            }
+          ],
+          "framing_note": "Fox News stresses Democratic pushback, while the New York Post leads on the reported $100 million discount and NYT on the Red Cross not being consulted. Outlets cite different price figures.",
+          "unknowns": [
+            "The final sale price and how the discount was calculated",
+            "Where the Red Cross would relocate",
+            "Whether the Red Cross will meet administration officials"
+          ],
+          "why_it_matters": "The deal involves a major federal property near the White House and a prominent charity, and raises questions about how government assets are valued and sold.",
+          "narration": "The Trump administration has agreed to sell the Red Cross headquarters, close to the White House, to the foundation behind Trump's presidential library. Trump says the building would provide extra office space. The New York Times reports a price of twenty five million dollars, while the New York Post reports a discount of about one hundred million. Democrats have pushed back. The Red Cross chief executive says the charity was not consulted and wants a meeting. The final terms are not yet clear.",
+          "key_figure": "$25 million",
+          "key_figure_label": "reported sale price (NYT)",
+          "location": "Washington",
+          "photo_query": "US Capitol building dome",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/red-cross-building-1.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152895598.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/22/us-news/trump-admin-agrees-to-sell-red-cross-hq-near-white-house-to-prezs-library-foundation-at-100m-discount/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Red Cross Seeks Trump Administration Meeting Over Sale of D.C. Headquarters",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+              "published": "2026-12-22T08:50:54+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
+              "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+              "published": "2026-12-22T18:07:16+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump admin agrees to sell Red Cross HQ near White House to prez’s library foundation at $100M discount",
+              "url": "https://nypost.com/2026/12/22/us-news/trump-admin-agrees-to-sell-red-cross-hq-near-white-house-to-prezs-library-foundation-at-100m-discount/",
+              "published": "2026-12-22T18:38:57+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "White House names Jarrod Agen communications director, replacing Steven Cheung",
+          "summary": "Jarrod Agen, executive director of the National Energy Dominance Council, has been named White House communications director, an official confirmed. He replaces Steven Cheung, who is leaving after working with Trump for more than a decade. CBS News reports other political staffers are also departing after Republicans' poor midterm results.",
+          "key_facts": [
+            "Agen led the National Energy Dominance Council.",
+            "Cheung is departing the role.",
+            "CBS reports more White House political staff are leaving."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill and the New York Post report the appointment as a staffing change; CBS places it within a wider departure of staff after the midterms.",
+          "unknowns": [
+            "Start date for Agen",
+            "Who will fill other departing roles"
+          ],
+          "why_it_matters": "The communications team shapes how the administration presents policy as Democrats take control of the House.",
+          "narration": "Jarrod Agen has been named White House communications director. He currently leads the National Energy Dominance Council. He replaces Steven Cheung, who has worked with President Trump for more than a decade and is leaving the post. CBS News reports that more of the White House political team is departing after the Republican party's weak showing in the midterm elections. The change comes as Democrats prepare to take control of the House next month.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "US Capitol building (location: Washington)",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Jarrod-Agen_112226_Wilson-Frazin_AP_Alex-Brandon.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/white-house-communications-director-comp-1.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/22/us-news/white-house-picks-new-communications-director-to-replace-steven-cheung/",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/7192c9d1-53cb-4e13-8a07-97c715510ba8/thumbnail/1200x630g2/a0c77a91ae304f10a395ea9fd4be2ecb/gettyimages-2305544272.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Jarrod-Agen_112226_Wilson-Frazin_AP_Alex-Brandon.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "White House names new communications director in Jarrod Agen",
+              "url": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
+              "published": "2026-12-22T19:28:44+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "White House picks new communications director to replace Steven Cheung",
+              "url": "https://nypost.com/2026/12/22/us-news/white-house-picks-new-communications-director-to-replace-steven-cheung/",
+              "published": "2026-12-22T19:02:17+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "More staffers departing as Miller puts his mark on White House",
+              "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+              "published": "2026-12-21T23:19:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Georgia judge overturns state House Democrat's win over residency",
+          "summary": "A Georgia judge overturned the election of Democrat David Dillie to a state House seat after finding he was not a state resident at the time of the election. The ruling gives the race to the Republican and narrows the Democrats' new majority.",
+          "key_facts": [
+            "The ruling followed a challenge by plaintiffs.",
+            "The judge found Dillie was not a Georgia resident at the time of the election.",
+            "The seat goes to the Republican candidate."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill among the supplied outlets covered this story.",
+          "unknowns": [
+            "Whether Dillie will appeal",
+            "The exact size of the resulting majority"
+          ],
+          "why_it_matters": "The ruling changes the party balance in a state legislature.",
+          "narration": "A Georgia judge has overturned the election of Democrat David Dillie to the state House. The judge found that Dillie was not a resident of Georgia at the time of the election, after plaintiffs challenged the result. The seat now goes to the Republican candidate. The decision narrows the new Democratic majority in the chamber. It is not yet known whether Dillie will appeal.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Georgia",
+          "photo_query": "voting ballot box",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6ad0f101143ac6.83276763-e1797970988671.jpeg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6ad0f101143ac6.83276763-e1797970988671.jpeg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Georgia judge overturns state House Democrat's victory, narrowing party majority",
+              "url": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+              "published": "2026-12-22T20:29:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "HMRC denies covering up hack that stole data of 8.5 million people",
+          "summary": "HMRC has denied covering up a hack that stole data on 8.5 million people. Reform UK MP Robert Jenrick has demanded the tax authority explain why it chose not to tell the public.",
+          "key_facts": [
+            "The breach involved data of 8.5 million people.",
+            "HMRC denies a cover-up.",
+            "Jenrick has demanded a public explanation."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "HMRC hid the breach from the public and must explain why.",
+              "held_by": "Robert Jenrick, Reform UK"
+            },
+            {
+              "viewpoint": "There was no cover-up.",
+              "held_by": "HMRC"
+            }
+          ],
+          "framing_note": "Only BBC Politics covered this story in the supplied articles; its headline leads with HMRC's denial.",
+          "unknowns": [
+            "When the breach occurred and when it was discovered",
+            "What types of data were taken"
+          ],
+          "why_it_matters": "The breach potentially exposes millions of people's personal data and raises questions about disclosure.",
+          "narration": "HMRC has denied covering up a hack that stole the data of eight point five million people. Reform UK MP Robert Jenrick has demanded that the tax authority publicly explain why it chose to hide the breach. HMRC rejects the claim of a cover-up. Details of what information was taken, and when the breach was discovered, were not set out in the reports. The case raises questions about how government bodies disclose data theft.",
+          "key_figure": "8.5 million",
+          "key_figure_label": "people's data stolen",
+          "location": "United Kingdom",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC Politics",
+            "article_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T10:12:07+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Slotkin proposes Supreme Court term limits and age cap",
+          "summary": "Sen. Elissa Slotkin (D-Mich.) has unveiled the Reform the Court Act, which would set 18-year terms and a age cap of 75 for Supreme Court justices, with turnover every two years. Fox News and the New York Post report it would immediately remove Justices Thomas, Roberts and Alito.",
+          "key_facts": [
+            "The bill sets 18-year terms and an age cap of 75.",
+            "Vacancies would arise every two years.",
+            "Fox and the Post say three conservative justices would be removed."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Term limits and an age cap would reform the court's makeup.",
+              "held_by": "Sen. Elissa Slotkin, per bill description"
+            },
+            {
+              "viewpoint": "The bill is aimed at removing conservative justices.",
+              "held_by": "Fox News and New York Post framing"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post emphasize the removal of conservative justices; the supplied excerpts do not include Slotkin's own arguments.",
+          "unknowns": [
+            "Whether the bill will advance",
+            "Slotkin's stated rationale"
+          ],
+          "why_it_matters": "The proposal would change how the Supreme Court is composed.",
+          "narration": "Democratic Senator Elissa Slotkin has introduced the Reform the Court Act. It would set eighteen year terms for Supreme Court justices and an age cap of seventy five, with turnover every two years. Fox News and the New York Post report it would immediately remove Justices Thomas, Roberts and Alito. Those outlets frame it as targeting conservative justices. The excerpts do not give Slotkin's own arguments. Its prospects are unclear.",
+          "key_figure": "18 years",
+          "key_figure_label": "proposed justice term limit",
+          "location": "Washington",
+          "photo_query": "US Capitol building dome (location: Washington)",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/supreme-court-justices-2022.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/Elissa-1.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/22/us-news/senate-democrat-pitches-supreme-court-legislation-that-would-remove-three-conservative-justices/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/supreme-court-justices-2022.jpg",
+            "credit": "Fox News Politics",
+            "article_url": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
+              "url": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench",
+              "published": "2026-12-22T19:25:43+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas",
+              "url": "https://nypost.com/2026/12/22/us-news/senate-democrat-pitches-supreme-court-legislation-that-would-remove-three-conservative-justices/",
+              "published": "2026-12-22T11:49:28+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+        "credit": "NYT Politics",
+        "article_url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Spain's Supreme Court upheld the conviction of former football federation president Luis Rubiales, and a court in Argentina sentenced Diego Maradona's medical team. Elsewhere, Sam Kerr returned to Chelsea, Kell Brook announced a comeback against Chris Eubank Jr, and an NFL player was placed on the exempt list.",
+      "intro_narration": "In sport: Spain's Supreme Court upholds the Rubiales conviction, prison terms for Maradona's carers, Sam Kerr's return to Chelsea, a Brook and Eubank Jr fight, and a Ravens receiver placed on the exempt list.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "summary": "Spain's Supreme Court has upheld the conviction of Luis Rubiales, the former president of the Spanish football federation. He was found guilty of sexually assaulting national team captain Jenni Hermoso. The ruling was reported on 22 December.",
+          "key_facts": [
+            "The ruling came from Spain's Supreme Court.",
+            "Rubiales is the former president of the Spanish football federation.",
+            "He was convicted of sexually assaulting Jenni Hermoso, the national team captain."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered this in the supplied articles, and its report was brief, focusing on the court's decision.",
+          "unknowns": [
+            "The sentence and any further appeal options are not set out in the supplied excerpt."
+          ],
+          "why_it_matters": "The ruling finalises a high-profile case about conduct by a senior sports official and may inform how sporting bodies handle such cases.",
+          "narration": "Spain's Supreme Court has upheld the conviction of Luis Rubiales, the former president of the Spanish football federation. Rubiales was found guilty of sexually assaulting Jenni Hermoso, the captain of the national women's team, after a kiss at the World Cup. The court's decision was reported on Tuesday. The ruling confirms the earlier verdict. Further details on sentencing were not included in the report seen by this briefing. The case has been closely watched in football and beyond.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Spain",
+          "photo_query": "courthouse exterior steps",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Court upholds Rubiales conviction over World Cup kiss",
+              "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T16:41:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Doctors and caregivers sentenced to 3 to 10 years in prison over Maradona's death",
+          "summary": "Doctors and caregivers who treated Diego Maradona have received prison sentences of between three and ten years over his death. Maradona, who captained Argentina to the 1986 World Cup, died of heart failure at age 60.",
+          "key_facts": [
+            "Sentences range from 3 to 10 years.",
+            "Maradona captained Argentina's 1986 World Cup-winning team.",
+            "He died of heart failure aged 60."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post covered this in the supplied articles, and the excerpt gives few details on the charges.",
+          "unknowns": [
+            "The individual sentences and charges are not detailed in the excerpt.",
+            "Whether appeals will be lodged is not stated."
+          ],
+          "why_it_matters": "The sentences address accountability for medical care given to a global sports figure.",
+          "narration": "Doctors and caregivers who looked after Diego Maradona have been sentenced to prison terms of between three and ten years over his death. Maradona captained Argentina to victory at the 1986 World Cup. He died of heart failure at the age of sixty, a loss that left Argentina in profound shock, according to the New York Post. The excerpt does not say who received which sentence, or whether appeals are planned.",
+          "key_figure": "3-10 years",
+          "key_figure_label": "prison sentences handed down",
+          "location": "Argentina",
+          "photo_query": "courthouse exterior steps",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wyl5j94dv-1797962202420.jpg?quality=75&strip=all&1797944225&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/22/sports/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wyl5j94dv-1797962202420.jpg?quality=75&strip=all&1797944225&w=1200",
+            "credit": "New York Post Sports",
+            "article_url": "https://nypost.com/2026/12/22/sports/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon’s death",
+              "url": "https://nypost.com/2026/12/22/sports/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death/",
+              "published": "2026-12-22T17:57:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Sam Kerr rejoins Chelsea from Gotham FC six months after leaving",
+          "summary": "Chelsea have re-signed Australia striker Sam Kerr from Gotham FC on a three-and-a-half-year contract. She left Chelsea about six months ago. Sky Sports said she will rejoin in January.",
+          "key_facts": [
+            "Kerr joins from Gotham FC.",
+            "The contract runs three and a half years.",
+            "She left Chelsea six months earlier.",
+            "Sky Sports said she rejoins in January."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport stressed the brief gap since she left, while Sky Sports called her a club legend and gave the January start.",
+          "unknowns": [],
+          "why_it_matters": "The move reshapes Chelsea's attacking options for the second half of the women's season.",
+          "narration": "Sam Kerr is returning to Chelsea. The Australia striker has signed a three-and-a-half-year contract with the club, moving from Gotham FC. She left Chelsea only six months ago. Sky Sports says she will rejoin in January and describes her as a club legend. BBC Sport highlights how quickly she is coming back. The deal gives Chelsea a major attacking option for the rest of the women's season.",
+          "key_figure": "3.5 years",
+          "key_figure_label": "length of Kerr's contract",
+          "location": "London",
+          "photo_query": "football stadium floodlights night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/24/06/1600x900/sam-kerr-new-deal-kerr-chelsea_6580462.jpg?20240613113228&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Kerr to rejoin Chelsea - just six months after leaving",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T19:28:20+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Club legend Kerr to rejoin Chelsea Women",
+              "url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+              "published": "2026-12-22T16:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Kell Brook to come out of retirement to fight Chris Eubank Jr in Manchester",
+          "summary": "Former world champion Kell Brook will end his retirement to fight Chris Eubank Jr at Manchester's AO Arena on 6 March. Sky Sports said the bout will be at super-middleweight.",
+          "key_facts": [
+            "The fight is on 6 March.",
+            "It takes place at the AO Arena in Manchester.",
+            "Both fighters are British.",
+            "It is a super-middleweight contest."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports report the same details; Sky adds the weight class.",
+          "unknowns": [],
+          "why_it_matters": "The bout gives British boxing fans a major domestic fight early next year.",
+          "narration": "Kell Brook is coming out of retirement. The former world champion will fight fellow Briton Chris Eubank Junior at the AO Arena in Manchester on the sixth of March. Sky Sports says the contest will be at super-middleweight. BBC Sport and Sky Sports report the same core details. The fight sets up a domestic clash between two well-known British boxers.",
+          "key_figure": "6 March",
+          "key_figure_label": "fight date",
+          "location": "Manchester",
+          "photo_query": "boxing ring empty arena",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/11/1600x900/skysports-chris-eubank-jr-kell-brook_7408044.jpg?20261116184309&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/boxing/news/12040/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Brook to come out of retirement to face Eubank in Manchester",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T18:46:10+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
+              "url": "https://www.skysports.com/boxing/news/12040/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester",
+              "published": "2026-12-22T16:21:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Ravens receiver Rashod Bateman placed on NFL exempt list after domestic violence indictment",
+          "summary": "Baltimore Ravens wide receiver Rashod Bateman has been placed on the NFL exempt list after being indicted on charges. CBS Sports said the charges stem from an alleged incident involving the mother of his child. He is barred from games and team activities.",
+          "key_facts": [
+            "Bateman is a Ravens wide receiver.",
+            "He was indicted on a domestic violence charge.",
+            "He is barred from games and team activities."
+          ],
+          "perspectives": [],
+          "framing_note": "Only CBS Sports covered this in the supplied articles, and it describes the incident as alleged.",
+          "unknowns": [
+            "The details of the charges and Bateman's response are not given in the excerpt.",
+            "How long he will remain on the list is not stated."
+          ],
+          "why_it_matters": "The decision shows how the league handles players facing serious criminal charges during the season.",
+          "narration": "Ravens receiver Rashod Bateman has been placed on the NFL exempt list. It follows an indictment on domestic violence charges. CBS Sports reports the charges stem from an alleged incident involving the mother of his child. Under the exempt list, Bateman cannot play in games or take part in team activities. Details of the case and any response from the player were not included in the report. The matter is now in the legal process.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Baltimore",
+          "photo_query": "American football stadium night",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2025/08/10/d4cb8e2a-84d9-4b08-98ea-51d039e6f2be/thumbnail/1200x675/fa771d564a2eb6085c6edd56b57cb300/rashod-bateman-imagn-ravens.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2025/08/10/d4cb8e2a-84d9-4b08-98ea-51d039e6f2be/thumbnail/1200x675/fa771d564a2eb6085c6edd56b57cb300/rashod-bateman-imagn-ravens.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+              "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+              "published": "2026-12-22T19:58:47+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "US stocks fell as new restrictions on advanced chip exports and an S&P downgrade of Nvidia's debt weighed on tech shares, with China, the EU and Japan criticising the chip measures. Elsewhere, SpaceX shares went to children's Trump Accounts, Brian Roberts agreed to sell his Versant stake, and Costco and holiday spending data offered signals on consumers.",
+      "intro_narration": "Today in markets: tech stocks slide on chip export curbs and an Nvidia debt downgrade, global criticism of the restrictions, SpaceX shares for Trump Accounts, a Versant stake sale, and Costco's tariff refunds.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "US stocks fall as chip export curbs and Nvidia downgrade weigh on tech",
+          "summary": "US stocks fell on Tuesday after approval of further restrictions on advanced microchip exports, and declined further when S&P Global Ratings downgraded Nvidia's debt by one notch. WSJ reported the Nasdaq fell about 1% and that renewed worries over artificial intelligence and the Strait of Hormuz moderated recent gains. Stocks had risen on Monday on AI bets ahead of inflation data.",
+          "key_facts": [
+            "S&P Global Ratings cut Nvidia's debt by one notch",
+            "The Nasdaq dropped about 1%, according to WSJ",
+            "Further advanced chip export restrictions were approved",
+            "Stocks had risen the previous session"
+          ],
+          "perspectives": [],
+          "framing_note": "Market coverage here comes from WSJ, which links the decline to chip restrictions, the Nvidia downgrade, AI concerns and Middle East shipping attacks. Other outlets in this set did not report the market move directly.",
+          "unknowns": [
+            "How long the pressure on chip stocks will last",
+            "Whether the restrictions will be signed into law"
+          ],
+          "why_it_matters": "Large technology companies make up a big share of major indexes, so moves in them can affect retirement and investment accounts.",
+          "narration": "US stocks fell on Tuesday. The Wall Street Journal reported that the Nasdaq dropped about one percent. Investors reacted to approval of further restrictions on advanced chip exports. Later, S and P Global Ratings downgraded Nvidia's debt by one notch. Worries about artificial intelligence and attacks on ships near the Strait of Hormuz also returned, and these moderated recent gains. Stocks had risen on Monday ahead of inflation data. Technology firms carry heavy weight in major indexes, so their moves can affect many investors' savings.",
+          "key_figure": "-1%",
+          "key_figure_label": "Nasdaq decline",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+              "published": "2026-12-22T09:56:07+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall as AI, War Worries Return",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+              "published": "2026-12-22T21:25:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+              "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
+              "published": "2026-12-22T19:45:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Up as AI Rebound Resumes",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a?mod=rss_markets_main",
+              "published": "2026-12-21T22:27:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks Climb but Tech Is Mixed",
+              "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+              "published": "2026-12-21T21:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "China, EU and Japan criticise US restrictions on AI chip exports",
+          "summary": "Legislation passed in the US would make it harder for other countries to buy advanced American chip technology, and it awaits President Trump's approval. China's Commerce Ministry warned it would take countermeasures if the US proceeds, while the EU and Japan also criticised the move, according to the BBC and NYT.",
+          "key_facts": [
+            "The legislation awaits President Trump's approval",
+            "China's Commerce Ministry warned of countermeasures",
+            "The EU and Japan also criticised the measure"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The measures are unfair and harm trade; Beijing will respond if the US proceeds.",
+              "held_by": "China's Commerce Ministry"
+            },
+            {
+              "viewpoint": "The restrictions would limit access to advanced American technology and draw objections from partners.",
+              "held_by": "EU and Japanese critics, as reported by NYT and BBC"
+            }
+          ],
+          "framing_note": "BBC emphasises China's threat of countermeasures; NYT stresses the wider backlash including Europe and Japan. WSJ focuses on market impact.",
+          "unknowns": [
+            "Whether Mr Trump will sign the legislation",
+            "What countermeasures China might take"
+          ],
+          "why_it_matters": "Export rules shape which companies can sell advanced chips and where, affecting supply chains and technology firms' earnings.",
+          "narration": "New American limits on advanced chip exports are drawing criticism abroad. Legislation passed in the US would make it harder for other countries to buy advanced American technology. It awaits President Trump's approval. China's Commerce Ministry warned it will take countermeasures if the US goes ahead. The European Union and Japan have also objected, according to the BBC and the New York Times. The rules could change which firms can sell chips, and to whom, with possible effects on supply chains and company earnings.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-84254232?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "China and EU criticise US move to restrict AI chip exports",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T14:38:28+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+              "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+              "published": "2026-12-22T15:54:21+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Tech, Media & Telecom Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+              "published": "2026-12-22T17:33:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "SpaceX and Elon Musk give shares to children's Trump Accounts",
+          "summary": "Elon Musk and SpaceX began depositing two shares of SpaceX stock each into Trump Accounts for children whose parents had claimed them. NYT and the New York Post put the pledge at $20 billion, while the BBC said about $13 billion has now been deposited into the accounts overall.",
+          "key_facts": [
+            "Two SpaceX shares go to each child whose parents claimed an account",
+            "The pledge is reported at $20 billion",
+            "The BBC said about $13 billion has been deposited in total"
+          ],
+          "perspectives": [],
+          "framing_note": "NYT calls it Mr Musk's largest charitable donation, and the New York Post says it could become the second-largest philanthropic gift on record. The BBC focuses on the deposited total.",
+          "unknowns": [
+            "The final value of the shares as they are distributed",
+            "How the $20 billion and $13 billion figures relate"
+          ],
+          "why_it_matters": "The deposits add to savings accounts for children, though their worth depends on SpaceX's share value.",
+          "narration": "Elon Musk and SpaceX have started giving company shares to children through Trump Accounts. Each child whose parents claimed an account receives two SpaceX shares. The New York Times and the New York Post put the pledge at twenty billion dollars. The BBC reported that about thirteen billion dollars has now been deposited into the accounts overall. The New York Post said it could become the second largest philanthropic gift on record. The value to families depends on SpaceX's share price.",
+          "key_figure": "$20bn",
+          "key_figure_label": "reported SpaceX pledge",
+          "location": "United States",
+          "photo_query": "child piggy bank savings",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-21058165?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+              "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+              "published": "2026-12-22T14:40:35+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Elon Musk, SpaceX’s $20B Trump Accounts pledge could become second-largest philanthropic gift on record: report",
+              "url": "https://nypost.com/2026/12/22/business/elon-musk-spacexs-20b-trump-accounts-pledge-could-become-second-largest-philanthropic-gift-on-record-report/",
+              "published": "2026-12-22T16:11:34+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+              "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T03:30:59+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stocks Climb but Tech Is Mixed",
+              "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+              "published": "2026-12-21T21:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Comcast's Brian Roberts to sell Versant stake to Len Blavatnik's firm",
+          "summary": "Brian Roberts, Comcast chairman, agreed to sell his stake in media company Versant to Access Industries, founded by Len Blavatnik. The deal gives Blavatnik's AI Media Investments all of Versant's Class B shares and 33.3% of its voting power, according to WSJ and CNBC.",
+          "key_facts": [
+            "Seller is Brian Roberts",
+            "Buyer is tied to Len Blavatnik",
+            "The stake carries 33.3% of voting power",
+            "Versant owns CNBC and MS NOW, per NYT"
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent. WSJ and CNBC give the voting figures; NYT notes Mr Blavatnik's growing role in sports media.",
+          "unknowns": [
+            "The price of the stake",
+            "Whether regulatory approval is needed"
+          ],
+          "why_it_matters": "The deal shifts control within a major media company.",
+          "narration": "Comcast chairman Brian Roberts is selling his stake in Versant, the media company that owns CNBC and MS NOW. The buyer is a firm tied to billionaire investor Len Blavatnik. The Wall Street Journal and CNBC report the deal gives Blavatnik's vehicle all of Versant's Class B shares and one third of its voting power. The price was not given in the excerpts. The sale shifts influence within the company.",
+          "key_figure": "33.3%",
+          "key_figure_label": "voting power transferred",
+          "location": "United States",
+          "photo_query": "New York skyline",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-99547979?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/105442210-1536596406700_95a4143.jpg?v=1571919091&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-99547979?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+              "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+              "published": "2026-12-22T14:29:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+              "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+              "published": "2026-12-22T21:19:22+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
+              "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+              "published": "2026-12-22T18:55:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Costco cuts prices after receiving $489 million in tariff refunds",
+          "summary": "Costco said it is turning $489 million in IEEPA tariff refunds into lower prices on items including ribeye steaks, Kirkland coffee and Christmas trees, according to CEO Ron Vachris via Fox Business. Separately, Visa data showed US holiday spending grew 5% from a year earlier.",
+          "key_facts": [
+            "Costco received $489 million in IEEPA tariff refunds",
+            "Prices are cut on several popular items",
+            "Visa reported 5% holiday spending growth"
+          ],
+          "perspectives": [],
+          "framing_note": "Fox Business highlights Costco's price cuts and the Visa figures; the New York Post attributes spending to cheaper gas and skipped flights. NYT reports crowds returning to malls.",
+          "unknowns": [
+            "How widely other retailers will pass on refunds"
+          ],
+          "why_it_matters": "Tariff refunds passed to shoppers could ease costs for households.",
+          "narration": "Costco says it will turn four hundred eighty nine million dollars in tariff refunds into lower prices. Chief executive Ron Vachris named ribeye steaks, Kirkland coffee and Christmas trees among the items. Separately, Visa data showed US holiday spending rose five percent from last year, beating forecasts. The New York Post pointed to cheaper gas and skipped flights, while the New York Times described crowds returning to malls. Lower prices could help household budgets.",
+          "key_figure": "$489M",
+          "key_figure_label": "tariff refunds at Costco",
+          "location": "United States",
+          "photo_query": "shopping mall holiday crowd",
+          "images": [
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&tl=1",
+              "credit": "Fox Business",
+              "article_url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/12/0/0/macys-shopping-christmas-holidays.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/holiday-spending-doubled-last-years-pace-heres-where-americans-spent-most",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152905432.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/22/business/holiday-spending-posts-surprise-jump-as-shoppers-skip-air-travel-get-relief-from-falling-gas-prices/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&tl=1",
+            "credit": "Fox Business",
+            "article_url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Costco cutting prices on popular items after receiving tariff refunds",
+              "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+              "published": "2026-12-22T20:59:54+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Holiday spending doubled last year’s pace – here’s where Americans spent the most",
+              "url": "https://www.foxbusiness.com/economy/holiday-spending-doubled-last-years-pace-heres-where-americans-spent-most",
+              "published": "2026-12-22T16:38:39+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Holiday spending posts surprise jump as shoppers skip air travel, get relief from falling gas prices",
+              "url": "https://nypost.com/2026/12/22/business/holiday-spending-posts-surprise-jump-as-shoppers-skip-air-travel-get-relief-from-falling-gas-prices/",
+              "published": "2026-12-22T19:37:20+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Shoppers Are Returning to Malls This Holiday Season",
+              "url": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+              "published": "2026-12-22T15:17:18+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "New fighting in the Gulf and a US-Israeli leadership meeting dominated the day, alongside a rise in the Serbian arms plant explosion toll and Western intelligence attribution. Chip export legislation in Washington drew rare joint objections from Beijing and European capitals.",
+      "intro_narration": "Today's World briefing: the Serbian arms plant blast and Western suspicions of sabotage, Iran blaming the US for an Iraq drone strike, objections to US chip export curbs, Eisenkot meeting Trump, and SpaceX's Starship catch.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Serbian arms plant explosion kills at least 20; Western officials point to Russian sabotage, Moscow denies",
+          "summary": "The death toll from the December 12 explosions at an arms plant near Belgrade has risen to at least 20, with more than 1,700 people injured, according to reports. Serbian authorities have not ruled out sabotage. The New York Times cites Western intelligence officials who say drones appear to have ignited the plant on Russian orders, while the Kremlin calls the accusations baseless.",
+          "key_facts": [
+            "At least 20 people died and over 1,700 were injured in the December 12 explosions near Belgrade.",
+            "Serbian authorities have not ruled out sabotage.",
+            "The Kremlin denies involvement."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The blasts appear to be part of a Russian sabotage campaign in Europe, carried out with drones.",
+              "held_by": "Western intelligence officials, as cited by the New York Times"
+            },
+            {
+              "viewpoint": "Accusations of Russian involvement are baseless.",
+              "held_by": "The Kremlin"
+            }
+          ],
+          "framing_note": "The New York Times leads with the Western intelligence attribution to Russia, while the BBC gives the Kremlin's denial equal prominence and stresses that Serbian authorities have not ruled out sabotage without naming a culprit.",
+          "unknowns": [
+            "Who carried out the attack, if it was sabotage.",
+            "The official cause of the explosions."
+          ],
+          "why_it_matters": "If sabotage by a state is confirmed, it would raise security concerns for arms production and infrastructure across Europe.",
+          "narration": "The death toll from last week's explosions at an arms plant near Belgrade has risen to at least twenty. More than seventeen hundred people were injured. Serbian authorities have not ruled out sabotage. The New York Times, citing Western intelligence officials, reports that drones appear to have ignited the plant on Russian orders. The Kremlin calls the accusations baseless. No official finding on the cause has been published. The case could sharpen European concern about attacks on industrial and military sites.",
+          "key_figure": "20",
+          "key_figure_label": "confirmed deaths",
+          "location": "Belgrade, Serbia",
+          "photo_query": "industrial plant fire smoke",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T12:57:35+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+              "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+              "published": "2026-12-22T19:28:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Iran blames US for drone strike in southern Iraq that killed four",
+          "summary": "Iran said the US carried out a drone strike on a car in Iraq's Dhi Qar province on Monday that killed three Iranians and an Iraqi. The US has not claimed responsibility or commented on the accusation. Iranian officials called it a terrorist attack, and the strike is described as a rare one in Iraq. Separately, Iraq said a drone strike killed an Iranian-backed militia commander, and Iran launched missiles at Kuwait.",
+          "key_facts": [
+            "The strike hit a car on the highway in Dhi Qar province on Monday.",
+            "Three Iranians and one Iraqi were killed.",
+            "The US has not claimed responsibility."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike was a terrorist attack by American criminals.",
+              "held_by": "Iranian government"
+            }
+          ],
+          "framing_note": "The BBC and AP-sourced The Hill stress that the US has not commented; Fox News calls it a suspected US strike and mentions an Iraqi probe, and the New York Post quotes Iran's 'terrorist attack' wording.",
+          "unknowns": [
+            "Who carried out the strike.",
+            "Whether the Iraqi investigation will name a party."
+          ],
+          "why_it_matters": "The incident adds to regional tensions that are already affecting energy markets and shipping.",
+          "narration": "Iran is blaming the United States for a drone strike in southern Iraq. The strike hit a car on Monday in Dhi Qar province. It killed three Iranians and one Iraqi. Iranian officials called it a terrorist attack. The United States has not claimed responsibility or commented. Iraq has opened an investigation, according to Reuters. Such strikes inside Iraq are rare, and the incident comes amid wider attacks across the Gulf region that have unsettled energy markets.",
+          "key_figure": "4",
+          "key_figure_label": "people killed",
+          "location": "Dhi Qar, Iraq",
+          "photo_query": "highway at dusk Iraq",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2a94964e3449.61634457.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/iran-iraq-drone-strike-exchange/",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-98918329?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 2
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Iran blames US for deadly drone strike in Iraq",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T12:47:13+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+              "url": "https://thehill.com/policy/international/iran-iraq-drone-strike-exchange/",
+              "published": "2026-12-22T17:06:00+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
+              "url": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
+              "published": "2026-12-22T12:49:05+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+              "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+              "published": "2026-12-21T20:25:51+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+              "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+              "published": "2026-12-22T14:11:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "China, EU and others object to US chip export bill passed by House",
+          "summary": "The US House unanimously passed a package of bills tightening export controls on advanced chips to US adversaries. China threatened resolute measures, and the EU's Council president, Japan and the Netherlands also objected, saying the measures would hurt the industry and infringe on countries' sovereignty. The move follows controversy over Nvidia exports.",
+          "key_facts": [
+            "The House passed the package on Monday.",
+            "The bills restrict advanced chip sales to US adversaries.",
+            "China, Japan, the Netherlands and the EU Council president objected."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tighter controls are needed to keep advanced AI chips from US adversaries.",
+              "held_by": "US lawmakers backing the bills"
+            },
+            {
+              "viewpoint": "The measures would harm the industry and violate countries' sovereignty.",
+              "held_by": "China, Japan, the Netherlands and the EU"
+            }
+          ],
+          "framing_note": "WSJ and The Hill highlight the unusual alignment of US friends and rivals; France 24 stresses Beijing's threat of countermeasures and the Nvidia controversy.",
+          "unknowns": [
+            "Whether the Senate will pass the bills.",
+            "What measures China would take."
+          ],
+          "why_it_matters": "The rules could affect global semiconductor supply chains and trade relations.",
+          "narration": "The US House has unanimously passed a package of bills tightening export controls on advanced chips. Lawmakers say they are meant to keep artificial intelligence technology from US adversaries. China has threatened resolute measures. Japan, the Netherlands and the European Council president also objected, saying the rules would hurt the industry and infringe on sovereignty. The move follows controversy over Nvidia exports. The bills still need further approval, and they could affect global chip supply chains.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington and Beijing",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-32684832?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22091126158255-e1797949067421.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/66429262-fdf8-11f1-992a-c96e65c7c051/w:1280/p:16x9/EN-20261222-111012-111210-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-32684832?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
+              "url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews",
+              "published": "2026-12-22T18:24:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "China, EU push back on new US chip export legislation",
+              "url": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
+              "published": "2026-12-22T14:23:53+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "US House approves chip export controls",
+              "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+              "published": "2026-12-22T11:27:20+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+              "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+              "published": "2026-12-22T13:24:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Israeli prime minister Eisenkot meets Trump in Florida as protests continue at home",
+          "summary": "Israel's new prime minister, Gadi Eisenkot, met President Trump at Mar-a-Lago on his first foreign trip, with Iran high on the agenda. Former prime minister Benjamin Netanyahu says the new government cancelled a planned strike on Iran, which Eisenkot's party calls a lie. Right-wing protests against the government have turned violent.",
+          "key_facts": [
+            "The meeting is at Mar-a-Lago, Florida.",
+            "Iran strategy and the US blockade are on the agenda.",
+            "Netanyahu says a planned strike was cancelled; Eisenkot's party denies it."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A strike on Iran was cancelled by the new government.",
+              "held_by": "Benjamin Netanyahu"
+            },
+            {
+              "viewpoint": "The accusation is a lie.",
+              "held_by": "Eisenkot's party"
+            },
+            {
+              "viewpoint": "Reliance on Arab parties limits Eisenkot's room to use force on Iran.",
+              "held_by": "Morton Klein, Zionist Organization of America"
+            }
+          ],
+          "framing_note": "Fox News gives space to critics of Eisenkot's coalition; Al Jazeera notes Netanyahu on Fox; the NYT describes protests as often targeting the Arab minority.",
+          "unknowns": [
+            "What was agreed in the meeting.",
+            "Whether a strike was planned."
+          ],
+          "why_it_matters": "The relationship between Washington and Jerusalem shapes policy on Iran and the wider Gulf conflict.",
+          "narration": "Israel's new prime minister, Gadi Eisenkot, has met President Trump at Mar-a-Lago in Florida. It is his first foreign trip. Iran is high on the agenda. Former prime minister Benjamin Netanyahu says the new government cancelled a planned strike on Iran. Eisenkot's party calls that a lie. At home, right-wing protests against the government have at times turned violent. The talks could shape US and Israeli policy on Iran and the wider Gulf conflict.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Mar-a-Lago, Florida",
+          "photo_query": "Jerusalem street protest crowd",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352736638830-e1797962128101.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
+              "kind": "news"
+            },
+            {
+              "url": "https://img.huffingtonpost.com/asset/6b29efb01800001b9dd9be35.jpeg?cache=YRfazVBARX&ops=1200_630",
+              "credit": "HuffPost World",
+              "article_url": "https://www.huffpost.com/entry/ap-ml-israel-us_n_6b29efaee4b0ab8a920959bd",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 3,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T14:07:48+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Administration's Red Cross building sale sparks protest; Trump, Eisenkot to meet",
+              "url": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
+              "published": "2026-12-22T17:55:40+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
+              "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+              "published": "2026-12-22T11:00:00+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "New Israeli Leader Heads To Florida To Rebuild US Support At High-Stakes Meeting With Trump",
+              "url": "https://www.huffpost.com/entry/ap-ml-israel-us_n_6b29efaee4b0ab8a920959bd",
+              "published": "2026-12-22T03:40:18+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+              "published": "2026-12-22T20:27:52+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
+              "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+              "published": "2026-12-22T13:43:13+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+              "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+              "published": "2026-12-22T11:00:22+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+              "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+              "published": "2026-12-21T17:27:21+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Netanyahu claims Eisenkot canceled plans for new Israeli strikes on Iran",
+              "url": "https://nypost.com/2026/12/21/world-news/netanyahu-claims-eisenkot-canceled-plans-for-new-strikes-on-iran/",
+              "published": "2026-12-21T22:13:05+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What to Know About the Anti-Government Protests in Israel",
+              "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+              "published": "2026-12-22T20:41:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "SpaceX catches Starship and booster in first full reuse attempt",
+          "summary": "SpaceX caught its Starship booster at the Texas launch pad after Monday's launch, then caught the Starship itself about 22 hours later, according to the South China Morning Post. The company has described it as a step toward full reusability. The launch followed a scrubbed attempt on Sunday due to propellant leaks.",
+          "key_facts": [
+            "The booster was caught after Monday's launch.",
+            "Starship was caught about 22 hours later.",
+            "Sunday's attempt was cancelled over propellant leaks."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC reports the booster catch; the South China Morning Post reports the later double catch.",
+          "unknowns": [
+            "How soon the vehicles can fly again."
+          ],
+          "why_it_matters": "Reusable rockets could lower the cost of launching satellites and crewed missions.",
+          "narration": "SpaceX has caught both parts of its Starship rocket after a launch from Texas. The booster returned to the pad after Monday's lift-off. About twenty-two hours later, the Starship itself came back from orbit and was caught by the launch tower's arms. The launch had been called off on Sunday because of propellant leaks. The result is a step toward full reusability, which could lower launch costs.",
+          "key_figure": "22 hours",
+          "key_figure_label": "between the two catches",
+          "location": "Texas",
+          "photo_query": "rocket launch pad",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/23/02dd33f4-ec74-455b-b303-10f3f33ad6a3_cae09b56.jpg?itok=on3cb1zu&v=1797971472",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "SpaceX successfully catches booster after Starship rocket launch",
+              "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-21T22:13:31+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+              "published": "2026-12-22T20:31:23+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Congress passed sweeping chip export controls aimed at China and the FTC sued Roblox over child safety claims, while Nvidia faced fresh scrutiny over its chief executive. Separately, Xbox recovered from a global outage and a Linux kernel flaw and a hacking indictment drew security attention.",
+      "intro_narration": "Today in tech: Congress sends chip export controls to the president, the FTC sues Roblox over child safety, Nvidia's board answers lawmakers, and Xbox recovers from an outage.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "House passes chip export controls on China, sending bills to Trump",
+          "summary": "The House passed a package of bills on Monday tightening sales of advanced chips to China, 331-0 with 101 members not voting. The Senate had earlier approved the legislation by unanimous consent, so it now goes to President Trump. China has said it will take measures in response.",
+          "key_facts": [
+            "The House vote was 331-0 under suspension of the rules, which requires a two-thirds majority.",
+            "The Senate had already approved the legislation unanimously.",
+            "The package goes to President Trump's desk.",
+            "China has vowed measures against the US laws."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The package is the strongest set of export controls ever and strengthens restrictions on China's access to advanced chips.",
+              "held_by": "Members of Congress, as quoted by The Hill and Ars Technica"
+            },
+            {
+              "viewpoint": "The measures amount to coercion, and China will respond.",
+              "held_by": "Chinese government, as reported by BBC and Ars Technica"
+            }
+          ],
+          "framing_note": "The Hill focuses on the vote count and the bipartisan passage, while Ars Technica stresses that the bills complicate Trump's trade truce with China. BBC links the story to the questioning of Nvidia's chief executive and China's response.",
+          "unknowns": [
+            "Whether President Trump will sign the package.",
+            "What specific measures China will take."
+          ],
+          "why_it_matters": "The rules could change which advanced chips US companies can sell abroad and could strain trade relations between Washington and Beijing.",
+          "narration": "The House has passed a package of bills tightening sales of advanced chips to China. The vote was 331 to zero, and the Senate had already approved the legislation unanimously. It now goes to President Trump. Lawmakers call it the strongest set of export controls ever. China calls it coercion and has promised measures in response. Ars Technica notes the bills could make it harder for Mr Trump to keep his trade truce with Beijing. It is not yet known whether he will sign.",
+          "key_figure": "331-0",
+          "key_figure_label": "House vote on chip bills",
+          "location": "Washington and Beijing",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26355698473233-e1797881407541.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "China vows measures against US laws to restrict AI chip exports",
+              "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-21T15:54:41+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+              "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+              "published": "2026-12-21T21:59:48+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "House passes chip export bills, sending to Trump’s desk",
+              "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+              "published": "2026-12-21T21:53:47+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+              "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+              "published": "2026-12-22T17:20:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "FTC, Utah and Pennsylvania sue Roblox and its CEO over child safety claims",
+          "summary": "The Federal Trade Commission, with Pennsylvania's attorney general and Utah's consumer protection division, sued Roblox and chief executive David Baszucki on Monday. The 122-page, partially redacted complaint alleges the company made empty promises to parents about child safety. It says issues with messaging systems and advertised protections such as chat filters and COPPA compliance fell short.",
+          "key_facts": [
+            "The suit was filed Monday by the FTC, Pennsylvania and Utah.",
+            "It names Roblox and CEO David Baszucki.",
+            "The complaint alleges deceptive trade practices and failure to protect children's personal information.",
+            "The complaint is 122 pages and partially redacted."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Roblox prioritised revenue over child safety and misled parents about its protections.",
+              "held_by": "FTC and the state authorities"
+            }
+          ],
+          "framing_note": "BBC quotes the FTC's accusation that revenue came before safety, while The Verge and The Hill detail the specific alleged safety and privacy failings. The excerpts do not include a Roblox response.",
+          "unknowns": [
+            "Roblox's response to the allegations.",
+            "How the case will proceed in court."
+          ],
+          "why_it_matters": "The case could shape how online platforms used by children describe and deliver safety features.",
+          "narration": "The Federal Trade Commission, along with Pennsylvania and Utah, has sued the gaming platform Roblox and its chief executive, David Baszucki. The agencies say the company made empty promises to parents about child safety. They allege problems with messaging systems, chat filters and compliance with child privacy law. The complaint runs 122 pages and is partly redacted. The excerpts reviewed here include no response from Roblox. The case could influence how platforms for children describe their safety tools.",
+          "key_figure": "122",
+          "key_figure_label": "pages in complaint",
+          "location": "United States",
+          "photo_query": "child using tablet game",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26120441654614-e1797961197623.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+              "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T11:56:42+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
+              "url": "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/",
+              "published": "2026-12-22T17:37:25+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+              "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+              "published": "2026-12-22T15:19:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Nvidia board explains Jensen Huang's return; Huang tells staff 'I let you down'",
+          "summary": "Nvidia's board told Senator Cory Booker in a letter it had to bring chief executive Jensen Huang back quickly, and described some interactions with Trump administration officials. In a year-end note, Huang promised stricter oversight after a scandal involving Chinese intelligence. Senator Elizabeth Warren opposes Nvidia's acquisition of Hugging Face, whose CEO urged her to back off.",
+          "key_facts": [
+            "The board's letter went to Senator Cory Booker.",
+            "Huang told employees 'I let you down' in an end-of-year note.",
+            "Huang was questioned by Congress about chip smuggling into China.",
+            "Hugging Face CEO Clément Delangue told Warren to drop her opposition to the acquisition."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The acquisition should be opposed in light of the national security scandal.",
+              "held_by": "Sen. Elizabeth Warren"
+            },
+            {
+              "viewpoint": "Warren should back off her opposition to Nvidia's acquisition of the startup.",
+              "held_by": "Clément Delangue, Hugging Face CEO"
+            }
+          ],
+          "framing_note": "NYT focuses on Nvidia's internal and board responses, while The Hill covers the Hugging Face dispute. BBC places the story in the context of congressional questioning.",
+          "unknowns": [
+            "Details of the scandal beyond what the excerpts say.",
+            "Whether the Hugging Face acquisition will proceed."
+          ],
+          "why_it_matters": "The episode affects oversight of a leading AI chip maker and the regulatory outlook for its acquisitions.",
+          "narration": "Nvidia's board has written to Senator Cory Booker explaining why chief executive Jensen Huang returned so quickly after a scandal involving Chinese intelligence. In a year-end note, Mr Huang told employees he had let them down and promised stricter oversight. Senator Elizabeth Warren opposes Nvidia's purchase of Hugging Face. Its chief executive, Clément Delangue, urged her to back off. The case adds to scrutiny of how advanced chips reach China.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "stock market trading floor",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/warrenelizabeth_121426gn01_w.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-Nvidia-vkcb/21biz-Nvidia-vkcb-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/warrenelizabeth_121426gn01_w.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
+              "url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
+              "published": "2026-12-21T21:04:58+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+              "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+              "published": "2026-12-21T18:47:32+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+              "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+              "published": "2026-12-21T19:31:59+00:00"
+            },
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "China vows measures against US laws to restrict AI chip exports",
+              "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-21T15:54:41+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Xbox outage leaves players unable to sign in, then is resolved",
+          "summary": "Xbox Live had a major outage on Monday that left players unable to log in and play games. The problem was first reported around 5:30AM ET, and Downdetector reports suggested users were affected globally. Xbox later said service was back to normal.",
+          "key_facts": [
+            "The outage began around 5:30AM ET.",
+            "Players could not sign into accounts or play games.",
+            "Downdetector reports suggested global impact.",
+            "Xbox said service was back to normal."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and The Verge report consistently on the outage and its resolution; the Verge adds timing and Downdetector detail.",
+          "unknowns": [
+            "The cause of the outage."
+          ],
+          "why_it_matters": "The outage shows how many players rely on online services to access games they own.",
+          "narration": "Xbox has recovered from a major outage that left players unable to sign in and play games. The problem was first reported around five thirty in the morning Eastern time. Reports on Downdetector suggested users were affected around the world. Xbox said it was working to get things back to normal, and later confirmed service had been restored. The cause has not been explained.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "software developer laptop code",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+              "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-22T17:21:29+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+              "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+              "published": "2026-12-22T19:33:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "US unseals indictment of two alleged ShinyHunters hackers",
+          "summary": "US authorities have unsealed an indictment naming two people accused of being key members of the ShinyHunters hacking group. Ars Technica reports they face decades in prison if convicted.",
+          "key_facts": [
+            "The indictment was unsealed in the US.",
+            "Two alleged key members are named.",
+            "They face decades in prison if convicted."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Ars Technica covered this in the supplied articles, and the excerpt gives limited detail.",
+          "unknowns": [
+            "The specific charges and whether the defendants are in custody.",
+            "Defendants' pleas."
+          ],
+          "why_it_matters": "Prosecutions of major hacking groups can affect the risk of data theft for companies and their customers.",
+          "narration": "US authorities have unsealed an indictment against two people accused of being key members of the ShinyHunters hacking group. Ars Technica reports they face decades in prison if convicted. The excerpt gives few other details, including the specific charges, and it is not clear whether the defendants are in custody. Allegations are unproven until tested in court.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "cybersecurity data center",
+          "images": [
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+            "credit": "Ars Technica",
+            "article_url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+              "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+              "published": "2026-12-22T19:55:05+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "credit": "BBC Technology",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 576,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
