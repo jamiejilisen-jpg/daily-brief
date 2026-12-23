@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "edition_id": "2026-12-22-2239",
-  "edition_label": "Avondeditie",
+  "date": "2026-12-23",
+  "edition_id": "2026-12-23-1246",
+  "edition_label": "Middageditie",
   "region": "nl",
   "language": "nl",
   "channel": "nl-nl",
-  "generated_at": "2026-12-22T21:39:32+00:00",
+  "generated_at": "2026-12-23T11:46:17+00:00",
   "model": "claude-sonnet-5-5",
   "is_sample": false,
   "methodology": "Daily Brief leest RSS-feeds van media uit het hele politieke spectrum en uit meerdere landen. Een AI-model (Claude) groepeert artikelen over dezelfde gebeurtenis, gebruikt alleen feiten die de artikelen melden, schrijft betwiste beweringen toe aan wie ze doet en beschrijft hoe media het verhaal brachten. De politieke kleur van media is een benadering. Elk verhaal linkt naar de bronnen; lees die voor het volledige beeld. AI-samenvattingen kunnen fouten bevatten.",
@@ -14,31 +14,244 @@
       "id": "nl-news",
       "title": "Algemeen",
       "short_title": "Algemeen",
-      "overview": "Een cyberaanval op cadeaukaartensysteem Intersolve houdt consumenten en winkeliers al weken in de greep, en overheden schermen camerabeelden af na advies van de inlichtingendiensten. Verder zijn er vervolgingen na de kazernebrand in Wezep, een terrorismeverdenking tegen een 16-jarige en een dubbele moord in Rotterdam.",
-      "intro_narration": "Dit zijn de belangrijkste binnenlandse verhalen: de storing bij cadeaukaarten door een hack, het stoppen van livestreams van snelwegen en haven, en vervolging na de brand in Wezep.",
+      "overview": "Het hof in Amsterdam verhoogde in hoger beroep de straf van Quincy Promes tot acht jaar cel, en in Rotterdam zijn twee mannen aangehouden voor de dood van een man en een vrouw. Daarnaast houden een hack bij cadeaukaartenbedrijf Intersolve en het stopzetten van livestreams na AIVD-advies de gemoederen bezig.",
+      "intro_narration": "Dit zijn de belangrijkste binnenlandse verhalen: de hogere straf voor Quincy Promes, de arrestaties na de dubbele moord in Rotterdam, de storing bij cadeaukaarten en het stoppen van livestreams.",
       "stories": [
         {
           "id": "nl-news-1",
-          "headline": "Hack bij Intersolve legt cadeaukaarten al drie weken stil",
-          "summary": "Consumenten kunnen al ruim drie weken cadeaukaarten van onder meer Bol, HEMA, Coolblue en VVV niet gebruiken. Ook veel stadspassen werken niet. De oorzaak is een hack bij Intersolve, het bedrijf achter het systeem. Winkeliers melden dat de omzet uit cadeaukaarten praktisch nul is.",
+          "headline": "Quincy Promes in hoger beroep veroordeeld tot acht jaar cel",
+          "summary": "Het gerechtshof in Amsterdam heeft oud-voetballer Quincy Promes (34) woensdag in hoger beroep veroordeeld tot acht jaar cel. Het gaat om het neersteken van zijn achterneef en zijn rol bij drugssmokkel. In 2023 kreeg hij in eerste aanleg 7,5 jaar.",
           "key_facts": [
-            "De storing duurt al bijna drie weken.",
-            "De oorzaak is een hack bij Intersolve.",
-            "Intersolve is volgens AD verantwoordelijk voor 80 procent van de cadeaukaarten in Nederland.",
-            "Ook stadspassen van gemeenten werken niet."
+            "Het hof in Amsterdam deed woensdag uitspraak in hoger beroep.",
+            "De straf is acht jaar, eerder was dat 7,5 jaar.",
+            "Promes is veroordeeld voor zware mishandeling van zijn achterneef en betrokkenheid bij drugstransporten.",
+            "Voor het steken kreeg hij 1,5 jaar cel."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "De advocaten kijken met verbazing naar het oordeel van het hof en zijn teleurgesteld.",
+              "held_by": "Advocaten Geert-Jan en Carry Knoops"
+            }
+          ],
+          "framing_note": "NOS, NU.nl, RTL Nieuws en Het Parool melden de uitspraak feitelijk. RTL Nieuws geeft ook de reactie van de verdediging, en De Telegraaf schreef vooraf over de hoop van de advocaten dat Promes met kerst thuis zou zijn.",
+          "unknowns": [
+            "Of Promes cassatie instelt, is in de artikelen niet vermeld."
+          ],
+          "why_it_matters": "De zaak laat zien dat het hof een zwaardere straf kan opleggen dan de rechtbank in eerste aanleg.",
+          "narration": "Quincy Promes is in hoger beroep veroordeeld tot acht jaar cel. Het gerechtshof in Amsterdam deed woensdag uitspraak. De oud-voetballer is schuldig bevonden aan het neersteken van zijn achterneef en aan betrokkenheid bij drugssmokkel. In 2023 kreeg hij nog zeven en een half jaar. Voor het steken kreeg hij anderhalf jaar. Zijn advocaten, Geert-Jan en Carry Knoops, zijn teleurgesteld en kijken met verbazing naar het oordeel. Zij hadden gehoopt dat hij met kerst thuis zou zijn.",
+          "key_figure": "8 jaar",
+          "key_figure_label": "celstraf in hoger beroep",
+          "location": "Amsterdam",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/1/A/B/W/A/P/Q9DXujD6VdubeMoVqRP16fJwTEmeJDN7iDLozng/309x137x3040x1710-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2645108",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/iw4xrynaxi60_wd1280/1787/679/4213/2370/quincy-promes-krijgt-iets-hogere-straf-voor-drugshandel-en-neersteken-familielid.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/binnenland/6420774/quincy-promes-krijgt-iets-hogere-straf-voor-drugshandel-en-neersteken-familielid.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/30/ANP-577176986.jpg?itok=Eqbh-wmB&offsetX=0&offsetY=0&cropWidth=2000&cropHeight=1125&width=2048&height=1152&impolicy=dynamic",
+              "credit": "RTL Nieuws",
+              "article_url": "https://www.rtl.nl/boulevard/artikel/5672176/advocaten-quincy-promes-teleurgesteld-veroordeling",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/1/A/B/W/A/P/Q9DXujD6VdubeMoVqRP16fJwTEmeJDN7iDLozng/309x137x3040x1710-1280x720.jpg",
+            "credit": "NOS Binnenland",
+            "article_url": "https://nos.nl/l/2645108",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 6,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oud-voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar cel",
+              "url": "https://nos.nl/l/2645108",
+              "published": "2026-12-23T10:33:54+00:00"
+            },
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "Quincy Promes krijgt iets hogere straf voor drugshandel en neersteken familielid",
+              "url": "https://www.nu.nl/binnenland/6420774/quincy-promes-krijgt-iets-hogere-straf-voor-drugshandel-en-neersteken-familielid.html",
+              "published": "2026-12-23T10:35:49+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Advocatenduo Knoops teleurgesteld na veroordeling Quincy Promes: 'Het is heel jammer'",
+              "url": "https://www.rtl.nl/boulevard/artikel/5672176/advocaten-quincy-promes-teleurgesteld-veroordeling",
+              "published": "2026-12-23T11:15:31+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Hof veroordeelt Quincy Promes tot celstraf van 8 jaar",
+              "url": "https://www.rtl.nl/nieuws/sport/artikel/5672172/hof-veroordeelt-quincy-promes-tot-celstraf-van-8-jaar",
+              "published": "2026-12-23T10:41:05+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Quincy Promes in hoger beroep veroordeeld tot 8 jaar celstraf voor neersteken achterneef en drugstransporten",
+              "url": "https://www.rtl.nl/boulevard/artikel/5672164/jaar-celstraf-voor-quincy-promes-neersteken",
+              "published": "2026-12-23T10:34:26+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Uitspraak hoger beroep Promes: ‘Ik ben echt de enige niet die zijn verklaringen ongeloofwaardig vond’",
+              "url": "https://www.ad.nl/binnenland/uitspraak-hoger-beroep-promes-ik-ben-echt-de-enige-niet-die-zijn-verklaringen-ongeloofwaardig-vond~a7b6363e/",
+              "published": "2026-12-23T06:30:00+00:00"
+            },
+            {
+              "name": "De Telegraaf",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Advocaten Quincy Promes optimistisch: ‘Hoop dat hij met kerst thuis is’",
+              "url": "https://www.telegraaf.nl/video/advocaten-quincy-promes-optimistisch-hoop-dat-hij-met-kerst-thuis-is/166670517.html",
+              "published": "2026-12-23T10:02:00+00:00"
+            },
+            {
+              "name": "Het Parool",
+              "lean": "left",
+              "region": "NL",
+              "title": "Oud-topvoetballer Quincy Promes krijgt 8 jaar cel voor drugshandel en zware mishandeling",
+              "url": "https://www.parool.nl/misdaad/oud-topvoetballer-quincy-promes-krijgt-8-jaar-cel-voor-drugshandel-en-zware-mishandeling~bb019810/",
+              "published": "2026-12-23T10:36:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-2",
+          "headline": "Twee aanhoudingen na dood van man en vrouw in Rotterdams appartement",
+          "summary": "De Rotterdamse politie heeft twee mannen aangehouden in verband met de gewelddadige dood van een man en een vrouw. De lichamen werden zondagavond laat gevonden in een appartementencomplex in Delfshaven na een melding van onwelwording. In de straat waren schoten gehoord.",
+          "key_facts": [
+            "De lichamen lagen op de vierde verdieping van een appartementencomplex in Delfshaven.",
+            "Twee mannen zijn aangehouden.",
+            "Agenten kregen eerst een melding van onwelwording.",
+            "In de straat waren schoten gehoord."
           ],
           "perspectives": [],
-          "framing_note": "NOS belicht vooral de gevolgen voor minima en winkeliers; het AD richt zich op de omvang van de markt en de waarschuwing van beveiligingsexperts dat het probleem groter kan zijn dan gedacht.",
+          "framing_note": "NOS en RTL Nieuws melden de aanhoudingen kort. De Telegraaf noemt de namen van de slachtoffers en schrijft dat de verdachten 26 en 31 jaar zijn en maandag zijn aangehouden. RTL Nieuws noemt de leeftijden van de slachtoffers, de bronnen verschillen daarbij onderling.",
           "unknowns": [
-            "Wanneer de storing is opgelost.",
-            "Hoe groot de hack precies is."
+            "De rol van de verdachten wordt nog onderzocht.",
+            "De leeftijden van de slachtoffers verschillen per bron: RTL Nieuws noemt een vrouw van 29 en een man van 28."
           ],
-          "why_it_matters": "Mensen die cadeaukaarten of stadspassen hebben gekregen, kunnen die in de drukke dagen voor kerst niet besteden, en winkeliers lopen omzet mis.",
-          "narration": "Al bijna drie weken werken veel cadeaukaarten in Nederland niet. Het gaat om kaarten van onder meer Bol, HEMA, Coolblue en VVV, en ook om stadspassen van gemeenten. De oorzaak is een hack bij het bedrijf Intersolve. Volgens het AD gaat dat bedrijf over tachtig procent van de cadeaukaarten. Winkeliers zeggen dat hun omzet uit cadeaukaarten praktisch nul is. Gebruikers wachten op een oplossing. Beveiligingsexperts zeggen in het AD dat het probleem mogelijk groter is dan gedacht.",
+          "why_it_matters": "De zaak raakt de veiligheid in de buurt en laat zien hoe snel de politie na geweld kan ingrijpen.",
+          "narration": "In Rotterdam zijn twee mannen aangehouden na de dood van een man en een vrouw. De lichamen werden zondagavond laat gevonden op de vierde verdieping van een appartementencomplex in Delfshaven. Agenten kwamen er na een melding van onwelwording. In de straat waren eerder schoten gehoord. Volgens De Telegraaf zijn de verdachten 26 en 31 jaar oud. Wat hun rol precies was, wordt nog onderzocht. De politie zoekt verder uit wat er in de woning is gebeurd.",
+          "key_figure": "2",
+          "key_figure_label": "aangehouden verdachten",
+          "location": "Rotterdam",
+          "photo_query": "police car at night",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/5/D/f/m/V/F/kw2SZ4su5AYeS2acNB5fKko4D9fwfkAcSETD4md/8x101x3984x2241-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2645110",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/85bx2p4a5pq9_wd1280/2/471/5599/3150/twee-verdachten-aangehouden-na-vondst-van-twee-lichamen-in-rotterdamse-woning.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/algemeen/6420790/twee-verdachten-opgepakt-na-vondst-van-twee-lichamen-in-rotterdamse-woning.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/ANP-579368052.jpg?itok=gVzUkJcx&width=2048&height=1152&impolicy=semi_dynamic",
+              "credit": "RTL Nieuws",
+              "article_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672174/arrestaties-dubbele-moord-rotterdam",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/5/D/f/m/V/F/kw2SZ4su5AYeS2acNB5fKko4D9fwfkAcSETD4md/8x101x3984x2241-1280x720.jpg",
+            "credit": "NOS Binnenland",
+            "article_url": "https://nos.nl/l/2645110",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Politie pakt mannen op na vondst van twee lichamen in Rotterdams huis",
+              "url": "https://nos.nl/l/2645110",
+              "published": "2026-12-23T10:59:52+00:00"
+            },
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "Twee verdachten opgepakt na vondst van twee lichamen in Rotterdamse woning",
+              "url": "https://www.nu.nl/algemeen/6420790/twee-verdachten-opgepakt-na-vondst-van-twee-lichamen-in-rotterdamse-woning.html",
+              "published": "2026-12-23T10:50:28+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Twee arrestaties voor dood man (29) en vrouw (28) in Rotterdam",
+              "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672174/arrestaties-dubbele-moord-rotterdam",
+              "published": "2026-12-23T10:54:30+00:00"
+            },
+            {
+              "name": "De Telegraaf",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Twee Rotterdammers (26 en 31) gearresteerd na dubbele moord op Tutku en Yassin: ’Ruzie in woning met vriend’",
+              "url": "https://www.telegraaf.nl/binnenland/twee-rotterdammers-26-en-31-gearresteerd-na-dubbele-moord-op-tutku-en-yassin-ruzie-in-woning-met-vriend/166669777.html",
+              "published": "2026-12-23T10:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-3",
+          "headline": "Cadeaukaarten blijven weken onbruikbaar na hack bij Intersolve",
+          "summary": "Al ruim drie weken kunnen consumenten cadeaukaarten van onder meer Bol, HEMA, Coolblue en VVV niet gebruiken, evenals veel stadspassen. De oorzaak is een hack bij Intersolve, dat de kaarten verwerkt. Bol.com, Albert Heijn en Hema verlengen de geldigheid van hun kaarten.",
+          "key_facts": [
+            "De storing duurt al ruim drie weken.",
+            "De oorzaak is een cyberincident bij Intersolve.",
+            "Bol.com, Albert Heijn en Hema verlengen de geldigheid.",
+            "De cadeaubonnen van VVV en Rituals hebben geen vervaldatum."
+          ],
+          "perspectives": [],
+          "framing_note": "NOS schetst de gevolgen voor gebruikers en winkeliers, onder wie mensen met een smalle beurs. AD richt zich op de oplossing van de bedrijven door de geldigheid te verlengen.",
+          "unknowns": [
+            "Wanneer de storing is opgelost, is niet bekend."
+          ],
+          "why_it_matters": "Mensen kunnen hun tegoed rond de feestdagen niet gebruiken en winkeliers lopen omzet mis.",
+          "narration": "Al ruim drie weken kunnen cadeaukaarten van onder meer Bol, HEMA, Coolblue en VVV niet worden gebruikt. Ook veel stadspassen werken niet. De oorzaak is een hack bij het bedrijf Intersolve, dat de kaarten verwerkt. Een winkelier zegt dat de omzet van cadeaukaarten praktisch nul is. Bol, Albert Heijn en Hema verlengen de geldigheid van hun kaarten. Bonnen van VVV en Rituals hebben geen vervaldatum. Wanneer de storing is opgelost, is nog niet duidelijk.",
           "key_figure": "3 weken",
-          "key_figure_label": "duur van de storing",
+          "key_figure_label": "storing cadeaukaarten",
           "location": "Nederland",
-          "photo_query": "laptop padlock cybersecurity",
+          "photo_query": "gift cards in shop",
           "images": [
             {
               "url": "https://images.cdn.nos.nl/7/F/y/x/b/u/JdmCU6H3V4df52EtpXU5Bq2pv5UTMFD2Z9ZkDUe/8x358x1744x981-1280x720.jpg",
@@ -47,9 +260,9 @@
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/MzhlNWU5NDY1YzU1ZWY3MGRkYTIvZGlvLzI4MTM0ODU2MS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/een-waarschuwing-in-een-schap-bij-een-boekhandel-de-uitgifte-van-tegoedbonnen-blijft-voorlopig-niet-mogelijk",
+              "url": "https://images.ad.nl/YjU3ZDQ2NmYzZTYxMmI4Y2M3YWUvZGlvLzI4MTEzNTM0OS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA",
               "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/hack-legt-groot-deel-nederlandse-cadeaukaartenmarkt-plat-probleem-mogelijk-groter-dan-gedacht~af1f8c0d/",
+              "article_url": "https://www.ad.nl/economie/bedrijven-verlengen-geldigheid-cadeaukaarten-na-cyberincident~a36496b6/",
               "kind": "news"
             }
           ],
@@ -78,29 +291,29 @@
               "name": "AD Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Hack legt groot deel Nederlandse cadeaukaartenmarkt plat: ‘Probleem mogelijk groter dan gedacht’",
-              "url": "https://www.ad.nl/binnenland/hack-legt-groot-deel-nederlandse-cadeaukaartenmarkt-plat-probleem-mogelijk-groter-dan-gedacht~af1f8c0d/",
-              "published": "2026-12-22T18:30:00+00:00"
+              "title": "Bedrijven verlengen geldigheid cadeaukaarten na cyberincident",
+              "url": "https://www.ad.nl/economie/bedrijven-verlengen-geldigheid-cadeaukaarten-na-cyberincident~a36496b6/",
+              "published": "2026-12-23T11:12:00+00:00"
             }
           ]
         },
         {
-          "id": "nl-news-2",
-          "headline": "Rijkswaterstaat en Rotterdamse haven stoppen met livestreams na advies inlichtingendiensten",
-          "summary": "Rijkswaterstaat haalt per 31 december 26 verkeerscamera's van internet. Ook de haven van Rotterdam stopt dan met twee webcams die 24 uur per dag meekijken. Beide besluiten volgen op advies van de AIVD en MIVD om strategische informatie beter te beschermen.",
+          "id": "nl-news-4",
+          "headline": "Rijkswaterstaat en Rotterdamse haven stoppen met livestreams na advies AIVD",
+          "summary": "Rijkswaterstaat haalt 26 verkeerscamera's offline en de Rotterdamse haven stopt met twee webcams. Dat gebeurt per 31 december, na een cyberadvies van de AIVD en MIVD om strategische informatie beter te beschermen.",
           "key_facts": [
-            "Rijkswaterstaat stopt met 26 openbare verkeerscamera's.",
-            "De Rotterdamse haven zet twee webcams uit.",
-            "De stop gaat in op 31 december.",
-            "Aanleiding is een advies van AIVD en MIVD."
+            "Rijkswaterstaat zet de beelden van 26 verkeerscamera's offline.",
+            "De Rotterdamse haven stopt met twee webcams.",
+            "Beide stoppen per 31 december.",
+            "Het advies komt van AIVD en MIVD."
           ],
           "perspectives": [],
-          "framing_note": "De berichtgeving, hier alleen van NOS, is consistent en noemt cyberveiligheid en bescherming van strategische informatie als reden.",
+          "framing_note": "Alleen NOS meldt dit in de aangeleverde artikelen, in nieuwsberichten en in Nieuwsuur.",
           "unknowns": [
-            "Of ook andere organisaties hun livestreams stopzetten."
+            "Of meer organisaties volgen, is niet bekend."
           ],
-          "why_it_matters": "Burgers kunnen na de jaarwisseling niet meer online meekijken met files of het havenverkeer.",
-          "narration": "Meekijken met het verkeer op de snelweg of in de Rotterdamse haven kan straks niet meer. Rijkswaterstaat haalt per eenendertig december de beelden van zesentwintig verkeerscamera's van internet. De haven van Rotterdam zet twee webcams uit die dag en nacht live beelden uitzonden. Beide organisaties volgen een advies van de inlichtingendiensten AIVD en MIVD. Die willen strategische informatie beter beschermen. Reden is onder meer cyberveiligheid.",
+          "why_it_matters": "Weggebruikers kunnen verkeersbeelden niet meer online bekijken, terwijl de overheid kritieke informatie wil beschermen.",
+          "narration": "Rijkswaterstaat stopt met livestreams van de snelwegen. De beelden van 26 verkeerscamera's zijn vanaf de laatste dag van het jaar niet meer online te zien. Ook de Rotterdamse haven haalt twee webcams offline. De reden is een advies van de inlichtingendiensten AIVD en MIVD. Zij willen dat strategische informatie beter wordt beschermd. Het gaat om cyberveiligheid. Burgers die online meekeken met het verkeer of de haven, kunnen dat straks niet meer.",
           "key_figure": "26",
           "key_figure_label": "verkeerscamera's offline",
           "location": "Nederland",
@@ -145,94 +358,26 @@
           ]
         },
         {
-          "id": "nl-news-3",
-          "headline": "Justitie vervolgt twee militairen voor brand in kazerne Wezep",
-          "summary": "Het Openbaar Ministerie vervolgt twee militairen voor de grote brand die eind 2024 een loods van de Prinses Margrietkazerne in Wezep verwoestte. Ze worden verdacht van brand door schuld. De brand brak uit in de nacht van 18 op 19 december tijdens een kerstfeest.",
+          "id": "nl-news-5",
+          "headline": "Zestienjarige uit Hoeksche Waard verdacht van voorbereiden terroristische aanslag",
+          "summary": "Een 16-jarige jongen uit de Hoeksche Waard is verdacht van het voorbereiden van een terroristische aanslag en deelname aan een terroristische organisatie. Hij werd vorige week donderdag aangehouden, nadat de AIVD informatie had doorgegeven. Dat meldt het Openbaar Ministerie.",
           "key_facts": [
-            "De twee militairen worden verdacht van brand door schuld.",
-            "De brand verwoestte een loods van de Prinses Margrietkazerne.",
-            "De brand brak uit tijdens een kerstfeest in december 2024.",
-            "Het OM maakte de vervolging dinsdag bekend."
-          ],
-          "perspectives": [],
-          "framing_note": "NOS en AD melden hetzelfde; NOS noemt ook onderzoek van regionale kranten.",
-          "unknowns": [
-            "Wanneer de zaak voor de rechter komt.",
-            "Wat de precieze rol van de verdachten was."
-          ],
-          "why_it_matters": "De vervolging brengt duidelijkheid over de verantwoordelijkheid voor een brand met grote schade bij defensie.",
-          "narration": "Het Openbaar Ministerie vervolgt twee militairen voor de grote brand in Wezep. Die brand legde eind tweeduizend vierentwintig een loods van de Prinses Margrietkazerne in de as. Het vuur brak uit in de nacht van achttien op negentien december, tijdens een kerstfeest. De twee worden verdacht van brand door schuld, zegt een woordvoerder van het OM. Wanneer de zaak voor de rechter komt, is nog niet bekendgemaakt.",
-          "key_figure": "2",
-          "key_figure_label": "militairen vervolgd",
-          "location": "Wezep",
-          "photo_query": "burnt warehouse after fire",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/7/F/R/F/k/6/R68Zj6hpXz7bNjJaiS9F7hsgrL63VwLj3ugabyi/101x108x656x369-656x369.webp",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645043",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/YmI0ZThkN2VmYmYxODkzNGM1NWUvZGlvLzI4MTM3NjE1Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brand-op-de-prinses-margrietkazerne-in-wezep-legde-een-loods-volledig-in-de-as",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/justitie-vervolgt-twee-militairen-na-verwoestende-brand-in-kazerne-wezep~ac23fdf3/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/7/F/R/F/k/6/R68Zj6hpXz7bNjJaiS9F7hsgrL63VwLj3ugabyi/101x108x656x369-656x369.webp",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645043",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Twee militairen vervolgd voor verwoestende brand in kazerne Wezep",
-              "url": "https://nos.nl/l/2645043",
-              "published": "2026-12-22T17:35:36+00:00"
-            },
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Justitie vervolgt twee militairen na verwoestende brand in kazerne Wezep",
-              "url": "https://www.ad.nl/binnenland/justitie-vervolgt-twee-militairen-na-verwoestende-brand-in-kazerne-wezep~ac23fdf3/",
-              "published": "2026-12-22T13:36:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-4",
-          "headline": "16-jarige uit Hoeksche Waard verdacht van voorbereiden terroristische aanslag",
-          "summary": "Een 16-jarige jongen uit de Hoeksche Waard is vorige week donderdag aangehouden op verdenking van het voorbereiden van een terroristische aanslag. Ook wordt hij verdacht van deelname aan een terroristische organisatie. De aanhouding volgde nadat de AIVD informatie had doorgegeven, meldt het OM.",
-          "key_facts": [
-            "De verdachte is 16 jaar.",
-            "Hij werd afgelopen donderdag aangehouden.",
-            "De AIVD gaf informatie door aan justitie.",
+            "De verdachte is 16 jaar en komt uit de Hoeksche Waard.",
+            "De aanhouding was afgelopen donderdag.",
+            "De AIVD gaf informatie door.",
             "Hij wordt ook verdacht van deelname aan een terroristische organisatie."
           ],
           "perspectives": [],
-          "framing_note": "Alleen NOS meldt dit in de aangeleverde artikelen, op basis van het OM.",
+          "framing_note": "In de aangeleverde artikelen meldt alleen NOS dit, op basis van het Openbaar Ministerie.",
           "unknowns": [
-            "Welk doelwit of motief de verdachte had.",
-            "Of er medeverdachten zijn."
+            "Het plan en het doelwit zijn in het excerpt niet beschreven."
           ],
-          "why_it_matters": "De zaak laat zien dat de veiligheidsdiensten ingrijpen bij vermoede aanslagplannen van minderjarigen.",
-          "narration": "Een zestienjarige jongen uit de Hoeksche Waard is verdacht van het voorbereiden van een terroristische aanslag. Dat meldt het Openbaar Ministerie. Hij wordt ook verdacht van deelname aan een terroristische organisatie. De jongen werd vorige week donderdag aangehouden, nadat de inlichtingendienst AIVD informatie had doorgegeven. Wat hij precies van plan was en of anderen betrokken zijn, is in de berichtgeving nog niet duidelijk.",
+          "why_it_matters": "De zaak laat zien dat inlichtingendiensten en justitie jonge verdachten volgen die een aanslag zouden voorbereiden.",
+          "narration": "Een zestienjarige jongen uit de Hoeksche Waard is aangehouden op verdenking van het voorbereiden van een terroristische aanslag. Ook wordt hij verdacht van deelname aan een terroristische organisatie. Dat meldt het Openbaar Ministerie. De aanhouding was afgelopen donderdag, nadat de AIVD informatie had doorgegeven. Het is niet de eerste keer dat een tiener hiervoor wordt opgepakt. Details over het vermoedelijke plan zijn nog niet openbaar gemaakt.",
           "key_figure": "16",
           "key_figure_label": "jaar oud, verdachte",
           "location": "Hoeksche Waard",
-          "photo_query": "police car at night",
+          "photo_query": "quiet Dutch village street",
           "images": [
             {
               "url": "https://images.cdn.nos.nl/7/8/x/B/N/U/AZz9YJJ65MRQBbhtCZ7BgvXRyBjLrRufLTBogyr/8x398x3984x2241-1280x720.jpg",
@@ -263,65 +408,12 @@
               "published": "2026-12-22T15:16:52+00:00"
             }
           ]
-        },
-        {
-          "id": "nl-news-5",
-          "headline": "Dubbele moord in Rotterdam-Delfshaven: verdachte nog spoorloos",
-          "summary": "In Rotterdam-Delfshaven zijn een vrouw van 28 en een man van 29 door geweld om het leven gekomen. Een verdachte is nog niet gevonden. De politie doet ook dinsdag nog onderzoek in de woning. Volgens het AD wordt femicide gezien als het minst waarschijnlijke scenario.",
-          "key_facts": [
-            "De slachtoffers zijn een vrouw van 28 en een man van 29.",
-            "Ze kwamen door geweld om in een woning in Delfshaven.",
-            "De verdachte is nog niet gevonden.",
-            "De politie onderzocht de woning ook dinsdag."
-          ],
-          "perspectives": [],
-          "framing_note": "Alleen het AD meldt dit; de bewering over femicide is door de krant gerapporteerd en niet in de excerpten onderbouwd.",
-          "unknowns": [
-            "Wie de verdachte is.",
-            "Wat het motief was."
-          ],
-          "why_it_matters": "De zaak houdt de buurt in de greep zolang de verdachte niet is gevonden.",
-          "narration": "In Rotterdam-Delfshaven zijn een vrouw van achtentwintig en een man van negenentwintig door geweld om het leven gekomen. Een verdachte is nog niet gevonden. De politie deed ook dinsdag nog uitgebreid onderzoek in de woning. Het AD schrijft dat femicide als minst waarschijnlijke scenario geldt. Het drama houdt de buurt in de greep. Over het motief is nog niets bekend.",
-          "key_figure": "2",
-          "key_figure_label": "dodelijke slachtoffers",
-          "location": "Rotterdam-Delfshaven",
-          "photo_query": "police tape residential street",
-          "images": [
-            {
-              "url": "https://images.ad.nl/OGY1M2MwYmZjMTMyYjg4MGI5NTAvZGlvLzI4MTU3MTM0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/forensische-rechercheurs-doen-ook-dinsdag-uitgebreid-onderzoek-in-de-woning-aan-de-gijsinglaan-in-rotterdam-delfshaven",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/rotterdam/opvallend-langdurig-onderzoek-in-woning-na-dubbele-moord-op-vrouw-en-man-femicide-minst-waarschijnlijke-scenario~a7441985/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.ad.nl/OGY1M2MwYmZjMTMyYjg4MGI5NTAvZGlvLzI4MTU3MTM0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/forensische-rechercheurs-doen-ook-dinsdag-uitgebreid-onderzoek-in-de-woning-aan-de-gijsinglaan-in-rotterdam-delfshaven",
-            "credit": "AD Binnenland",
-            "article_url": "https://www.ad.nl/rotterdam/opvallend-langdurig-onderzoek-in-woning-na-dubbele-moord-op-vrouw-en-man-femicide-minst-waarschijnlijke-scenario~a7441985/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
-          "sources": [
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Opvallend langdurig onderzoek in woning na dubbele moord op vrouw en man: ‘Femicide minst waarschijnlijke scenario’",
-              "url": "https://www.ad.nl/rotterdam/opvallend-langdurig-onderzoek-in-woning-na-dubbele-moord-op-vrouw-en-man-femicide-minst-waarschijnlijke-scenario~a7441985/",
-              "published": "2026-12-22T18:30:00+00:00"
-            }
-          ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/7/F/y/x/b/u/JdmCU6H3V4df52EtpXU5Bq2pv5UTMFD2Z9ZkDUe/8x358x1744x981-1280x720.jpg",
+        "url": "https://images.cdn.nos.nl/1/A/B/W/A/P/Q9DXujD6VdubeMoVqRP16fJwTEmeJDN7iDLozng/309x137x3040x1710-1280x720.jpg",
         "credit": "NOS Binnenland",
-        "article_url": "https://nos.nl/l/2645020",
+        "article_url": "https://nos.nl/l/2645108",
         "kind": "news"
       }
     },
@@ -329,26 +421,27 @@
       "id": "nl-politics",
       "title": "Politiek",
       "short_title": "Politiek",
-      "overview": "Op de politieke agenda staan de naweeën van de wet rond ASML, een analyse van het stemgedrag rond het minderheidskabinet-Jetten en verschuivingen rechts van het midden rond Mona Keijzer. Ook blijft de discussie over de veiligheid van gevangenisbewaarders en over het CDA-stemgedrag aanhouden.",
-      "intro_narration": "Het politieke overzicht: de wet rond ASML en de reactie van het kabinet, de steun voor kabinet-Jetten in de Kamer, en de groeiende fractie van Mona Keijzer.",
+      "overview": "Op de politieke agenda staan de gevolgen van een nieuwe wet waartegen het kabinet vergeefs lobbyde en een analyse van het stemgedrag in de Tweede Kamer. Daarnaast zijn er berichten over de Einstein Telescoop en over een gemeentelijk ingrijpen in de Amsterdamse bijstand, maar daarvan is in de aangeleverde artikelen weinig bekend.",
+      "intro_narration": "Dit is het politieke overzicht. We bespreken de wet waartegen het kabinet-Jetten lobbyde, de steun voor het kabinet in de Kamer, de Einstein Telescoop en de Amsterdamse bijstand.",
       "stories": [
         {
           "id": "nl-politics-1",
-          "headline": "Wet rond ASML aangenomen ondanks lobby van het kabinet",
-          "summary": "Een wet die door AD Politiek als 'anti-ASML-wet' wordt aangeduid, is een feit, ondanks een late maar stevige lobby van het kabinet. Premier Rob Jetten heeft volgens de krant de hoop nog niet helemaal opgegeven. Het kabinet zou stilletjes al zijn overgeschakeld op een plan B om de schade te beperken.",
+          "headline": "Wet waartegen kabinet lobbyde is aangenomen; kabinet werkt aan plan B",
+          "summary": "De zogeheten anti-ASML-wet is een feit, ondanks lobbywerk van het kabinet. Volgens AD Politiek kwam die lobby laat. Premier Rob Jetten heeft de hoop volgens de krant nog niet helemaal opgegeven. Het kabinet zou stilletjes al zijn overgeschakeld op een plan B.",
           "key_facts": [
-            "De wet is aangenomen ondanks lobby van het kabinet.",
-            "Premier Rob Jetten heeft de hoop volgens AD Politiek nog niet helemaal opgegeven.",
-            "Het kabinet werkt volgens de krant aan een plan B."
+            "De wet is aangenomen, ondanks lobby van het kabinet.",
+            "Volgens AD Politiek kwam de lobby laat.",
+            "Het kabinet zou al werken aan een plan B."
           ],
           "perspectives": [],
-          "framing_note": "Alleen AD Politiek berichtte hierover in de aangeleverde artikelen; de term 'bad bill' en 'anti-ASML-wet' is de bewoording van die krant. De Volkskrant schrijft apart over de Einstein Telescoop, zonder dat uit het fragment een verband blijkt.",
+          "framing_note": "Alleen AD Politiek berichtte hierover in de aangeleverde artikelen. De krant gebruikt de term 'bad bill' voor de wet, wat een oordeel van de bron weergeeft.",
           "unknowns": [
-            "Wat de inhoud van de wet precies inhoudt, blijkt niet uit het fragment.",
-            "Hoe plan B eruitziet is niet bekend."
+            "Wat de inhoud van plan B precies is.",
+            "Welke gevolgen de wet concreet heeft voor ASML.",
+            "Of het kabinet nog mogelijkheden heeft om de wet te beïnvloeden."
           ],
-          "why_it_matters": "De wet kan gevolgen hebben voor een van de grootste Nederlandse technologiebedrijven, waarvan het kabinet de schade wil beperken.",
-          "narration": "De zogeheten anti-ASML-wet is aangenomen. Het kabinet had daar tot het laatst tegen gelobbyd, maar volgens het AD kwam die lobby laat. Premier Rob Jetten heeft de hoop nog niet helemaal opgegeven, schrijft de krant. Het kabinet zou al zijn overgeschakeld op een plan B om de schade te beperken. Wat de wet precies inhoudt en hoe dat plan eruitziet, wordt in de berichtgeving niet uitgewerkt. Het gaat om een bedrijf dat voor de Nederlandse economie van groot belang is.",
+          "why_it_matters": "De wet kan gevolgen hebben voor een groot Nederlands technologiebedrijf en voor het economische beleid van het kabinet, al zijn de details in de artikelen niet uitgewerkt.",
+          "narration": "De zogeheten anti-ASML-wet is aangenomen. Het kabinet had er tegen gelobbyd, maar volgens het AD kwam die lobby laat. Premier Rob Jetten heeft de hoop volgens de krant nog niet helemaal opgegeven. Het kabinet zou intussen al zijn overgeschakeld op een plan B. Wat dat plan inhoudt, is niet bekend. Ook de precieze gevolgen voor ASML zijn nog onduidelijk. Het gaat om een groot Nederlands technologiebedrijf, dus de uitkomst kan van belang zijn voor het economische beleid.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Den Haag",
@@ -386,21 +479,22 @@
         },
         {
           "id": "nl-politics-2",
-          "headline": "Minderheidskabinet-Jetten krijgt bij gevoelige wetten vaker steun van PRO dan van JA21",
-          "summary": "Uit een analyse van de politieke redactie van RTL Nieuws van de stemmingen over wetten blijkt dat het minderheidskabinet-Jetten bij politiek gevoelige wetten vaker steun kreeg van PRO dan van JA21. Een andere oppositiepartij hielp het kabinet volgens de analyse nog vaker uit de brand. De vraag of het kabinet over links of over rechts regeert, noemt RTL een van de grote politieke vraagstukken van het jaar.",
+          "headline": "Analyse: minderheidskabinet-Jetten krijgt bij gevoelige wetten vaker steun van PRO dan van JA21",
+          "summary": "Het minderheidskabinet-Jetten kreeg bij politiek gevoelige wetten vaker steun van PRO dan van JA21. Dat blijkt uit een analyse van de politieke redactie van RTL Nieuws van de stemmingen over wetten. Een andere oppositiepartij hielp het kabinet volgens de analyse nog vaker uit de brand.",
           "key_facts": [
             "Het kabinet-Jetten is een minderheidskabinet.",
-            "Bij gevoelige wetten steunde PRO het kabinet vaker dan JA21.",
-            "Een andere oppositiepartij steunde het kabinet nog vaker."
+            "PRO steunde het kabinet bij gevoelige wetten vaker dan JA21.",
+            "Een andere oppositiepartij steunde het kabinet nog vaker.",
+            "De analyse is van de politieke redactie van RTL Nieuws."
           ],
           "perspectives": [],
-          "framing_note": "Dit is een eigen analyse van RTL Nieuws; andere aangeleverde media besteedden er geen aandacht aan.",
+          "framing_note": "Alleen RTL Nieuws Politiek berichtte hierover in de aangeleverde artikelen. De vraag of het kabinet 'over links of over rechts' regeert, vormt het kader.",
           "unknowns": [
-            "Welke oppositiepartij het kabinet het vaakst steunde, staat niet in het fragment.",
-            "Hoeveel wetten in de analyse zijn meegenomen, is niet bekend."
+            "Welke oppositiepartij het kabinet het vaakst steunde.",
+            "Hoeveel stemmingen de analyse omvat."
           ],
-          "why_it_matters": "Met wie het kabinet meerderheden zoekt, bepaalt welk beleid in de praktijk haalbaar is.",
-          "narration": "Regeert het minderheidskabinet-Jetten met steun van links of van rechts? Een analyse van de politieke redactie van RTL Nieuws laat zien dat het kabinet bij gevoelige wetten vaker steun kreeg van PRO dan van JA21. Toch was er nog een andere oppositiepartij die het kabinet vaker uit de brand hielp. Welke partij dat is, blijkt uit het beschikbare fragment niet. De uitkomst zegt iets over welke meerderheden het kabinet kan vinden voor zijn beleid.",
+          "why_it_matters": "Met welke partijen een minderheidskabinet meerderheden vormt, bepaalt de richting van wetgeving.",
+          "narration": "Een minderheidskabinet heeft steun nodig in de Kamer. Uit een analyse van RTL Nieuws blijkt dat kabinet-Jetten bij politiek gevoelige wetten vaker steun kreeg van PRO dan van JA21. Toch was er nog een andere oppositiepartij die het kabinet vaker uit de brand hielp. Welke partij dat is, staat niet in het aangeleverde bericht. De uitkomst is van belang voor de vraag of het kabinet vooral naar links of naar rechts kijkt voor meerderheden.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Den Haag",
@@ -438,53 +532,104 @@
         },
         {
           "id": "nl-politics-3",
-          "headline": "Mona Keijzers Vooruit CVN groeit van één naar drie Kamerzetels",
-          "summary": "Twee oud-PVV'ers, Shanna Schilder en Tamara ten Hove, verlaten Groep Markuszower en sluiten zich aan bij Mona Keijzer. Haar partij Vooruit CVN telt daardoor drie zetels in de Tweede Kamer, minder dan twee weken na de presentatie. Elders in de krant spreekt EW van groeiende onrust op rechts.",
+          "headline": "Volkskrant: veranderde opzet Einstein Telescoop nadelig voor Nederland",
+          "summary": "De Volkskrant meldt dat een 'shape shift' bij de Einstein Telescoop nadelig uitpakt voor Nederland. De aangeleverde informatie bevat verder geen toelichting.",
           "key_facts": [
-            "Shanna Schilder en Tamara ten Hove verlaten Groep Markuszower.",
-            "Vooruit CVN gaat van één naar drie zetels.",
-            "De partij werd minder dan twee weken geleden gepresenteerd."
+            "De Volkskrant berichtte over een 'shape shift' bij de Einstein Telescoop.",
+            "Volgens de kop is dat nadelig voor Nederland."
           ],
           "perspectives": [],
-          "framing_note": "Alleen EW, een rechtse titel, berichtte hierover in de aangeleverde artikelen en spreekt van 'onrust op rechts'; dat is een duiding van het medium.",
+          "framing_note": "Alleen de Volkskrant berichtte hierover; van het artikel is alleen de kop beschikbaar.",
           "unknowns": [
-            "De redenen van de overstap staan niet in het fragment.",
-            "Wat dit betekent voor de Kamerverhoudingen is onduidelijk."
+            "Wat de 'shape shift' precies inhoudt.",
+            "Waarom en op welke manier Nederland benadeeld wordt."
           ],
-          "why_it_matters": "Verschuivingen in de Kamer kunnen de krachtsverhoudingen rond het minderheidskabinet beïnvloeden.",
-          "narration": "Mona Keijzer krijgt versterking in de Tweede Kamer. De oud-PVV'ers Shanna Schilder en Tamara ten Hove verlaten Groep Markuszower en sluiten zich aan bij haar nieuwe partij Vooruit CVN. Die groeit daarmee van een naar drie zetels, nog geen twee weken na de presentatie. Het weekblad EW spreekt van groeiende onrust op rechts. Waarom de twee Kamerleden overstapten, blijkt niet uit het beschikbare fragment.",
-          "key_figure": "3 zetels",
-          "key_figure_label": "Vooruit CVN in Kamer",
-          "location": "Den Haag",
-          "photo_query": "voting ballot box",
+          "why_it_matters": "Het gaat om een groot wetenschappelijk project waarin Nederland belangen heeft, maar de concrete gevolgen zijn niet bekend.",
+          "narration": "De Volkskrant schrijft dat een zogeheten shape shift bij de Einstein Telescoop nadelig is voor Nederland. Meer details zijn in het aangeleverde materiaal niet beschikbaar. Het is dus onduidelijk wat er precies verandert en welke gevolgen dat heeft. De Einstein Telescoop is een prestigieus wetenschappelijk project. Nederland heeft er belangen in, maar de concrete gevolgen zijn nog niet duidelijk.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Nederland",
+          "photo_query": "university research laboratory",
           "images": [
             {
-              "url": "https://www.ewmagazine.nl/uploads/2026/12/ANP-579032397_0001.jpeg",
-              "credit": "EW Politiek",
-              "article_url": "https://www.ewmagazine.nl/politiek/2026/12/mona-keijzer-vooruit-cvn-schilder-ten-hove-rechtse-versplintering-1597664/",
+              "url": "https://image.volkskrant.nl/255677929/feature-crop/1200/630/afbeelding",
+              "credit": "de Volkskrant Politiek",
+              "article_url": "https://www.volkskrant.nl/politiek/shape-shift-prestigieuze-einstein-telescoop-nadelig-voor-nederland~bc071498/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://www.ewmagazine.nl/uploads/2026/12/ANP-579032397_0001.jpeg",
-            "credit": "EW Politiek",
-            "article_url": "https://www.ewmagazine.nl/politiek/2026/12/mona-keijzer-vooruit-cvn-schilder-ten-hove-rechtse-versplintering-1597664/",
+            "url": "https://image.volkskrant.nl/255677929/feature-crop/1200/630/afbeelding",
+            "credit": "de Volkskrant Politiek",
+            "article_url": "https://www.volkskrant.nl/politiek/shape-shift-prestigieuze-einstein-telescoop-nadelig-voor-nederland~bc071498/",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
+            "left": 1,
             "center": 0,
-            "right": 1
+            "right": 0
           },
           "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "EW Politiek",
-              "lean": "right",
+              "name": "de Volkskrant Politiek",
+              "lean": "lean_left",
               "region": "NL",
-              "title": "Mona Keijzer krijgt er twee Kamerleden bij, onrust op rechts groeit",
-              "url": "https://www.ewmagazine.nl/politiek/2026/12/mona-keijzer-vooruit-cvn-schilder-ten-hove-rechtse-versplintering-1597664/",
-              "published": "2026-12-21T15:41:20+00:00"
+              "title": "‘Shape shift’ prestigieuze Einstein Telescoop nadelig voor Nederland",
+              "url": "https://www.volkskrant.nl/politiek/shape-shift-prestigieuze-einstein-telescoop-nadelig-voor-nederland~bc071498/",
+              "published": "2026-12-22T18:53:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-politics-4",
+          "headline": "Amsterdam grijpt in nu meer jongeren een bijstandsuitkering hebben",
+          "summary": "Volgens Het Parool zijn er meer Amsterdamse jongeren in de bijstand gekomen, ondanks een krappe arbeidsmarkt. De gemeente grijpt in. Over de aard van het ingrijpen en de aantallen is in de aangeleverde informatie niets vermeld.",
+          "key_facts": [
+            "Het aantal Amsterdamse jongeren in de bijstand is gestegen.",
+            "De arbeidsmarkt is krap.",
+            "De gemeente Amsterdam grijpt in."
+          ],
+          "perspectives": [],
+          "framing_note": "Alleen Het Parool berichtte hierover; van het artikel is alleen de kop beschikbaar.",
+          "unknowns": [
+            "Hoeveel jongeren het betreft.",
+            "Welke maatregelen de gemeente neemt."
+          ],
+          "why_it_matters": "Het raakt jongeren die een uitkering aanvragen en het gemeentelijke beleid voor werk en inkomen.",
+          "narration": "Het Parool meldt dat meer Amsterdamse jongeren in de bijstand zitten, terwijl de arbeidsmarkt krap is. De gemeente grijpt in. Hoeveel jongeren het precies betreft en welke maatregelen de gemeente neemt, is in het aangeleverde materiaal niet te vinden. Het onderwerp raakt jongeren met een uitkering en het gemeentelijke beleid voor werk en inkomen.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Amsterdam",
+          "photo_query": "Amsterdam city hall exterior",
+          "images": [
+            {
+              "url": "https://image.parool.nl/281570659/feature-crop/1200/630/afbeelding",
+              "credit": "Het Parool Politiek",
+              "article_url": "https://www.parool.nl/amsterdam/meer-amsterdamse-jongeren-in-de-bijstand-ondanks-krappe-arbeidsmarkt-en-gemeente-grijpt-in~ba876ab3/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://image.parool.nl/281570659/feature-crop/1200/630/afbeelding",
+            "credit": "Het Parool Politiek",
+            "article_url": "https://www.parool.nl/amsterdam/meer-amsterdamse-jongeren-in-de-bijstand-ondanks-krappe-arbeidsmarkt-en-gemeente-grijpt-in~ba876ab3/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "sources": [
+            {
+              "name": "Het Parool Politiek",
+              "lean": "left",
+              "region": "NL",
+              "title": "Meer Amsterdamse jongeren in de bijstand, ondanks krappe arbeidsmarkt – en gemeente grijpt in",
+              "url": "https://www.parool.nl/amsterdam/meer-amsterdamse-jongeren-in-de-bijstand-ondanks-krappe-arbeidsmarkt-en-gemeente-grijpt-in~ba876ab3/",
+              "published": "2026-12-22T15:38:00+00:00"
             }
           ]
         }
@@ -500,58 +645,122 @@
       "id": "nl-sport",
       "title": "Sport",
       "short_title": "Sport",
-      "overview": "Op het WK darts verraste Raymond van Barneveld door Dirk van Duijvenbode te verslaan, terwijl Danny Noppert er opnieuw uitlag. Verder werden zes leden van het medisch team van Maradona veroordeeld, haalde Mark Otten een vaste aanstelling bij FC Utrecht en lijkt Dick Schreuder van NEC naar Sporting Kansas City te gaan.",
-      "intro_narration": "Dit is het sportoverzicht. Van Barneveld verslaat Van Duijvenbode op het WK darts, FC Utrecht houdt Otten, NEC dreigt Schreuder te verliezen en de schermbond schort toernooien in Europa op.",
+      "overview": "Op het WK darts zorgden Van Barneveld en Van Veen voor Nederlandse zeges, terwijl Quincy Promes in hoger beroep een zwaardere straf kreeg. Verder werd het vertrek van NEC-trainer Schreuder naar de VS vrijwel zeker en kreeg Las Vegas een NBA-team.",
+      "intro_narration": "Dit is het sportoverzicht. We bespreken de zwaardere straf voor Quincy Promes, de zeges van Van Barneveld en Van Veen op het WK darts, het mogelijke vertrek van Schreuder en een NBA-team in Las Vegas.",
       "stories": [
         {
           "id": "nl-sport-1",
-          "headline": "Van Barneveld verslaat Van Duijvenbode in tweede ronde WK darts, Noppert uitgeschakeld",
-          "summary": "Raymond van Barneveld (59) heeft op het WK darts in Londen Dirk van Duijvenbode met 3-1 in sets verslagen. Danny Noppert verloor in de tweede ronde met 1-3 van Justin Hood, net als vorig jaar. Niels Zonneveld won met 3-2 van Paolo Nebrida, ondanks een kort tevoren ontvangen bericht over het overlijden van een collega van zijn manager.",
+          "headline": "Quincy Promes krijgt in hoger beroep acht jaar cel",
+          "summary": "Het gerechtshof in Amsterdam heeft oud-voetballer Quincy Promes woensdag veroordeeld tot acht jaar cel. Het gaat om het neersteken van een verre neef tijdens een familieruzie en betrokkenheid bij drugshandel. Dat is een half jaar meer dan de 7,5 jaar uit de eerdere uitspraak, waartegen Promes in beroep ging.",
           "key_facts": [
-            "Van Barneveld won met 3-1 van de als 23ste geplaatste Van Duijvenbode.",
-            "Noppert verloor met 1-3 van Hood.",
-            "Zonneveld won met 3-2 van Nebrida en staat in de derde ronde.",
-            "Van Duijvenbode was volgens de Telegraaf vooral matig op zijn dubbels."
+            "Het gerechtshof Amsterdam legde acht jaar cel op.",
+            "Eerder was de straf 7,5 jaar.",
+            "De zaak gaat over een steekpartij op een neef en betrokkenheid bij drugshandel.",
+            "Het hof noemde zijn verweer volstrekt ongeloofwaardig."
           ],
           "perspectives": [],
-          "framing_note": "De Nederlandse media berichten overwegend gelijkluidend. NOS en AD benadrukken de terugkeer van Van Barneveld, de Telegraaf noemt de matige dubbels van Van Duijvenbode en NU.nl belicht de band tussen beide spelers. AD en Telegraaf besteden ook aandacht aan het persoonlijke verdriet van Zonneveld.",
+          "framing_note": "AD citeert vooral de scherpe oordelen van het hof over het verweer. De Telegraaf benadrukt dat het hof het een gemiste kans noemde dat Promes geen verantwoordelijkheid nam, en berichtte live.",
           "unknowns": [],
-          "why_it_matters": "Voor Nederlandse darts­fans bepaalt de uitslag welke landgenoten nog kans maken op de titel.",
-          "narration": "Op het WK darts in Londen was er dinsdag een Nederlandse verrassing. De 59-jarige Raymond van Barneveld versloeg Dirk van Duijvenbode met drie sets tegen één. Van Duijvenbode was volgens de Telegraaf vooral matig op zijn dubbels. Danny Noppert verloor voor het tweede jaar op rij van Justin Hood. Niels Zonneveld won wel, met drie sets tegen twee van Paolo Nebrida, na verdrietig nieuws over een overleden collega van zijn manager. Van de achttien Nederlanders zijn er volgens het AD nog negen over.",
-          "key_figure": "3-1",
-          "key_figure_label": "Van Barneveld tegen Van Duijvenbode",
-          "location": "Alexandra Palace, Londen",
-          "photo_query": "dartboard close up",
+          "why_it_matters": "De uitspraak toont dat het hof in hoger beroep een zwaardere straf kan opleggen dan de rechtbank.",
+          "narration": "Oud-voetballer Quincy Promes moet acht jaar de cel in. Dat heeft het gerechtshof in Amsterdam woensdag bepaald. Het gaat om het neersteken van een verre neef tijdens een familieruzie en om betrokkenheid bij drugshandel. In eerste aanleg kreeg hij zeven en een half jaar, dus de straf is een half jaar zwaarder geworden. Het hof noemde zijn verweer volstrekt ongeloofwaardig. Ook sprak het van een gemiste kans, omdat hij geen verantwoordelijkheid nam voor zijn daden.",
+          "key_figure": "8 jaar",
+          "key_figure_label": "cel in hoger beroep",
+          "location": "Amsterdam",
+          "photo_query": "courthouse exterior steps",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/7/F/z/x/D/6/sVrdNn9PCHB2j6ZRFR3ypyxrKyMG8yAXRjWDqyJ/340x223x3424x1926-1280x720.jpg",
-              "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2645058",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/2edxzv2adhup_wd1280/0/95/1619/911/van-barneveld-blijft-kalm-en-wint-nederlands-onderonsje-op-wk-darts.jpg",
-              "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/333485/video/van-barneveld-blijft-kalm-en-wint-nederlands-onderonsje-op-wk-darts.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/NzM3Yzk4MTk3YzFjYjcxM2FiYjgvZGlvLzI4MTU3MzUyNC9mb2N1cy1hbmQtZmlsbC8wLjU1LzAuMjgvMTIwMC82MzA/raymond-van-barneveld",
+              "url": "https://images.ad.nl/NzJmODdkYjc4ZTNmYmY4NjJmNmIvZGlvLzI4MTU4MjQ0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/quincy-promes-ziet-de-bui-al-hangen-tijdens-de-uitspraak-van-het-gerechtshof",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/darts/van-barneveld-laat-oude-tijden-herleven-en-verslaat-van-duijvenbode-op-wk-van-veen-dicht-bij-zege-op-talent~a5382c5c/",
+              "article_url": "https://www.ad.nl/binnenland/quincy-promes-krijgt-in-hoger-beroep-nog-zwaardere-straf-verweer-volstrekt-ongeloofwaardig~a46c5df0/",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/nvbrsq-anp-579461952.jpg/alternates/BASE_SIXTEEN_NINE/ANP-579461952.jpg",
+              "credit": "De Telegraaf Sport",
+              "article_url": "https://www.telegraaf.nl/binnenland/live-voetballer-quincy-promes-tot-8-jaar-cel-veroordeeld-voor-betrokkenheid-bij-drugshandel-en-neersteken-van-neef/166664069.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/7/F/z/x/D/6/sVrdNn9PCHB2j6ZRFR3ypyxrKyMG8yAXRjWDqyJ/340x223x3424x1926-1280x720.jpg",
-            "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2645058",
+            "url": "https://images.ad.nl/NzJmODdkYjc4ZTNmYmY4NjJmNmIvZGlvLzI4MTU4MjQ0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/quincy-promes-ziet-de-bui-al-hangen-tijdens-de-uitspraak-van-het-gerechtshof",
+            "credit": "AD Sport",
+            "article_url": "https://www.ad.nl/binnenland/quincy-promes-krijgt-in-hoger-beroep-nog-zwaardere-straf-verweer-volstrekt-ongeloofwaardig~a46c5df0/",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 9,
-            "right": 2
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Quincy Promes krijgt in hoger beroep nóg zwaardere straf: ‘Verweer volstrekt ongeloofwaardig’",
+              "url": "https://www.ad.nl/binnenland/quincy-promes-krijgt-in-hoger-beroep-nog-zwaardere-straf-verweer-volstrekt-ongeloofwaardig~a46c5df0/",
+              "published": "2026-12-23T10:34:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "LIVE | Voetballer Quincy Promes tot 8 jaar cel veroordeeld voor betrokkenheid bij drugshandel en neersteken van neef",
+              "url": "https://www.telegraaf.nl/binnenland/live-voetballer-quincy-promes-tot-8-jaar-cel-veroordeeld-voor-betrokkenheid-bij-drugshandel-en-neersteken-van-neef/166664069.html",
+              "published": "2026-12-23T09:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-2",
+          "headline": "Van Barneveld verslaat Van Duijvenbode op WK darts, ook Van Veen en Zonneveld verder",
+          "summary": "Raymond van Barneveld (59) won dinsdag in de tweede ronde van het WK darts in Londen met 3-1 van Dirk van Duijvenbode. Gian van Veen versloeg de Engelsman Henry Coates met 3-0. Niels Zonneveld won met 3-2 van Paulo Nebrida, terwijl Danny Noppert net als vorig jaar verloor van Justin Hood.",
+          "key_facts": [
+            "Van Barneveld won met 3-1 van Van Duijvenbode.",
+            "Van Veen won met 3-0 van Coates.",
+            "Zonneveld won met 3-2 van Nebrida.",
+            "Noppert verloor met 1-3 van Hood."
+          ],
+          "perspectives": [],
+          "framing_note": "De coverage is vrijwel eensgezind en positief over Van Barneveld. NOS belicht ook doodsbedreigingen aan darters, en NU.nl, AD en De Telegraaf beschrijven Zonnevelds emotionele voorbereiding na het overlijden van een collega van zijn vriendin.",
+          "unknowns": [],
+          "why_it_matters": "Nederland heeft nog meerdere spelers in het toernooi, dat op 3 januari eindigt.",
+          "narration": "Op het WK darts in Londen won Raymond van Barneveld, negenenvijftig jaar oud, met drie-een van landgenoot Dirk van Duijvenbode. Gian van Veen, vorig jaar verliezend finalist, versloeg de Engelsman Henry Coates met drie-nul. Niels Zonneveld won met drie-twee, na een slapeloze nacht door het overlijden van een collega van zijn vriendin. Danny Noppert werd net als vorig jaar uitgeschakeld door Justin Hood. Het toernooi eindigt op drie januari.",
+          "key_figure": "3-1",
+          "key_figure_label": "Van Barneveld tegen Van Duijvenbode",
+          "location": "Londen",
+          "photo_query": "darts board close up",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/4/8/k/9/X/B/RqtqYEGeJNRPAhKiUAcJbTcoKQkAAYgVpnN9g4a/947x228x2496x1404-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2645071",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/1j2xr76a5rsp_wd1280/0/810/2400/1350/raymond-van-barneveld-kan-het-nog-nu-wil-ik-gelukkig-zijn-in-disney.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/darts/6420751/raymond-van-barneveld-kan-het-nog-nu-wil-ik-gelukkig-zijn-in-disney.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/MjlkY2NhNGY0NDQwMzljZjg3ZjUvZGlvLzI4MTU3ODE4Mi9mb2N1cy1hbmQtZmlsbC8wLjQ0LzAuMzEvMTIwMC82MzA/raymond-van-barneveld-inzet-gian-van-veen",
+              "credit": "AD Sport",
+              "article_url": "https://www.ad.nl/darts/gian-van-veen-geniet-van-lachende-raymond-van-barneveld-wauw-dit-is-de-barney-die-we-willen-zien~a5382c5c/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/4/8/k/9/X/B/RqtqYEGeJNRPAhKiUAcJbTcoKQkAAYgVpnN9g4a/947x228x2496x1404-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2645071",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 11,
+            "right": 3
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
@@ -559,7 +768,15 @@
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Van Barneveld laat oude tijden herleven met verrassende WK-zege op Van Duijvenbode",
+              "title": "Van Barneveld zorgt eindelijk weer voor twinkeling bij familie: 'En nu naar Euro Disney'",
+              "url": "https://nos.nl/l/2645071",
+              "published": "2026-12-22T22:50:16+00:00"
+            },
+            {
+              "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Barneveld laat oude tijden herleven met verrassende zege, ook Van Veen door op WK",
               "url": "https://nos.nl/l/2645058",
               "published": "2026-12-22T20:08:52+00:00"
             },
@@ -575,17 +792,33 @@
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Video | Van Barneveld blijft kalm en wint Nederlands onderonsje op WK darts",
-              "url": "https://www.nu.nl/333485/video/van-barneveld-blijft-kalm-en-wint-nederlands-onderonsje-op-wk-darts.html",
-              "published": "2026-12-22T20:22:05+00:00"
+              "title": "Raymond van Barneveld kan het nog: 'Nu wil ik gelukkig zijn in Disney'",
+              "url": "https://www.nu.nl/darts/6420751/raymond-van-barneveld-kan-het-nog-nu-wil-ik-gelukkig-zijn-in-disney.html",
+              "published": "2026-12-23T05:05:39+00:00"
             },
             {
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Live | WK darts | Van Barneveld door het dolle heen, Van Duijvenbode baalt",
-              "url": "https://www.nu.nl/darts/6420733/wk-darts-van-barneveld-door-het-dolle-heen-van-duijvenbode-baalt.html",
-              "published": "2026-12-22T18:40:43+00:00"
+              "title": "Titelkandidaat Van Veen dendert door op WK darts met indrukwekkende cijfers",
+              "url": "https://www.nu.nl/darts/6420750/titelkandidaat-van-veen-dendert-door-op-wk-darts-met-indrukwekkende-cijfers.html",
+              "published": "2026-12-22T21:57:34+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Raymond van Barneveld laat oude tijden herleven op WK darts: 'Ik ben er nog'",
+              "url": "https://www.nu.nl/darts/6420748/raymond-van-barneveld-laat-oude-tijden-herleven-op-wk-darts-ik-ben-er-nog.html",
+              "published": "2026-12-22T21:41:05+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Barneveld overleeft Kerst op WK darts na knappe zege op Van Duijvenbode",
+              "url": "https://www.nu.nl/darts/6420738/van-barneveld-overleeft-kerst-op-wk-darts-na-knappe-zege-op-van-duijvenbode.html",
+              "published": "2026-12-22T20:05:16+00:00"
             },
             {
               "name": "NU.nl Sport",
@@ -596,28 +829,28 @@
               "published": "2026-12-22T15:20:25+00:00"
             },
             {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Live | Teruglezen WK | Noppert druipt af in 'Ally Pally' na teleurstellende uitschakeling",
-              "url": "https://www.nu.nl/darts/6420703/teruglezen-wk-noppert-druipt-af-in-ally-pally-na-teleurstellende-uitschakeling.html",
-              "published": "2026-12-22T13:26:27+00:00"
-            },
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "De band tussen 'Barney' en Van Duijvenbode: 'Dirk zat met mijn shirt in de zaal'",
-              "url": "https://www.nu.nl/darts/6420593/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.html",
-              "published": "2026-12-22T05:48:22+00:00"
-            },
-            {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Van Barneveld laat oude tijden herleven en verslaat Van Duijvenbode op WK, Van Veen dicht bij zege op talent",
-              "url": "https://www.ad.nl/darts/van-barneveld-laat-oude-tijden-herleven-en-verslaat-van-duijvenbode-op-wk-van-veen-dicht-bij-zege-op-talent~a5382c5c/",
-              "published": "2026-12-22T21:34:00+00:00"
+              "title": "Gian van Veen geniet van lachende Raymond van Barneveld: ‘Wauw, dit is de Barney die we willen zien’",
+              "url": "https://www.ad.nl/darts/gian-van-veen-geniet-van-lachende-raymond-van-barneveld-wauw-dit-is-de-barney-die-we-willen-zien~a5382c5c/",
+              "published": "2026-12-23T00:00:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Na Van Barneveld en Zonneveld ook Van Veen door op WK darten, Noppert redt het niet",
+              "url": "https://www.telegraaf.nl/sport/darts/na-van-barneveld-en-zonneveld-ook-van-veen-door-op-wk-darten-noppert-redt-het-niet/166651237.html",
+              "published": "2026-12-22T21:56:55+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Raymond van Barneveld straalt na zege op WK darten: ’Als je gewoon positief denkt’",
+              "url": "https://www.telegraaf.nl/sport/darts/raymond-van-barneveld-straalt-na-zege-op-wk-darten-als-je-gewoon-positief-denkt/166660393.html",
+              "published": "2026-12-22T21:08:17+00:00"
             },
             {
               "name": "AD Sport",
@@ -628,12 +861,12 @@
               "published": "2026-12-22T16:30:00+00:00"
             },
             {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
+              "name": "NU.nl Sport",
+              "lean": "center",
               "region": "NL",
-              "title": "Raymond van Barneveld en Niels Zonneveld door op WK darten, Danny Noppert redt het niet",
-              "url": "https://www.telegraaf.nl/sport/darts/raymond-van-barneveld-en-niels-zonneveld-door-op-wk-darten-danny-noppert-redt-het-niet/166651237.html",
-              "published": "2026-12-22T20:19:12+00:00"
+              "title": "Darter Zonneveld had slapeloze nacht: 'Collega van vriendin verongelukt op feest'",
+              "url": "https://www.nu.nl/darts/6420727/darter-zonneveld-had-slapeloze-nacht-collega-van-vriendin-verongelukt-op-feest.html",
+              "published": "2026-12-22T16:31:27+00:00"
             },
             {
               "name": "De Telegraaf Sport",
@@ -646,65 +879,57 @@
           ]
         },
         {
-          "id": "nl-sport-2",
-          "headline": "Zes leden medisch team Maradona veroordeeld tot celstraffen",
-          "summary": "Een Argentijnse rechtbank heeft dinsdag zes leden van het medisch team dat Diego Maradona in zijn laatste weken begeleidde veroordeeld tot jarenlange celstraffen. Volgens AD en Telegraaf ging het om doodslag. De zwaarste straf, tien jaar, ging naar lijfarts Leopoldo Luque.",
+          "id": "nl-sport-3",
+          "headline": "NEC en Sporting Kansas City akkoord over vertrek van trainer Schreuder",
+          "summary": "NEC zoekt een nieuwe hoofdtrainer, omdat de club ervan uitgaat dat Dick Schreuder (55) naar Sporting Kansas City vertrekt. Beide clubs zijn het eens over de voorwaarden, meldt NOS, en De Telegraaf spreekt van overeenstemming op hoofdlijnen. Schreuder had bij NEC nog een contract tot de zomer van 2028.",
           "key_facts": [
-            "Zes teamleden zijn veroordeeld.",
-            "De hoogste straf is tien jaar cel voor Leopoldo Luque.",
-            "De aanklagers stelden dat onvoldoende zorg werd verleend.",
-            "De verdediging betoogde dat Maradona's dood niet door hen werd veroorzaakt."
+            "Schreuder heeft bij NEC een contract tot de zomer van 2028.",
+            "De clubs zijn het eens over de overstap, al spreekt De Telegraaf van hoofdlijnen.",
+            "Sporting Kansas City speelt in de Major League Soccer.",
+            "NEC is gestart met de zoektocht naar een opvolger."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Het medisch team verleende ondanks de verslechterende gezondheid onvoldoende zorg.",
-              "held_by": "Aanklagers"
-            },
-            {
-              "viewpoint": "De dood van Maradona was niet het gevolg van het handelen van de verdachten.",
-              "held_by": "Advocaten van de veroordeelden"
-            }
-          ],
-          "framing_note": "NOS meldt de uitspraak en de argumenten van beide partijen. AD noemt het gejuich buiten de rechtbank en Luques straf, de Telegraaf de reactie van Maradona's dochter.",
+          "perspectives": [],
+          "framing_note": "De Telegraaf benadrukt de financiële aantrekkelijkheid en de schok bij supporters, AD schrijft over toenemende frictie tussen club en trainer. NOS blijft zakelijker.",
           "unknowns": [
-            "Of de veroordeelden in hoger beroep gaan."
+            "Wie Schreuder bij NEC opvolgt.",
+            "Wanneer de overstap officieel wordt."
           ],
-          "why_it_matters": "De uitspraak legt vast hoe de rechter de zorgplicht van artsen rond een beroemde patiënt beoordeelt.",
-          "narration": "Een Argentijnse rechtbank heeft dinsdag zes leden van het medisch team van Diego Maradona veroordeeld tot jarenlange celstraffen. De aanklagers stelden dat het team ondanks zijn verslechterende gezondheid onvoldoende zorg gaf. De advocaten van de veroordeelden betoogden dat Maradona's dood niet door hen werd veroorzaakt. Lijfarts Leopoldo Luque kreeg met tien jaar de zwaarste straf. Buiten de rechtbank werd volgens het AD gejuicht. De dochter van Maradona hoopt dat haar vader nu in vrede kan rusten.",
-          "key_figure": "10 jaar",
-          "key_figure_label": "hoogste celstraf, Luque",
-          "location": "Argentinië",
-          "photo_query": "courtroom gavel legal documents",
+          "why_it_matters": "Een eredivisieclub die goed presteert, moet halverwege het seizoen een nieuwe trainer vinden.",
+          "narration": "NEC moet op zoek naar een nieuwe hoofdtrainer. De club gaat ervan uit dat Dick Schreuder vertrekt naar Sporting Kansas City in de Verenigde Staten. De twee clubs zijn het eens over de voorwaarden, al spreekt De Telegraaf over overeenstemming op hoofdlijnen. Schreuder is vijfenvijftig en had nog een contract tot de zomer van tweeduizend achtentwintig. AD meldt dat er achter de schermen frictie was. Wie hem opvolgt is nog niet bekend.",
+          "key_figure": "2028",
+          "key_figure_label": "einde contract bij NEC",
+          "location": "Nijmegen",
+          "photo_query": "football stadium empty seats",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/1/6/P/L/9/8/NZo4Q6rH9cjF8CUWaQsBxJnkhBXVzuo7AC8VHHm/0x413x4000x2250-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/2/7/a/4/i/r/LpJtzmtrxz9Bq25WkZwyEZLfGgmpnMJBBF2QPWS/8x153x3984x2241-1280x720.jpg",
               "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2645019",
+              "article_url": "https://nos.nl/l/2645104",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/Y2M4MTU4ZTRmYTM2OWJlYWJmZDIvZGlvLzI4MTU2OTcwNC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuMzYvMTIwMC82MzA",
+              "url": "https://images.ad.nl/M2FjYjY3NzBiZTM1OTIyYjQyYzAvZGlvLzI4MDAxMjU0Mi9mb2N1cy1hbmQtZmlsbC8wLjU3LzAuMjEvMTIwMC82MzA/dick-schreuder-was-lang-niet-altijd-even-blij-met-de-gang-van-zaken-bij-nec",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/gejuich-buiten-rechtbank-leden-medisch-team-maradona-veroordeeld-tot-jarenlange-celstraffen-om-doodslag~a3c4a3d4/",
+              "article_url": "https://www.ad.nl/voetbal/nec-en-dick-schreuder-kwamen-steeds-verder-van-elkaar-af-te-staan-nu-dreigt-een-vertrek~af3c9711/",
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/b3hn4n-combi-maradona.jpg/alternates/BASE_SIXTEEN_NINE/COMBI%20-%20Maradona.jpg",
+              "url": "https://prod-img.telegraaf.nl/public/sport/uoy857-anp-578592393.jpg/alternates/BASE_SIXTEEN_NINE/ANP-578592393.jpg",
               "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/voetbal/leden-medisch-team-diego-maradona-veroordeeld-tot-cel-dochter-hoopt-dat-haar-vader-nu-in-vrede-kan-rusten/166645963.html",
+              "article_url": "https://www.telegraaf.nl/sport/voetbal/clubs-op-hoofdlijnen-akkoord-weg-vrij-voor-nec-trainer-dick-schreuder-naar-amerika/166668139.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/1/6/P/L/9/8/NZo4Q6rH9cjF8CUWaQsBxJnkhBXVzuo7AC8VHHm/0x413x4000x2250-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/2/7/a/4/i/r/LpJtzmtrxz9Bq25WkZwyEZLfGgmpnMJBBF2QPWS/8x153x3984x2241-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2645019",
+            "article_url": "https://nos.nl/l/2645104",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
             "center": 2,
-            "right": 1
+            "right": 2
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
@@ -712,228 +937,172 @@
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Leden medisch team Maradona veroordeeld tot jarenlange celstraffen",
-              "url": "https://nos.nl/l/2645019",
-              "published": "2026-12-22T15:59:44+00:00"
+              "title": "NEC moet op zoek naar nieuwe hoofdtrainer, Schreuder op weg naar VS",
+              "url": "https://nos.nl/l/2645104",
+              "published": "2026-12-23T10:10:39+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Gejuich buiten rechtbank: leden medisch team Maradona veroordeeld tot jarenlange celstraffen om doodslag",
-              "url": "https://www.ad.nl/voetbal/gejuich-buiten-rechtbank-leden-medisch-team-maradona-veroordeeld-tot-jarenlange-celstraffen-om-doodslag~a3c4a3d4/",
-              "published": "2026-12-22T15:43:00+00:00"
+              "title": "NEC en Dick Schreuder kwamen steeds verder van elkaar af te staan, nu dreigt een vertrek",
+              "url": "https://www.ad.nl/voetbal/nec-en-dick-schreuder-kwamen-steeds-verder-van-elkaar-af-te-staan-nu-dreigt-een-vertrek~af3c9711/",
+              "published": "2026-12-22T20:57:00+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Leden medisch team Diego Maradona veroordeeld tot cel, dochter hoopt dat haar vader nu in vrede kan rusten",
-              "url": "https://www.telegraaf.nl/sport/voetbal/leden-medisch-team-diego-maradona-veroordeeld-tot-cel-dochter-hoopt-dat-haar-vader-nu-in-vrede-kan-rusten/166645963.html",
-              "published": "2026-12-22T18:07:31+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-sport-3",
-          "headline": "Dick Schreuder staat voor vertrek bij NEC naar Sporting Kansas City",
-          "summary": "Sporting Kansas City wil NEC-trainer Dick Schreuder aanstellen en probeert hem per direct los te weken, meldt de Telegraaf. Amerikaanse media verwachten volgens die krant snel een akkoord. Voetbal International schrijft dat Schreuder op weg is naar de club uit de Major League Soccer.",
-          "key_facts": [
-            "Sporting Kansas City speelt in de Major League Soccer.",
-            "Onderhandelingen met NEC lopen volgens de Telegraaf.",
-            "Vi spreekt van een mogelijk vertrek en een schok voor supporters."
-          ],
-          "perspectives": [],
-          "framing_note": "De Telegraaf meldt de onderhandelingen op basis van Amerikaanse media, Voetbal International belicht de gevolgen voor NEC-supporters. Een bevestiging van de clubs ontbreekt in de artikelen.",
-          "unknowns": [
-            "Of NEC en Kansas City een akkoord bereiken.",
-            "Wanneer Schreuder zou vertrekken."
-          ],
-          "why_it_matters": "Een trainerswissel midden in het seizoen kan de koers van NEC in de eredivisie beïnvloeden.",
-          "narration": "NEC dreigt zijn succestrainer Dick Schreuder kwijt te raken. Volgens de Telegraaf wil het Amerikaanse Sporting Kansas City hem aanstellen en probeert de club hem per direct los te weken. Amerikaanse media verwachten volgens de krant snel een akkoord. Voetbal International schrijft dat Schreuder op weg is naar de club uit de Major League Soccer en dat het mogelijke vertrek voor supporters als een donderslag voelt. Een officiële bevestiging is er in deze berichten nog niet.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Arnhem",
-          "photo_query": "football stadium floodlights night",
-          "images": [
-            {
-              "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/22/c51a332958f32933ad11b2ff052b8934b314f993.jpg?width=1200",
-              "credit": "Voetbal International",
-              "article_url": "https://www.vi.nl/pro/hoe-on-mogelijkheden-dick-schreuder-naar-de-uitgang-leiden-bij-nec",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.telegraaf.nl/public/sport/cybfrz-anp-578592520-2.jpg/alternates/BASE_SIXTEEN_NINE/ANP-578592520%202.jpg",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/voetbal/sporting-kansas-city-en-nec-naderen-akkoord-over-trainer-dick-schreuder/166625810.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/22/c51a332958f32933ad11b2ff052b8934b314f993.jpg?width=1200",
-            "credit": "Voetbal International",
-            "article_url": "https://www.vi.nl/pro/hoe-on-mogelijkheden-dick-schreuder-naar-de-uitgang-leiden-bij-nec",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 1,
-            "right": 1
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Hoe (on)mogelijkheden Dick Schreuder naar de uitgang leiden bij NEC",
-              "url": "https://www.vi.nl/pro/hoe-on-mogelijkheden-dick-schreuder-naar-de-uitgang-leiden-bij-nec",
-              "published": "2026-12-22T21:30:00+00:00"
+              "title": "Clubs op hoofdlijnen akkoord, weg vrij voor NEC-trainer Dick Schreuder naar Amerika",
+              "url": "https://www.telegraaf.nl/sport/voetbal/clubs-op-hoofdlijnen-akkoord-weg-vrij-voor-nec-trainer-dick-schreuder-naar-amerika/166668139.html",
+              "published": "2026-12-23T09:50:27+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "’Sporting Kansas City en NEC naderen akkoord over trainer Dick Schreuder’",
-              "url": "https://www.telegraaf.nl/sport/voetbal/sporting-kansas-city-en-nec-naderen-akkoord-over-trainer-dick-schreuder/166625810.html",
-              "published": "2026-12-22T14:49:42+00:00"
+              "title": "NEC-supporters net voor kerst opgeschrikt door mogelijk vertrek succestrainer Dick Schreuder, die al eerder een onorthodoxe keuze maakte",
+              "url": "https://www.telegraaf.nl/sport/voetbal/nec-supporters-net-voor-kerst-opgeschrikt-door-mogelijk-vertrek-succestrainer-dick-schreuder-die-al-eerder-een-onorthodoxe-keuze-maakte/166656247.html",
+              "published": "2026-12-22T18:22:10+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-4",
-          "headline": "Mark Otten blijft tot einde seizoen hoofdtrainer van FC Utrecht",
-          "summary": "FC Utrecht heeft bekendgemaakt dat Mark Otten het seizoen afmaakt als hoofdtrainer. De 41-jarige Otten nam op 23 november interim over van de ontslagen Anthony Correia. Onder hem won de club volgens NOS in de afgelopen vijf wedstrijden onder meer van ADO.",
+          "headline": "NBA stemt in met nieuw team in Las Vegas vanaf 2029",
+          "summary": "Het NBA-bestuur heeft ingestemd met een nieuwe ploeg in Las Vegas, die in 2029 of het seizoen 2029/2030 debuteert. De club komt in handen van erfgenamen van het Walmart-concern. De groep investeert ongeveer 13 miljard dollar in de vergoeding aan de NBA en de bouw van een nieuw stadion.",
           "key_facts": [
-            "Otten is 41 jaar en was eerder trainer van Jong FC Utrecht.",
-            "Hij volgde Anthony Correia op die na een slechte start werd ontslagen.",
-            "FC Utrecht staat volgens de Telegraaf dertiende in de eredivisie."
+            "Het NBA-bestuur stemde dinsdag in.",
+            "De ploeg wordt het 31e team.",
+            "De investering bedraagt zo'n 13 miljard dollar.",
+            "De eigenaren zijn erfgenamen van Walmart."
           ],
           "perspectives": [],
-          "framing_note": "De berichtgeving is consistent. NU.nl spreekt van een beloning voor een goede reeks, de Telegraaf benadrukt de slechte seizoensstart.",
-          "unknowns": [],
-          "why_it_matters": "De club heeft zekerheid over de technische leiding voor de tweede seizoenshelft.",
-          "narration": "FC Utrecht heeft Mark Otten vastgelegd als hoofdtrainer tot het einde van het seizoen. De 41-jarige Otten nam op 23 november tijdelijk over van de ontslagen Anthony Correia. Daarvoor werkte hij bij Jong FC Utrecht. Onder zijn leiding heeft de club in vijf duels de weg omhoog gevonden. Volgens de Telegraaf staat Utrecht dertiende in de eredivisie. De club maakte het nieuws bekend op zijn website.",
-          "key_figure": "13e",
-          "key_figure_label": "plek FC Utrecht in eredivisie",
-          "location": "Utrecht",
-          "photo_query": "football stadium floodlights night",
+          "framing_note": "NOS plaatst het besluit in de context van de Amerikaanse sporten in Las Vegas, NU.nl legt de nadruk op het investeringsbedrag. De berichtgeving komt overeen.",
+          "unknowns": [
+            "Hoe de nieuwe ploeg gaat heten."
+          ],
+          "why_it_matters": "De uitbreiding betekent een grote investering in de Amerikaanse sportmarkt en een vierde grote competitie in de stad.",
+          "narration": "Las Vegas krijgt een eigen team in de NBA. Het bestuur van de Amerikaanse basketbalcompetitie stemde dinsdag in. De ploeg wordt het eenendertigste team en debuteert vanaf het seizoen tweeduizend negenentwintig, tweeduizend dertig. De club komt in handen van erfgenamen van het Walmart-warenhuisconcern. Zij investeren ongeveer dertien miljard dollar, in een vergoeding aan de NBA en in een nieuw stadion. Daarmee is Las Vegas ook in het basketbal vertegenwoordigd.",
+          "key_figure": "$13 miljard",
+          "key_figure_label": "investering nieuwe NBA-club",
+          "location": "Las Vegas",
+          "photo_query": "basketball arena court",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/1/6/w/V/N/s/FmPYYX6KpPosPZViUn4qNUx38Y9HjuRQJLm4y6i/248x424x3680x2070-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/8/D/K/h/u/7/VPZWFDChhzGUed2DMzK8eMHE6SvCZ4nHL29sgGT/4x213x2992x1683-1280x720.jpg",
               "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2644978",
+              "article_url": "https://nos.nl/l/2645073",
               "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/o8bxpe2arh1v_wd1280/0/396/6000/3375/mark-otten-overtuigt-fc-utrecht-en-blijft-hoofdtrainer-tot-einde-van-het-seizoen.jpg",
+              "url": "https://images.nu.nl/m/u1sxlatax6cr_wd1280/0/0/4866/2738/las-vegas-krijgt-voor-het-eerst-nba-team-na-investering-van-13-miljard-dollar.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/voetbal/6420677/mark-otten-overtuigt-fc-utrecht-en-blijft-hoofdtrainer-tot-einde-van-het-seizoen.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/9g8duc-file88z3lieqdrlqomtklsp/alternates/BASE_SIXTEEN_NINE/file88z3lieqdrlqomtklsp",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/voetbal/kogel-door-de-kerk-mark-otten-maakt-het-seizoen-af-bij-fc-utrecht/166616335.html",
+              "article_url": "https://www.nu.nl/sport-overig/6420770/las-vegas-krijgt-voor-het-eerst-nba-team-na-investering-van-13-miljard-dollar.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/1/6/w/V/N/s/FmPYYX6KpPosPZViUn4qNUx38Y9HjuRQJLm4y6i/248x424x3680x2070-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/8/D/K/h/u/7/VPZWFDChhzGUed2DMzK8eMHE6SvCZ4nHL29sgGT/4x213x2992x1683-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2644978",
+            "article_url": "https://nos.nl/l/2645073",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
             "center": 2,
-            "right": 1
+            "right": 0
           },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": null,
           "sources": [
             {
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Otten maakt seizoen af als hoofdtrainer bij FC Utrecht",
-              "url": "https://nos.nl/l/2644978",
-              "published": "2026-12-22T09:30:54+00:00"
+              "title": "Las Vegas krijgt NBA-team, kwartet Amerikaanse sporten in 'Sin City' compleet",
+              "url": "https://nos.nl/l/2645073",
+              "published": "2026-12-22T23:52:02+00:00"
             },
             {
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Mark Otten overtuigt FC Utrecht en blijft hoofdtrainer tot einde van het seizoen",
-              "url": "https://www.nu.nl/voetbal/6420677/mark-otten-overtuigt-fc-utrecht-en-blijft-hoofdtrainer-tot-einde-van-het-seizoen.html",
-              "published": "2026-12-22T09:37:52+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Kogel door de kerk: Mark Otten maakt het seizoen af bij FC Utrecht",
-              "url": "https://www.telegraaf.nl/sport/voetbal/kogel-door-de-kerk-mark-otten-maakt-het-seizoen-af-bij-fc-utrecht/166616335.html",
-              "published": "2026-12-22T10:20:00+00:00"
+              "title": "Las Vegas krijgt voor het eerst NBA-team na investering van 13 miljard dollar",
+              "url": "https://www.nu.nl/sport-overig/6420770/las-vegas-krijgt-voor-het-eerst-nba-team-na-investering-van-13-miljard-dollar.html",
+              "published": "2026-12-23T07:29:49+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-5",
-          "headline": "Internationale Schermfederatie ontneemt Europese landen toernooien vanwege EU-beperkingen voor Russen",
-          "summary": "De Internationale Schermfederatie (FIE) heeft Europese landen de organisatie van internationale wedstrijden afgenomen. Die landen kunnen Russische en Belarussische atleten niet laten deelnemen vanwege EU-beperkingen. De EU kwam vorige week een 22ste sanctiepakket tegen Rusland overeen vanwege de invasie in Oekraïne.",
+          "headline": "Zeven jaar schorsing voor tennisser Santillan wegens doping",
+          "summary": "De Japanse tennisser Akira Santillan (29) is voor zeven jaar geschorst wegens overtredingen van de dopingregels. Het internationale integriteitsbureau ITIA legde de zwaarste straf ooit in het tennis op. De Telegraaf meldt dat het om het toedienen van injecties gaat.",
           "key_facts": [
-            "De FIE nam toernooien weg bij Europese landen.",
-            "De EU sloot vorige week een 22ste sanctiepakket af.",
-            "Russische en Belarussische sporters worden door EU-beperkingen geraakt."
+            "De schorsing duurt zeven jaar.",
+            "Het is de zwaarste straf ooit van de ITIA.",
+            "Santillan is 29 jaar en komt uit Japan."
           ],
           "perspectives": [],
-          "framing_note": "Alleen NOS berichtte hierover in de aangeleverde artikelen, zodat andere invalshoeken ontbreken.",
+          "framing_note": "AD en De Telegraaf melden dezelfde kern; De Telegraaf noemt het toedienen van injecties als reden.",
           "unknowns": [
-            "Welke toernooien verplaatst worden.",
-            "Hoe de EU-landen reageren."
+            "Of Santillan in beroep gaat."
           ],
-          "why_it_matters": "Het besluit raakt waar internationale schermwedstrijden plaatsvinden en wie eraan kan deelnemen.",
-          "narration": "De Internationale Schermfederatie heeft Europese landen de organisatie van internationale wedstrijden afgenomen. Reden is dat die landen Russische en Belarussische atleten niet kunnen laten deelnemen door beperkingen van de Europese Unie. De EU kwam vorige week een tweeëntwintigste sanctiepakket tegen Rusland overeen vanwege de invasie in Oekraïne. Welke toernooien verplaatst worden, is in het bericht van de NOS niet te lezen.",
-          "key_figure": "22e",
-          "key_figure_label": "EU-sanctiepakket tegen Rusland",
-          "location": "Europa",
-          "photo_query": "fencing swords close up",
+          "why_it_matters": "De uitspraak laat zien hoe streng het tennis dopingovertredingen kan straffen.",
+          "narration": "De Japanse tennisser Akira Santillan is voor zeven jaar geschorst. Hij overtrad de dopingregels. Het internationale integriteitsbureau in het tennis, de ITIA, legde daarmee de zwaarste straf ooit op. Santillan is negenentwintig jaar oud. De Telegraaf schrijft dat het gaat om het toedienen van injecties. Of de tennisser in beroep gaat, is niet bekend.",
+          "key_figure": "7 jaar",
+          "key_figure_label": "schorsing wegens doping",
+          "location": null,
+          "photo_query": "tennis racket on court",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/8/9/Y/z/o/h/6Mom4ZW9KHYSoQWmrkQz72W73dpPRgi6MoRL2vn/8x207x3984x2241-1280x720.jpg",
-              "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2645015",
+              "url": "https://images.ad.nl/MzA3YTkzYTVjMjg4NDE4YmY3MDAvZGlvLzI4MTU4MDMxNS9mb2N1cy1hbmQtZmlsbC8wLjYyLzAuMzYvMTIwMC82MzA/akira-santillan",
+              "credit": "AD Sport",
+              "article_url": "https://www.ad.nl/tennis/japanner-loopt-tegen-de-lamp-en-krijgt-langste-schorsing-ooit-in-tennis~aca554ae/",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/sport/5f2wga-anp-533553290.jpg/alternates/BASE_SIXTEEN_NINE/ANP-533553290.jpg",
+              "credit": "De Telegraaf Sport",
+              "article_url": "https://www.telegraaf.nl/sport/tennis/japanner-akira-santillan-29-krijgt-na-toedienen-van-injecties-langste-dopingschorsing-ooit-in-tennis/166667019.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/8/9/Y/z/o/h/6Mom4ZW9KHYSoQWmrkQz72W73dpPRgi6MoRL2vn/8x207x3984x2241-1280x720.jpg",
-            "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2645015",
+            "url": "https://images.ad.nl/MzA3YTkzYTVjMjg4NDE4YmY3MDAvZGlvLzI4MTU4MDMxNS9mb2N1cy1hbmQtZmlsbC8wLjYyLzAuMzYvMTIwMC82MzA/akira-santillan",
+            "credit": "AD Sport",
+            "article_url": "https://www.ad.nl/tennis/japanner-loopt-tegen-de-lamp-en-krijgt-langste-schorsing-ooit-in-tennis~aca554ae/",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
             "center": 1,
-            "right": 0
+            "right": 1
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "NOS Sport",
+              "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Schermbond ontneemt Europese landen toernooien vanwege uitsluiten Russen en Belarussen",
-              "url": "https://nos.nl/l/2645015",
-              "published": "2026-12-22T15:26:08+00:00"
+              "title": "Japanner loopt tegen de lamp en krijgt langste schorsing ooit in tennis",
+              "url": "https://www.ad.nl/tennis/japanner-loopt-tegen-de-lamp-en-krijgt-langste-schorsing-ooit-in-tennis~aca554ae/",
+              "published": "2026-12-23T09:01:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Japanner Akira Santillan (29) krijgt na toedienen van injecties langste dopingschorsing ooit in tennis",
+              "url": "https://www.telegraaf.nl/sport/tennis/japanner-akira-santillan-29-krijgt-na-toedienen-van-injecties-langste-dopingschorsing-ooit-in-tennis/166667019.html",
+              "published": "2026-12-23T09:15:00+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/7/F/z/x/D/6/sVrdNn9PCHB2j6ZRFR3ypyxrKyMG8yAXRjWDqyJ/340x223x3424x1926-1280x720.jpg",
-        "credit": "NOS Sport",
-        "article_url": "https://nos.nl/l/2645058",
+        "url": "https://images.ad.nl/NzJmODdkYjc4ZTNmYmY4NjJmNmIvZGlvLzI4MTU4MjQ0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/quincy-promes-ziet-de-bui-al-hangen-tijdens-de-uitspraak-van-het-gerechtshof",
+        "credit": "AD Sport",
+        "article_url": "https://www.ad.nl/binnenland/quincy-promes-krijgt-in-hoger-beroep-nog-zwaardere-straf-verweer-volstrekt-ongeloofwaardig~a46c5df0/",
         "kind": "news"
       }
     },
@@ -941,29 +1110,254 @@
       "id": "nl-economy",
       "title": "Markten",
       "short_title": "Markten",
-      "overview": "De Amerikaanse Match Act en de gevolgen voor ASML bleven het marktnieuws bepalen, terwijl de beurs reageerde op de exportbeperkingen. Daarnaast speelden de bankdiensten van ABN Amro aan het Strafhof, de schikking van Philips, een rechterlijk bevel in de zaak-Bruna en de afkoelende woningmarkt.",
-      "intro_narration": "Dit is het overzicht voor Markten: de reactie van beurs en Brussel op de Match Act, ABN Amro en het Strafhof, de Philips-schikking, de rechter in de zaak-Bruna en de huizenprijzen.",
+      "overview": "De Amerikaanse MATCH Act, die de export van chiptechnologie naar China beperkt, domineert het marktnieuws vanwege de gevolgen voor ASML en consumenten. Daarnaast speelden de Amerikaanse sancties tegen het Internationaal Strafhof, een rechtszaak rond Bruna en een schikking van Philips.",
+      "intro_narration": "Dit is het marktoverzicht. Vandaag de Amerikaanse chipwet en ASML, de reactie van Europa en Trump, ABN Amro en het Strafhof, de zaak rond Bruna en de Philips-schikking.",
       "stories": [
         {
           "id": "nl-economy-1",
-          "headline": "ABN Amro bouwt diensten aan Internationaal Strafhof af vanwege Amerikaanse sancties",
-          "summary": "ABN Amro is van plan de bankdiensten aan het Internationaal Strafhof in Den Haag in februari af te bouwen. Dat meldde Reuters op basis van bronnen, en NOS, FD en De Telegraaf namen het bericht over. De bank wijst op Amerikaanse sancties die vanaf april gelden en waardoor Amerikaanse personen en bedrijven geen zaken meer mogen doen met het hof.",
+          "headline": "Amerikaans Congres neemt MATCH Act aan, ASML waarschuwt voor gevolgen",
+          "summary": "Het Amerikaanse Congres heeft de MATCH Act aangenomen, een wet die de export van chipmachines naar China verder beperkt. ASML zegt bezorgd te blijven en onderzoekt de gevolgen voor klanten. Chipaandelen daalden op de beurzen, onder meer ASML, Besi en ASMI.",
           "key_facts": [
-            "ABN Amro is de huisbankier van het Strafhof in Den Haag.",
-            "De diensten worden naar verluidt vanaf februari afgebouwd.",
+            "Eerst de Senaat, daarna het Huis van Afgevaardigden stemde voor de wet.",
+            "De wet raakt vooral ASML-machines die naar China gaan.",
+            "Chipbedrijven daalden op de beurs, ook de Nederlandse.",
+            "De inhoud van de wet kan de komende maanden nog veranderen."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Het bedrijf blijft bezorgd over de gevolgen en bekijkt wat de wet betekent voor zijn klanten.",
+              "held_by": "ASML"
+            },
+            {
+              "viewpoint": "China dreigt volgens NU.nl met tegenmaatregelen.",
+              "held_by": "Chinese regering"
+            },
+            {
+              "viewpoint": "Het kabinet blijft proberen de wet van tafel te krijgen.",
+              "held_by": "Nederlands kabinet"
+            }
+          ],
+          "framing_note": "NU.nl en de Telegraaf leggen de nadruk op de gevolgen voor consumenten, zoals duurdere elektronica. NOS en de Volkskrant richten zich meer op ASML en de politieke reacties.",
+          "unknowns": [
+            "Hoe de wet er uiteindelijk uitziet en hoe streng de exportregels worden.",
+            "Wat de precieze financiële gevolgen voor ASML zijn."
+          ],
+          "why_it_matters": "De wet kan chipmachines en elektronica duurder maken en raakt een van de grootste Nederlandse bedrijven.",
+          "narration": "Het Amerikaanse Congres heeft de MATCH Act aangenomen. De wet beperkt de export van chipmachines naar China. ASML zegt bezorgd te blijven en bekijkt wat dit betekent voor klanten. China dreigt volgens NU.nl met tegenmaatregelen. Het Nederlandse kabinet probeert de wet van tafel te krijgen. Op de beurs daalden chipbedrijven als ASML, Besi en ASMI. Economen waarschuwen dat elektronica duurder kan worden. De inhoud van de wet kan de komende maanden nog veranderen.",
+          "key_figure": "MATCH Act",
+          "key_figure_label": "Amerikaanse exportwet chips",
+          "location": "Washington en Den Haag",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/6/M/z/T/N/7/Hd1VKZ79Nuj2tYgrzosGzwfPne89GcufjxY7qf/1115x344x2688x1512-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2644986",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/ca9xq70alpx2_wd1280/0/0/8620/4849/asml.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/ydhpf5-vgt-dft-beursblog-online-01.webp/alternates/BASE_SIXTEEN_NINE/vgt%20DFT%20beursblog%20ONLINE%2001.webp",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/live-amerikaans-vertrouwen-richting-kerstdagen-zakt-in-aex-houdt-winst/166608114.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/6/M/z/T/N/7/Hd1VKZ79Nuj2tYgrzosGzwfPne89GcufjxY7qf/1115x344x2688x1512-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2644986",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Nederlandse reacties op chip-wet in VS: verzet, tegenmaatregelen en praten",
+              "url": "https://nos.nl/l/2644986",
+              "published": "2026-12-22T10:57:32+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Europa kan 'bazooka' inzetten als laatste redmiddel tegen ASML-beperkende wet",
+              "url": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
+              "published": "2026-12-22T18:11:20+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Onrust over Amerikaanse chipwet: ASML vreest tekorten, China woedend",
+              "url": "https://www.nu.nl/economie/6420678/onrust-over-amerikaanse-chipwet-asml-vreest-tekorten-china-woedend.html",
+              "published": "2026-12-22T09:47:34+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "MATCH Act maakt chips duurder en remt Nederlandse economie",
+              "url": "https://www.nu.nl/economie/6420608/match-act-maakt-chips-duurder-en-remt-nederlandse-economie.html",
+              "published": "2026-12-22T08:28:50+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "LIVE | Amerikaans vertrouwen richting kerstdagen zakt in, AEX houdt winst",
+              "url": "https://www.telegraaf.nl/financieel/live-amerikaans-vertrouwen-richting-kerstdagen-zakt-in-aex-houdt-winst/166608114.html",
+              "published": "2026-12-22T21:04:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Nog veel onzeker rond ’anti-ASML-wet’, ’maar horloge, tablet en smartphone worden duurder’",
+              "url": "https://www.telegraaf.nl/financieel/nog-veel-onzeker-rond-anti-asml-wet-maar-horloge-tablet-en-smartphone-worden-duurder/166624655.html",
+              "published": "2026-12-22T18:13:50+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "'Laptops, telefoons en andere elektronica gaan hierdoor duurder worden'",
+              "url": "https://www.telegraaf.nl/video/laptops-telefoons-en-andere-elektronica-gaan-hierdoor-duurder-worden/166645310.html",
+              "published": "2026-12-22T17:01:00+00:00"
+            },
+            {
+              "name": "de Volkskrant Economie",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Welke gevolgen heeft de Match Act voor ASML en komt het bedrijf daardoor ook echt in de knel?",
+              "url": "https://www.volkskrant.nl/economie/welke-gevolgen-heeft-de-match-act-voor-asml-en-komt-het-bedrijf-daardoor-ook-echt-in-de-knel~bf0145ea/",
+              "published": "2026-12-22T16:22:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-economy-2",
+          "headline": "Europese Commissie waarschuwt VS en Trump twijfelt over ondertekening chipwet",
+          "summary": "De Europese Commissie zegt bereid te zijn stappen te zetten om Europese belangen te beschermen na de MATCH Act. Volgens NU.nl kan de EU als laatste redmiddel het blokkeerstatuut inzetten. President Trump zegt in een interview met The Wall Street Journal nog niet zeker te weten of hij de wet ondertekent.",
+          "key_facts": [
+            "Een woordvoerder van de Commissie sprak dinsdag in Brussel.",
+            "Trump maakt zich zorgen over de chipmarkt en de handel met China.",
+            "Het blokkeerstatuut is een mogelijk Europees instrument."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "De EU is bereid stappen te zetten om haar belangen te beschermen.",
+              "held_by": "Europese Commissie"
+            },
+            {
+              "viewpoint": "Hij twijfelt over ondertekening vanwege zorgen over de chipmarkt en een mogelijke handelsoorlog met China.",
+              "held_by": "President Trump"
+            }
+          ],
+          "framing_note": "NU.nl en de Telegraaf berichten beide over Trumps twijfel, NU.nl noemt ook het citaat over een mogelijke handelsoorlog. Het Europese instrumentarium komt vooral bij NU.nl aan bod.",
+          "unknowns": [
+            "Of Trump de wet ondertekent en wanneer.",
+            "Of de EU het blokkeerstatuut daadwerkelijk inzet."
+          ],
+          "why_it_matters": "Het besluit bepaalt of de exportbeperkingen ingaan en of de handelsspanningen tussen VS, China en Europa oplopen.",
+          "narration": "De Europese Commissie zegt bereid te zijn stappen te zetten om Europese belangen te beschermen na de Amerikaanse chipwet. Volgens NU.nl kan de EU als laatste redmiddel een blokkeerstatuut inzetten. Ondertussen twijfelt president Trump of hij de wet ondertekent. Hij maakt zich zorgen om de chipmarkt en de handel met China, zei hij tegen The Wall Street Journal. Of de wet doorgaat en hoe Europa reageert, is nog onduidelijk.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Brussel en Washington",
+          "photo_query": "US Capitol building dome",
+          "images": [
+            {
+              "url": "https://images.nu.nl/m/q5nxtxuax8xa_wd1280/0/316/6500/3657/trump-twijfelt-over-ondertekenen-chipswet-mogelijk-handelsoorlog.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6420785/trump-twijfelt-over-ondertekenen-chipswet-mogelijk-handelsoorlog.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/1uo1er-anp-572384474.jpg/alternates/BASE_SIXTEEN_NINE/ANP-572384474.jpg",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/trump-uit-twijfels-over-ondertekenen-chipswet-van-congres-vs/166663452.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.nu.nl/m/q5nxtxuax8xa_wd1280/0/316/6500/3657/trump-twijfelt-over-ondertekenen-chipswet-mogelijk-handelsoorlog.jpg",
+            "credit": "NU.nl Economie",
+            "article_url": "https://www.nu.nl/economie/6420785/trump-twijfelt-over-ondertekenen-chipswet-mogelijk-handelsoorlog.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Trump twijfelt over ondertekenen chipswet: 'Mogelijk handelsoorlog'",
+              "url": "https://www.nu.nl/economie/6420785/trump-twijfelt-over-ondertekenen-chipswet-mogelijk-handelsoorlog.html",
+              "published": "2026-12-23T10:41:02+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Brussel waarschuwt VS na aannemen chipwet die gevolgen heeft voor ASML",
+              "url": "https://www.nu.nl/economie/6420698/brussel-waarschuwt-vs-na-aannemen-chipwet-die-gevolgen-heeft-voor-asml.html",
+              "published": "2026-12-22T12:48:37+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Europa kan 'bazooka' inzetten als laatste redmiddel tegen ASML-beperkende wet",
+              "url": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
+              "published": "2026-12-22T18:11:20+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Trump uit twijfels over ondertekenen chipswet van Congres VS",
+              "url": "https://www.telegraaf.nl/financieel/trump-uit-twijfels-over-ondertekenen-chipswet-van-congres-vs/166663452.html",
+              "published": "2026-12-23T06:26:35+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-economy-3",
+          "headline": "ABN Amro bouwt bankdiensten aan Internationaal Strafhof af vanwege Amerikaanse sancties",
+          "summary": "ABN Amro wil de bankdiensten aan het Internationaal Strafhof in Den Haag in februari afbouwen, meldt Reuters op basis van bronnen. Aanleiding zijn Amerikaanse sancties die in april ingaan. Daardoor mogen Amerikaanse personen en bedrijven geen zaken meer doen met het hof.",
+          "key_facts": [
+            "Het bericht komt van Reuters, op basis van bronnen.",
+            "De diensten worden volgens het plan in februari afgebouwd.",
             "De Amerikaanse sancties gelden vanaf april.",
-            "Het bericht is gebaseerd op bronnen van Reuters."
+            "ABN Amro is huisbankier van het hof."
           ],
           "perspectives": [],
-          "framing_note": "NOS, FD en De Telegraaf melden het nieuws vrijwel gelijkluidend en wijzen alle drie op Reuters als bron; FD benadrukt dat de bank klem komt te zitten door de sancties.",
+          "framing_note": "De berichtgeving van NOS, NU.nl, FD en Telegraaf is vrijwel gelijk en steunt op Reuters.",
           "unknowns": [
-            "Of ABN Amro het besluit officieel heeft bevestigd.",
-            "Of het Strafhof een andere bank vindt voor zijn betalingen."
+            "Een officiële bevestiging van de bank.",
+            "Welke bank het Strafhof daarna van diensten voorziet."
           ],
-          "why_it_matters": "Het laat zien dat Amerikaanse sancties ook Nederlandse banken en internationale instellingen in Nederland praktisch raken.",
-          "narration": "ABN Amro wil de bankdiensten aan het Internationaal Strafhof in Den Haag in februari afbouwen. Dat meldt persbureau Reuters op basis van bronnen. De bank is de huisbankier van het hof. Aanleiding zijn Amerikaanse sancties die vanaf april gelden. Daardoor mogen Amerikaanse personen en bedrijven geen zaken meer doen met het hof. Dat raakt ook Nederlandse banken. Of de bank het besluit officieel bevestigt, is nog niet duidelijk. Ook is onbekend hoe het Strafhof zijn betalingen straks regelt.",
-          "key_figure": "Februari",
-          "key_figure_label": "afbouw bankdiensten gepland",
+          "why_it_matters": "Het laat zien hoe Amerikaanse sancties ook Nederlandse banken en internationale instellingen in Nederland raken.",
+          "narration": "ABN Amro wil de bankdiensten aan het Internationaal Strafhof in Den Haag in februari afbouwen. Dat meldt persbureau Reuters op basis van bronnen. De reden zijn Amerikaanse sancties die in april ingaan. Daardoor mogen Amerikaanse personen en bedrijven geen zaken meer doen met het hof. ABN Amro is de huisbankier van de organisatie. Een officiële bevestiging van de bank is er in de berichten niet.",
+          "key_figure": "februari",
+          "key_figure_label": "start afbouw diensten",
           "location": "Den Haag",
           "photo_query": "courthouse exterior steps",
           "images": [
@@ -974,15 +1368,15 @@
               "kind": "news"
             },
             {
-              "url": "https://images.fd.nl/93cd66fec4e0141f649d877fa998e91596cef6e2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/bedrijfsleven/1623475/abn-amro-bouwt-vanaf-februari-diensten-aan-het-internationaal-strafhof-af",
+              "url": "https://images.nu.nl/m/vwoxnzna252b_wd1280/2/122/5498/3093/amerikaanse-sancties-dreunen-na-voor-icc-abn-amro-wil-diensten-afbouwen.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6420728/amerikaanse-sancties-dreunen-na-voor-icc-abn-amro-wil-diensten-afbouwen.html",
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/sj4vw6-abnamro2025b.jpg/alternates/BASE_SIXTEEN_NINE/ABNAmro2025b.jpg",
-              "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/nieuws/abn-amro-bouwt-hulp-aan-het-internationaal-strafhof-af/166649396.html",
+              "url": "https://images.fd.nl/93cd66fec4e0141f649d877fa998e91596cef6e2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/bedrijfsleven/1623475/abn-amro-bouwt-vanaf-februari-diensten-aan-het-internationaal-strafhof-af",
               "kind": "news"
             }
           ],
@@ -994,7 +1388,7 @@
           },
           "coverage": {
             "left": 0,
-            "center": 2,
+            "center": 3,
             "right": 1
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
@@ -1006,6 +1400,14 @@
               "title": "'ABN Amro gaat diensten aan Internationaal Strafhof afbouwen vanwege sancties VS'",
               "url": "https://nos.nl/l/2645045",
               "published": "2026-12-22T17:58:36+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Amerikaanse sancties dreunen na voor ICC: ABN AMRO wil diensten afbouwen",
+              "url": "https://www.nu.nl/economie/6420728/amerikaanse-sancties-dreunen-na-voor-icc-abn-amro-wil-diensten-afbouwen.html",
+              "published": "2026-12-22T16:34:05+00:00"
             },
             {
               "name": "FD",
@@ -1026,78 +1428,13 @@
           ]
         },
         {
-          "id": "nl-economy-2",
-          "headline": "Philips treft schikking van 335 miljoen dollar met Amerikaanse justitie over slaapapneu-apparaten",
-          "summary": "Philips heeft een definitieve overeenkomst bereikt met het Amerikaanse ministerie van justitie over zijn haperende slaapapneu-apparaten. De schikking kost 335 miljoen dollar, omgerekend zo'n 288 miljoen euro. Het bedrijf had dat bedrag al gereserveerd. De apparaten werden in 2021 wereldwijd teruggeroepen.",
+          "id": "nl-economy-4",
+          "headline": "Rechter dwingt Lector Capital tot betaling van 8,6 miljoen euro aan Bruna-moederbedrijf Audax",
+          "summary": "De voorzieningenrechter heeft bepaald dat Lector Capital binnen 48 uur 8,6 miljoen euro aan Audax moet betalen, het noodlijdende moederbedrijf van Bruna. Het gaat om een eerder toegezegde kapitaalinjectie. Audax had een kort geding aangespannen.",
           "key_facts": [
-            "De schikking bedraagt 335 miljoen dollar, circa 288 miljoen euro.",
-            "Philips had het geld al gereserveerd.",
-            "De apparaten werden in 2021 teruggeroepen.",
-            "Volgens FD moet een Philips-dochter zich twee jaar gedragen voor beëindiging van de strafzaak."
-          ],
-          "perspectives": [],
-          "framing_note": "NOS legt de nadruk op het bedrag en de reservering, FD op de voorwaarden voor de Philips-dochter. Beide melden dezelfde kernfeiten.",
-          "unknowns": [],
-          "why_it_matters": "De zaak, die jaren liep, wordt financieel afgesloten, wat duidelijkheid geeft aan beleggers en gebruikers van de apparaten.",
-          "narration": "Philips heeft een definitieve schikking bereikt met de Amerikaanse justitie over zijn slaapapneu-apparaten. Die kostte het bedrijf 335 miljoen dollar, omgerekend ongeveer 288 miljoen euro. Dat geld had Philips al opzijgezet. De apparaten werden in 2021 wereldwijd teruggeroepen. Volgens het Financieele Dagblad moet een dochterbedrijf zich twee jaar aan de regels houden, waarna de strafzaak wordt beëindigd. Zo komt na jaren een einde aan een groot juridisch dossier voor het bedrijf.",
-          "key_figure": "$335 mln",
-          "key_figure_label": "schikking met Amerikaanse justitie",
-          "location": "Verenigde Staten",
-          "photo_query": "hospital corridor medical staff",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/7/C/E/G/W/6/z1od8Jx93hoBkLv9ryZLW4pQGCAoWEesRVfGFym/8x212x3984x2241-1280x720.jpg",
-              "credit": "NOS Economie",
-              "article_url": "https://nos.nl/l/2644975",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.fd.nl/e4c07b35bb58cece1cf885ab0fd5abb71d95ed58.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/bedrijfsleven/1623454/philips-dochter-moet-zich-twee-jaar-gedragen-voor-beeindiging-strafzaak",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/7/C/E/G/W/6/z1od8Jx93hoBkLv9ryZLW4pQGCAoWEesRVfGFym/8x212x3984x2241-1280x720.jpg",
-            "credit": "NOS Economie",
-            "article_url": "https://nos.nl/l/2644975",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NOS Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Philips schikt voor honderden miljoenen in apneu-zaak VS",
-              "url": "https://nos.nl/l/2644975",
-              "published": "2026-12-22T09:01:22+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Philips-dochter moet zich twee jaar gedragen voor beëindiging strafzaak",
-              "url": "https://fd.nl/bedrijfsleven/1623454/philips-dochter-moet-zich-twee-jaar-gedragen-voor-beeindiging-strafzaak",
-              "published": "2026-12-22T17:08:19+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-economy-3",
-          "headline": "Rechter beveldt eigenaar Lector Capital 8,6 miljoen euro te storten bij Bruna-moederbedrijf Audax",
-          "summary": "De voorzieningenrechter in Breda heeft bepaald dat Lector Capital binnen 48 uur 8,6 miljoen euro moet overmaken aan Audax, het noodlijdende moederbedrijf van Bruna. Audax had een kort geding aangespannen. Volgens De Telegraaf kochten Franz Bergman en Paul Sies het concern begin dit jaar voor een euro onder voorwaarde dat zij zelf ook zouden investeren.",
-          "key_facts": [
-            "Het gaat om 8,6 miljoen euro.",
-            "Het bedrag moet binnen 48 uur worden betaald.",
-            "De uitspraak kwam in een kort geding bij de rechtbank in Breda.",
-            "Audax is het moederbedrijf van Bruna."
+            "Het bedrag is 8,6 miljoen euro.",
+            "De betaling moet binnen 48 uur plaatsvinden.",
+            "Het gaat om een kort geding."
           ],
           "perspectives": [
             {
@@ -1105,16 +1442,16 @@
               "held_by": "Audax"
             }
           ],
-          "framing_note": "NOS en NU.nl melden de uitspraak neutraal en citeren Audax; De Telegraaf noemt de kopers bij naam en stelt dat zij niet investeerden.",
+          "framing_note": "NOS, NU.nl en de Volkskrant melden de uitspraak vrijwel gelijk; alleen NOS citeert Audax.",
           "unknowns": [
-            "Of Lector Capital binnen de termijn betaalt.",
-            "Wat de reactie van Lector Capital op de uitspraak is."
+            "Of Lector Capital in beroep gaat.",
+            "Hoe de financiële positie van Audax zich verder ontwikkelt."
           ],
-          "why_it_matters": "De uitkomst kan bepalen of het bedrijf achter Bruna en The Read Shop financieel overeind blijft.",
-          "narration": "De rechter in Breda heeft bepaald dat Lector Capital binnen 48 uur 8,6 miljoen euro moet overmaken aan Audax, het noodlijdende moederbedrijf van Bruna. Audax stapte naar de rechter in een kort geding. Het bedrijf noemt de uitspraak een belangrijke stap richting financieel herstel. Volgens De Telegraaf kochten de eigenaren het concern begin dit jaar voor een euro, op voorwaarde dat zij zelf zouden investeren. Of het geld nu op tijd komt, is nog onduidelijk.",
+          "why_it_matters": "De uitspraak kan bepalend zijn voor het voortbestaan van het bedrijf achter de Bruna-winkels en de banen daar.",
+          "narration": "De voorzieningenrechter heeft bepaald dat investeerder Lector Capital binnen achtenveertig uur 8,6 miljoen euro moet betalen aan Audax. Audax is het noodlijdende moederbedrijf van Bruna. Het gaat om een eerder toegezegde kapitaalinjectie. Audax noemt de uitspraak een belangrijke stap richting financieel herstel. Of Lector Capital reageert of in beroep gaat, is in de berichten niet te lezen.",
           "key_figure": "€8,6 mln",
-          "key_figure_label": "te storten binnen 48 uur",
-          "location": "Breda",
+          "key_figure_label": "gerechtelijk bevolen betaling",
+          "location": "Nederland",
           "photo_query": "courtroom gavel legal documents",
           "images": [
             {
@@ -1130,9 +1467,9 @@
               "kind": "news"
             },
             {
-              "url": "https://images.fd.nl/029b1c44bdfa2827b81db66824391aa3d7d01146.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/bedrijfsleven/1623554/rechter-eigenaren-bruna-moeten-binnen-twee-dagen-8-6-mln-betalen",
+              "url": "https://image.volkskrant.nl/280409628/feature-crop/1200/630/afbeelding",
+              "credit": "de Volkskrant Economie",
+              "article_url": "https://www.volkskrant.nl/economie/moederbedrijf-bruna-heeft-recht-op-eerder-beloofde-miljoenen~bdac34c5/",
               "kind": "news"
             }
           ],
@@ -1144,10 +1481,10 @@
           },
           "coverage": {
             "left": 1,
-            "center": 3,
-            "right": 1
+            "center": 2,
+            "right": 0
           },
-          "blindspot": null,
+          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
               "name": "NOS Economie",
@@ -1166,22 +1503,6 @@
               "published": "2026-12-22T15:35:55+00:00"
             },
             {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Rechter: eigenaren Bruna moeten binnen twee dagen €8,6 mln betalen",
-              "url": "https://fd.nl/bedrijfsleven/1623554/rechter-eigenaren-bruna-moeten-binnen-twee-dagen-8-6-mln-betalen",
-              "published": "2026-12-22T15:05:58+00:00"
-            },
-            {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Eigenaren Bruna moeten van rechter miljoenen investeren",
-              "url": "https://www.telegraaf.nl/financieel/eigenaren-bruna-moeten-van-rechter-miljoenen-investeren/166624133.html",
-              "published": "2026-12-22T11:38:00+00:00"
-            },
-            {
               "name": "de Volkskrant Economie",
               "lean": "lean_left",
               "region": "NL",
@@ -1192,35 +1513,35 @@
           ]
         },
         {
-          "id": "nl-economy-4",
-          "headline": "Huizenprijzen stijgen in november 2,3 procent, stijging vlakt verder af",
-          "summary": "Bestaande koopwoningen waren in november 2,3 procent duurder dan een jaar eerder. De prijsstijging vlakt verder af. CBS-hoofdeconoom Pieter Hein van Mulligen wijst onder meer op de hogere hypotheekrente, waardoor kopers minder kunnen lenen.",
+          "id": "nl-economy-5",
+          "headline": "Philips schikt in Amerikaanse apneuzaak voor 335 miljoen dollar",
+          "summary": "Philips heeft een definitieve overeenkomst bereikt met Amerikaanse justitie over zijn slaapapneu-apparaten. De schikking kost 335 miljoen dollar, omgerekend 288 miljoen euro. Het bedrijf had dat bedrag al gereserveerd. De apparaten werden in 2021 wereldwijd teruggeroepen.",
           "key_facts": [
-            "Prijsstijging van 2,3 procent op jaarbasis in november.",
-            "De stijging is kleiner dan eerder.",
-            "Hogere hypotheekrente beperkt de leencapaciteit van kopers."
+            "De schikking bedraagt 335 miljoen dollar.",
+            "Het bedrag was al gereserveerd.",
+            "De terugroepactie was in 2021."
           ],
           "perspectives": [],
-          "framing_note": "Alleen NU.nl meldt dit in de aangeleverde artikelen, met de verklaring van het CBS.",
+          "framing_note": "Alleen NOS Economie berichtte hierover in de aangeleverde artikelen.",
           "unknowns": [],
-          "why_it_matters": "Een lagere prijsstijging en minder leencapaciteit raken starters en verkopers op de woningmarkt.",
-          "narration": "De huizenprijzen blijven stijgen, maar steeds langzamer. Bestaande koopwoningen waren in november 2,3 procent duurder dan een jaar eerder. Volgens CBS-hoofdeconoom Pieter Hein van Mulligen komt dat onder meer door de hogere hypotheekrente. Kopers kunnen daardoor minder lenen. De afkoeling van de woningmarkt zet dus door. Voor starters en verkopers betekent dit dat het tempo waarin prijzen oplopen merkbaar afneemt.",
-          "key_figure": "2,3%",
-          "key_figure_label": "huizenprijzen jaar op jaar",
-          "location": "Nederland",
-          "photo_query": "Dutch houses residential street",
+          "why_it_matters": "De afhandeling haalt een lange juridische onzekerheid weg voor het bedrijf en zijn aandeelhouders.",
+          "narration": "Philips heeft een definitieve schikking bereikt met Amerikaanse justitie over zijn slaapapneu-apparaten. De zaak liep jarenlang. De schikking kost 335 miljoen dollar, omgerekend 288 miljoen euro. Dat geld had het bedrijf al gereserveerd. De apparaten werden in 2021 wereldwijd teruggeroepen. Hiermee komt een einde aan een langlopend juridisch dossier.",
+          "key_figure": "$335 mln",
+          "key_figure_label": "schikking Philips",
+          "location": "Verenigde Staten",
+          "photo_query": "hospital corridor medical staff",
           "images": [
             {
-              "url": "https://images.nu.nl/m/2jmx0s5aya9w_wd1280/0/859/8256/4644/afkoeling-woningmarkt-zet-door-huizenprijzen-stijgen-minder-hard-dan-voorheen.jpg",
-              "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6420625/afkoeling-woningmarkt-zet-door-huizenprijzen-stijgen-minder-hard-dan-voorheen.html",
+              "url": "https://images.cdn.nos.nl/7/C/E/G/W/6/z1od8Jx93hoBkLv9ryZLW4pQGCAoWEesRVfGFym/8x212x3984x2241-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2644975",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/2jmx0s5aya9w_wd1280/0/859/8256/4644/afkoeling-woningmarkt-zet-door-huizenprijzen-stijgen-minder-hard-dan-voorheen.jpg",
-            "credit": "NU.nl Economie",
-            "article_url": "https://www.nu.nl/economie/6420625/afkoeling-woningmarkt-zet-door-huizenprijzen-stijgen-minder-hard-dan-voorheen.html",
+            "url": "https://images.cdn.nos.nl/7/C/E/G/W/6/z1od8Jx93hoBkLv9ryZLW4pQGCAoWEesRVfGFym/8x212x3984x2241-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2644975",
             "kind": "news"
           },
           "coverage": {
@@ -1231,160 +1552,26 @@
           "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Afkoeling woningmarkt zet door: huizenprijzen stijgen minder hard dan voorheen",
-              "url": "https://www.nu.nl/economie/6420625/afkoeling-woningmarkt-zet-door-huizenprijzen-stijgen-minder-hard-dan-voorheen.html",
-              "published": "2026-12-22T05:47:43+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-economy-5",
-          "headline": "Beurs reageert op Match Act: ASML daalt, EU is bereid tot stappen",
-          "summary": "Na de goedkeuring van de Match Act door het Amerikaanse Huis van Afgevaardigden daalden chipbedrijven. De AEX sloot volgens De Telegraaf toch 0,5 procent hoger doordat defensieve fondsen en olie-aandelen de verliezen van ASML, Besi en ASMI goedmaakten. De Europese Commissie zei bereid te zijn stappen te zetten om Europese belangen te beschermen, terwijl ASML de gevolgen voor klanten bekijkt.",
-          "key_facts": [
-            "De AEX sloot 0,5 procent hoger.",
-            "ASML, Besi en ASMI verloren.",
-            "De Europese Commissie zegt bereid te zijn stappen te zetten.",
-            "ASML blijft bezorgd en bekijkt de gevolgen voor klanten."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "De wet beperkt de export van chipmachines naar China en kan chips duurder maken voor consumenten.",
-              "held_by": "Economen, via NU.nl"
-            },
-            {
-              "viewpoint": "Er worden stappen overwogen om Europese belangen te beschermen; vergeldingsopties blijven vooralsnog in reserve.",
-              "held_by": "Europese Commissie en FD"
-            },
-            {
-              "viewpoint": "China dreigt met tegenmaatregelen.",
-              "held_by": "China, via NU.nl"
-            }
-          ],
-          "framing_note": "NU.nl en De Telegraaf benadrukken de prijsgevolgen en het koersverlies; FD belicht de terughoudendheid van de EU bij vergelding.",
-          "unknowns": [
-            "Hoe groot de gevolgen voor ASML uiteindelijk zijn.",
-            "Of de EU en China daadwerkelijk tegenmaatregelen nemen."
-          ],
-          "why_it_matters": "De wet kan de chipketen, de Nederlandse economie en de prijzen van elektronica raken.",
-          "narration": "De Match Act drukte maandag op de chipaandelen. ASML, Besi en ASMI daalden, maar de AEX sloot toch een half procent hoger dankzij defensieve fondsen en olieaandelen. De Europese Commissie zegt bereid te zijn stappen te zetten om Europese belangen te beschermen. China dreigt met tegenmaatregelen. Economen waarschuwen dat chips duurder kunnen worden. ASML blijft bezorgd en onderzoekt de gevolgen voor zijn klanten.",
-          "key_figure": "+0,5%",
-          "key_figure_label": "AEX slotstand",
-          "location": "Amsterdam",
-          "photo_query": "computer chip close up",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/6/M/z/T/N/7/Hd1VKZ79Nuj2tYgrzosGzwfPne89GcufjxY7qf/1115x344x2688x1512-1280x720.jpg",
-              "credit": "NOS Economie",
-              "article_url": "https://nos.nl/l/2644986",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/fjrxbytaejiv_wd1280/2/118/8254/4643/brussel-waarschuwt-vs-na-aannemen-chipwet-die-gevolgen-heeft-voor-asml.jpg",
-              "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6420698/brussel-waarschuwt-vs-na-aannemen-chipwet-die-gevolgen-heeft-voor-asml.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.fd.nl/83adb870432eeef1bc710220aa768ebc0d2b333c.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/bedrijfsleven/1623470/match-act-zet-druk-op-asml-maar-eu-houdt-vergeldingsopties-nog-in-de-kast",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/6/M/z/T/N/7/Hd1VKZ79Nuj2tYgrzosGzwfPne89GcufjxY7qf/1115x344x2688x1512-1280x720.jpg",
-            "credit": "NOS Economie",
-            "article_url": "https://nos.nl/l/2644986",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 6,
-            "right": 2
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
               "name": "NOS Economie",
               "lean": "center",
               "region": "NL",
-              "title": "Nederlandse reacties op chip-wet in VS: verzet, tegenmaatregelen en praten",
-              "url": "https://nos.nl/l/2644986",
-              "published": "2026-12-22T10:57:32+00:00"
-            },
-            {
-              "name": "NOS Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Na Senaat stemt ook Huis van Afgevaardigden voor Amerikaanse 'anti-ASML-wet'",
-              "url": "https://nos.nl/l/2644949",
-              "published": "2026-12-21T21:50:38+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Brussel waarschuwt VS na aannemen chipwet die gevolgen heeft voor ASML",
-              "url": "https://www.nu.nl/economie/6420698/brussel-waarschuwt-vs-na-aannemen-chipwet-die-gevolgen-heeft-voor-asml.html",
-              "published": "2026-12-22T12:48:37+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Onrust over Amerikaanse chipwet: ASML vreest tekorten, China woedend",
-              "url": "https://www.nu.nl/economie/6420678/onrust-over-amerikaanse-chipwet-asml-vreest-tekorten-china-woedend.html",
-              "published": "2026-12-22T09:47:34+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "MATCH Act maakt chips duurder en remt Nederlandse economie",
-              "url": "https://www.nu.nl/economie/6420608/match-act-maakt-chips-duurder-en-remt-nederlandse-economie.html",
-              "published": "2026-12-22T08:28:50+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Match Act zet druk op ASML, maar EU houdt vergeldingsopties nog in de kast",
-              "url": "https://fd.nl/bedrijfsleven/1623470/match-act-zet-druk-op-asml-maar-eu-houdt-vergeldingsopties-nog-in-de-kast",
-              "published": "2026-12-22T15:13:22+00:00"
-            },
-            {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "LIVE | Amerikaans vertrouwen richting kerstdagen zakt in, AEX houdt winst",
-              "url": "https://www.telegraaf.nl/financieel/live-amerikaans-vertrouwen-richting-kerstdagen-zakt-in-aex-houdt-winst/166608114.html",
-              "published": "2026-12-22T21:04:00+00:00"
-            },
-            {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "'Laptops, telefoons en andere elektronica gaan hierdoor duurder worden'",
-              "url": "https://www.telegraaf.nl/video/laptops-telefoons-en-andere-elektronica-gaan-hierdoor-duurder-worden/166645310.html",
-              "published": "2026-12-22T17:01:00+00:00"
+              "title": "Philips schikt voor honderden miljoenen in apneu-zaak VS",
+              "url": "https://nos.nl/l/2644975",
+              "published": "2026-12-22T09:01:22+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/5/G/w/f/w/b/7pJvYjNdwVFb9Qw83CYAKfVzh4PseVcnzMsco9w/0x504x4000x2250-1280x720.jpg",
+        "url": "https://images.cdn.nos.nl/6/M/z/T/N/7/Hd1VKZ79Nuj2tYgrzosGzwfPne89GcufjxY7qf/1115x344x2688x1512-1280x720.jpg",
         "credit": "NOS Economie",
-        "article_url": "https://nos.nl/l/2645045",
+        "article_url": "https://nos.nl/l/2644986",
         "kind": "news"
       }
     }
   ],
   "diagnostics": {
-    "articles_considered": 259,
+    "articles_considered": 256,
     "failed_sources": {},
     "skipped_topics": {}
   }
