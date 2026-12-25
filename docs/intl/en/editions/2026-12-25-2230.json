@@ -1,0 +1,2272 @@
+{
+  "date": "2026-12-25",
+  "edition_id": "2026-12-25-2230",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-25T21:30:06+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "A deadly stampede at a Christmas charity event in Nigeria and a Sudan-Ethiopia border clash led a day of mostly seasonal news, alongside the UK's unusually mild Christmas and the King's and Pope's addresses on technology. Storm disruption in the US continued, and Peru's mudslide toll rose.",
+      "intro_narration": "Today in General: a deadly stampede at a Christmas event in Nigeria, a rising toll from mudslides in Peru, the King and the Pope on technology, and storm disruption in the US.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Stampede at Christmas charity event in Nigeria kills at least 19",
+          "summary": "A stampede at a Christmas Day gathering in Calabar, Cross River State, Nigeria, left many people dead. CBS News reported at least 19 killed and 12 injured at an event organised by a senator at the City Boy Movement secretariat. DW said police are investigating whether the gathering, described as an alleged food drive, was planned or resulted from misinformation.",
+          "key_facts": [
+            "The stampede happened on Christmas Day in Calabar, Cross River State.",
+            "CBS News reports at least 19 dead and 12 injured.",
+            "The event was described as a charity gathering or food drive.",
+            "Police are investigating how the crowd formed."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS News gives casualty figures and says a senator organised the event; DW says 'many' died and focuses on the police inquiry into whether the gathering was planned or the result of misinformation.",
+          "unknowns": [
+            "The final death toll.",
+            "Whether the gathering was officially planned or arose from misinformation.",
+            "What caused the crush."
+          ],
+          "why_it_matters": "The incident raises questions about crowd safety at large public giveaways, which draw big crowds in places with high living costs.",
+          "narration": "A stampede at a Christmas Day gathering in Calabar, in Nigeria's Cross River State, has left many people dead. CBS News reports at least nineteen killed and twelve injured at an event organised by a senator. DW says police are investigating whether the gathering, described as a food drive, was planned or was the result of misinformation. The final toll and the cause of the crush are not yet confirmed. The investigation may shape how large charity events are managed.",
+          "key_figure": "19",
+          "key_figure_label": "reported dead, at least",
+          "location": "Calabar, Nigeria",
+          "photo_query": "crowd gathering outdoors Africa",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80296352_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/9d75050e-de6e-4e94-9a34-ec48f1842e64/thumbnail/1200x630/954c42b429df7bca2c2058be02cf8654/gettyimages-2275367898.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80296352_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nigeria: Christmas Day stampede leaves many dead",
+              "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-25T18:50:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+              "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+              "published": "2026-12-25T19:51:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Peru mudslide death toll rises to 73, dozens missing",
+          "summary": "The death toll from a mudslide in southeastern Peru, linked to the El Nino weather phenomenon, rose to 73 on Friday, a local official said. Dozens of people remain missing.",
+          "key_facts": [
+            "The death toll reached 73 on Friday.",
+            "The mudslide is linked to El Nino.",
+            "Dozens of people are still missing.",
+            "It happened in southeastern Peru."
+          ],
+          "perspectives": [],
+          "framing_note": "Only France 24 among the supplied articles covered this, citing a local official.",
+          "unknowns": [
+            "How many people remain missing.",
+            "The final death toll."
+          ],
+          "why_it_matters": "A rising toll shows how severe weather linked to El Nino can strain rescue and recovery in vulnerable regions.",
+          "narration": "The death toll from a mudslide in southeastern Peru has risen to seventy three. A local official gave the figure on Friday. Dozens of people are still missing. The disaster has been linked to the El Nino weather phenomenon. Rescue and recovery efforts continue, and the number of dead may change as searches go on. The event shows how severe weather tied to El Nino can hit communities in vulnerable areas.",
+          "key_figure": "73",
+          "key_figure_label": "confirmed dead",
+          "location": "Peru",
+          "photo_query": "mudslide damaged highway",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+              "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+              "published": "2026-12-25T18:45:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "King Charles and Pope Leo XIV warn about technology in Christmas messages",
+          "summary": "In his Christmas broadcast, recorded at his private home, King Charles III said technology should never eclipse 'that light of humanity within us'. Pope Leo XIV, in his Christmas address, warned of the risks of artificial intelligence and prayed for peace, citing children suffering in Ukraine, Gaza and Sudan.",
+          "key_facts": [
+            "The King's message was about eight minutes long.",
+            "It was the King's fifth Christmas address since 2022.",
+            "The Pope spoke at the Vatican on Christmas Day.",
+            "Both warned about technology, with the Pope naming artificial intelligence."
+          ],
+          "perspectives": [],
+          "framing_note": "Most outlets led on the technology warnings. Fox News emphasised the King's call for forgiveness and the royal family being apart.",
+          "unknowns": [],
+          "why_it_matters": "Statements from prominent figures shape public debate on how societies approach artificial intelligence.",
+          "narration": "Two of the world's best known figures used Christmas messages to warn about technology. King Charles said technology must never eclipse the light of humanity within us. His speech was recorded at his private home. Pope Leo said the world must wake up to the risks of artificial intelligence, and he prayed for children suffering in Ukraine, Gaza and Sudan. Fox News noted the King's call for forgiveness. Their words add to the public debate on artificial intelligence.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "London and Vatican City",
+          "photo_query": "candle light church interior",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80295618_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1280/p:16x9/AP26357626118681.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 6,
+            "center": 5,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T15:33:54+00:00"
+            },
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Watch: The King's Christmas message in full",
+              "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T15:10:04+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+              "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-25T12:30:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+              "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+              "published": "2026-12-25T17:18:34+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Pope seeks end to humanity's darkness",
+              "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+              "published": "2026-12-25T12:18:27+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+              "published": "2026-12-25T15:50:06+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+              "published": "2026-12-25T19:26:08+00:00"
+            },
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+              "published": "2026-12-25T12:21:37+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "King Charles says tech must not eclipse humanity, compassion",
+              "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+              "published": "2026-12-25T16:40:49+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+              "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+              "published": "2026-12-25T14:20:21+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+              "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+              "published": "2026-12-25T14:19:27+00:00"
+            },
+            {
+              "name": "Fox News",
+              "lean": "right",
+              "region": "US",
+              "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+              "url": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays",
+              "published": "2026-12-25T20:11:33+00:00"
+            },
+            {
+              "name": "Washington Examiner",
+              "lean": "right",
+              "region": "US",
+              "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+              "published": "2026-12-25T18:50:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Sudan's army and RSF clash near Ethiopian border",
+          "summary": "Sudan's rival armies clashed near the Ethiopian border and both claimed victory, DW reported. The army accused the Rapid Support Forces of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+          "key_facts": [
+            "The fighting was near the Sudan-Ethiopia border.",
+            "Both sides claimed victory.",
+            "Dozens of civilians were injured in Ethiopian towns."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The RSF attacked from Ethiopian territory.",
+              "held_by": "Sudan's army"
+            }
+          ],
+          "framing_note": "Only DW among the supplied articles covered this; the RSF's account was not detailed.",
+          "unknowns": [
+            "Who controls the contested area.",
+            "Whether the attack truly came from Ethiopian territory.",
+            "Casualty numbers."
+          ],
+          "why_it_matters": "Spillover into Ethiopia could widen a conflict that has already harmed civilians.",
+          "narration": "Sudan's rival armies have clashed near the Ethiopian border, and both sides claim victory. Sudan's army accused the Rapid Support Forces of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians. DW reported the clashes. It is not clear who controls the area, and the claim about the origin of the attack is not independently confirmed. Spillover into Ethiopia could widen the conflict.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Sudan-Ethiopia border",
+          "photo_query": "border road dry landscape",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/79659416_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/79659416_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+              "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-25T20:54:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "UK has one of its mildest Christmas Days on record",
+          "summary": "The UK recorded its mildest Christmas morning on record, BBC reported. Daytime temperatures came fractionally close to the 1920 record high for Christmas Day.",
+          "key_facts": [
+            "It was the mildest Christmas morning on record.",
+            "Daytime temperatures nearly matched the 1920 high."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC among the supplied articles reported the final daytime figures.",
+          "unknowns": [],
+          "why_it_matters": "Unusually warm winter days feed into discussion of changing weather patterns.",
+          "narration": "The United Kingdom has had one of its mildest Christmas Days on record. The BBC reported that the morning was the mildest on record. Daytime temperatures came fractionally close to the high set in nineteen twenty. Lifesavers meanwhile urged swimmers to consider conditions before festive dips, as blustery winds could make seas dangerous.",
+          "key_figure": "1920",
+          "key_figure_label": "record year nearly matched",
+          "location": "United Kingdom",
+          "photo_query": "sunny winter park walkers",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-swim-boxing-day-christmas_7441128.jpg?20261225013825",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK sees one of its mildest Christmas Days on record",
+              "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T19:24:16+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Festive swims cancelled as swimmers urged to 'consider conditions'",
+              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340",
+              "published": "2026-12-25T00:45:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static.dw.com/image/80296352_6.jpg",
+        "credit": "DW Top Stories",
+        "article_url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "New items today include a planning commission vote on Trump renovation projects in Washington, a court ruling against the administration's marijuana rescheduling push, and military planes for deportation flights. Also covered: Minneapolis council's police budget override and early 2028 Democratic positioning.",
+      "intro_narration": "In politics today: a fast-tracked vote on Trump's Washington building projects, a setback for marijuana rescheduling, military planes for deportations, a Minneapolis police budget fight, and early 2028 moves.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Planning commission to vote on Trump Washington renovation projects on New Year's Eve",
+          "summary": "The National Capital Planning Commission is moving toward a New Year's Eve vote on several of President Trump's renovation projects in the nation's capital. Local leaders say the commission is unlawfully trying to fast-track approval before Republicans lose their House and Senate majorities next year. The projects are at the center of a legal fight with the District.",
+          "key_facts": [
+            "The National Capital Planning Commission plans a vote on New Year's Eve.",
+            "The vote covers several Trump renovation projects in Washington.",
+            "Local leaders have challenged the timing in a legal dispute."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The commission is acting unlawfully by rushing approval before the change in congressional majorities.",
+              "held_by": "Local DC leaders"
+            }
+          ],
+          "framing_note": "Only The Hill among the supplied articles covered this story, so the commission's own reasoning for the timetable is not represented in the excerpt.",
+          "unknowns": [
+            "Whether the vote will go ahead on schedule",
+            "How the legal challenge will be resolved",
+            "The commission's stated rationale for the timing"
+          ],
+          "why_it_matters": "The vote could decide whether major changes to federal sites in the capital proceed, and who has the power to approve them.",
+          "narration": "The National Capital Planning Commission is racing toward a New Year's Eve vote on several of President Trump's renovation projects in Washington. Local leaders say the commission is unlawfully trying to fast-track approval before Republicans lose their majorities in the House and Senate next year. The dispute is now part of a legal fight with the District. The commission's reasoning for the timetable was not detailed in the coverage we reviewed. The outcome could shape who decides what is built on federal sites in the capital.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "White House exterior lawn",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "The 3 Trump projects at the center of a legal fight with DC",
+              "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "published": "2026-12-25T18:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "DEA judge finds government failed to make its case in marijuana rescheduling proceeding",
+          "summary": "President Trump's push to reschedule marijuana suffered a setback after a Drug Enforcement Administration judge found the government failed its case, according to lawyer Patrick Philbin, who leads the legal fight against it. Philbin was formerly Mr. Trump's impeachment lawyer.",
+          "key_facts": [
+            "A DEA judge ruled the government did not make its case.",
+            "Patrick Philbin is leading the legal challenge.",
+            "The account comes from Fox News reporting citing Philbin."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The government failed to prove its case for rescheduling, and the ruling is a setback for the effort.",
+              "held_by": "Patrick Philbin, lawyer in the challenge"
+            },
+            {
+              "viewpoint": "Rescheduling is a policy goal the administration is pursuing.",
+              "held_by": "Trump administration"
+            }
+          ],
+          "framing_note": "Only Fox News covered this in the supplied articles, and it relies on the challenger's lawyer's account; the administration's response is not included.",
+          "unknowns": [
+            "Whether the administration will appeal or continue the process",
+            "The full text of the judge's finding"
+          ],
+          "why_it_matters": "Rescheduling would change how marijuana is regulated federally, affecting businesses, researchers and users.",
+          "narration": "A Drug Enforcement Administration judge has found that the government failed to make its case in the effort to reschedule marijuana, according to lawyer Patrick Philbin. He is leading the legal fight against the move and was formerly President Trump's impeachment lawyer. The report, from Fox News, describes it as a setback for the president's push. The administration's response was not included. Rescheduling would change how the drug is regulated at the federal level.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg",
+            "credit": "Fox News Politics",
+            "article_url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+              "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+              "published": "2026-12-25T11:00:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Pentagon approves 800 flight hours of military aircraft for deportation operations",
+          "summary": "The Defense Department has approved 800 flight hours to support immigration enforcement efforts through September 2027, according to a Pentagon memo reported by CBS. The planes will support the Trump administration's deportation campaign.",
+          "key_facts": [
+            "The Pentagon approved 800 flight hours.",
+            "The approval runs through September 2027.",
+            "A Pentagon memo described the arrangement."
+          ],
+          "perspectives": [],
+          "framing_note": "The supplied coverage comes from CBS, with little detail on reactions from supporters or critics.",
+          "unknowns": [
+            "The cost of the flights",
+            "Which aircraft will be used"
+          ],
+          "why_it_matters": "It shows greater use of military resources in immigration enforcement.",
+          "narration": "The Defense Department has approved 800 flight hours of military planes to support the Trump administration's deportation efforts. A Pentagon memo says the approval runs through September of twenty twenty seven. CBS reported the details. The excerpt did not include reactions from supporters or critics, or the cost of the flights. The step shows more use of military resources in immigration enforcement.",
+          "key_figure": "800",
+          "key_figure_label": "approved flight hours",
+          "location": "United States",
+          "photo_query": "airport departures board delays",
+          "images": [
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg",
+            "credit": "CBS Politics",
+            "article_url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. military to provide planes to support Trump's deportation efforts",
+              "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+              "published": "2026-12-24T23:13:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Minneapolis City Council overrides mayor's veto to cut $10 million from police budget",
+          "summary": "The Minneapolis City Council overrode Mayor Jacob Frey's veto to cut $10 million from the police budget proposal, days after the police chief's death, according to Fox News. The report says roughly a third of civilian staff in the department could be at risk.",
+          "key_facts": [
+            "The council overrode Mayor Jacob Frey's veto.",
+            "The cut is $10 million.",
+            "Roughly a third of civilian police staff are reportedly at risk."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The cut goes too far and endangers police staffing.",
+              "held_by": "Mayor Jacob Frey and Fox News framing"
+            },
+            {
+              "viewpoint": "The council majority chose to reduce the police budget.",
+              "held_by": "Minneapolis City Council"
+            }
+          ],
+          "framing_note": "Only Fox News covered it, using strongly critical language toward the council; the council's reasons are not given in the excerpt.",
+          "unknowns": [
+            "The council's stated rationale",
+            "How many staff positions will actually be lost"
+          ],
+          "why_it_matters": "The budget determines police staffing and services in a major US city.",
+          "narration": "The Minneapolis City Council has overridden Mayor Jacob Frey's veto to cut ten million dollars from the police budget proposal. Fox News reports the move came days after the police chief's death and could put about a third of civilian staff at risk. Mayor Frey opposed the cut. The council's reasons were not detailed in the excerpt. The budget will shape police staffing and services in the city.",
+          "key_figure": "$10m",
+          "key_figure_label": "police budget cut",
+          "location": "Minneapolis",
+          "photo_query": "police car lights at night",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/minneapolis-city-council.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/minneapolis-city-council.jpg",
+            "credit": "Fox News Politics",
+            "article_url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder",
+              "url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+              "published": "2026-12-24T18:30:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Democrats weigh 2028 presidential runs",
+          "summary": "Several Democrats are signaling interest in 2028 presidential bids. Ro Khanna is pitching a $25 minimum wage, Medicare for All and a billionaire tax, Jon Ossoff has not ruled out a run, and Ruben Gallego has sought advice from former President Biden.",
+          "key_facts": [
+            "Ro Khanna proposes a $25 minimum wage, Medicare for All and a billionaire tax.",
+            "Jon Ossoff has declined to close the door on a run.",
+            "Ruben Gallego says family considerations shape his thinking."
+          ],
+          "perspectives": [],
+          "framing_note": "Fox News and the New York Post framed the moves through the lens of Democratic contenders' positions; Politico focused on private family conversations.",
+          "unknowns": [
+            "Whether any of them will formally run"
+          ],
+          "why_it_matters": "Early positioning shapes the policy debate within the Democratic Party.",
+          "narration": "Early maneuvering for the twenty twenty eight presidential race is under way among Democrats. Ro Khanna is pitching a twenty five dollar minimum wage, Medicare for All and a billionaire tax. Senator Jon Ossoff has not ruled out a run. Senator Ruben Gallego says family considerations shape his thinking and he has sought advice from former President Biden. None has formally announced.",
+          "key_figure": "$25",
+          "key_figure_label": "proposed minimum wage",
+          "location": "United States",
+          "photo_query": "campaign rally crowd flags",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ro-khanna-thomas-massie-war-powers-resolution.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-uvmurjajd-1798220251493.jpg?quality=75&strip=all&1798202272&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/25/us-news/ruben-gallego-enlists-joe-bidens-advice-on-running-for-president-and-being-a-good-father/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.politico.com/52/15/7c06c01a468c839c23014dfbeb65/main-holidaypowerbrokers2.jpg",
+              "credit": "Politico",
+              "article_url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ro-khanna-thomas-massie-war-powers-resolution.jpg",
+            "credit": "Fox News Politics",
+            "article_url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+              "url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+              "published": "2026-12-24T17:55:54+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Ruben Gallego enlists Biden’s advice on running for president and being ‘a good father’",
+              "url": "https://nypost.com/2026/12/25/us-news/ruben-gallego-enlists-joe-bidens-advice-on-running-for-president-and-being-a-good-father/",
+              "published": "2026-12-25T18:48:40+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Surging Jon Ossoff weighs 2028 White House run weeks after insisting he had ‘zero interest’ in presidency",
+              "url": "https://nypost.com/2026/12/25/us-news/surging-jon-ossoff-weighs-2028-white-house-run-weeks-after-insisting-he-had-zero-interest-in-presidency/",
+              "published": "2026-12-25T18:40:36+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Forget the donor calls. The big 2028 conversations are happening at home.",
+              "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
+              "published": "2026-12-25T14:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Christmas Day brought a full slate of NBA and NFL games, with the Spurs edging the Knicks and the Bears beating the Packers to clinch a playoff place. Off the field, the NBA's cap penalty on the Bucks led to Gary Trent Jr. leaving the club, and Draper pulled out of the Australian Open.",
+      "intro_narration": "On the Sport briefing: the Bears clinch a playoff spot against the Packers, the Spurs edge the Knicks in an NBA Finals rematch, the Bucks' cap penalty, Richarlison's move and Jack Draper's absence.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Bears beat Packers 21-19 on Christmas Day and clinch playoff spot",
+          "summary": "Chicago beat Green Bay 21-19 at Soldier Field on Christmas Day in an NFC North game. The win secured the Bears a second straight postseason appearance and badly damaged Green Bay's playoff chances. Detroit also reached the playoffs as a result, according to Yahoo Sports.",
+          "key_facts": [
+            "The final score was 21-19 to Chicago at Soldier Field.",
+            "The Bears clinched a playoff spot with the win.",
+            "Green Bay's late rally fell short.",
+            "Yahoo Sports reports Detroit clinched a playoff place thanks to the result."
+          ],
+          "perspectives": [],
+          "framing_note": "The Athletic focused on the Bears' clinching and the Packers' fading hopes, while Yahoo Sports emphasised the knock-on effect for the Lions and Green Bay's narrow path. Yahoo also carried criticism of a Packers player's tackle on a Bears running back.",
+          "unknowns": [
+            "Whether Green Bay can still reach the playoffs, which Yahoo Sports says depends on Carolina beating Seattle in Week 17."
+          ],
+          "why_it_matters": "The result reshapes the NFC playoff field with two weeks of the regular season left.",
+          "narration": "Chicago beat Green Bay twenty-one to nineteen at Soldier Field on Christmas Day. The win clinches a second straight playoff place for the Bears. Green Bay rallied late but fell just short, and The Athletic says its playoff hopes took a serious hit. Yahoo Sports reports the result also sent Detroit into the playoffs. Yahoo adds that Green Bay now has only one route left: Carolina must beat Seattle in Week Seventeen. The regular season has two weeks to run.",
+          "key_figure": "21-19",
+          "key_figure_label": "Bears over Packers",
+          "location": "Chicago",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/08088ae35350730a41e79695efe775c88c5a3d14e4813e81d20eecac16c1c2f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F90df71800f1c7349f67b65a87cc083f5.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/nfl/articles/instant-recap-packers-rally-falls-211725700.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/XRkHphcvakG1_hWcjMvrTlhgi_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/packers-vs-bears-live-score-updates-nfl-christmas-result/XRkHphcvakG1/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/08088ae35350730a41e79695efe775c88c5a3d14e4813e81d20eecac16c1c2f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F90df71800f1c7349f67b65a87cc083f5.jpg",
+            "credit": "Yahoo Sports",
+            "article_url": "https://sports.yahoo.com/nfl/articles/instant-recap-packers-rally-falls-211725700.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Bears hold on for crucial win over NFC North rival Packers on Christmas Day: Live updates, reaction",
+              "url": "https://www.nytimes.com/athletic/live-blogs/packers-vs-bears-live-score-updates-nfl-christmas-result/XRkHphcvakG1/",
+              "published": "2026-12-25T21:27:08+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Bears wreck Packers’ playoff hopes, clinch postseason spot with Christmas Day win",
+              "url": "https://www.nytimes.com/athletic/7881013/2026/12/25/packers-bears-takeaways-result-score/",
+              "published": "2026-12-25T21:14:20+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Instant Recap: Packers’ late rally falls just short in 21-19 loss",
+              "url": "https://sports.yahoo.com/nfl/articles/instant-recap-packers-rally-falls-211725700.html",
+              "published": "2026-12-25T21:17:25+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Chicago Bears Deliver Christmas Gift to Detroit Lions",
+              "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-deliver-christmas-gift-212259412.html",
+              "published": "2026-12-25T21:22:59+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "NFL playoff picture: How the Lions clinched a playoff spot in Week 16",
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-lions-clinch-140000482.html",
+              "published": "2026-12-25T21:20:21+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "There is only one playoff path left for the Green Bay Packers",
+              "url": "https://sports.yahoo.com/nfl/articles/only-one-playoff-path-left-212013455.html",
+              "published": "2026-12-25T21:20:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Spurs beat Knicks 93-91 in NBA Finals rematch on Christmas Day",
+          "summary": "San Antonio beat New York 93-91 in the first of five NBA Christmas games. The Spurs had a 16-point lead and let it slip, then held on as Victor Wembanyama made clutch shots. The game was a rematch of last June's Finals, which the outlets say ended the opposite way.",
+          "key_facts": [
+            "The final score was 93-91 to the Spurs.",
+            "San Antonio squandered a 16-point lead before recovering.",
+            "It was a rematch of the NBA Finals played in June.",
+            "Five NBA games were scheduled for Christmas Day."
+          ],
+          "perspectives": [],
+          "framing_note": "The Athletic framed the game as the Spurs showing they had grown up, while the New York Post took a Knicks-centred tone, saying the Knicks 'finally had a pulse' before Wembanyama ended it.",
+          "unknowns": [],
+          "why_it_matters": "The result adds to the early-season standings picture, with the Knicks now below .500 according to the New York Post.",
+          "narration": "The San Antonio Spurs beat the New York Knicks ninety-three to ninety-one on Christmas Day, in a rematch of last June's NBA Finals. San Antonio let a sixteen-point lead slip but held on, with Victor Wembanyama making key late shots. The Athletic said the Spurs showed they have grown up. The New York Post noted the result left the Knicks below five hundred. Four more NBA games followed on the holiday.",
+          "key_figure": "93-91",
+          "key_figure_label": "Spurs over Knicks",
+          "location": "New York",
+          "photo_query": "basketball arena empty court",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/thumbnail/1200x675/4627177fb5d94181d06dda2c9f1d9b34/wemby-getty.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+              "kind": "news"
+            },
+            {
+              "url": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/q59CFAVcmiV3_59FY9dRwHMnN_1440x960.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/knicks-spurs-christmas.jpg?quality=75&strip=all&1798209994&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/thumbnail/1200x675/4627177fb5d94181d06dda2c9f1d9b34/wemby-getty.png",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA Christmas schedule, live updates: Hot-shooting Celtics routing Heat; Victor Wembanyama's clutch shots allow Spurs to survive Knicks rally",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
+              "published": "2026-12-25T21:27:29+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they've grown up",
+              "url": "https://www.nytimes.com/athletic/7888227/2026/12/25/nba-christmas-results-scores-takeaways/",
+              "published": "2026-12-25T19:56:12+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+              "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
+              "published": "2026-12-25T19:57:21+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+              "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+              "published": "2026-12-25T20:06:52+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "NBA penalises Bucks for cap circumvention; Gary Trent Jr. waived and set to join Trail Blazers",
+          "summary": "Gary Trent Jr. has been waived by Milwaukee after the NBA found the Bucks circumvented the salary cap. The league cut his four-year, $64 million contract to one year, The Athletic reports. Trent, 27, is reportedly planning to sign with Portland.",
+          "key_facts": [
+            "The NBA found the Bucks circumvented the salary cap.",
+            "Trent's four-year, $64 million deal was reduced to one year.",
+            "He was released by the Bucks and reportedly plans to sign with the Trail Blazers."
+          ],
+          "perspectives": [],
+          "framing_note": "The Athletic gave the contract figures and the league's penalty. Yahoo Sports called it a 'scandal' and said Trent and the Bucks worked together on his release.",
+          "unknowns": [
+            "Full details of the penalties facing the Bucks are not given in the excerpts.",
+            "The signing with Portland is reported, not confirmed."
+          ],
+          "why_it_matters": "The ruling shows the league enforcing salary-cap rules, which govern how all clubs can build rosters.",
+          "narration": "Milwaukee has waived guard Gary Trent Junior after the NBA found the Bucks circumvented the salary cap. The league reduced his four-year, sixty-four million dollar contract to one year, according to The Athletic. Yahoo Sports reports Trent and the club worked together on his release. The twenty-seven-year-old is reportedly set to sign with the Portland Trail Blazers. The excerpts do not detail any wider penalties for the Bucks.",
+          "key_figure": "$64m",
+          "key_figure_label": "original four-year contract",
+          "location": "Milwaukee",
+          "photo_query": "basketball arena empty court",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21115342/2026-12-20T235214Z_135670953_MT1USATODAY30638246_RTRMADP_3_NBA-GOLDEN-STATE-WARRIORS-AT-MILWAUKEE-BUCKS-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7881040/2026/12/25/gary-trent-jr-waived-milwaukee-bucks-trail-blazers/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21115342/2026-12-20T235214Z_135670953_MT1USATODAY30638246_RTRMADP_3_NBA-GOLDEN-STATE-WARRIORS-AT-MILWAUKEE-BUCKS-scaled.jpg",
+            "credit": "The Athletic",
+            "article_url": "https://www.nytimes.com/athletic/7881040/2026/12/25/gary-trent-jr-waived-milwaukee-bucks-trail-blazers/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Gary Trent Jr. waived by Bucks after cap circumvention penalty, plans to sign with Trail Blazers",
+              "url": "https://www.nytimes.com/athletic/7881040/2026/12/25/gary-trent-jr-waived-milwaukee-bucks-trail-blazers/",
+              "published": "2026-12-25T21:24:35+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Gary Trent Jr. reportedly signing with Blazers after release from Bucks, salary cap scandal",
+              "url": "https://sports.yahoo.com/nba/breaking-news/article/gary-trent-jr-reportedly-signing-with-blazers-after-release-from-bucks-salary-cap-scandal-211830068.html",
+              "published": "2026-12-25T21:18:30+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Richarlison leaves Tottenham for Trabzonspor in deal worth up to £10m",
+          "summary": "Brazil striker Richarlison will join Turkish club Trabzonspor from Tottenham on 1 January in a deal worth up to £10m, BBC Sport reports. He spent four years at Spurs.",
+          "key_facts": [
+            "The deal is worth up to £10m.",
+            "The transfer takes effect on 1 January.",
+            "Richarlison is a Brazil striker who spent four years at Tottenham."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered the move in these articles, framing it as the end of four years of highs and lows.",
+          "unknowns": [
+            "How much of the fee is guaranteed rather than add-ons."
+          ],
+          "why_it_matters": "The move changes both clubs' squads as the January transfer window opens.",
+          "narration": "Brazil striker Richarlison is leaving Tottenham for Turkish club Trabzonspor. BBC Sport reports the deal is worth up to ten million pounds and will take effect on the first of January. Richarlison spent four years at Spurs, which the broadcaster describes as years of highs and lows. Only one outlet in this selection covered the move. It comes just before the January transfer window.",
+          "key_figure": "£10m",
+          "key_figure_label": "maximum deal value",
+          "location": "London",
+          "photo_query": "football trophy on pedestal",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-24T16:25:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Jack Draper to skip Australian Open as injury comeback delayed",
+          "summary": "British tennis player Jack Draper will not return in January at the Australian Open. He is still recovering from a left arm injury that kept him out of all four Grand Slams in 2026, Sky Sports reports.",
+          "key_facts": [
+            "Draper decided to skip the Australian Open in January.",
+            "He has a left arm injury.",
+            "He missed all four Grand Slams in 2026."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports reported the news consistently, with Sky adding that he missed all four majors this year.",
+          "unknowns": [
+            "When Draper will return to competition."
+          ],
+          "why_it_matters": "The absence leaves British tennis without one of its leading players at the first Grand Slam of the year.",
+          "narration": "British tennis player Jack Draper has decided not to play the Australian Open in January. He is still recovering from a left arm injury. Sky Sports says the problem kept him out of all four Grand Slam tournaments in twenty twenty-six. BBC Sport reports he decided against a January comeback. No return date has been given in the reports. The Australian Open is the first major of the season.",
+          "key_figure": "4",
+          "key_figure_label": "Grand Slams missed in 2026",
+          "location": "Australia",
+          "photo_query": "tennis racket on court",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-jack-draper-2026_7439782.jpg?20261222094339&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Draper will not make injury comeback in Australia",
+              "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-24T18:41:07+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Draper to skip Australian Open as comeback delayed",
+              "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+              "published": "2026-12-24T18:38:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/08088ae35350730a41e79695efe775c88c5a3d14e4813e81d20eecac16c1c2f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F90df71800f1c7349f67b65a87cc083f5.jpg",
+        "credit": "Yahoo Sports",
+        "article_url": "https://sports.yahoo.com/nfl/articles/instant-recap-packers-rally-falls-211725700.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "Markets ended the holiday-shortened week on a firm note, with US stocks higher and oil edging up amid Gulf shipping risks. New items included a CBO projection of easing inflation, airline costs from the Iran war, the delisting of a cable company and Canada's cash warning.",
+      "intro_narration": "In Markets: Wall Street's Christmas Eve gains, a Congressional Budget Office forecast for growth and inflation, airline costs from the Iran war, a cable firm delisted, and Canadians stocking up on cash.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "CBO projects steady US growth and easing inflation through 2029",
+          "summary": "The Congressional Budget Office projects steady US economic growth through 2029, driven by the artificial intelligence boom and consumer spending, Fox Business reported on December 24. It expects the Fed's preferred inflation measure, PCE, to ease from 3.7% at the end of 2026 to 2.1% in late 2029, close to the Federal Reserve's 2% target.",
+          "key_facts": [
+            "The CBO projects steady growth through 2029.",
+            "PCE inflation is forecast at 3.7% at the end of 2026.",
+            "It is forecast to fall to 2.1% in late 2029.",
+            "The Fed's inflation target is 2%."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox Business covered the projection in these articles, so coverage cannot be compared. NYT reported separately that November PCE inflation was 3.8% from a year earlier.",
+          "unknowns": [
+            "Whether the AI boom and consumer spending will deliver the growth the CBO assumes."
+          ],
+          "why_it_matters": "The projection shapes expectations for interest rates, federal budgets and living costs, though forecasts can change with economic conditions.",
+          "narration": "The Congressional Budget Office expects steady American economic growth through twenty twenty-nine. It points to the artificial intelligence boom and consumer spending as the main drivers. The agency projects the Federal Reserve's preferred inflation gauge will ease from three point seven percent at the end of this year to two point one percent in late twenty twenty-nine. That would be close to the Fed's two percent target. Separate data showed prices in November were up three point eight percent from a year earlier. Forecasts depend on assumptions that may not hold.",
+          "key_figure": "2.1%",
+          "key_figure_label": "projected PCE inflation, 2029",
+          "location": "United States",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/05/0/0/shoppers-in-shopping-mall.png?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/05/0/0/shoppers-in-shopping-mall.png?ve=1&tl=1",
+            "credit": "Fox Business Economy",
+            "article_url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says",
+              "url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+              "published": "2026-12-24T17:28:39+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+              "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+              "published": "2026-12-24T17:34:55+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Iran war added 46 million miles and an estimated $120 billion in jet fuel costs for airlines",
+          "summary": "Commercial flights bound for or passing through the Persian Gulf flew an average of 100 extra miles each between March and October because of the Iran war, according to a report cited by the New York Post. The report put the resulting rise in jet fuel costs at $120 billion, with airlines flying 46 million extra miles in total.",
+          "key_facts": [
+            "Flights flew about 100 extra miles on average.",
+            "The period covered was March to October.",
+            "Total extra distance was 46 million miles.",
+            "Jet fuel costs rose by an estimated $120 billion."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post reported this in the supplied articles, relying on a report whose author is not named in the excerpt.",
+          "unknowns": [
+            "The methodology behind the $120 billion estimate.",
+            "How much of the cost has been passed on to passengers."
+          ],
+          "why_it_matters": "Longer routes and higher fuel costs can feed into airfares and airline profits.",
+          "narration": "Airlines have paid a steep price for the Iran war. According to a report cited by the New York Post, flights bound for or passing through the Persian Gulf flew an average of one hundred extra miles between March and October. Together that adds up to forty-six million extra miles. The report estimates jet fuel costs rose by one hundred twenty billion dollars. The excerpt does not explain how that figure was calculated, or how much of it airlines have passed on to travelers.",
+          "key_figure": "$120B",
+          "key_figure_label": "added jet fuel costs",
+          "location": "Persian Gulf",
+          "photo_query": "airport departures board delays",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062075.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062075.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
+              "url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+              "published": "2026-12-25T19:00:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Cable provider with nearly 1 million customers delisted from NYSE",
+          "summary": "A cable company serving nearly one million customers in 24 states faces delisting from the New York Stock Exchange after its market value plunged, the New York Post reported on December 24. The paper said the move raises bankruptcy concerns, citing the company's debt and competition from streaming.",
+          "key_facts": [
+            "The company serves nearly 1 million customers in 24 states.",
+            "The NYSE delisting followed a plunge in market value.",
+            "Debt and streaming competition are cited as pressures."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post covered this in the supplied articles, and the excerpt does not name the company.",
+          "unknowns": [
+            "Whether the company will file for bankruptcy.",
+            "How the company plans to address its debt."
+          ],
+          "why_it_matters": "A bankruptcy could affect customers, employees and creditors, though none is confirmed.",
+          "narration": "A cable company serving nearly one million customers across twenty-four states is being delisted from the New York Stock Exchange. The New York Post reports that its market value has plunged. The paper points to heavy debt and competition from streaming services as pressures, and says a bankruptcy is possible. No filing has been reported. For customers, service is not reported to be affected so far, but creditors and employees will be watching closely.",
+          "key_figure": "24",
+          "key_figure_label": "states served",
+          "location": "United States",
+          "photo_query": "cable boxes and coaxial wires",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153019580.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/24/business/cable-giant-serving-nearly-1m-customers-in-24-states-delisted-by-nyse-as-bankruptcy-looms/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153019580.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/24/business/cable-giant-serving-nearly-1m-customers-in-24-states-delisted-by-nyse-as-bankruptcy-looms/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
+              "url": "https://nypost.com/2026/12/24/business/cable-giant-serving-nearly-1m-customers-in-24-states-delisted-by-nyse-as-bankruptcy-looms/",
+              "published": "2026-12-24T18:20:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Canadians seek more cash after government cyber-attack advice",
+          "summary": "Demand for cash has jumped in Canada after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking, the BBC reported. Some Canadians have reported problems withdrawing cash.",
+          "key_facts": [
+            "The Canadian government advised keeping some cash on hand.",
+            "The advice concerns possible cyber-attacks or digital outages.",
+            "Some people reported difficulty withdrawing cash."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC covered the story in the supplied articles.",
+          "unknowns": [
+            "How widespread the withdrawal problems are.",
+            "What specific threat prompted the advice."
+          ],
+          "why_it_matters": "Heavy cash demand can strain ATMs and shows how reliant daily payments are on digital systems.",
+          "narration": "Canadians are seeking more cash after the federal government advised residents to keep some on hand. Ottawa warned that a cyber-attack or digital outage could disrupt online banking. The BBC reports demand for cash has jumped, and some people have had trouble withdrawing money. It is not clear from the report how widespread those problems are, or what specific threat prompted the advice. The episode highlights how much daily life depends on digital payment systems.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Canada",
+          "photo_query": "bank ATM cash machine",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Demand for cash jumps in Canada after cyber-attack warning",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-24T19:16:27+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Oil edges higher on week as Middle East and Gulf shipping risks persist",
+          "summary": "Crude futures ended the holiday-shortened week moderately higher, the Wall Street Journal reported. Easing concerns about Middle East military escalation offset worries about more attacks on shipping in the Persian Gulf. Gold rose 0.8% and the dollar was little changed.",
+          "key_facts": [
+            "Crude futures finished the week moderately higher.",
+            "Concerns about military escalation eased.",
+            "Worries about attacks on Gulf shipping continued.",
+            "Comex gold settled 0.8% higher."
+          ],
+          "perspectives": [],
+          "framing_note": "The supplied coverage comes from the Wall Street Journal's market reports, which are consistent with each other.",
+          "unknowns": [
+            "Whether attacks on Gulf shipping will increase."
+          ],
+          "why_it_matters": "Oil prices influence fuel and transport costs for consumers and businesses.",
+          "narration": "Oil prices finished the holiday-shortened week a little higher. The Wall Street Journal reports that easing concern about military escalation in the Middle East was offset by worries about more attacks on shipping in the Persian Gulf. Elsewhere, gold settled eight tenths of a percent higher, and silver rose two point three percent. The dollar was little changed against a basket of currencies. Energy prices matter for fuel and transport costs, and Gulf shipping risks remain a key factor.",
+          "key_figure": "0.8%",
+          "key_figure_label": "gold gain on Dec 24",
+          "location": "Persian Gulf",
+          "photo_query": "oil tanker at sea",
+          "images": [],
+          "image": null,
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+              "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+              "published": "2026-12-24T19:17:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+              "published": "2026-12-24T18:37:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Dollar Little Changed",
+              "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+              "published": "2026-12-24T20:36:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/05/0/0/shoppers-in-shopping-mall.png?ve=1&tl=1",
+        "credit": "Fox Business Economy",
+        "article_url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "Finland said it shot down what was likely a Russian cruise missile that entered its airspace, while the Christmas truce in Ukraine ended amid mutual accusations of violations. Tensions between the US and Cuba rose further, and Bangladesh's ousted leader said she would return from exile.",
+      "intro_narration": "In World news: Finland's downed missile, the end of the Ukraine Christmas truce, rising US-Cuba tensions, Sheikh Hasina's planned return to Bangladesh, and a deadly Christmas stampede in Nigeria.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Finland says object shot down in its airspace was likely a Russian cruise missile",
+          "summary": "Finland's president, Alexander Stubb, said on Friday it is highly likely that an object shot down by a Finnish fighter jet on Wednesday over central Finland was a Russian cruise missile carrying explosives. He said Finland faces no direct military threat and there is no evidence it was deliberately targeted. Finland summoned Russia's ambassador, and NATO chief Mark Rutte voiced solidarity.",
+          "key_facts": [
+            "A Finnish fighter jet shot down the unmanned object on Wednesday between Pihtiputaa and Pyhasalmi in central Finland.",
+            "President Stubb called it highly likely a Russian cruise missile carrying explosives.",
+            "Finland summoned Russia's ambassador.",
+            "NATO's Rutte said the alliance stands with Finland."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Even accidental incursions carry a grave risk of unintended escalation in the war in Ukraine.",
+              "held_by": "European leaders, as reported by WSJ"
+            },
+            {
+              "viewpoint": "The incident does not amount to a direct military threat to Finland and does not appear deliberate, though it is serious.",
+              "held_by": "Finnish President Alexander Stubb"
+            }
+          ],
+          "framing_note": "WSJ stresses European fears of escalation, while Al Jazeera and SCMP lead with Stubb's assessment that the act was probably not deliberate. France 24 mentions a reported second incursion.",
+          "unknowns": [
+            "Whether the object was definitively a Russian missile.",
+            "Why it entered Finnish airspace.",
+            "Details of the reported second incursion."
+          ],
+          "why_it_matters": "An airspace breach on a NATO member's border raises the risk of the war in Ukraine spilling over, even if this incident was accidental.",
+          "narration": "Finland says a Russian cruise missile likely entered its airspace this week. A Finnish fighter jet shot down the unmanned object on Wednesday over central Finland. President Alexander Stubb said it probably carried explosives, but that Finland faces no direct military threat and there is no sign it was targeted on purpose. Finland summoned Russia's ambassador. NATO chief Mark Rutte pledged solidarity. European leaders warned that even accidental incursions risk unintended escalation in the war in Ukraine.",
+          "key_figure": "1,340 km",
+          "key_figure_label": "Finland-Russia border length",
+          "location": "Finland",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-65649329?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323487137385-e1798203328761.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-65649329?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
+              "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "published": "2026-12-25T17:01:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+              "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+              "published": "2026-12-25T12:58:02+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Live: Christmas truce between Russia, Ukraine ends as Finland reports second airspace incursion",
+              "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+              "published": "2026-12-25T06:18:22+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Finland says it likely shot down an armed Russian cruise missile",
+              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+              "published": "2026-12-25T15:10:00+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+              "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+              "published": "2026-12-25T12:10:54+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Finland shoots down mystery object — and social media users hope it wasn’t Santa",
+              "url": "https://nypost.com/2026/12/24/world-news/finland-shoots-down-mystery-object-and-social-media-users-hope-it-wasnt-santa/",
+              "published": "2026-12-24T20:48:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Russia-Ukraine Christmas truce ends as both sides trade accusations",
+          "summary": "The 48-hour US-brokered Christmas ceasefire ended on Friday with no reports of major strikes, though Russia and Ukraine each accused the other of violations. Ukraine proposed extending it, and Russia rejected the call, according to France 24. It was the first of three planned truces covering Christmas, New Year and Orthodox Christmas.",
+          "key_facts": [
+            "The truce was the first of three brokered by the US around the holidays.",
+            "Both sides reported violations, including drones and artillery.",
+            "Russia rejected Ukraine's call to extend the ceasefire.",
+            "Peace negotiations remain deadlocked."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Russia used drones, artillery and firearms along the front line during the truce.",
+              "held_by": "Ukrainian President Volodymyr Zelensky"
+            },
+            {
+              "viewpoint": "The truce was holding despite Ukrainian accusations of thousands of attacks.",
+              "held_by": "Kremlin spokesman Dmitry Peskov"
+            }
+          ],
+          "framing_note": "NYT and BBC emphasize the respite and that the overall outlook is unchanged; Fox News and NY Post focus on the exchange of blame. Al Jazeera highlights Ukrainians' fear of renewed attacks.",
+          "unknowns": [
+            "The scale of the violations, which independent reports have not confirmed.",
+            "Whether the New Year truce will take place."
+          ],
+          "why_it_matters": "The brief pause offers civilians short relief, but the lack of progress in talks means the fighting and its toll on energy and cities are likely to continue.",
+          "narration": "The Christmas ceasefire between Russia and Ukraine has ended. The 48-hour truce, brokered by the United States, brought no reports of major strikes. But both sides accused the other of violations. President Zelensky said Russia used drones and artillery. The Kremlin said the truce was holding and pointed to Ukrainian attacks. Russia rejected a call to extend it. Two more short truces are planned, but peace talks remain deadlocked.",
+          "key_figure": "48 hours",
+          "key_figure_label": "length of Christmas truce",
+          "location": "Ukraine",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/zelenskyvolodymyr_072826gn16_w.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 6,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T21:14:34+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+              "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-24T19:53:56+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are 'calm'",
+              "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+              "published": "2026-12-24T16:22:59+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Live: Christmas truce between Russia, Ukraine ends as Finland reports second airspace incursion",
+              "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+              "published": "2026-12-25T06:18:22+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+              "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+              "published": "2026-12-24T19:54:09+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+              "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+              "published": "2026-12-24T18:10:23+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+              "published": "2026-12-25T20:18:38+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+              "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+              "published": "2026-12-25T15:27:46+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russia and Ukraine swap accusations over Christmas cease-fire",
+              "url": "https://nypost.com/2026/12/25/world-news/russia-and-ukraine-swap-accusations-over-christmas-cease-fire/",
+              "published": "2026-12-25T16:20:47+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+              "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+              "published": "2026-12-25T12:27:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Trump weighs military action on Cuba as allies and rivals react",
+          "summary": "President Donald Trump said he would decide within the next couple of weeks whether military operations against Cuba are necessary and would not rule out toppling its government. New since the earlier edition, China urged the US to stop threats of force, and Trinidad and Tobago withdrew diplomatic staff from Havana. Cuba is conducting air-raid siren and school drills, according to WSJ.",
+          "key_facts": [
+            "Trump said he would decide in the next couple of weeks.",
+            "Trinidad and Tobago withdrew diplomatic personnel from Havana with immediate effect.",
+            "China pledged firm support for Cuba's sovereignty.",
+            "US troop numbers are reportedly growing at Guantanamo Bay."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Cuba is a failed nation and military options remain open.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "The US must cease threats of force and respect Cuban sovereignty.",
+              "held_by": "China's government"
+            },
+            {
+              "viewpoint": "Cuba should have been prioritized before Iran.",
+              "held_by": "Rep. James Comer, Republican"
+            }
+          ],
+          "framing_note": "Fox News quotes Trump's description of Cuba and Rubio's contacts with Havana, while France 24 highlights China's response. WSJ reports on civilian preparations in Cuba.",
+          "unknowns": [
+            "Whether the US will take military action.",
+            "The aims of any operation.",
+            "The content of reported Rubio-Havana contacts."
+          ],
+          "why_it_matters": "Military action would affect Caribbean security, migration and regional diplomacy.",
+          "narration": "Tensions between the United States and Cuba are rising. President Trump said he will decide within the next couple of weeks whether military action is needed, and would not rule out toppling the government. He called Cuba a failed nation. China urged Washington to stop threatening force. Trinidad and Tobago pulled diplomats from Havana. In Cuba, authorities are running air-raid siren and school drills. Republican Congressman James Comer said Cuba should have come before Iran.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cuba",
+          "photo_query": "Havana street old cars",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-80018340?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/12/AP25332591004405-e1765826205645.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/ap-trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 8,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Why talk of US military action against Cuba is growing",
+              "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-24T19:30:36+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Why are tensions high between the US and Cuba right now?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T14:55:53+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+              "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+              "published": "2026-12-25T01:00:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+              "url": "https://thehill.com/policy/international/ap-trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+              "published": "2026-12-25T19:49:19+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Comer wishes Trump had focused on Cuba before Iran",
+              "url": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
+              "published": "2026-12-24T18:58:44+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump refuses to rule out military action against Cuba",
+              "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+              "published": "2026-12-25T09:37:54+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+              "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+              "published": "2026-12-25T08:22:34+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+              "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+              "published": "2026-12-24T21:29:40+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+              "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+              "published": "2026-12-24T23:59:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Bangladesh's ousted leader Hasina says she will return from exile",
+          "summary": "Sheikh Hasina, sentenced to death in Bangladesh for crimes against humanity, says she will return from exile in India, and her party said she plans to return on Monday. Bangladesh's government has opposed her return unless India extradites her. BBC reports people fear violence.",
+          "key_facts": [
+            "Hasina was sentenced to death after being found guilty of crimes against humanity.",
+            "She lives in exile in India.",
+            "Her party said she plans to return Monday.",
+            "Bangladesh's government opposes her return unless India extradites her."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Hasina will return and challenge her removal.",
+              "held_by": "Hasina and her party"
+            },
+            {
+              "viewpoint": "She may return only if extradited by India to face her sentence.",
+              "held_by": "Bangladesh's government"
+            }
+          ],
+          "framing_note": "BBC focuses on public fears of violence, while SCMP frames the return as a risky political gamble.",
+          "unknowns": [
+            "Whether she will actually travel.",
+            "India's response.",
+            "How the security situation would develop."
+          ],
+          "why_it_matters": "Her return could heighten political tension in a country of more than 170 million people and test relations between Dhaka and New Delhi.",
+          "narration": "Bangladesh's ousted leader Sheikh Hasina says she will return from exile in India. Her party says she plans to arrive on Monday. She has been sentenced to death in Bangladesh after being found guilty of crimes against humanity. Bangladesh's government says it opposes her return unless India extradites her. Many people in Bangladesh told the BBC they fear violence. It is not clear whether she will actually travel, or how India will respond.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Bangladesh",
+          "photo_query": "Dhaka city street",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/e2fe7296-80fe-4e7e-92dd-d116481e50bd_a15b5a7d.jpg?itok=6kjJR6cO&v=1798210011",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T00:22:28+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+              "published": "2026-12-25T14:46:57+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Stampede at Christmas charity event in southern Nigeria kills at least 19",
+          "summary": "At least 19 people died in a crush at a Christmas charity event in southern Nigeria. Amnesty Nigeria called for an investigation, pointing to growing poverty and food insecurity.",
+          "key_facts": [
+            "At least 19 people died.",
+            "The event was a Christmas charity gathering.",
+            "Amnesty Nigeria called for an investigation."
+          ],
+          "perspectives": [],
+          "framing_note": "Al Jazeera adds Amnesty's call for investigation and the context of poverty; the New York Post gives a brief report of the toll.",
+          "unknowns": [
+            "The exact location and cause of the crush.",
+            "The final death toll."
+          ],
+          "why_it_matters": "The deaths highlight the pressures of food insecurity and the safety risks of mass aid distributions.",
+          "narration": "At least nineteen people were killed in a stampede at a Christmas charity event in southern Nigeria. Reports describe a deadly crush at the gathering. Amnesty Nigeria has called for an investigation. The group pointed to growing poverty and food insecurity in the country. Details of how the crush began have not been made clear, and the number of dead could change as more information emerges.",
+          "key_figure": "19",
+          "key_figure_label": "people killed",
+          "location": "Nigeria",
+          "photo_query": "crowd outside charity event",
+          "images": [
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153064692.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+            "credit": "Al Jazeera",
+            "article_url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Stampede at Nigeria Christmas charity event kills 19",
+              "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+              "published": "2026-12-25T17:57:12+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+              "url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+              "published": "2026-12-25T20:27:43+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-65649329?width=1280",
+        "credit": "WSJ World",
+        "article_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Today's tech coverage centered on new developments in US chip export legislation, cyberattacks that led the Social Security Administration to cut state access, and concerns about AI-enabled attacks on infrastructure. Science items included a Mediterranean tsunami warning and the Starlink dispute drew political reaction.",
+      "intro_narration": "Today in tech: President Trump says he will sign chip export bills, Social Security cuts state access after cyberattacks, and a UNESCO tsunami warning for the Mediterranean.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Trump says he will sign chip export control bills but implementation is up to him",
+          "summary": "President Trump said on Thursday he plans to sign chip export control bills into law after they were delivered to him. He told reporters he would read the legislation that night and suggested that implementation details would be up to him.",
+          "key_facts": [
+            "Trump spoke to reporters on Thursday, December 24.",
+            "He said he plans to sign the chip export control bills.",
+            "He said the bills had just been delivered and he would read them that evening.",
+            "He suggested the details of implementation would be his to decide."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered this in the supplied articles, so no comparison between outlets is possible.",
+          "unknowns": [
+            "When the bills will be signed.",
+            "How the administration would implement the export controls.",
+            "What the bills specifically require."
+          ],
+          "why_it_matters": "Rules on chip exports could affect technology companies, global supply chains and US trade relations, depending on how they are applied.",
+          "narration": "President Trump says he plans to sign bills that set export controls on computer chips. He told reporters on Thursday that the legislation had just been delivered and that he would read it that night. He also suggested that the details of how the rules are carried out would be up to him. The bills have not yet been signed, and the specifics of implementation are unclear. Chip export rules can affect technology companies and international trade.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831961231-e1798155656449.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831961231-e1798155656449.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+              "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+              "published": "2026-12-24T23:41:23+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Social Security Administration cuts ties with state unemployment systems after cyberattacks",
+          "summary": "The Social Security Administration cut its connections to state unemployment systems after cyberattacks hit a dozen states, according to Fox News. The move leaves new claims at risk of delays.",
+          "key_facts": [
+            "Cyberattacks hit a dozen states.",
+            "The Social Security Administration cut ties with state unemployment systems.",
+            "New claims may face delays."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News Tech covered this in the supplied articles, and its excerpt is brief, so details are limited.",
+          "unknowns": [
+            "Who carried out the attacks.",
+            "How long the connections will stay cut.",
+            "Which states were affected and how many claims are delayed."
+          ],
+          "why_it_matters": "People filing new unemployment claims in affected states could face waits for benefits.",
+          "narration": "The Social Security Administration has cut its connections to state unemployment systems after cyberattacks hit a dozen states. Fox News reports the move leaves new claims at risk of delays. The excerpts do not say who was behind the attacks, which states were affected, or how long the connections will remain cut. For people filing new unemployment claims, the disruption could mean longer waits for benefits.",
+          "key_figure": "12",
+          "key_figure_label": "states hit by cyberattacks",
+          "location": "United States",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Social Security cuts state access after cyberattacks",
+              "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+              "published": "2026-12-25T16:31:24+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Musk and Rep. Panetta clash over Starlink investigation request",
+          "summary": "Elon Musk criticized Rep. Jimmy Panetta, a California Democrat, on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX's admission that it throttled the Ukrainian military's Starlink access. Musk called Panetta a 'traitor to the United States.'",
+          "key_facts": [
+            "Panetta sent a letter calling for an investigation.",
+            "The letter concerns SpaceX's admission that it throttled Ukrainian military access to Starlink.",
+            "Musk responded publicly on Thursday."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "SpaceX's restriction of Starlink access for Ukraine's military warrants investigation.",
+              "held_by": "Rep. Jimmy Panetta (D-Calif.)"
+            },
+            {
+              "viewpoint": "Panetta's letter is objectionable, and he called the lawmaker a traitor.",
+              "held_by": "Elon Musk"
+            }
+          ],
+          "framing_note": "Only The Hill covered the exchange in the supplied articles, focusing on Musk's language. Musk's full reasoning is not given in the excerpt.",
+          "unknowns": [
+            "Whether any investigation will be opened.",
+            "Musk's complete argument beyond the excerpt."
+          ],
+          "why_it_matters": "The dispute bears on how privately run satellite networks are used in wartime and how Congress oversees them.",
+          "narration": "Elon Musk has attacked a US congressman over a letter about Starlink. Representative Jimmy Panetta, a California Democrat, asked for an investigation after SpaceX admitted it throttled the Ukrainian military's access to the service. Musk responded on Thursday by calling Panetta a traitor to the United States. Panetta wants scrutiny of the restriction. It is not yet known whether any investigation will begin. The dispute touches on how private satellite networks are used in war.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Ukraine",
+          "photo_query": "drone flying over field",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/696ac696182088.59400215-e1794671426619.jpeg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/696ac696182088.59400215-e1794671426619.jpeg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
+              "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+              "published": "2026-12-25T00:16:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "UNESCO warns a Mediterranean tsunami is almost inevitable",
+          "summary": "UNESCO has warned that a tsunami in the Mediterranean is almost inevitable within its projected timeframe, ScienceDaily reports. Recent research points to earthquake hazards beneath the region's waters, and some waves could reach shore in under 10 minutes.",
+          "key_facts": [
+            "UNESCO issued the warning.",
+            "Some waves could reach shore in less than 10 minutes.",
+            "European coastal communities are taking steps to prepare."
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered this in the supplied articles; the excerpt does not state the projected timeframe.",
+          "unknowns": [
+            "The exact timeframe UNESCO projects.",
+            "Which coastlines are most at risk."
+          ],
+          "why_it_matters": "Short warning times mean coastal communities rely on preparation and alert systems.",
+          "narration": "UNESCO has warned that a tsunami in the Mediterranean is almost inevitable within its projected timeframe. Recent research highlights earthquake hazards under the region's waters. Some waves could reach the shore in less than ten minutes, leaving little time to react. European coastal communities are taking steps to prepare. The excerpt does not give the exact timeframe. The short warning times make preparation and alert systems especially important.",
+          "key_figure": "10 min",
+          "key_figure_label": "fastest wave arrival",
+          "location": "Mediterranean",
+          "photo_query": "coastal town sea waves",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/mediterranean-tsunami.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/mediterranean-tsunami.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+              "published": "2026-12-24T17:40:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Analysis says AI-enabled hackers pose growing threat to everyday infrastructure",
+          "summary": "The New York Times published a piece arguing that the biggest threat from artificial intelligence may be to the infrastructure of daily life. It says it has never been easier for AI-enabled hackers to attack systems people take for granted.",
+          "key_facts": [
+            "The New York Times published the piece on December 24.",
+            "It focuses on AI-enabled attacks on daily infrastructure."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, and it is an analysis piece, so its claims reflect the author's view.",
+          "unknowns": [
+            "Which systems are most exposed.",
+            "How widespread AI-enabled attacks currently are."
+          ],
+          "why_it_matters": "If the concern is borne out, utilities, services and businesses may need to strengthen defenses against automated attacks.",
+          "narration": "A New York Times piece argues that the biggest threat from artificial intelligence may be to the infrastructure of daily life. It says it has never been easier for hackers using AI to attack the systems people take for granted. The article is analysis, so it reflects the author's view. The excerpt does not detail which systems are most exposed. The concern matters for utilities, services and businesses that may need stronger defenses.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "server room data center",
+          "images": [],
+          "image": null,
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+              "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+              "published": "2026-12-24T17:40:31+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831961231-e1798155656449.jpg?w=1280",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 461,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
