@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "edition_id": "2026-12-24-2226",
-  "edition_label": "Avondeditie",
+  "date": "2026-12-25",
+  "edition_id": "2026-12-25-1245",
+  "edition_label": "Middageditie",
   "region": "nl",
   "language": "nl",
   "channel": "nl-nl",
-  "generated_at": "2026-12-24T21:26:23+00:00",
+  "generated_at": "2026-12-25T11:45:10+00:00",
   "model": "claude-sonnet-5-5",
   "is_sample": false,
   "methodology": "Daily Brief leest RSS-feeds van media uit het hele politieke spectrum en uit meerdere landen. Een AI-model (Claude) groepeert artikelen over dezelfde gebeurtenis, gebruikt alleen feiten die de artikelen melden, schrijft betwiste beweringen toe aan wie ze doet en beschrijft hoe media het verhaal brachten. De politieke kleur van media is een benadering. Elk verhaal linkt naar de bronnen; lees die voor het volledige beeld. AI-samenvattingen kunnen fouten bevatten.",
@@ -14,58 +14,226 @@
       "id": "nl-news",
       "title": "Algemeen",
       "short_title": "Algemeen",
-      "overview": "Op kerstavond staan een recordopbrengst voor Serious Request en een terrorismeaanhouding in Ede centraal, naast een derde arrestatie in de Rotterdamse dubbele moordzaak. Rechters deden daarnaast uitspraken over dwangsommen in asielzaken en een vuurwerkshow in Leusden.",
-      "intro_narration": "Dit is het algemene nieuws van kerstavond: een recordbedrag voor Serious Request, een aanhouding in Ede, een derde verdachte in Rotterdam, twee rechterlijke uitspraken en illegaal vuurwerk.",
+      "overview": "Op eerste kerstdag domineren een brand bij ProRail die het treinverkeer rond Den Haag stillegt, een datalek bij verzekeraars en nieuws over een terreurverdachte in Ede. Ook besliste de rechter over de voorlopige hechtenis van de verdachte van de steekpartij in Dordrecht.",
+      "intro_narration": "Op eerste kerstdag: een brand bij ProRail legt treinen rond Den Haag stil, een datalek treft klanten van verzekeraars, een Syriër is aangehouden in Ede en de verdachte van Dordrecht blijft vast.",
       "stories": [
         {
           "id": "nl-news-1",
-          "headline": "Serious Request haalt record van 18,6 miljoen euro op voor Brandwonden Stichting",
-          "summary": "3FM Serious Request heeft in het Glazen Huis in Arnhem 18.647.121 euro opgehaald voor de Nederlandse Brandwonden Stichting. Het bedrag werd donderdag onthuld op de Markt. Daarmee is het record van vorig jaar met ruim 200.000 euro verbroken.",
+          "headline": "Brand bij ProRail-onderstation legt treinverkeer rond Den Haag stil",
+          "summary": "Op eerste kerstdag, rond negen uur 's ochtends, brak brand uit bij een onderstation of transformatorhuisje van ProRail in Den Haag. Door stroomuitval reden er rond Den Haag HS, Den Haag Centraal, Delft en Leiden Centraal geen treinen. De berichten over de duur van de verstoring lopen uiteen.",
           "key_facts": [
-            "Eindbedrag: 18.647.121 euro",
-            "De actie liep van 18 tot en met 24 december",
-            "In de laatste twee uur kwam volgens RTL Nieuws ruim 4,2 miljoen euro binnen",
-            "Het geld is bestemd voor de Brandwonden Stichting, volgens NRC voor een nieuw brandwondencentrum"
+            "De brand ontstond vrijdagochtend rond 9.00 uur in een transformatorhuisje op een afgesloten terrein.",
+            "Door stroomuitval rijden geen treinen rond Den Haag, Delft en Leiden.",
+            "De dienstregeling is aangepast."
           ],
           "perspectives": [],
-          "framing_note": "De berichtgeving is eensgezind. NU.nl en RTL Nieuws leggen de nadruk op de eindsprint, NRC op het doel en de bezoekers met brandwonden.",
-          "unknowns": [],
-          "why_it_matters": "Het opgehaalde geld gaat naar zorg en onderzoek voor mensen met brandwonden.",
-          "narration": "Nederland heeft opnieuw massaal gegeven aan Serious Request. In het Glazen Huis in Arnhem werd op kerstavond de eindstand onthuld: ruim achttien komma zes miljoen euro. Dat is ruim tweehonderdduizend euro meer dan vorig jaar. Volgens RTL Nieuws kwam in de laatste twee uur alleen al meer dan vier miljoen euro binnen. Het geld is bestemd voor de Nederlandse Brandwonden Stichting. Volgens NRC gaat het naar de bouw van een nieuw brandwondencentrum. Het is een nieuw record voor de actie van 3FM.",
-          "key_figure": "€18,6 mln",
-          "key_figure_label": "opgehaald bedrag",
-          "location": "Arnhem",
-          "photo_query": "charity radio studio glass house",
+          "framing_note": "De outlets berichten feitelijk en vergelijkbaar; de Telegraaf spreekt van 'horrorkerst' en RTL van 'een kleine brand met grote gevolgen'. De genoemde eindtijd van de storing verschilt per bron.",
+          "unknowns": [
+            "Hoe lang de verstoring precies duurt: genoemd worden 13.00, 16.00 en 17.15 uur.",
+            "De oorzaak van de brand."
+          ],
+          "why_it_matters": "Reizigers rond Den Haag en Leiden konden op een drukke reisdag niet of nauwelijks met de trein.",
+          "narration": "Op eerste kerstdag is bij ProRail in Den Haag brand uitgebroken. Het vuur ontstond rond negen uur in een transformatorhuisje op een afgesloten terrein. Door stroomuitval reden er geen treinen rond Den Haag, Delft en Leiden. De NS paste de dienstregeling aan. Over de duur van de storing lopen de berichten uiteen. Genoemd worden tijden tussen één uur en kwart over vijf in de middag. De oorzaak van de brand is nog niet bekend. Voor reizigers is dit extra vervelend, juist tijdens de kerstdagen.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Den Haag",
+          "photo_query": "train station platform empty",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1280x720.jpg",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645270",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/h17xw3tacuzr_wd1280/929/657/4130/2324/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.jpg",
+              "url": "https://images.nu.nl/m/655xnb4ahbj8_wd1280/0/856/8256/4644/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.jpg",
               "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/media/6420943/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.html",
+              "article_url": "https://www.nu.nl/binnenland/6420973/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.html",
               "kind": "news"
             },
             {
-              "url": "https://screenshots.rtl.nl/screenshot/l/2048x1152/ecd3b03d-c699-454a-bdca-f10a2a395843.jpg",
+              "url": "https://screenshots.rtl.nl/screenshot/l/2048x1152/3f9142ee-56de-40ce-9222-aa4837053016.jpg",
               "credit": "RTL Nieuws",
-              "article_url": "https://www.rtl.nl/nieuws/binnenland/video/ecd3b03d-c699-454a-bdca-f10a2a395843/groot-feest-arnhem-na-recordopbrengst",
+              "article_url": "https://www.rtl.nl/nieuws/binnenland/video/3f9142ee-56de-40ce-9222-aa4837053016/brand-bij-prorail-den-haag",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/bbadru-895.jpeg/alternates/BASE_SIXTEEN_NINE/895.jpeg",
+              "credit": "De Telegraaf",
+              "article_url": "https://www.telegraaf.nl/video/horrorkerst-voor-prorail-treinverkeer-rond-den-haag-plat-door-brand/166739020.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1280x720.jpg",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645270",
+            "url": "https://images.nu.nl/m/655xnb4ahbj8_wd1280/0/856/8256/4644/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.jpg",
+            "credit": "NU.nl",
+            "article_url": "https://www.nu.nl/binnenland/6420973/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.html",
             "kind": "news"
           },
           "coverage": {
-            "left": 2,
+            "left": 1,
             "center": 3,
             "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "Brand bij onderstation ProRail legt treinverkeer in regio Den Haag plat",
+              "url": "https://www.nu.nl/binnenland/6420973/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.html",
+              "published": "2026-12-25T09:13:09+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Brand bij ProRail Den Haag, treinverkeer ontregeld",
+              "url": "https://www.rtl.nl/nieuws/binnenland/video/3f9142ee-56de-40ce-9222-aa4837053016/brand-bij-prorail-den-haag",
+              "published": "2026-12-25T09:52:46+00:00"
+            },
+            {
+              "name": "RTL Nieuws",
+              "lean": "center",
+              "region": "NL",
+              "title": "Lange tijd geen treinverkeer rond Den Haag door brand: 'Heel vervelend, juist met kerst'",
+              "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672527/brand-bij-verkeersleidingspost-prorail-den-haag",
+              "published": "2026-12-25T09:22:29+00:00"
+            },
+            {
+              "name": "De Telegraaf",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Horrorkerst voor ProRail: treinverkeer rond Den Haag plat door brand",
+              "url": "https://www.telegraaf.nl/video/horrorkerst-voor-prorail-treinverkeer-rond-den-haag-plat-door-brand/166739020.html",
+              "published": "2026-12-25T09:34:00+00:00"
+            },
+            {
+              "name": "NRC",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Treinverkeer Den Haag en Leiden ontregeld door brand in elektrische installatie bij ProRail",
+              "url": "https://www.nrc.nl/nieuws/2026/12/25/treinverkeer-den-haag-en-leiden-ontregeld-door-brand-bij-onderstation-prorail-a4944619",
+              "published": "2026-12-25T10:14:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-2",
+          "headline": "Datalek bij betaalverwerker treft klanten van meerdere verzekeraars",
+          "summary": "Een datalek vlak voor kerst treft honderdduizenden klanten van verzekeraars, aldus AD. Genoemd worden onder meer Zilveren Kruis, Menzis, De Friesland, Centraal Beheer, FBTO en Dela. Het Parool meldt dat het lek bij een betaalverwerker zit en spreekt van duizenden klanten.",
+          "key_facts": [
+            "Meerdere verzekeraars zijn getroffen, onder meer Menzis, Achmea-merken en Dela.",
+            "Volgens het Parool ligt de oorzaak bij een betaalverwerker.",
+            "Het AD spreekt van honderdduizenden klanten, het Parool van duizenden."
+          ],
+          "perspectives": [],
+          "framing_note": "Het AD benadrukt de omvang en het doorgaande karakter van het incident; het Parool legt de nadruk op de betaalverwerker. De aantallen verschillen.",
+          "unknowns": [
+            "Het exacte aantal getroffen klanten.",
+            "Welke gegevens zijn buitgemaakt."
+          ],
+          "why_it_matters": "Getroffen klanten kunnen risico lopen op misbruik van hun gegevens.",
+          "narration": "Een datalek treft klanten van meerdere verzekeraars. Het gaat onder meer om Zilveren Kruis, Menzis, De Friesland, Centraal Beheer, FBTO en Dela. Volgens het Parool zit het lek bij een betaalverwerker. Het AD spreekt van honderdduizenden getroffen klanten, het Parool van duizenden. Hoeveel mensen precies zijn geraakt en welke gegevens zijn buitgemaakt, is uit de berichten niet op te maken. Voor getroffen klanten kan het risico op misbruik van hun gegevens toenemen.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Nederland",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://images.ad.nl/NzJkZGI1ZWZkZTc2Nzg0MDBkYWUvZGlvLzI4MDc4NjExMi9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/binnenland/het-gaat-maar-door-veel-nederlanders-de-dupe-na-cyberincident-zilveren-kruis-menzis-centraal-beheer-en-dela~afa46731/",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.parool.nl/281564785/feature-crop/1200/630/afbeelding",
+              "credit": "Het Parool",
+              "article_url": "https://www.parool.nl/nederland/groot-datalek-bij-betaalverwerker-treft-duizenden-klanten-van-menzis-achmea-en-dela~bfa46731/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.ad.nl/NzJkZGI1ZWZkZTc2Nzg0MDBkYWUvZGlvLzI4MDc4NjExMi9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA",
+            "credit": "AD Binnenland",
+            "article_url": "https://www.ad.nl/binnenland/het-gaat-maar-door-veel-nederlanders-de-dupe-na-cyberincident-zilveren-kruis-menzis-centraal-beheer-en-dela~afa46731/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Het gáát maar door: veel Nederlanders de dupe na cyberincident Zilveren Kruis, Menzis, Centraal Beheer én Dela",
+              "url": "https://www.ad.nl/binnenland/het-gaat-maar-door-veel-nederlanders-de-dupe-na-cyberincident-zilveren-kruis-menzis-centraal-beheer-en-dela~afa46731/",
+              "published": "2026-12-25T10:48:00+00:00"
+            },
+            {
+              "name": "Het Parool",
+              "lean": "left",
+              "region": "NL",
+              "title": "Groot datalek bij betaalverwerker treft duizenden klanten van Menzis, Achmea en Dela",
+              "url": "https://www.parool.nl/nederland/groot-datalek-bij-betaalverwerker-treft-duizenden-klanten-van-menzis-achmea-en-dela~bfa46731/",
+              "published": "2026-12-25T11:40:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-3",
+          "headline": "Verdachte steekpartij mbo Dordrecht blijft toch twee weken vast",
+          "summary": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft in voorarrest. De raadkamer van de rechtbank in Rotterdam besloot dat in ieder geval voor twee weken. Vorige week had de rechter-commissaris hem vrijgelaten, maar het Openbaar Ministerie ging in beroep.",
+          "key_facts": [
+            "De verdachte is een 17-jarige jongen uit Papendrecht.",
+            "De raadkamer vindt de verdenking ernstig genoeg.",
+            "De hechtenis duurt in ieder geval twee weken."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Het OM wilde de verdachte vast laten houden en ging daarom in beroep.",
+              "held_by": "Openbaar Ministerie"
+            }
+          ],
+          "framing_note": "NOS, NU.nl en RTL berichten vrijwel gelijk; RTL benadrukt het protest van het OM.",
+          "unknowns": [
+            "De precieze rol van de verdachte wordt nog onderzocht."
+          ],
+          "why_it_matters": "De uitspraak bepaalt of de verdachte tijdens het onderzoek vast blijft zitten.",
+          "narration": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft toch vastzitten. De raadkamer van de rechtbank in Rotterdam besloot dat in ieder geval voor twee weken. De jongen uit Papendrecht was vorige week door de rechter-commissaris vrijgelaten. Het Openbaar Ministerie ging in beroep. De raadkamer vindt de verdenking ernstig genoeg. Zijn precieze rol wordt nog onderzocht.",
+          "key_figure": "2 weken",
+          "key_figure_label": "verlengde voorlopige hechtenis",
+          "location": "Dordrecht",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/8/B/j/9/C/c/wqJcdSmxkc6B1JNovuaAkbDn3t3HFYnGxCwDFe5/0x607x3664x2061-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2645306",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/1rcxa0xawqi0_wd1280/0/630/5991/3370/rechter-laat-verdachte-17-weer-vastzetten-na-steekpartij-op-school-dordrecht.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/misdaad/6420969/rechter-laat-verdachte-17-weer-vastzetten-na-steekpartij-op-school-dordrecht.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/25/ANP%20STEEKPARTIJ%20DORECHT%20AANHOUDING.jpeg?itok=4Fc2irNW&width=2048&height=1152&impolicy=semi_dynamic",
+              "credit": "RTL Nieuws",
+              "article_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672526/steekpartij-dordrecht-verdachte-papendrecht-vastzitten-om",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/8/B/j/9/C/c/wqJcdSmxkc6B1JNovuaAkbDn3t3HFYnGxCwDFe5/0x607x3664x2061-1280x720.jpg",
+            "credit": "NOS Binnenland",
+            "article_url": "https://nos.nl/l/2645306",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
           },
           "blindspot": null,
           "sources": [
@@ -73,73 +241,47 @@
               "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "3FM Serious Request breekt opnieuw record: 18,6 miljoen voor Brandwonden Stichting",
-              "url": "https://nos.nl/l/2645270",
-              "published": "2026-12-24T18:33:52+00:00"
+              "title": "Verdachte van dodelijke steekpartij op mbo in Dordrecht toch langer vast",
+              "url": "https://nos.nl/l/2645306",
+              "published": "2026-12-25T09:29:44+00:00"
             },
             {
               "name": "NU.nl",
               "lean": "center",
               "region": "NL",
-              "title": "Serious Request haalt recordbedrag op na enorme eindsprint op Kerstavond",
-              "url": "https://www.nu.nl/media/6420943/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.html",
-              "published": "2026-12-24T18:34:30+00:00"
+              "title": "Rechter laat verdachte (17) weer vastzetten na steekpartij op school Dordrecht",
+              "url": "https://www.nu.nl/misdaad/6420969/rechter-laat-verdachte-17-weer-vastzetten-na-steekpartij-op-school-dordrecht.html",
+              "published": "2026-12-25T08:54:24+00:00"
             },
             {
               "name": "RTL Nieuws",
               "lean": "center",
               "region": "NL",
-              "title": "Groot feest in Arnhem na recordopbrengst Serious Request",
-              "url": "https://www.rtl.nl/nieuws/binnenland/video/ecd3b03d-c699-454a-bdca-f10a2a395843/groot-feest-arnhem-na-recordopbrengst",
-              "published": "2026-12-24T20:24:11+00:00"
-            },
-            {
-              "name": "De Telegraaf",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Serious Request 2026 haalt recordbedrag van 18,6 miljoen op: ‘Holy moly!’",
-              "url": "https://www.telegraaf.nl/video/serious-request-2026-haalt-recordbedrag-van-186-miljoen-op-holy-moly/166735597.html",
-              "published": "2026-12-24T19:15:00+00:00"
-            },
-            {
-              "name": "NRC",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Serious Request haalt recordbedrag van 18,6 miljoen euro op voor kinderen met brandwonden",
-              "url": "https://www.nrc.nl/nieuws/2026/12/24/serious-request-haalt-recordbedrag-van-186-miljoen-euro-op-voor-kinderen-met-brandwonden-a4944589",
-              "published": "2026-12-24T19:19:47+00:00"
-            },
-            {
-              "name": "Het Parool",
-              "lean": "left",
-              "region": "NL",
-              "title": "Serious Request haalt recordbedrag van 18,6 miljoen euro op voor Brandwonden Stichting",
-              "url": "https://www.parool.nl/nederland/serious-request-haalt-recordbedrag-van-18-6-miljoen-euro-op-voor-brandwonden-stichting~b54365e3/",
-              "published": "2026-12-24T19:31:00+00:00"
+              "title": "Verdachte van dodelijke steekpartij mbo Dordrecht blijft toch vastzitten na protest OM",
+              "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672526/steekpartij-dordrecht-verdachte-papendrecht-vastzitten-om",
+              "published": "2026-12-25T09:44:17+00:00"
             }
           ]
         },
         {
-          "id": "nl-news-2",
-          "headline": "21-jarige Syriër in Ede aangehouden in terrorismeonderzoek",
-          "summary": "De politie heeft maandag in Ede een 21-jarige man uit Syrië aangehouden in een terrorismeonderzoek, meldt het Openbaar Ministerie. Hij verbleef in een COA-opvanglocatie. Volgens informatie van de AIVD had hij mogelijk plannen voor een aanslag.",
+          "id": "nl-news-4",
+          "headline": "Syriër van 21 aangehouden in Ede na mogelijke aanslagplannen",
+          "summary": "De politie hield maandag in Ede een 21-jarige Syriër aan in een terrorismeonderzoek, meldt het OM. Hij verbleef in een COA-opvanglocatie. Volgens informatie van de AIVD had hij mogelijk plannen voor een aanslag.",
           "key_facts": [
-            "De aanhouding vond maandag plaats op de openbare weg in Ede",
-            "De man is 21 jaar en komt uit Syrië",
-            "Hij verbleef in een opvanglocatie van het COA",
-            "Volgens AD werd geen concreet doelwit, moment of land genoemd",
-            "De man zit in beperkingen"
+            "De man werd maandag aangehouden.",
+            "Hij verbleef in een opvanglocatie van het COA.",
+            "De AIVD leverde de informatie."
           ],
           "perspectives": [],
-          "framing_note": "NOS en AD baseren zich op het OM en de AIVD. NOS meldt dat volgens de dienst nog geen sprake was van een concreet plan, AD spreekt van het voorbereiden van een aanslag.",
+          "framing_note": "NOS en AD berichten vergelijkbaar; het AD meldt dat geen concreet doelwit, moment of land is genoemd.",
           "unknowns": [
-            "Of er een concreet doelwit of plan was",
-            "Welke verdenking precies wordt onderzocht"
+            "Het doelwit en het tijdstip van een mogelijke aanslag.",
+            "Hoe concreet de plannen waren."
           ],
-          "why_it_matters": "De zaak raakt aan de veiligheid rond de feestdagen en aan het toezicht op opvanglocaties.",
-          "narration": "In Ede is maandag een 21-jarige man uit Syrië aangehouden in een onderzoek naar terrorisme. Dat meldt het Openbaar Ministerie. De man verbleef in een opvanglocatie van het COA. Volgens informatie van de AIVD had hij mogelijk plannen voor een aanslag. Volgens de dienst was daar nog geen concreet plan. Een doelwit, moment of land is niet genoemd. De man zit in beperkingen. Het onderzoek loopt nog.",
+          "why_it_matters": "Het geval laat zien dat inlichtingendiensten en justitie ingrijpen bij vermoedelijke aanslagplannen.",
+          "narration": "In Ede is maandag een 21-jarige man uit Syrië aangehouden in een onderzoek naar terrorisme. Dat meldt het Openbaar Ministerie. Hij verbleef in een opvanglocatie van het COA. Volgens informatie van de AIVD had hij mogelijk plannen voor een aanslag. Een concreet doelwit, moment of land is niet genoemd. Het onderzoek loopt nog.",
           "key_figure": "21",
-          "key_figure_label": "leeftijd van verdachte",
+          "key_figure_label": "leeftijd verdachte",
           "location": "Ede",
           "photo_query": "police car lights at night",
           "images": [
@@ -147,12 +289,6 @@
               "url": "https://images.cdn.nos.nl/3/7/5/R/E/f/XnPvEumm4tvtJWhySFK936GcEqri6B9MTN5xMKt/0x0x1920x1080-1280x720.jpg",
               "credit": "NOS Binnenland",
               "article_url": "https://nos.nl/l/2645260",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/8ppxcj1a1n01_wd1280/0/105/6039/3397/politie-nederland.jpg",
-              "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/binnenland/6420945/man-uit-syrie-in-ede-aangehouden-vanwege-mogelijke-voorbereiding-van-aanslag.html",
               "kind": "news"
             },
             {
@@ -170,7 +306,7 @@
           },
           "coverage": {
             "left": 0,
-            "center": 3,
+            "center": 2,
             "right": 0
           },
           "blindspot": null,
@@ -184,14 +320,6 @@
               "published": "2026-12-24T16:24:40+00:00"
             },
             {
-              "name": "NU.nl",
-              "lean": "center",
-              "region": "NL",
-              "title": "Man uit Syrië in Ede aangehouden vanwege mogelijke voorbereiding van aanslag",
-              "url": "https://www.nu.nl/binnenland/6420945/man-uit-syrie-in-ede-aangehouden-vanwege-mogelijke-voorbereiding-van-aanslag.html",
-              "published": "2026-12-24T17:42:30+00:00"
-            },
-            {
               "name": "AD Binnenland",
               "lean": "center",
               "region": "NL",
@@ -202,231 +330,59 @@
           ]
         },
         {
-          "id": "nl-news-3",
-          "headline": "Derde verdachte aangehouden in België na dood van twee mensen in Rotterdamse woning",
-          "summary": "De politie heeft donderdag in het Belgische Turnhout een derde verdachte aangehouden in de zaak rond twee doden in een Rotterdamse woning. Het gaat om een 29-jarige man zonder vaste woon- of verblijfplaats. De twee lichamen werden maandag gevonden.",
+          "id": "nl-news-5",
+          "headline": "Serious Request haalt recordbedrag op voor brandwondenzorg",
+          "summary": "De actie 3FM Serious Request heeft 18.647.121 euro opgehaald voor de Nederlandse Brandwonden Stichting. Daarmee is het record van vorig jaar verbroken. De eindstand werd onthuld op de Markt in Arnhem na een week radio van 18 tot en met 24 december.",
           "key_facts": [
-            "De aanhouding vond donderdag plaats in Turnhout",
-            "De verdachte is 29 jaar en heeft geen vaste woonplaats",
-            "De slachtoffers zijn volgens AD Tutku (28) en Yassin (29)",
-            "Zijn rol wordt nog onderzocht"
+            "Eindbedrag: 18.647.121 euro.",
+            "Het record van vorig jaar is gebroken.",
+            "De actie liep van 18 tot en met 24 december."
           ],
           "perspectives": [],
-          "framing_note": "De berichtgeving is consistent. AD noemt de slachtoffers bij naam en spreekt van een dubbele moord, NOS en NU.nl spreken van betrokkenheid bij de dood.",
-          "unknowns": [
-            "De precieze rol van de derde verdachte",
-            "Het motief"
-          ],
-          "why_it_matters": "De zaak laat zien dat Nederlandse en Belgische opsporing samenwerken bij grensoverschrijdende misdrijven.",
-          "narration": "In de zaak rond twee doden in een Rotterdams huis is een derde verdachte aangehouden. Het gaat om een 29-jarige man zonder vaste woonplaats. Hij werd donderdag in de Belgische stad Turnhout opgepakt. De lichamen van een man en een vrouw werden maandag gevonden. AD noemt de slachtoffers Tutku en Yassin. Wat de rol van de verdachte precies was, wordt nog onderzocht. Eerder waren al twee mensen aangehouden.",
-          "key_figure": "3",
-          "key_figure_label": "aangehouden verdachten",
-          "location": "Rotterdam",
-          "photo_query": "police car lights at night",
+          "framing_note": "Alleen NOS meldt dit in de aangeleverde berichten.",
+          "unknowns": [],
+          "why_it_matters": "Het geld gaat naar de Nederlandse Brandwonden Stichting.",
+          "narration": "Nederland heeft opnieuw massaal gegeven aan Serious Request. De eindstand, onthuld op de Markt in Arnhem, is meer dan achttien komma zes miljoen euro. Het precieze bedrag is 18.647.121 euro. Daarmee is het record van vorig jaar gebroken. De drie dj's van 3FM maakten van 18 tot en met 24 december non-stop radio. Het geld is bestemd voor de Nederlandse Brandwonden Stichting.",
+          "key_figure": "€18,6 mln",
+          "key_figure_label": "opgehaald voor brandwonden",
+          "location": "Arnhem",
+          "photo_query": "charity radio studio microphone",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/8/B/B/R/P/a/ZARuuQuqrys1EmPe5RsMW7KFWSBj2XJecfa1Lp1/0x0x1024x576-1024x576.webp",
+              "url": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1280x720.jpg",
               "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645250",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/96dxijna8l2f_wd1280/0/848/8087/4549/derde-verdachte-in-zaak-rond-gevonden-lichamen-rotterdam-opgepakt-in-belgie.jpg",
-              "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/binnenland/6420935/derde-verdachte-in-zaak-rond-gevonden-lichamen-rotterdam-opgepakt-in-belgie.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/OTk3MTA3YWNiYmFiMjYzMTNhYzYvZGlvLzI4MTYwMzMxMS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/politie-in-de-gijsinglaan-in-rotterdam",
-              "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/derde-verdachte-29-aangehouden-voor-dubbele-moord-op-tutku-en-yassin-in-rotterdam~a4a0359e/",
+              "article_url": "https://nos.nl/l/2645270",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/8/B/B/R/P/a/ZARuuQuqrys1EmPe5RsMW7KFWSBj2XJecfa1Lp1/0x0x1024x576-1024x576.webp",
+            "url": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1280x720.jpg",
             "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645250",
+            "article_url": "https://nos.nl/l/2645270",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 3,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Derde aanhouding na vondst dode man en vrouw in Rotterdamse woning",
-              "url": "https://nos.nl/l/2645250",
-              "published": "2026-12-24T15:33:32+00:00"
-            },
-            {
-              "name": "NU.nl",
-              "lean": "center",
-              "region": "NL",
-              "title": "Derde verdachte in zaak rond gevonden lichamen Rotterdam opgepakt in België",
-              "url": "https://www.nu.nl/binnenland/6420935/derde-verdachte-in-zaak-rond-gevonden-lichamen-rotterdam-opgepakt-in-belgie.html",
-              "published": "2026-12-24T15:26:04+00:00"
-            },
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Derde verdachte (29) aangehouden voor dubbele moord op Tutku en Yassin in Rotterdam",
-              "url": "https://www.ad.nl/binnenland/derde-verdachte-29-aangehouden-voor-dubbele-moord-op-tutku-en-yassin-in-rotterdam~a4a0359e/",
-              "published": "2026-12-24T14:39:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-4",
-          "headline": "Rechtbank Haarlem: afschaffen dwangsommen tegen IND is toegestaan, anders dan Amsterdam",
-          "summary": "De rechtbank in Haarlem heeft geoordeeld dat de IND twee asielzoekers geen dwangsom hoeft te betalen voor te late beslissingen op hun aanvraag. Drie weken eerder oordeelde de rechtbank in Amsterdam dat afschaffing van de dwangsommen asielzoekers een effectief middel ontnam.",
-          "key_facts": [
-            "De uitspraak is van de rechtbank in Haarlem",
-            "Het gaat om twee asielzoekers",
-            "De Amsterdamse rechtbank oordeelde drie weken geleden anders",
-            "Volgens NRC strijdt afschaffing volgens de Amsterdamse rechter met Europees recht"
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Rechters kunnen de IND ook zonder dwangsom dwingen tot tijdige beslissingen, dus afschaffing is geoorloofd.",
-              "held_by": "Rechtbank Haarlem"
-            },
-            {
-              "viewpoint": "Zonder dwangsommen hebben asielzoekers geen effectief middel meer tegen een te trage overheid.",
-              "held_by": "Rechtbank Amsterdam"
-            }
-          ],
-          "framing_note": "NOS en NRC melden beide de tegenstrijdige uitspraken. NRC benadrukt het Europeesrechtelijke argument uit Amsterdam.",
-          "unknowns": [
-            "Of hoger beroep volgt",
-            "Welke lijn andere rechtbanken kiezen"
-          ],
-          "why_it_matters": "De uiteenlopende uitspraken scheppen onzekerheid over de rechten van asielzoekers bij trage procedures.",
-          "narration": "Rechters oordelen verschillend over het afschaffen van dwangsommen in asielzaken. De rechtbank in Haarlem zegt dat de IND twee asielzoekers geen dwangsom hoeft te betalen, ook al was de dienst te laat. Volgens die rechter kan de IND ook zonder dwangsom worden aangespoord tot een snelle beslissing. Drie weken geleden oordeelde de rechtbank in Amsterdam juist dat asielzoekers zonder dwangsom geen effectief middel meer hebben tegen de overheid. NRC meldt dat dit volgens Amsterdam strijdig is met Europees recht.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Haarlem",
-          "photo_query": "courthouse exterior steps",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/4/7/i/g/G/3/1SAxCzusaK2jHDdmHBg2awNu66zDUMN1Wnrbk44/291x802x2832x1593-1280x720.jpg",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645237",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nrc.nl/4kOHgFZDV4bmuoGIJ-VlfWk05t0=/1200x627/smart/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24122733/241226BUI_2040230074_ind.jpg",
-              "credit": "NRC",
-              "article_url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-gaat-tegen-eerdere-uitspraak-in-afschaffen-dwangsom-tegen-ind-is-toch-geoorloofd-a4944599",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/4/7/i/g/G/3/1SAxCzusaK2jHDdmHBg2awNu66zDUMN1Wnrbk44/291x802x2832x1593-1280x720.jpg",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645237",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
             "center": 1,
             "right": 0
           },
-          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
               "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Dwangsommen afschaffen in asielzaken mag toch van de rechter",
-              "url": "https://nos.nl/l/2645237",
-              "published": "2026-12-24T12:43:30+00:00"
-            },
-            {
-              "name": "NRC",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Rechter gaat tegen eerdere uitspraak in: afschaffen dwangsom tegen IND is toch geoorloofd",
-              "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-gaat-tegen-eerdere-uitspraak-in-afschaffen-dwangsom-tegen-ind-is-toch-geoorloofd-a4944599",
-              "published": "2026-12-24T14:06:06+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-5",
-          "headline": "Raad van State: vuurwerkshow bij privéfeest in Leusden mag niet doorgaan",
-          "summary": "De Raad van State heeft bepaald dat een professionele vuurwerkshow bij een privéfeest in Leusden tijdens de jaarwisseling niet door mag gaan. Volgens de Raad heeft de provincie Utrecht, die toestemming gaf, niet alle belangen voldoende in beeld gebracht. Omwonenden hadden de zaak aangespannen.",
-          "key_facts": [
-            "Uitspraak van de Raad van State",
-            "De provincie Utrecht had toestemming gegeven",
-            "Omwonenden spanden de zaak aan",
-            "Volgens NRC wilde de burgemeester geen vuurwerk tijdens Oud en Nieuw"
-          ],
-          "perspectives": [],
-          "framing_note": "NOS meldt de uitspraak kort, NRC voegt de eerdere overlast van een show op dezelfde plek en het standpunt van de burgemeester toe.",
-          "unknowns": [],
-          "why_it_matters": "De uitspraak laat zien dat ook vergunde vuurwerkshows op privéterrein juridisch kunnen sneuvelen.",
-          "narration": "Een vuurwerkshow in Leusden bij een privéfeest tijdens de jaarwisseling gaat niet door. De Raad van State oordeelde donderdag dat de provincie Utrecht, die toestemming gaf, niet alle belangen voldoende had afgewogen. Omwonenden hadden de zaak aangespannen. Volgens NRC wilde de burgemeester van Leusden geen vuurwerk tijdens Oud en Nieuw. Een eerdere show van hetzelfde bedrijf op dezelfde plek leidde tot overlast bij dieren en bewoners.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Leusden",
-          "photo_query": "fireworks over night sky",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/8/6/M/x/5/Z/rF89AhztvHfZVy6MngnKkMj5RqGCSAtLx6VKwKB/7x3x1088x612-1088x612.webp",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645245",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nrc.nl/kn9zVB9Ou31zEMLfOkDnq6YlTHQ=/1200x627/smart/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24132739/241226VER_2040225592_Leusden.jpg",
-              "credit": "NRC",
-              "article_url": "https://www.nrc.nl/nieuws/2026/12/24/raad-van-state-hakt-knoop-door-over-vuurwerkshow-in-leusden-iedereen-moet-nog-een-beetje-wennen-aan-dat-vuurwerkverbod-a4944583",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/8/6/M/x/5/Z/rF89AhztvHfZVy6MngnKkMj5RqGCSAtLx6VKwKB/7x3x1088x612-1088x612.webp",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645245",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
-          },
-          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Vuurwerkshow Leusden mag niet doorgaan uit vrees voor te veel bezoekers",
-              "url": "https://nos.nl/l/2645245",
-              "published": "2026-12-24T15:09:30+00:00"
-            },
-            {
-              "name": "NRC",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Raad van State hakt knoop door over vuurwerkshow in Leusden. ‘Iedereen moet nog een beetje wennen aan dat vuurwerkverbod’",
-              "url": "https://www.nrc.nl/nieuws/2026/12/24/raad-van-state-hakt-knoop-door-over-vuurwerkshow-in-leusden-iedereen-moet-nog-een-beetje-wennen-aan-dat-vuurwerkverbod-a4944583",
-              "published": "2026-12-24T14:31:57+00:00"
+              "title": "3FM Serious Request breekt opnieuw record: 18,6 miljoen voor Brandwonden Stichting",
+              "url": "https://nos.nl/l/2645270",
+              "published": "2026-12-24T18:33:52+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1280x720.jpg",
-        "credit": "NOS Binnenland",
-        "article_url": "https://nos.nl/l/2645270",
+        "url": "https://images.nu.nl/m/655xnb4ahbj8_wd1280/0/856/8256/4644/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.jpg",
+        "credit": "NU.nl",
+        "article_url": "https://www.nu.nl/binnenland/6420973/brand-bij-onderstation-prorail-legt-treinverkeer-in-regio-den-haag-plat.html",
         "kind": "news"
       }
     },
@@ -434,103 +390,67 @@
       "id": "nl-politics",
       "title": "Politiek",
       "short_title": "Politiek",
-      "overview": "Er zijn weinig nieuwe politieke ontwikkelingen sinds de vorige editie; het belangrijkste nieuws is de eerste uitvoering van de rechterlijke uitspraak over de zesjarige Ghaith uit Gaza. Daarnaast blijven het oplopende overheidstekort en de terugblikken op het politieke jaar onderwerp van berichtgeving.",
-      "intro_narration": "Het politieke nieuws van vandaag: de eerste stappen om de zesjarige Ghaith uit Gaza naar Nederland te halen, na de uitspraak van het hof.",
+      "overview": "Er zijn slechts drie artikelen aangeleverd, waarvan twee terugblikken of interviews zonder nieuwsfeiten. Het enige concrete cijfer is een oplopend overheidstekort over de eerste drie kwartalen.",
+      "intro_narration": "Een korte politieke terugblik op kerstavond: het oplopende overheidstekort van vijftien miljard euro staat centraal, daarnaast een jaarlijkse voorspellingenrubriek en een interview met minister Letschert.",
       "stories": [
         {
           "id": "nl-politics-1",
-          "headline": "Eerste stappen gezet om Ghaith uit Gaza naar Nederland te halen na uitspraak hof",
-          "summary": "Na de spoeduitspraak van het gerechtshof in Den Haag zijn de eerste stappen gezet om de zesjarige Ghaith uit Gaza naar Nederland te helpen komen. Het ministerie van Buitenlandse Zaken zegt dat bij ambassades in de regio is begonnen met de voorbereidingen. De moeder van de jongen zegt aan de NOS erg blij te zijn met de uitspraak.",
+          "headline": "Overheidstekort loopt op tot 15 miljard euro in eerste drie kwartalen",
+          "summary": "Het overheidstekort is in de eerste drie kwartalen opgelopen tot 15 miljard euro, meldt Trouw Politiek. Het bericht in de aangeleverde tekst bevat geen verdere toelichting, zoals de oorzaken of een vergelijking met eerdere jaren.",
           "key_facts": [
-            "Het hof verplichtte woensdag de Nederlandse staat Ghaith te helpen naar Nederland te komen.",
-            "De jongen heeft volgens NU.nl een levensbedreigende hartafwijking en moet zo snel mogelijk worden geopereerd.",
-            "Buitenlandse Zaken meldt dat de eerste stappen zijn gezet bij ambassades in de regio.",
-            "Vorige week kreeg een voorstel om de jongen naar Nederland te halen volgens NOS niet de benodigde steun."
+            "Het tekort bedraagt 15 miljard euro.",
+            "Het gaat om de eerste drie kwartalen van het jaar.",
+            "Het bericht verscheen op 24 december 2026 bij Trouw Politiek."
           ],
           "perspectives": [],
-          "framing_note": "NOS en Trouw leggen de nadruk op de uitvoering door het ministerie; NU.nl belicht de medische urgentie en de reactie van de moeder. De berichtgeving is op hoofdlijnen consistent.",
+          "framing_note": "Alleen Trouw Politiek (licht links) is in de aangeleverde artikelen te vinden met dit bericht; andere media zijn niet meegenomen, dus een vergelijking is niet mogelijk.",
           "unknowns": [
-            "Wanneer Ghaith daadwerkelijk kan reizen en geopereerd kan worden.",
-            "Hoe de evacuatie praktisch wordt geregeld."
+            "Wat de oorzaken van het oplopende tekort zijn.",
+            "Hoe het tekort zich verhoudt tot de raming of tot vorige jaren.",
+            "Hoe het kabinet en de Tweede Kamer reageren."
           ],
-          "why_it_matters": "De uitvoering van de uitspraak bepaalt of een kind met een levensbedreigende hartafwijking op tijd medische hulp kan krijgen.",
-          "narration": "Na de uitspraak van het gerechtshof in Den Haag zijn de eerste stappen gezet om de zesjarige Ghaith uit Gaza naar Nederland te halen. Het hof verplichtte de Nederlandse staat om te helpen. Het ministerie van Buitenlandse Zaken zegt dat bij ambassades in de regio is begonnen met de voorbereiding. De jongen heeft een levensbedreigende hartafwijking en moet snel worden geopereerd. Zijn moeder is erg blij met de uitspraak. Het is nog onduidelijk wanneer hij kan reizen.",
-          "key_figure": "6 jaar",
-          "key_figure_label": "leeftijd van Ghaith",
-          "location": "Gaza",
-          "photo_query": "hospital corridor medical staff",
+          "why_it_matters": "De omvang van het overheidstekort kan van invloed zijn op de ruimte voor beleid en op begrotingsafspraken, al is dat uit de beschikbare tekst niet af te leiden.",
+          "narration": "Het overheidstekort is in de eerste drie kwartalen opgelopen tot vijftien miljard euro. Dat meldt Trouw. Het gaat om het totaal over de eerste negen maanden van het jaar. Uit het beschikbare bericht blijkt niet wat de oorzaak is, en ook niet hoe het cijfer zich verhoudt tot eerdere jaren. Ook een reactie van het kabinet of de Tweede Kamer ontbreekt in de aangeleverde tekst. Het tekort is van belang omdat het de ruimte voor overheidsbeleid kan beïnvloeden.",
+          "key_figure": "15 miljard euro",
+          "key_figure_label": "tekort eerste drie kwartalen",
+          "location": "Nederland",
+          "photo_query": "Brussels government buildings",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/3/F/g/a/R/2/HBT7vi3sime3Df5MK1vNqd8QVhnyDzGnbxpADUa/0x0x1920x1080-1280x720.jpg",
-              "credit": "NOS Politiek",
-              "article_url": "https://nos.nl/l/2645154",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/0fuxtt4aoo52_wd1280/0/0/1024/576/moeder-ghaith-6-erg-blij-met-uitspraak-dat-kabinet-moet-helpen-bij-reis-uit-gaza.jpg",
-              "credit": "NU.nl Politiek",
-              "article_url": "https://www.nu.nl/politiek/6420853/moeder-ghaith-6-erg-blij-met-uitspraak-dat-kabinet-moet-helpen-bij-reis-uit-gaza.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://image.trouw.nl/281567451/feature-crop/1200/630/afbeelding",
+              "url": "https://image.trouw.nl/281460199/feature-crop/1200/630/eelco-heinen-in-donkerblauw-pak-en-stropdas-staand-voor-een",
               "credit": "Trouw Politiek",
-              "article_url": "https://www.trouw.nl/binnenland/den-haag-zet-eerste-stappen-voor-evacuatie-ghaith-6~bbb63269/",
+              "article_url": "https://www.trouw.nl/politiek/overheidstekort-loopt-op-tot-15-miljard-in-eerste-drie-kwartalen~b95e1e96/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/3/F/g/a/R/2/HBT7vi3sime3Df5MK1vNqd8QVhnyDzGnbxpADUa/0x0x1920x1080-1280x720.jpg",
-            "credit": "NOS Politiek",
-            "article_url": "https://nos.nl/l/2645154",
+            "url": "https://image.trouw.nl/281460199/feature-crop/1200/630/eelco-heinen-in-donkerblauw-pak-en-stropdas-staand-voor-een",
+            "credit": "Trouw Politiek",
+            "article_url": "https://www.trouw.nl/politiek/overheidstekort-loopt-op-tot-15-miljard-in-eerste-drie-kwartalen~b95e1e96/",
             "kind": "news"
           },
           "coverage": {
             "left": 1,
-            "center": 3,
+            "center": 0,
             "right": 0
           },
-          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
-            {
-              "name": "NOS Politiek",
-              "lean": "center",
-              "region": "NL",
-              "title": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
-              "url": "https://nos.nl/l/2645154",
-              "published": "2026-12-23T17:11:06+00:00"
-            },
-            {
-              "name": "NU.nl Politiek",
-              "lean": "center",
-              "region": "NL",
-              "title": "Moeder Ghaith (6) 'erg blij' met uitspraak dat kabinet moet helpen bij reis uit Gaza",
-              "url": "https://www.nu.nl/politiek/6420853/moeder-ghaith-6-erg-blij-met-uitspraak-dat-kabinet-moet-helpen-bij-reis-uit-gaza.html",
-              "published": "2026-12-23T20:36:07+00:00"
-            },
-            {
-              "name": "NU.nl Politiek",
-              "lean": "center",
-              "region": "NL",
-              "title": "Kabinet moet Ghaith (6) uit Gaza helpen naar Nederland te komen voor operatie",
-              "url": "https://www.nu.nl/politiek/6420837/kabinet-moet-ghaith-6-uit-gaza-helpen-naar-nederland-te-komen-voor-operatie.html",
-              "published": "2026-12-23T17:00:57+00:00"
-            },
             {
               "name": "Trouw Politiek",
               "lean": "lean_left",
               "region": "NL",
-              "title": "Den Haag zet eerste stappen voor de evacuatie van Ghaith (6) na uitspraak",
-              "url": "https://www.trouw.nl/binnenland/den-haag-zet-eerste-stappen-voor-evacuatie-ghaith-6~bbb63269/",
-              "published": "2026-12-23T19:14:00+00:00"
+              "title": "Overheidstekort loopt op tot 15 miljard in eerste drie kwartalen",
+              "url": "https://www.trouw.nl/politiek/overheidstekort-loopt-op-tot-15-miljard-in-eerste-drie-kwartalen~b95e1e96/",
+              "published": "2026-12-24T07:18:43+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/3/F/g/a/R/2/HBT7vi3sime3Df5MK1vNqd8QVhnyDzGnbxpADUa/0x0x1920x1080-1280x720.jpg",
-        "credit": "NOS Politiek",
-        "article_url": "https://nos.nl/l/2645154",
+        "url": "https://image.trouw.nl/281460199/feature-crop/1200/630/eelco-heinen-in-donkerblauw-pak-en-stropdas-staand-voor-een",
+        "credit": "Trouw Politiek",
+        "article_url": "https://www.trouw.nl/politiek/overheidstekort-loopt-op-tot-15-miljard-in-eerste-drie-kwartalen~b95e1e96/",
         "kind": "news"
       }
     },
@@ -538,77 +458,86 @@
       "id": "nl-sport",
       "title": "Sport",
       "short_title": "Sport",
-      "overview": "Op Kerstavond draaiden de Nederlandse sportnieuwsberichten vooral om het boksevenement van Jake Paul in Dubai, waar Alistair Overeem debuteerde met een winst, en om financiële en sportieve problemen bij clubs. Daarnaast verwierf Sparta zijn stadion terug en kreeg Norwich City met Jon Dahl Tomasson een nieuwe trainer.",
-      "intro_narration": "Het sportnieuws van kerstavond: Alistair Overeem wint zijn bokstdebuut in Dubai, Sparta is weer eigenaar van Het Kasteel, Corinthians-spelers staken, Norwich haalt Tomasson en LeBron James verkoopt een belang.",
+      "overview": "Op kerstavond verloor Jake Paul in Dubai door een knock-out van Cédric Doumbé, terwijl Alistair Overeem debuteerde als profbokser met een zege. Daarnaast ging het om de afgesloten Nike-kwestie rond LeBron James, de openhartoperatie van tennisser Den Ouden, de stadionovername van Sparta en de trainingsweigering bij Corinthians.",
+      "intro_narration": "Dit is het sportoverzicht. Jake Paul gaat knock-out in Dubai, Alistair Overeem wint zijn bokscarrière-debuut, en we kijken naar LeBron James en Nike, tennisser Den Ouden en Sparta.",
       "stories": [
         {
           "id": "nl-sport-1",
-          "headline": "Overeem wint bokstdebuut van Zimmerman op avond van Jake Paul in Dubai",
-          "summary": "Alistair Overeem (46) heeft op Kerstavond in Dubai zijn debuut als profbokser gewonnen. Hij versloeg landgenoot Errol Zimmerman via een technische knock-out. Het gevecht stond in het voorprogramma van het evenement waar Jake Paul tegen Cédric Doumbé in de ring stapte.",
+          "headline": "Jake Paul verliest door knock-out van Cédric Doumbé in Dubai",
+          "summary": "De Amerikaanse influencer Jake Paul is op kerstavond in Dubai in de zesde ronde knock-out gegaan tegen de Franse kickbokser Cédric Doumbé. Het was zijn eerste gevecht sinds de partij tegen Anthony Joshua ruim een jaar eerder, waarbij hij zijn kaak brak. Er stond geen titel op het spel. Na afloop daagde KSI hem uit en ontstond er onrust in de zaal.",
           "key_facts": [
-            "Overeem is 46 jaar en won via technische knock-out van Errol Zimmerman.",
-            "Het evenement vond plaats op 24 december in de Coca-Cola Arena in Dubai.",
-            "Jake Paul boksde dezelfde avond tegen de Fransman Cédric Doumbé.",
-            "Het was Paul's eerste gevecht sinds zijn kaakbreuk na het verlies van Anthony Joshua."
+            "Paul ging in de zesde ronde neer na een linkse hoek van Doumbé.",
+            "Het gevecht vond plaats op kerstavond in Dubai, op Pauls eigen evenement.",
+            "Er stond geen titel op het spel.",
+            "Paul werd daarna naar het ziekenhuis gebracht en plaatste een grappig filmpje op Instagram."
           ],
           "perspectives": [],
-          "framing_note": "NU.nl en AD melden het resultaat en benadrukken Overeems overwicht; De Telegraaf en AD besteden daarnaast veel aandacht aan Jake Paul, onder meer aan de twijfels van artsen en familie over zijn rentree.",
+          "framing_note": "NOS en NU.nl berichten feitelijk over het gevecht en de uitdaging van KSI. De Telegraaf en AD benadrukken de pijnlijke nederlaag, de reactie van buitenlandse media en de vraag of Paul stopt, en leggen vaker de link met zijn verloofde Jutta Leerdam.",
           "unknowns": [
-            "De uitslag van het hoofdgevecht tussen Jake Paul en Doumbé is in de aangeleverde artikelen niet vermeld."
+            "Of Paul echt stopt met showgevechten, is niet bevestigd.",
+            "Of er een gevecht met KSI komt, is niet bekend."
           ],
-          "why_it_matters": "Het debuut laat zien dat oud-vechters en influencers grote boksevenementen blijven vullen, al blijven de gevolgen voor de sport zelf beperkt.",
-          "narration": "Alistair Overeem heeft op Kerstavond in Dubai zijn bokstdebuut gewonnen. De zesenveertigjarige Nederlander versloeg landgenoot Errol Zimmerman via een technische knock-out. Het gevecht stond in het voorprogramma van het evenement van Jake Paul. Die boksde later op de avond tegen de Fransman Cédric Doumbé. Het was zijn eerste gevecht sinds een kaakbreuk na het verlies van Anthony Joshua. Volgens de Telegraaf hadden artsen en familie hem afgeraden om terug te keren. Overeem zei eerder dat hij voor zijn vijftigste klaar wil zijn met zijn tweede carrière.",
-          "key_figure": "46",
-          "key_figure_label": "leeftijd bokstdebutant Overeem",
+          "why_it_matters": "De uitslag bepaalt mogelijk of Paul doorgaat met zijn omstreden gevechten tegen oud-topsporters en wat dat betekent voor de organisatoren en kijkers van dergelijke evenementen.",
+          "narration": "Jake Paul is op kerstavond in Dubai knock-out gegaan. De Amerikaanse influencer verloor in de zesde ronde van de Franse kickbokser Cédric Doumbé na een linkse hoek. Het was zijn eerste gevecht sinds de partij tegen Anthony Joshua, waarin hij zijn kaak brak. Er stond geen titel op het spel. Na afloop daagde KSI hem uit en ontstond er onrust. Paul werd naar het ziekenhuis gebracht en maakte daar een grapje op Instagram. Of hij stopt met showgevechten, is nog onduidelijk.",
+          "key_figure": "6e ronde",
+          "key_figure_label": "knock-out van Paul",
           "location": "Dubai",
-          "photo_query": "boxing ring empty arena (location: Dubai)",
+          "photo_query": "boxing ring empty arena",
           "images": [
             {
-              "url": "https://images.nu.nl/m/u0kxi8aab552_wd1280/0/267/4302/2420/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.jpg",
+              "url": "https://images.cdn.nos.nl/3/B/u/z/8/Q/wbtB7yDTT6mNq8Jtf43SncwQ6k859YLRk3WCeYA/8x185x3984x2241-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2645304",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/g58xfr6axsnc_wd1280/0/0/4674/2630/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+              "article_url": "https://www.nu.nl/sport/6420947/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.html",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/NGJlYTk3MWZjNDYzMGQ1ODBiN2EvZGlvLzI4MTYyNTIwNC9mb2N1cy1hbmQtZmlsbC8wLjQwLzAuNDcvMTIwMC82MzA/alistair-overeem-wint-zijn-gevecht-tegen-errol-zimmerman",
+              "url": "https://images.ad.nl/YmY1NjQ3MmU5MjY3MTFkZWNmZmUvZGlvLzI4MTYyOTY0NC9mb2N1cy1hbmQtZmlsbC8wLjQ3LzAuMjUvMTIwMC82MzA/jake-paul-en-jutta-leerdam-namen-een-filmpje-op-vanuit-het-ziekenhuis",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/vechtsport/oppermachtige-overeem-46-laat-landgenoot-volkomen-kansloos-bij-boksdebuut-jake-paul-sluit-avond-straks-af~a2a193e4/",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/xt75xq-88.jpeg/alternates/BASE_SIXTEEN_NINE/88.jpeg",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/video/alistair-overeem-is-gewoon-ontzettend-fit/166728302.html",
+              "article_url": "https://www.ad.nl/vechtsport/ik-heb-gewonnen-toch-knock-out-geslagen-jake-paul-grapt-met-jutta-leerdam-vanuit-ziekenhuis~a7a9fb7a/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/u0kxi8aab552_wd1280/0/267/4302/2420/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.jpg",
-            "credit": "NU.nl Sport",
-            "article_url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+            "url": "https://images.cdn.nos.nl/3/B/u/z/8/Q/wbtB7yDTT6mNq8Jtf43SncwQ6k859YLRk3WCeYA/8x185x3984x2241-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2645304",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 7,
-            "right": 2
+            "center": 6,
+            "right": 6
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "NU.nl Sport",
+              "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Alistair Overeem (46) wint bij debuut als profbokser op evenement Jake Paul",
-              "url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
-              "published": "2026-12-24T20:59:10+00:00"
+              "title": "Jake Paul knock-out tegen Doumbé en meteen uitgedaagd door KSI",
+              "url": "https://nos.nl/l/2645304",
+              "published": "2026-12-25T09:03:04+00:00"
             },
             {
               "name": "NU.nl Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Boksen | Jake Paul arriveert in Batmobile bij rentree, eerst Alistair Overeem",
-              "url": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-arriveert-in-batmobile-bij-rentree-eerst-alistair-overeem.html",
+              "title": "Jake Paul gaat knock-out tegen tweevoudig GLORY-wereldkampioen bij rentree",
+              "url": "https://www.nu.nl/sport/6420947/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.html",
+              "published": "2026-12-24T22:48:08+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Teruglezen | Boksen | Jake Paul gaat onder toeziend oog Jutta Leerdam knock-out",
+              "url": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-gaat-onder-toeziend-oog-jutta-leerdam-knock-out.html",
               "published": "2026-12-24T19:13:54+00:00"
             },
             {
@@ -623,73 +552,296 @@
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Oppermachtige Overeem (46) laat landgenoot volkomen kansloos bij boksdebuut, Jake Paul sluit avond straks af",
-              "url": "https://www.ad.nl/vechtsport/oppermachtige-overeem-46-laat-landgenoot-volkomen-kansloos-bij-boksdebuut-jake-paul-sluit-avond-straks-af~a2a193e4/",
-              "published": "2026-12-24T20:53:00+00:00"
+              "title": "‘Ik heb gewonnen, toch?’: knock-out geslagen Jake Paul grapt met Jutta Leerdam vanuit ziekenhuis",
+              "url": "https://www.ad.nl/vechtsport/ik-heb-gewonnen-toch-knock-out-geslagen-jake-paul-grapt-met-jutta-leerdam-vanuit-ziekenhuis~a7a9fb7a/",
+              "published": "2026-12-25T08:25:00+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Jake Paul betreedt op kerstavond weer de boksring: dit moet je weten over het gevecht in Dubai",
-              "url": "https://www.ad.nl/vechtsport/jake-paul-betreedt-op-kerstavond-weer-de-boksring-dit-moet-je-weten-over-het-gevecht-in-dubai~aa670a64/",
-              "published": "2026-12-24T15:10:00+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Na 29 jaar vechten maakt Alistair Overeem zijn boksdebuut en hij waarschuwt alvast: ‘Nu gaan we slopen’",
-              "url": "https://www.ad.nl/vechtsport/na-29-jaar-vechten-maakt-alistair-overeem-zijn-boksdebuut-en-hij-waarschuwt-alvast-nu-gaan-we-slopen~afd8f092/",
-              "published": "2026-12-24T09:32:00+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Nieky Holzken over gevecht Jake Paul tegen zijn oude rivaal: ‘Eigenlijk is Doumbé een werknemer van hem’",
-              "url": "https://www.ad.nl/vechtsport/nieky-holzken-over-gevecht-jake-paul-tegen-zijn-oude-rivaal-eigenlijk-is-doumbe-een-werknemer-van-hem~a576bef8/",
-              "published": "2026-12-24T08:00:00+00:00"
+              "title": "Over en uit voor Jake Paul! Verloofde Jutta Leerdam gaat knock-out tegen Fransman Doumbé",
+              "url": "https://www.ad.nl/vechtsport/over-en-uit-voor-jake-paul-verloofde-jutta-leerdam-gaat-knock-out-tegen-fransman-doumbe~a2a193e4/",
+              "published": "2026-12-24T22:45:00+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "’Alistair Overeem is gewoon ontzettend fit’",
-              "url": "https://www.telegraaf.nl/video/alistair-overeem-is-gewoon-ontzettend-fit/166728302.html",
-              "published": "2026-12-24T16:30:00+00:00"
+              "title": "Jake Paul grapt vanuit ziekenhuis met Jutta Leerdam: ’Ik heb gewonnen, toch?’",
+              "url": "https://www.telegraaf.nl/sport/jake-paul-grapt-vanuit-ziekenhuis-met-jutta-leerdam-ik-heb-gewonnen-toch/166738203.html",
+              "published": "2026-12-25T08:46:13+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Jutta Leerdam houdt ondanks twijfel medici verloofde Jake Paul niet tegen: ’Ik sta achter hem’",
-              "url": "https://www.telegraaf.nl/sport/jutta-leerdam-houdt-ondanks-twijfel-medici-verloofde-jake-paul-niet-tegen-ik-sta-achter-hem/166720836.html",
-              "published": "2026-12-24T10:26:59+00:00"
+              "title": "Jake Paul deelt ziekenhuisbeelden na knock-out: ‘Ik heb gewonnen toch?’",
+              "url": "https://www.telegraaf.nl/video/jake-paul-deelt-ziekenhuisbeelden-na-knock-out-ik-heb-gewonnen-toch/166738279.html",
+              "published": "2026-12-25T08:38:36+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Jake Paul krijgt ervan langs in buitenlandse media na nieuw fiasco tegen Cédric Doumbé: ’Deze knock-out was nog erger dan de vorige’",
+              "url": "https://www.telegraaf.nl/sport/jake-paul-krijgt-ervan-langs-in-buitenlandse-media-na-nieuw-fiasco-tegen-cedric-doumbe-deze-knock-out-was-nog-erger-dan-de-vorige/166736529.html",
+              "published": "2026-12-25T06:01:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "KSI daagt Jake Paul uit, waarna knokpartij ontstaat: ’Ik ben klaar om te vechten’",
+              "url": "https://www.telegraaf.nl/sport/ksi-daagt-jake-paul-uit-waarna-knokpartij-ontstaat-ik-ben-klaar-om-te-vechten/166736646.html",
+              "published": "2026-12-24T23:22:17+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Jake Paul op brute wijze knock-out geslagen in boksgevecht: verloofde van Jutta Leerdam niet opgewassen tegen kickboksgrootheid",
+              "url": "https://www.telegraaf.nl/sport/jake-paul-op-brute-wijze-knock-out-geslagen-in-boksgevecht-verloofde-van-jutta-leerdam-niet-opgewassen-tegen-kickboksgrootheid/166713496.html",
+              "published": "2026-12-24T22:58:16+00:00"
+            },
+            {
+              "name": "De Telegraaf Sport",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Herbeleef het spectaculaire gevecht in Dubai tussen Jake Paul en Cédric Doumbé",
+              "url": "https://www.telegraaf.nl/sport/herbeleef-het-spectaculaire-gevecht-in-dubai-tussen-jake-paul-en-cedric-doumbe/166721550.html",
+              "published": "2026-12-24T22:45:00+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-2",
-          "headline": "Sparta Rotterdam is weer volledig eigenaar van stadion Het Kasteel",
-          "summary": "Sparta Rotterdam heeft Kasteel Spangen en de aangrenzende commerciële ruimten teruggekocht. De Eredivisie-club maakte donderdag bekend dat de aankoop is afgerond. Het stadion is daarmee voor het eerst sinds 1999 geheel in eigen bezit.",
+          "headline": "Alistair Overeem wint boksdebuut van Errol Zimmerman",
+          "summary": "De 46-jarige Alistair Overeem heeft op kerstavond in Dubai zijn debuut als profbokser gewonnen. Hij versloeg zijn landgenoot Errol Zimmerman (40) via knock-out. De partij vond plaats op het evenement waar later Jake Paul in actie kwam. Volgens AD moest Zimmerman in de vijfde ronde definitief opgeven.",
           "key_facts": [
-            "De aankoop werd donderdag 24 december bekendgemaakt.",
-            "Het stadion was sinds 1999 niet meer volledig van de club.",
-            "Ook de aangrenzende commerciële ruimten zijn gekocht.",
-            "AD noemt de koop een stap in de uitbreiding van het stadion."
+            "Overeem is 46 jaar, Zimmerman 40.",
+            "De partij vond plaats in Dubai op kerstavond.",
+            "Overeem won via knock-out.",
+            "Zimmerman was volgens AD invaller."
           ],
           "perspectives": [],
-          "framing_note": "NU.nl legt de nadruk op het historische moment na ruim een kwart eeuw; AD wijst daarnaast op de geplande stadionuitbreiding. De berichtgeving is verder consistent.",
+          "framing_note": "NU.nl meldt de zege kort; AD beschrijft de dominantie van Overeem uitvoeriger. De bronnen zijn het eens over de uitkomst.",
           "unknowns": [
-            "De aankoopsom en de precieze uitbreidingsplannen worden in de artikelen niet genoemd."
+            "Overeems plannen voor een volgend gevecht zijn niet vermeld."
           ],
-          "why_it_matters": "Volledig eigendom geeft de club meer zeggenschap over de exploitatie en uitbreiding van het stadion.",
-          "narration": "Sparta Rotterdam is weer de baas in eigen huis. De Eredivisie-club maakte donderdag bekend dat de koop van Kasteel Spangen en de aangrenzende commerciële ruimten is afgerond. Zo is het stadion voor het eerst sinds 1999 volledig van de club. Volgens het Algemeen Dagblad is de aankoop een volgende stap in de uitbreiding van het stadion. Over de prijs en de precieze plannen is nog niets bekend. Voor Sparta betekent het meer zeggenschap over de eigen thuisbasis.",
+          "why_it_matters": "Het debuut laat zien dat ook oudere topvechters uit andere sporten de overstap naar het professionele boksen maken.",
+          "narration": "Alistair Overeem heeft zijn debuut als profbokser met een zege opgeluisterd. De 46-jarige Nederlander won op kerstavond in Dubai via knock-out van landgenoot Errol Zimmerman, die veertig is. Volgens AD was Overeem van begin tot eind de betere en moest Zimmerman in de vijfde ronde opgeven. Het gevecht was onderdeel van het evenement van Jake Paul. Over een volgend gevecht van Overeem is nog niets bekend.",
+          "key_figure": "46 jaar",
+          "key_figure_label": "leeftijd Overeem bij debuut",
+          "location": "Dubai",
+          "photo_query": "boxing ring empty arena",
+          "images": [
+            {
+              "url": "https://images.nu.nl/m/75axqlta41pf_wd1280/0/486/4741/2667/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/MDBmNzM0ODY0NjM1NDQyODIxMTIvZGlvLzI4MTYyNTIwNC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/alistair-overeem-wint-van-zimmerman-op-het-boksevenement-van-jake-paul",
+              "credit": "AD Sport",
+              "article_url": "https://www.ad.nl/vechtsport/oppermachtige-alistair-overeem-46-laat-landgenoot-volkomen-kansloos-bij-boksdebuut~abcb2deb/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.nu.nl/m/75axqlta41pf_wd1280/0/486/4741/2667/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.jpg",
+            "credit": "NU.nl Sport",
+            "article_url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Alistair Overeem (46) wint bij debuut als profbokser op evenement Jake Paul",
+              "url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+              "published": "2026-12-24T20:59:10+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Oppermachtige Alistair Overeem (46) laat landgenoot volkomen kansloos bij boksdebuut",
+              "url": "https://www.ad.nl/vechtsport/oppermachtige-alistair-overeem-46-laat-landgenoot-volkomen-kansloos-bij-boksdebuut~abcb2deb/",
+              "published": "2026-12-24T21:43:00+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Over en uit voor Jake Paul! Verloofde Jutta Leerdam gaat knock-out tegen Fransman Doumbé",
+              "url": "https://www.ad.nl/vechtsport/over-en-uit-voor-jake-paul-verloofde-jutta-leerdam-gaat-knock-out-tegen-fransman-doumbe~a2a193e4/",
+              "published": "2026-12-24T22:45:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-3",
+          "headline": "LeBron James verkoopt belang in jeugdcompetitie en behoudt Nike-contract",
+          "summary": "LeBron James heeft zijn belang in de Futures Basketball League verkocht. Daarmee voorkwam hij een breuk met Nike en behoudt hij zijn levenslange sponsorcontract. Eerder in de week beëindigde Nike het levenslange contract van Kevin Durant vanwege dezelfde investering.",
+          "key_facts": [
+            "James verkocht zijn belang woensdag.",
+            "Het gaat om een onlangs opgerichte jeugdcompetitie voor basketbal.",
+            "Nike beëindigde eerder deze week het contract van Kevin Durant.",
+            "James is 41 jaar."
+          ],
+          "perspectives": [],
+          "framing_note": "NU.nl spreekt van 'zwichten voor druk van Nike', een oordelende formulering. AD meldt het neutraler als verkoop van het belang.",
+          "unknowns": [
+            "De voorwaarden van de verkoop zijn niet genoemd.",
+            "De precieze reden dat Nike bezwaar maakte, blijft in de artikelen onbelicht."
+          ],
+          "why_it_matters": "Het toont hoeveel invloed sportmerken hebben op de zakelijke keuzes van topsporters.",
+          "narration": "LeBron James heeft zijn belang in een nieuwe jeugdcompetitie voor basketbal verkocht, de Futures Basketball League. Zo behoudt hij zijn levenslange contract met Nike. Eerder deze week beëindigde het sportmerk het levenslange contract van Kevin Durant vanwege dezelfde investering. NU.nl schrijft dat James zwichtte voor druk van Nike, AD meldt eenvoudig dat hij het belang verkocht. De voorwaarden van de verkoop zijn niet bekend.",
+          "key_figure": "41 jaar",
+          "key_figure_label": "leeftijd LeBron James",
+          "location": "Verenigde Staten",
+          "photo_query": "basketball arena empty court",
+          "images": [
+            {
+              "url": "https://images.nu.nl/m/cawxg4batlrz_wd1280/5/414/8187/4606/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/MDY1MmViNDA0MGVmYzAyNjkyODQvZGlvLzI4MTYxMjc3Ni9mb2N1cy1hbmQtZmlsbC8wLjQyLzAuMDgvMTIwMC82MzA/lebron-james-sinds-dit-seizoen-speler-van-de-philadelphia-76ers-in-de-nba",
+              "credit": "AD Sport",
+              "article_url": "https://www.ad.nl/andere-sporten/lebron-james-verkoopt-belang-in-jeugdcompetitie-en-behoudt-sponsordeal-bij-nike~acaef70cc/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.nu.nl/m/cawxg4batlrz_wd1280/5/414/8187/4606/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.jpg",
+            "credit": "NU.nl Sport",
+            "article_url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "LeBron James zwicht voor druk van Nike en behoudt levenslang contract",
+              "url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
+              "published": "2026-12-24T06:23:10+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "LeBron James verkoopt belang in jeugdcompetitie en behoudt sponsordeal bij Nike",
+              "url": "https://www.ad.nl/andere-sporten/lebron-james-verkoopt-belang-in-jeugdcompetitie-en-behoudt-sponsordeal-bij-nike~acaef70cc/",
+              "published": "2026-12-24T15:01:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-4",
+          "headline": "Tennisser Guy den Ouden moet openhartoperatie ondergaan",
+          "summary": "De Nederlandse tennisser Guy den Ouden (24) moet een openhartoperatie ondergaan en kan voorlopig niet spelen. Hij maakte dit woensdagavond bekend op Instagram. Hij stond nummer 317 van de wereld en was bezig met een terugkeer na een blessure, toen onderzoek in het ziekenhuis uitwees dat een operatie nodig was.",
+          "key_facts": [
+            "Den Ouden is 24 en nummer 317 van de wereld.",
+            "Hij maakte het nieuws bekend op Instagram.",
+            "Hij was op de weg terug na een blessure.",
+            "Hij kan voorlopig niet in actie komen."
+          ],
+          "perspectives": [],
+          "framing_note": "NOS en NU.nl melden hetzelfde nieuws, gebaseerd op zijn eigen bericht.",
+          "unknowns": [
+            "Wanneer de operatie plaatsvindt en hoe lang het herstel duurt, is niet bekend."
+          ],
+          "why_it_matters": "De uitval bepaalt het begin van zijn volgende tennisseizoen.",
+          "narration": "Tennisser Guy den Ouden moet een openhartoperatie ondergaan. De 24-jarige Nederlander, nummer 317 van de wereld, maakte dat woensdagavond bekend op Instagram. Hij was op de weg terug na een blessure, toen onderzoek in het ziekenhuis liet zien dat een operatie nodig is. Hij kan voorlopig niet spelen. Wanneer de operatie plaatsvindt en hoe lang het herstel duurt, is nog niet bekend.",
+          "key_figure": "317",
+          "key_figure_label": "wereldranglijst Den Ouden",
+          "location": "Nederland",
+          "photo_query": "tennis racket on court",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/6/7/p/u/J/F/p1MVUu9jwJdX9uzApupWTbKFaFK5D4ausMbGqfc/3x174x3536x1989-1280x720.jpg",
+              "credit": "NOS Sport",
+              "article_url": "https://nos.nl/l/2645216",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/2eyxxnmais7l_wd1280/2/0/3541/1992/tennisser-guy-den-ouden-24-moet-openhartoperatie-ondergaan.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/sport-overig/6420870/tennisser-guy-den-ouden-24-moet-openhartoperatie-ondergaan.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/6/7/p/u/J/F/p1MVUu9jwJdX9uzApupWTbKFaFK5D4ausMbGqfc/3x174x3536x1989-1280x720.jpg",
+            "credit": "NOS Sport",
+            "article_url": "https://nos.nl/l/2645216",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NOS Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Tennisser Den Ouden (24) moet openhartoperatie ondergaan",
+              "url": "https://nos.nl/l/2645216",
+              "published": "2026-12-24T09:42:49+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Tennisser Guy den Ouden (24) moet openhartoperatie ondergaan",
+              "url": "https://www.nu.nl/sport-overig/6420870/tennisser-guy-den-ouden-24-moet-openhartoperatie-ondergaan.html",
+              "published": "2026-12-24T05:57:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-sport-5",
+          "headline": "Sparta Rotterdam weer volledig eigenaar van stadion Het Kasteel",
+          "summary": "Sparta Rotterdam heeft Kasteel Spangen en de aangrenzende commerciële ruimten teruggekocht. De Eredivisieclub is daarmee voor het eerst sinds 1999 weer volledig eigenaar van het stadion. De club maakte dit donderdag bekend. Volgens AD is dit een volgende stap in de uitbreiding van het stadion.",
+          "key_facts": [
+            "De aankoop is afgerond en werd donderdag bekendgemaakt.",
+            "Sparta was sinds 1999 niet meer volledig eigenaar.",
+            "Het gaat om het kasteel en aangrenzende commerciële ruimten."
+          ],
+          "perspectives": [],
+          "framing_note": "NU.nl en AD berichten consistent; AD noemt ook de stadionuitbreiding.",
+          "unknowns": [
+            "De aankoopprijs is niet genoemd.",
+            "Het tijdpad voor de uitbreiding is niet vermeld."
+          ],
+          "why_it_matters": "Volledige eigendom geeft de club meer zeggenschap over de ontwikkeling van zijn stadion.",
+          "narration": "Sparta Rotterdam is na ruim een kwarteeuw weer helemaal eigenaar van zijn stadion. De Eredivisieclub heeft Kasteel Spangen en de aangrenzende commerciële ruimten teruggekocht en maakte dat donderdag bekend. Voor het laatst was dat in 1999 het geval. Volgens AD is de aankoop een volgende stap in de uitbreiding van het stadion. De prijs en het tijdpad zijn niet bekendgemaakt.",
           "key_figure": "1999",
           "key_figure_label": "laatst volledig eigenaar",
           "location": "Rotterdam",
-          "photo_query": "football stadium floodlights empty stands",
+          "photo_query": "soccer stadium exterior",
           "images": [
             {
               "url": "https://images.nu.nl/m/oopxjglau1y4_wd1280/0/371/3541/1992/sparta-is-na-ruim-kwart-eeuw-weer-volledig-eigenaar-van-het-kasteel.jpg",
@@ -736,107 +888,27 @@
           ]
         },
         {
-          "id": "nl-sport-3",
-          "headline": "Tomasson wordt trainer van Norwich City als vervanger van zieke Clement",
-          "summary": "Norwich City heeft Jon Dahl Tomasson aangesteld tot het einde van het seizoen. Hij volgt Philippe Clement op, die aan alvleesklierkanker lijdt. Tomasson neemt de Nederlandse assistent Remy Reynierse mee.",
+          "id": "nl-sport-6",
+          "headline": "Spelers Corinthians weigeren te trainen door achterstallige betalingen",
+          "summary": "Spelers van de Braziliaanse club Corinthians, onder wie Memphis Depay, weigeren dit jaar nog te trainen. Aanleiding zijn uitblijvende salarisbetalingen en financiële problemen bij de club. Volgens AD begint de ploeg van trainer Clarence Seedorf pas in het nieuwe jaar weer met trainen.",
           "key_facts": [
-            "Tomasson tekende tot het eind van het seizoen.",
-            "Philippe Clement lijdt aan alvleesklierkanker.",
-            "Remy Reynierse komt als assistent mee.",
-            "Tomasson werd donderdag gepresenteerd."
-          ],
-          "perspectives": [],
-          "framing_note": "AD citeert Tomasson over zijn gesprek met Clement en diens gezondheid; Voetbal International en De Telegraaf benadrukken het tijdelijke karakter en de Nederlandse assistent.",
-          "unknowns": [
-            "Niet duidelijk is of Clement later terugkeert."
-          ],
-          "why_it_matters": "De club krijgt rust in de technische staf terwijl de gezondheid van haar trainer voorgaat.",
-          "narration": "Norwich City heeft een nieuwe trainer. De Deen Jon Dahl Tomasson, oud-spits van Feyenoord, tekende tot het einde van het seizoen. Hij vervangt de Belg Philippe Clement, die aan alvleesklierkanker lijdt. Tomasson zei volgens het Algemeen Dagblad dat hij vooraf met Clement sprak en dat diens gezondheid het belangrijkste is. Als assistent neemt hij de Nederlander Remy Reynierse mee. Het is tijdelijk: de aanstelling loopt tot het einde van het seizoen.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Norwich",
-          "photo_query": "football stadium at dusk (location: Norwich)",
-          "images": [
-            {
-              "url": "https://images.ad.nl/OTZiYjVlMmJhMDFkYWY1NzNhNzAvZGlvLzI2Mzg4NDE1OS9mb2N1cy1hbmQtZmlsbC8wLjYwLzAuNDAvMTIwMC82MzA/jon-dahl-tomasson",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/jon-dahl-tomasson-sprak-met-zieke-philippe-clement-voor-hij-tekende-bij-norwich-city-zijn-gezondheid-is-het-allerbelangrijkste~a9985aa2/",
-              "kind": "news"
-            },
-            {
-              "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/24/97cdddeb1ec9a2c65f7f0b292aa32fdf717723a6.jpg?width=1200",
-              "credit": "Voetbal International",
-              "article_url": "https://www.vi.nl/nieuws/tomasson-neemt-nederlandse-assistent-mee-en-spreekt-mooie-woorden-over-clement",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.nieuwsblad.be/public/nieuws/lzqyvb-collage-flexible-20261224-3.jpg/alternates/BASE_SIXTEEN_NINE/collage-flexible-20261224%203.jpg",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/voetbal/oud-feyenoorder-jon-dahl-tomasson-bij-norwich-tijdelijke-vervanger-van-zieke-philippe-clement/166726071.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.ad.nl/OTZiYjVlMmJhMDFkYWY1NzNhNzAvZGlvLzI2Mzg4NDE1OS9mb2N1cy1hbmQtZmlsbC8wLjYwLzAuNDAvMTIwMC82MzA/jon-dahl-tomasson",
-            "credit": "AD Sport",
-            "article_url": "https://www.ad.nl/voetbal/jon-dahl-tomasson-sprak-met-zieke-philippe-clement-voor-hij-tekende-bij-norwich-city-zijn-gezondheid-is-het-allerbelangrijkste~a9985aa2/",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 1
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Jon Dahl Tomasson sprak met zieke Philippe Clement voor hij tekende bij Norwich City: ‘Zijn gezondheid is het allerbe­lang­rijk­ste’",
-              "url": "https://www.ad.nl/voetbal/jon-dahl-tomasson-sprak-met-zieke-philippe-clement-voor-hij-tekende-bij-norwich-city-zijn-gezondheid-is-het-allerbelangrijkste~a9985aa2/",
-              "published": "2026-12-24T16:50:00+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Tomasson neemt Nederlandse assistent mee en spreekt mooie woorden over Clement",
-              "url": "https://www.vi.nl/nieuws/tomasson-neemt-nederlandse-assistent-mee-en-spreekt-mooie-woorden-over-clement",
-              "published": "2026-12-24T15:50:00+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Oud-Feyenoorder Jon Dahl Tomasson bij Norwich tijdelijke vervanger van zieke Philippe Clement",
-              "url": "https://www.telegraaf.nl/sport/voetbal/oud-feyenoorder-jon-dahl-tomasson-bij-norwich-tijdelijke-vervanger-van-zieke-philippe-clement/166726071.html",
-              "published": "2026-12-24T12:50:05+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-sport-4",
-          "headline": "Spelers van Corinthians weigeren te trainen door achterstallige betalingen",
-          "summary": "Spelers van de Braziliaanse club Corinthians, onder wie Memphis Depay, weigeren dit jaar nog te trainen. Zij verwijzen naar uitblijvende salarisbetalingen en financiële wanorde bij de club. Pas in het nieuwe jaar gaat de ploeg van trainer Clarence Seedorf weer aan het werk.",
-          "key_facts": [
-            "De selectie weigert dit jaar nog het trainingsveld te betreden.",
-            "Reden zijn achterstallige salarissen.",
-            "Trainer is Clarence Seedorf.",
-            "De training start weer in het nieuwe jaar."
+            "De selectie weigert dit jaar nog het trainingsveld op te gaan.",
+            "Reden zijn achterstallige betalingen.",
+            "De ploeg van Clarence Seedorf traint pas weer in het nieuwe jaar."
           ],
           "perspectives": [
             {
-              "viewpoint": "De spelers willen pas weer trainen als de betalingsachterstanden zijn opgelost.",
+              "viewpoint": "De spelers stellen dat zij niet kunnen trainen zolang salarissen uitblijven.",
               "held_by": "Spelers van Corinthians (volgens AD en De Telegraaf)"
             }
           ],
-          "framing_note": "De Telegraaf spreekt van chaos bij de club; AD formuleert neutraler over financiële wanorde. De reactie van de club staat in beide berichten niet.",
+          "framing_note": "De Telegraaf spreekt van 'chaos' bij de club, AD van 'financiële wanorde'. Een reactie van de clubleiding ontbreekt in beide berichten.",
           "unknowns": [
-            "Hoe groot de achterstand is en hoe de club reageert, is niet bekend."
+            "De reactie van de clubleiding is niet vermeld.",
+            "Het bedrag van de achterstand is onbekend."
           ],
-          "why_it_matters": "Betalingsproblemen kunnen de voorbereiding op het nieuwe seizoen en de positie van spelers bij de club raken.",
-          "narration": "Bij het Braziliaanse Corinthians is onrust. Volgens het Algemeen Dagblad en De Telegraaf weigeren de spelers, onder wie Memphis Depay, dit jaar nog te trainen. Zij wijzen op uitblijvende salarisbetalingen en financiële wanorde bij de club. Pas in het nieuwe jaar gaat de ploeg van trainer Clarence Seedorf weer aan de slag. Hoe hoog de achterstand is en hoe de clubleiding reageert, werd in de berichten niet vermeld. De situatie kan de voorbereiding op het nieuwe seizoen raken.",
+          "why_it_matters": "Betalingsproblemen bij de club kunnen de voorbereiding op het nieuwe seizoen verstoren.",
+          "narration": "Bij het Braziliaanse Corinthians weigeren de spelers dit jaar nog te trainen, onder wie de Nederlander Memphis Depay. Zij wijzen op uitblijvende salarisbetalingen en financiële problemen bij de club. Volgens AD begint de ploeg van trainer Clarence Seedorf pas in het nieuwe jaar weer met trainen. Een reactie van de clubleiding staat niet in de berichten. Het bedrag van de achterstand is niet bekend.",
           "key_figure": null,
           "key_figure_label": null,
           "location": "Brazilië",
@@ -849,7 +921,7 @@
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/3mna5e-anp-577145371.jpg/alternates/BASE_SIXTEEN_NINE/ANP-577145371.jpg",
+              "url": "https://prod-img.telegraaf.nl/public/incoming/tg0ltl-anp-577145371.jpg/alternates/BASE_SIXTEEN_NINE/ANP-577145371.jpg",
               "credit": "De Telegraaf Sport",
               "article_url": "https://www.telegraaf.nl/sport/voetbal/chaos-bij-corinthians-memphis-depay-en-ploeggenoten-weigeren-dit-jaar-nog-te-trainen/166734742.html",
               "kind": "news"
@@ -885,78 +957,12 @@
               "published": "2026-12-24T17:47:38+00:00"
             }
           ]
-        },
-        {
-          "id": "nl-sport-5",
-          "headline": "LeBron James verkoopt belang in jeugdcompetitie en behoudt Nike-contract",
-          "summary": "LeBron James heeft zijn belang in de Futures Basketball League verkocht. Zo voorkwam hij een breuk met Nike en behield hij zijn levenslange sponsorcontract. Nike beëindigde eerder deze week het levenslange contract van Kevin Durant vanwege dezelfde investering.",
-          "key_facts": [
-            "James verkocht zijn belang woensdag.",
-            "De competitie voor jongeren is onlangs opgericht.",
-            "Nike beëindigde eerder het contract van Kevin Durant.",
-            "James is 41 jaar."
-          ],
-          "perspectives": [],
-          "framing_note": "NU.nl spreekt van zwichten voor druk van Nike; AD formuleert neutraler als verkoop om het contract te behouden. Nike's eigen motivering wordt niet geciteerd.",
-          "unknowns": [
-            "Nike's precieze bezwaren tegen de investering zijn in de artikelen niet toegelicht."
-          ],
-          "why_it_matters": "Het geval laat zien hoe sponsorvoorwaarden de zakelijke keuzes van topsporters kunnen beperken.",
-          "narration": "Basketballer LeBron James heeft zijn belang in de nieuwe Futures Basketball League verkocht. Daarmee behoudt hij zijn levenslange sponsorcontract met Nike. Eerder deze week beëindigde Nike het levenslange contract van Kevin Durant vanwege dezelfde investering. NU.nl schrijft dat James zwichtte voor de druk van Nike. Het Algemeen Dagblad noemt het een verkoop om de deal te behouden. Waarom Nike bezwaar had, wordt in de berichten niet uitgelegd.",
-          "key_figure": "41",
-          "key_figure_label": "leeftijd LeBron James",
-          "location": "Verenigde Staten",
-          "photo_query": "basketball arena empty court (location: Los Angeles)",
-          "images": [
-            {
-              "url": "https://images.nu.nl/m/cawxg4batlrz_wd1280/5/414/8187/4606/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.jpg",
-              "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/MDY1MmViNDA0MGVmYzAyNjkyODQvZGlvLzI4MTYxMjc3Ni9mb2N1cy1hbmQtZmlsbC8wLjQyLzAuMDgvMTIwMC82MzA/lebron-james-sinds-dit-seizoen-speler-van-de-philadelphia-76ers-in-de-nba",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/andere-sporten/lebron-james-verkoopt-belang-in-jeugdcompetitie-en-behoudt-sponsordeal-bij-nike~acaef70cc/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.nu.nl/m/cawxg4batlrz_wd1280/5/414/8187/4606/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.jpg",
-            "credit": "NU.nl Sport",
-            "article_url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 2,
-            "right": 0
-          },
-          "blindspot": null,
-          "sources": [
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "LeBron James zwicht voor druk van Nike en behoudt levenslang contract",
-              "url": "https://www.nu.nl/sport-overig/6420873/lebron-james-zwicht-voor-druk-van-nike-en-behoudt-levenslang-contract.html",
-              "published": "2026-12-24T06:23:10+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "LeBron James verkoopt belang in jeugdcompetitie en behoudt sponsordeal bij Nike",
-              "url": "https://www.ad.nl/andere-sporten/lebron-james-verkoopt-belang-in-jeugdcompetitie-en-behoudt-sponsordeal-bij-nike~acaef70cc/",
-              "published": "2026-12-24T15:01:08+00:00"
-            }
-          ]
         }
       ],
       "image": {
-        "url": "https://images.nu.nl/m/u0kxi8aab552_wd1280/0/267/4302/2420/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.jpg",
-        "credit": "NU.nl Sport",
-        "article_url": "https://www.nu.nl/sport-overig/6420952/alistair-overeem-46-wint-bij-debuut-als-profbokser-op-evenement-jake-paul.html",
+        "url": "https://images.cdn.nos.nl/3/B/u/z/8/Q/wbtB7yDTT6mNq8Jtf43SncwQ6k859YLRk3WCeYA/8x185x3984x2241-1280x720.jpg",
+        "credit": "NOS Sport",
+        "article_url": "https://nos.nl/l/2645304",
         "kind": "news"
       }
     },
@@ -964,30 +970,30 @@
       "id": "nl-economy",
       "title": "Markten",
       "short_title": "Markten",
-      "overview": "De Amerikaanse ondertekening van de Match Act, die ASML kan raken, en de eerste fase van de discussie over Boskalis' vertrek bepaalden het nieuws op de Nederlandse markten. Daarnaast waren er zorgen over hypotheekrentes, een claim over box 3 en een datalek bij KLM.",
-      "intro_narration": "Dit is het marktenoverzicht: Trump tekent de Match Act die ASML kan raken, beleggers in crypto en goud dreigen met een claim over box 3, en banken verhogen hun hypotheekopslag.",
+      "overview": "Op de laatste handelsdag voor kerst sloten de beurzen hoger, terwijl de Amerikaanse chipwetgeving ASML kan raken en een rechter de verkoop van Meta-camerabrillen in Nederland verbood. Ook de Nederlandse groei in het derde kwartaal viel iets hoger uit en de VS en China verlengden hun handelsbestand.",
+      "intro_narration": "Dit is het marktenoverzicht. We bespreken de Amerikaanse chipwet die ASML kan raken, het verbod op de Meta-bril, de hogere groeicijfers, de feestelijke beurzen en het verlengde handelsbestand.",
       "stories": [
         {
           "id": "nl-economy-1",
-          "headline": "Trump zegt wetten tegen chipexport te ondertekenen, waaronder de Match Act",
-          "summary": "De Amerikaanse president Donald Trump heeft aan NBC News laten weten dat hij meerdere wetten ter beperking van chipexport gaat ondertekenen, onder meer de Match Act. Eerder deze week had hij laten weten nog niet te weten of hij dat zou doen. De wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML. Eerder stemden de Senaat en het Huis van Afgevaardigden voor.",
+          "headline": "Trump gaat Match Act ondertekenen, wet kan ASML raken",
+          "summary": "De Amerikaanse president Donald Trump heeft aan NBC News laten weten dat hij meerdere wetten om de chipexport te beperken zal ondertekenen, onder meer de Match Act. Die wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML. Eerder in de week stemden na de Senaat ook het Huis van Afgevaardigden voor. Trump had eerder laten weten nog niet te weten of hij zou tekenen.",
           "key_facts": [
-            "Trump zei tegen NBC News dat hij de wetten tekent.",
-            "Onder de wetten valt de Match Act.",
-            "Zowel de Senaat als het Huis van Afgevaardigden stemde voor.",
-            "De wet kan ASML raken."
+            "Trump zegt de Match Act en andere exportwetten te gaan ondertekenen.",
+            "Zowel de Senaat als het Huis van Afgevaardigden stemde voor de wet.",
+            "De wet kan grote gevolgen hebben voor ASML.",
+            "Trump twijfelde eerder in de week publiekelijk."
           ],
           "perspectives": [],
-          "framing_note": "NOS en NU.nl berichten feitelijk over de aangekondigde ondertekening. De Telegraaf is nadrukkelijker over de mogelijke gevolgen voor ASML en over Trumps eerdere twijfel.",
+          "framing_note": "NOS en NU.nl berichten feitelijk over de aankondiging en de mogelijke gevolgen voor ASML. De Telegraaf benadrukt Trumps eerdere twijfel en spreekt van een net dat zich rond ASML sluit.",
           "unknowns": [
-            "Wanneer de ondertekening precies plaatsvindt.",
-            "Hoe groot de financiële gevolgen voor ASML zullen zijn."
+            "Wanneer Trump de wetten precies tekent.",
+            "Hoe groot de concrete gevolgen voor ASML zullen zijn."
           ],
-          "why_it_matters": "Strengere exportregels voor chips kunnen de omzet van een van de grootste Nederlandse bedrijven en de Nederlandse beurs beïnvloeden.",
-          "narration": "De Amerikaanse president Donald Trump gaat wetten ondertekenen die de export van chips beperken. Dat zei hij tegen NBC News. Het gaat onder meer om de Match Act. Eerder deze week had hij nog laten weten dat hij niet wist of hij dat zou doen. Eerst stemden de Senaat en het Huis van Afgevaardigden voor de wet. De wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML. Hoe groot die gevolgen zijn, is nog onduidelijk.",
+          "why_it_matters": "Strengere Amerikaanse exportregels kunnen de afzet van een van de grootste Nederlandse bedrijven en de chipmarkt beïnvloeden.",
+          "narration": "De Amerikaanse president Trump gaat wetten ondertekenen die de export van chips beperken. Dat zei hij tegen NBC News. Het gaat onder meer om de Match Act. Die wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML. Eerder deze week stemden de Senaat en het Huis van Afgevaardigden al voor. Trump had eerst laten weten nog niet te weten of hij zou tekenen. Hoe groot de gevolgen voor ASML precies zijn, is nog niet duidelijk. Voor beleggers en de chipsector blijft het een belangrijk onderwerp.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "Washington",
+          "location": "Verenigde Staten",
           "photo_query": "computer chip close up",
           "images": [
             {
@@ -999,7 +1005,7 @@
             {
               "url": "https://images.nu.nl/m/fj9xl0sa59tk_wd1280/0/293/5616/3159/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.jpg",
               "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/verkiezingen-vs/6420948/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.html",
+              "article_url": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
               "kind": "news"
             },
             {
@@ -1034,8 +1040,8 @@
               "name": "NU.nl Economie",
               "lean": "center",
               "region": "NL",
-              "title": "Donald Trump gaat wetten over chipbeperkingen die ASML kunnen raken ondertekenen",
-              "url": "https://www.nu.nl/verkiezingen-vs/6420948/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.html",
+              "title": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
+              "url": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
               "published": "2026-12-24T18:58:19+00:00"
             },
             {
@@ -1050,223 +1056,295 @@
         },
         {
           "id": "nl-economy-2",
-          "headline": "Beleggers in crypto en goud bereiden collectieve claim tegen Staat voor over box 3",
-          "summary": "Duizenden beleggers in goud en cryptomunten maken zich op voor een rechtszaak tegen de Staat. Volgens de nieuwe box 3-wet moeten zij belasting betalen over koerswinst die ze nog niet hebben verzilverd. Elfduizend beleggers hebben zich gemeld.",
+          "headline": "Rechter verbiedt verkoop van Meta-camerabrillen in Nederland",
+          "summary": "De rechtbank Amsterdam heeft in een kort geding de verkoop van camerabrillen van Meta in Nederland per direct verboden. Drie Nederlandse organisaties spanden de zaak aan. Volgens de rechter maakt de bril het te makkelijk om mensen stiekem te filmen of te fotograferen. Meta moet vanaf 18 januari 100.000 euro per dag betalen als het zich niet aan het verbod houdt.",
           "key_facts": [
-            "Het gaat om beleggers in goud en cryptomunten.",
-            "Zij betalen belasting over nog niet verzilverde koerswinst.",
-            "Elfduizend beleggers hebben zich gemeld."
+            "De rechtbank Amsterdam oordeelde in een kort geding.",
+            "Het verbod geldt per direct.",
+            "Bij overtreding vanaf 18 januari geldt een dwangsom van 100.000 euro per dag.",
+            "Meta mag volgens FD geen opnamen van in Nederland wonende personen meer gebruiken voor AI-training."
           ],
           "perspectives": [
             {
-              "viewpoint": "De heffing over nog niet gerealiseerde winst is oneerlijk voor particuliere beleggers.",
-              "held_by": "Beleggers die zich hebben gemeld, volgens De Telegraaf"
+              "viewpoint": "De brillen maken heimelijk filmen te makkelijk en bedreigen de privacy.",
+              "held_by": "De rechter en de drie eisende organisaties"
             }
           ],
-          "framing_note": "Alleen De Telegraaf berichtte hierover in de aangeleverde artikelen en gebruikt de kwalificatie dat duizenden particulieren oneerlijk belast worden als citaat in de kop.",
+          "framing_note": "NOS en NU.nl leggen de uitspraak en praktische gevolgen uit. De Volkskrant gebruikt het woord gluurbrillen en beschrijft euforie bij een van de eisers. FD benadrukt het verbod op AI-training.",
           "unknowns": [
-            "Wanneer de rechtszaak wordt aangespannen.",
-            "Het standpunt van de Staat is niet vermeld."
+            "Of Meta in hoger beroep gaat.",
+            "Hoe lang de bril nog bij webwinkels te bestellen is."
           ],
-          "why_it_matters": "De uitkomst kan bepalen hoe particuliere beleggingen in goud en crypto worden belast.",
-          "narration": "Duizenden beleggers in goud en cryptomunten bereiden een rechtszaak tegen de Staat voor. Het gaat om de nieuwe box 3-wet. Daarin moeten zij belasting betalen over koerswinst die zij nog niet hebben verzilverd. Volgens de beleggers is dat oneerlijk. Elfduizend beleggers hebben zich al gemeld, meldt De Telegraaf. Het standpunt van de Staat is in de berichtgeving niet te vinden. Het is ook nog niet bekend wanneer de zaak start. De uitkomst kan van belang zijn voor veel particuliere beleggers.",
-          "key_figure": "11.000",
-          "key_figure_label": "gemelde beleggers",
-          "location": "Nederland",
-          "photo_query": "tax documents calculator desk",
+          "why_it_matters": "De uitspraak kan bepalen hoe camerabrillen in Nederland worden verkocht en gebruikt.",
+          "narration": "De rechtbank in Amsterdam heeft de verkoop van de camerabril van Meta in Nederland verboden. Drie Nederlandse organisaties hadden een kort geding aangespannen. Volgens de rechter maakt de bril het te makkelijk om mensen stiekem te filmen of te fotograferen. Het verbod geldt per direct. Houdt Meta zich er vanaf 18 januari niet aan, dan volgt een dwangsom van honderdduizend euro per dag. Ook mag Meta volgens het FD geen opnamen van mensen in Nederland gebruiken om AI te trainen. Of het bedrijf in beroep gaat, is nog onbekend.",
+          "key_figure": "€100.000",
+          "key_figure_label": "dwangsom per dag",
+          "location": "Amsterdam",
+          "photo_query": "smart glasses on table",
           "images": [
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/gmm7gm-collage-flexible-20261224.jpg/alternates/BASE_SIXTEEN_NINE/collage-flexible-20261224.jpg",
-              "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/beleggers-in-crypto-en-goud-richting-collectieve-claim-tegen-staat-om-box-3-heffing-duizenden-particulieren-oneerlijk-belast/166720943.html",
+              "url": "https://images.cdn.nos.nl/5/C/d/e/d/B/hrrSpv1aDJGWEMQpfnYaCfnxCiEXj1zeyzZyZuo/8x316x3616x2034-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2645268",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/a01xxbra30et_wd1280/0/0/4445/2501/roland-busch-probeert-een-rayban-meta.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/tech/6420880/rechter-verbiedt-verkoop-meta-bril-in-nederland-in-baanbrekende-uitspraak.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.fd.nl/ecee48a27107c42f88c5e5785755d67a9e41e94a.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/samenleving/1623665/rechter-verbiedt-verkoop-van-metas-ai-bril-in-nederland",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://prod-img.telegraaf.nl/public/incoming/gmm7gm-collage-flexible-20261224.jpg/alternates/BASE_SIXTEEN_NINE/collage-flexible-20261224.jpg",
-            "credit": "De Telegraaf Financieel",
-            "article_url": "https://www.telegraaf.nl/financieel/beleggers-in-crypto-en-goud-richting-collectieve-claim-tegen-staat-om-box-3-heffing-duizenden-particulieren-oneerlijk-belast/166720943.html",
+            "url": "https://images.cdn.nos.nl/5/C/d/e/d/B/hrrSpv1aDJGWEMQpfnYaCfnxCiEXj1zeyzZyZuo/8x316x3616x2034-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2645268",
             "kind": "news"
           },
           "coverage": {
-            "left": 0,
-            "center": 0,
-            "right": 1
+            "left": 2,
+            "center": 4,
+            "right": 0
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
+              "name": "NOS Economie",
+              "lean": "center",
               "region": "NL",
-              "title": "Beleggers in crypto en goud richting collectieve claim tegen Staat om box 3-heffing: ’Duizenden particulieren oneerlijk belast’",
-              "url": "https://www.telegraaf.nl/financieel/beleggers-in-crypto-en-goud-richting-collectieve-claim-tegen-staat-om-box-3-heffing-duizenden-particulieren-oneerlijk-belast/166720943.html",
-              "published": "2026-12-24T13:40:00+00:00"
+              "title": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
+              "url": "https://nos.nl/l/2645268",
+              "published": "2026-12-24T17:51:06+00:00"
+            },
+            {
+              "name": "NOS Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Rechter verbiedt verkoop van Meta-camerabrillen in Nederland",
+              "url": "https://nos.nl/l/2645225",
+              "published": "2026-12-24T11:05:08+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Rechter verbiedt verkoop Meta-bril in Nederland in baanbrekende uitspraak",
+              "url": "https://www.nu.nl/tech/6420880/rechter-verbiedt-verkoop-meta-bril-in-nederland-in-baanbrekende-uitspraak.html",
+              "published": "2026-12-24T11:07:24+00:00"
+            },
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Rechter verbiedt verkoop van Meta’s AI-bril in Nederland",
+              "url": "https://fd.nl/samenleving/1623665/rechter-verbiedt-verkoop-van-metas-ai-bril-in-nederland",
+              "published": "2026-12-24T11:25:11+00:00"
+            },
+            {
+              "name": "de Volkskrant Economie",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Euforie op het Firewall-kantoor na historisch verbod op Meta-bril: ‘Dit is nog maar het begin’",
+              "url": "https://www.volkskrant.nl/binnenland/euforie-op-het-firewall-kantoor-na-historisch-verbod-op-meta-bril-dit-is-nog-maar-het-begin~b8c6451b8/",
+              "published": "2026-12-24T17:40:36+00:00"
+            },
+            {
+              "name": "de Volkskrant Economie",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Rechter verbiedt verkoop ‘gluurbrillen’ van Meta",
+              "url": "https://www.volkskrant.nl/economie/rechter-verbiedt-verkoop-gluurbrillen-van-meta~b9d07a8f/",
+              "published": "2026-12-24T11:16:00+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-3",
-          "headline": "Banken verhogen renteopslag aflossingsvrije hypotheken; Vereniging Eigen Huis wil onderzoek",
-          "summary": "Banken hebben de renteopslag op aflossingsvrije hypotheken zo sterk verhoogd dat een nieuwe aflossingsvrije lening volgens De Telegraaf bijna zinloos is. Vereniging Eigen Huis vraagt zich af of de stijging nodig en te verantwoorden is. De organisatie pleit voor een onderzoek door toezichthouder ACM.",
+          "headline": "Nederlandse economie groeit 0,7 procent in derde kwartaal",
+          "summary": "De Nederlandse economie is in het derde kwartaal van dit jaar met 0,7 procent gegroeid ten opzichte van het voorgaande kwartaal. Dat meldt het CBS. De groei viel iets hoger uit dan eerder gedacht.",
           "key_facts": [
-            "Banken verhoogden de renteopslag op aflossingsvrije hypotheken.",
-            "Vereniging Eigen Huis vraagt om onderzoek door de ACM."
+            "Groei van 0,7 procent ten opzichte van het vorige kwartaal.",
+            "Het CBS meldt dat dit iets hoger is dan de eerdere raming."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "De stijging van de opslag is mogelijk niet nodig of te verantwoorden en moet worden onderzocht.",
-              "held_by": "Vereniging Eigen Huis"
-            }
-          ],
-          "framing_note": "Alleen De Telegraaf berichtte hierover en gebruikt het woord 'woede' en 'trucje' in de kop. De visie van de banken ontbreekt in het aangeleverde fragment.",
-          "unknowns": [
-            "De reden die banken geven voor de verhoging.",
-            "Of de ACM een onderzoek start."
-          ],
-          "why_it_matters": "Huiseigenaren en kopers met aflossingsvrije hypotheken kunnen hogere maandlasten krijgen.",
-          "narration": "Banken hebben de renteopslag op aflossingsvrije hypotheken sterk verhoogd. Volgens De Telegraaf is het daardoor bijna zinloos om nu nog een nieuwe aflossingsvrije lening af te sluiten. Vereniging Eigen Huis zegt zich sterk af te vragen of die stijging nodig en te verantwoorden is. De organisatie wil dat consumentenwaakhond ACM onderzoek doet. Wat de banken zelf zeggen, blijkt niet uit de berichtgeving. Voor mensen die een hypotheek willen afsluiten kunnen de maandlasten dus hoger uitvallen.",
-          "key_figure": null,
-          "key_figure_label": null,
+          "perspectives": [],
+          "framing_note": "Alleen NU.nl bericht hierover in de aangeleverde artikelen.",
+          "unknowns": [],
+          "why_it_matters": "De groeicijfers geven een beeld van de kracht van de Nederlandse economie, relevant voor werk en inkomens.",
+          "narration": "De Nederlandse economie is in het derde kwartaal gegroeid met nul komma zeven procent ten opzichte van het kwartaal ervoor. Dat meldt het Centraal Bureau voor de Statistiek. Daarmee viel de groei iets hoger uit dan eerder werd gedacht. De cijfers geven een beeld van de gezondheid van de economie, wat van belang is voor werkgelegenheid en inkomens. Het gaat om een herziene raming van het CBS.",
+          "key_figure": "0,7%",
+          "key_figure_label": "groei derde kwartaal",
           "location": "Nederland",
-          "photo_query": "houses street residential Netherlands",
+          "photo_query": "Amsterdam business district skyline",
           "images": [
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/y5n524-combi-woede-om-trucje.jpg/alternates/BASE_SIXTEEN_NINE/Combi%20-%20Woede%20om%20trucje.jpg",
-              "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/woede-om-trucje-waarmee-banken-nieuwe-aflossingsvrije-lening-vrijwel-zinloos-maken-vraag-of-rentestijging-te-verantwoorden-is/166697659.html",
+              "url": "https://images.nu.nl/m/za8xa4mab5kq_wd1280/7/0/5993/3372/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6420877/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://prod-img.telegraaf.nl/public/incoming/y5n524-combi-woede-om-trucje.jpg/alternates/BASE_SIXTEEN_NINE/Combi%20-%20Woede%20om%20trucje.jpg",
-            "credit": "De Telegraaf Financieel",
-            "article_url": "https://www.telegraaf.nl/financieel/woede-om-trucje-waarmee-banken-nieuwe-aflossingsvrije-lening-vrijwel-zinloos-maken-vraag-of-rentestijging-te-verantwoorden-is/166697659.html",
+            "url": "https://images.nu.nl/m/za8xa4mab5kq_wd1280/7/0/5993/3372/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.jpg",
+            "credit": "NU.nl Economie",
+            "article_url": "https://www.nu.nl/economie/6420877/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.html",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 0,
-            "right": 1
+            "center": 1,
+            "right": 0
           },
           "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
+              "name": "NU.nl Economie",
+              "lean": "center",
               "region": "NL",
-              "title": "Woede om ’trucje’ waarmee banken nieuwe aflossingsvrije lening vrijwel zinloos maken: ’Vraag of rentestijging te verantwoorden is’",
-              "url": "https://www.telegraaf.nl/financieel/woede-om-trucje-waarmee-banken-nieuwe-aflossingsvrije-lening-vrijwel-zinloos-maken-vraag-of-rentestijging-te-verantwoorden-is/166697659.html",
-              "published": "2026-12-23T18:45:00+00:00"
+              "title": "Economische groei valt iets hoger uit dan verwacht in derde kwartaal",
+              "url": "https://www.nu.nl/economie/6420877/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.html",
+              "published": "2026-12-24T07:17:36+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-4",
-          "headline": "Bedrijfsleven vreest meer vertrekkende beursbedrijven na vertrek Boskalis",
-          "summary": "Het vertrek van baggeraar Boskalis kan navolging krijgen als het investeringsklimaat niet verbetert, zegt Reinier Kleipool van de Vereniging van effectenuitgevende ondernemingen. Volgens hem ligt verhuizing in meerdere bestuurskamers op tafel. Hij noemt de soms cynische reacties gevaarlijk.",
+          "headline": "AEX en Amerikaanse beurzen sluiten hoger voor kerst",
+          "summary": "De Amsterdamse beurs sloot donderdag een verkorte handelsdag 0,4 procent hoger, net onder 1040 punten. Ook de Amerikaanse beurzen sloten hoger. Vooral chipfondsen deden het goed. Imperial Brands zorgde voor actie door een overnamebod te overwegen.",
           "key_facts": [
-            "Boskalis vertrekt.",
-            "Kleipool is algemeen secretaris van de Vereniging van effectenuitgevende ondernemingen.",
-            "Hij zegt dat verhuizing in meerdere bestuurskamers wordt besproken."
+            "De AEX sloot 0,4 procent hoger.",
+            "De AEX eindigde net onder 1040 punten.",
+            "Amerikaanse beurzen sloten hoger na een ingekorte handelsdag.",
+            "Chipfondsen presteerden sterk."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "Zonder beter investeringsklimaat kunnen meer bedrijven vertrekken; cynische reacties zijn gevaarlijk.",
-              "held_by": "Reinier Kleipool, Vereniging van effectenuitgevende ondernemingen"
-            }
-          ],
-          "framing_note": "Alleen De Telegraaf berichtte hierover, met een citaat van een belangenvertegenwoordiger van beursgenoteerde bedrijven.",
-          "unknowns": [
-            "Welke bedrijven een verhuizing overwegen.",
-            "Waarheen Boskalis vertrekt en wanneer."
-          ],
-          "why_it_matters": "Vertrek van bedrijven kan gevolgen hebben voor werkgelegenheid, belastinginkomsten en het aanbod op de Nederlandse beurs.",
-          "narration": "Het vertrek van baggeraar Boskalis kan navolging krijgen. Dat zegt Reinier Kleipool van de Vereniging van effectenuitgevende ondernemingen. Volgens hem ligt verhuizing in meerdere bestuurskamers op tafel, als het investeringsklimaat niet verbetert. Hij noemt de soms cynische reacties op het vertrek gevaarlijk. Welke bedrijven dat overwegen, is niet bekend. De Telegraaf is de enige bron in de aangeleverde berichten. Vertrek van bedrijven kan gevolgen hebben voor banen en belastinginkomsten.",
-          "key_figure": null,
-          "key_figure_label": null,
-          "location": "Nederland",
-          "photo_query": "dredging ship at sea",
+          "perspectives": [],
+          "framing_note": "FD en De Telegraaf melden hetzelfde beeld; De Telegraaf spreekt van feestelijke winsten, FD is zakelijker.",
+          "unknowns": [],
+          "why_it_matters": "De koersen bepalen mede de waarde van beleggingen en pensioenen.",
+          "narration": "De beurzen zijn met winst de kerstdagen ingegaan. De AEX sloot een verkorte handelsdag nul komma vier procent hoger, net onder duizend veertig punten. Vooral chipfondsen deden het goed. Ook de Amerikaanse beurzen eindigden hoger na een ingekorte handelsdag. In Europa zorgde de Britse tabaksproducent Imperial Brands voor beweging, omdat het een overnamebod overweegt. Koersen als deze bepalen mede de waarde van beleggingen.",
+          "key_figure": "+0,4%",
+          "key_figure_label": "AEX-slotstand",
+          "location": "Amsterdam",
+          "photo_query": "stock exchange trading screen",
           "images": [
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/x21pgl-collage-3-equal-20261223.jpg/alternates/BASE_SIXTEEN_NINE/collage-3-equal-20261223.jpg",
+              "url": "https://images.fd.nl/e46d22f258bf6e4882401223e810eac61d2f5b04.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/bedrijfsleven/1623668/amerikaanse-beurzen-sluiten-hoger-voor-kerst",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/4zf6go-vgt-dft-beursblog-online-01.webp/alternates/BASE_SIXTEEN_NINE/vgt%20DFT%20beursblog%20ONLINE%2001.webp",
               "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/vrees-voor-domino-effect-na-vertrek-boskalis-in-meerdere-bestuurskamers-ligt-verhuizing-op-tafel/166694197.html",
+              "article_url": "https://www.telegraaf.nl/financieel/live-aex-en-wall-street-beginnen-met-feestelijke-winsten-aan-de-kerstdagen/166695925.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://prod-img.telegraaf.nl/public/incoming/x21pgl-collage-3-equal-20261223.jpg/alternates/BASE_SIXTEEN_NINE/collage-3-equal-20261223.jpg",
-            "credit": "De Telegraaf Financieel",
-            "article_url": "https://www.telegraaf.nl/financieel/vrees-voor-domino-effect-na-vertrek-boskalis-in-meerdere-bestuurskamers-ligt-verhuizing-op-tafel/166694197.html",
+            "url": "https://images.fd.nl/e46d22f258bf6e4882401223e810eac61d2f5b04.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb",
+            "credit": "FD",
+            "article_url": "https://fd.nl/bedrijfsleven/1623668/amerikaanse-beurzen-sluiten-hoger-voor-kerst",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 0,
+            "center": 2,
             "right": 1
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Amerikaanse beurzen sluiten hoger voor kerst",
+              "url": "https://fd.nl/bedrijfsleven/1623668/amerikaanse-beurzen-sluiten-hoger-voor-kerst",
+              "published": "2026-12-24T18:13:11+00:00"
+            },
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Aandelenmarkten positief de kerstdagen in, AEX sluit 0,4% hoger",
+              "url": "https://fd.nl/financiele-markten/1623713/live-aandelen-azie-op-winst-futures-europa-vlak-tot-licht-hoger",
+              "published": "2026-12-24T06:00:00+00:00"
+            },
             {
               "name": "De Telegraaf Financieel",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Vrees voor domino-effect na vertrek Boskalis: ’In meerdere bestuurskamers ligt verhuizing op tafel’",
-              "url": "https://www.telegraaf.nl/financieel/vrees-voor-domino-effect-na-vertrek-boskalis-in-meerdere-bestuurskamers-ligt-verhuizing-op-tafel/166694197.html",
-              "published": "2026-12-24T10:00:00+00:00"
+              "title": "LIVE | AEX en Wall Street beginnen met feestelijke winsten aan de kerstdagen",
+              "url": "https://www.telegraaf.nl/financieel/live-aex-en-wall-street-beginnen-met-feestelijke-winsten-aan-de-kerstdagen/166695925.html",
+              "published": "2026-12-24T18:02:00+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-5",
-          "headline": "KLM laat 30.000 medewerkers wachtwoord wijzigen na datalek",
-          "summary": "Alle 30.000 medewerkers van de KLM-groep moeten zo snel mogelijk hun wachtwoord veranderen vanwege een datalek. Dat meldde de luchtvaartmaatschappij donderdagmiddag intern, schrijft De Telegraaf. Volgens de krant zijn onder meer adressen en kledingmaat buitgemaakt.",
+          "headline": "VS en China verlengen handelsbestand tot 10 juli",
+          "summary": "De Verenigde Staten en China hebben hun handelsbestand verlengd. De importheffingen blijven daardoor tot en met 10 juli volgend jaar op het huidige niveau. Volgens FD staan de onderhandelingen onder druk door het schandaal rond Nvidia en strengere exportcontroles op Amerikaanse chips.",
           "key_facts": [
-            "Het gaat om 30.000 medewerkers van de KLM-groep.",
-            "KLM meldde het donderdagmiddag intern.",
-            "Volgens De Telegraaf zijn adressen en kledingmaten buitgemaakt."
+            "Het bestand loopt door tot en met 10 juli volgend jaar.",
+            "De importheffingen blijven op het huidige niveau."
           ],
           "perspectives": [],
-          "framing_note": "Alleen De Telegraaf berichtte hierover in de aangeleverde artikelen; details over de gegevens komen uit die krant.",
+          "framing_note": "NU.nl meldt de verlenging kort. FD legt de nadruk op de druk door het Nvidia-schandaal en exportcontroles.",
           "unknowns": [
-            "Hoe de gegevens zijn buitgemaakt.",
-            "Of ook klantgegevens zijn geraakt."
+            "Of de onderhandelingen onder druk komen te staan door de chipkwesties."
           ],
-          "why_it_matters": "Gelekte persoonsgegevens kunnen medewerkers kwetsbaar maken voor phishing of oplichting.",
-          "narration": "Alle dertigduizend medewerkers van de KLM-groep moeten zo snel mogelijk hun wachtwoord veranderen. Er is sprake van een datalek. Dat meldde de luchtvaartmaatschappij donderdagmiddag intern. Volgens De Telegraaf zijn onder meer adressen en kledingmaten buitgemaakt. Een medewerker noemt de timing slecht, vlak voor kerstavond. Het is nog niet duidelijk hoe de gegevens zijn buitgemaakt en of ook klantgegevens zijn geraakt. Gelekte gegevens kunnen worden gebruikt voor oplichting.",
-          "key_figure": "30.000",
-          "key_figure_label": "medewerkers moeten wachtwoord wijzigen",
-          "location": "Nederland",
-          "photo_query": "laptop padlock cybersecurity",
+          "why_it_matters": "Stabiele importheffingen geven bedrijven en consumenten voorlopig meer zekerheid over prijzen in de wereldhandel.",
+          "narration": "De Verenigde Staten en China verlengen hun handelsbestand. De importheffingen blijven tot en met tien juli volgend jaar op het huidige niveau. Dat meldt NU.nl. Het FD wijst erop dat een schandaal rond Nvidia en strengere exportcontroles op Amerikaanse chips de onderhandelingen onder druk zetten. Voor bedrijven die handelen tussen beide landen betekent de verlenging voorlopig meer zekerheid over de kosten van invoer.",
+          "key_figure": "10 juli",
+          "key_figure_label": "einddatum handelsbestand",
+          "location": "Verenigde Staten en China",
+          "photo_query": "container ship at port",
           "images": [
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/xvxhh8-arnoud-raeven-mg-3721-klm.jpg/alternates/BASE_SIXTEEN_NINE/arnoud-raeven_mg_3721-klm.jpg",
-              "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/klmers-moeten-op-kerstavond-wachtwoord-veranderen-vanwege-datalek-adressen-en-kledingmaat-buitgemaakt/166732468.html",
+              "url": "https://images.nu.nl/m/1hyxcxuaaout_wd1280/10/0/8246/4639/china-en-vs-verlengen-handelsbestand-tussen-beide-landen.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6420881/china-en-vs-verlengen-handelsbestand-tussen-beide-landen.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.fd.nl/dd0858479e9e39855bd3f38591127b3c9006145e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/politiek/1623714/verenigde-staten-en-china-verlengen-pauze-handelsoorlog-tot-juli",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://prod-img.telegraaf.nl/public/incoming/xvxhh8-arnoud-raeven-mg-3721-klm.jpg/alternates/BASE_SIXTEEN_NINE/arnoud-raeven_mg_3721-klm.jpg",
-            "credit": "De Telegraaf Financieel",
-            "article_url": "https://www.telegraaf.nl/financieel/klmers-moeten-op-kerstavond-wachtwoord-veranderen-vanwege-datalek-adressen-en-kledingmaat-buitgemaakt/166732468.html",
+            "url": "https://images.nu.nl/m/1hyxcxuaaout_wd1280/10/0/8246/4639/china-en-vs-verlengen-handelsbestand-tussen-beide-landen.jpg",
+            "credit": "NU.nl Economie",
+            "article_url": "https://www.nu.nl/economie/6420881/china-en-vs-verlengen-handelsbestand-tussen-beide-landen.html",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 0,
-            "right": 1
+            "center": 2,
+            "right": 0
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": null,
           "sources": [
             {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
+              "name": "NU.nl Economie",
+              "lean": "center",
               "region": "NL",
-              "title": "KLM’ers moeten op kerstavond wachtwoord veranderen vanwege datalek: ’Adressen en kledingmaat buitgemaakt’",
-              "url": "https://www.telegraaf.nl/financieel/klmers-moeten-op-kerstavond-wachtwoord-veranderen-vanwege-datalek-adressen-en-kledingmaat-buitgemaakt/166732468.html",
-              "published": "2026-12-24T16:23:00+00:00"
+              "title": "China en VS verlengen handelsbestand tussen beide landen",
+              "url": "https://www.nu.nl/economie/6420881/china-en-vs-verlengen-handelsbestand-tussen-beide-landen.html",
+              "published": "2026-12-24T07:59:47+00:00"
+            },
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Verenigde Staten en China verlengen pauze handelsoorlog tot juli",
+              "url": "https://fd.nl/politiek/1623714/verenigde-staten-en-china-verlengen-pauze-handelsoorlog-tot-juli",
+              "published": "2026-12-24T06:46:30+00:00"
             }
           ]
         }
@@ -1280,7 +1358,7 @@
     }
   ],
   "diagnostics": {
-    "articles_considered": 245,
+    "articles_considered": 226,
     "failed_sources": {},
     "skipped_topics": {}
   }
