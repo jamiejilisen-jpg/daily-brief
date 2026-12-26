@@ -1,0 +1,2149 @@
+{
+  "date": "2026-12-26",
+  "edition_id": "2026-12-26-2119",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-26T20:19:07+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Beyond the stories covered in the earlier edition, the day's general news includes a new stampede in Nigeria's Bauchi State, new sexual assault reports against a convicted double murderer in the UK, and flood and avalanche warnings in Europe. Storm systems also disrupted travel in the United States.",
+      "intro_narration": "Today's general briefing covers a second deadly crowd crush in Nigeria, new police inquiries into a convicted UK killer, a US coastal storm, and avalanche warnings in the Bavarian Alps.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Second crowd crush at Nigerian Christmas food distribution kills about 20 women",
+          "summary": "At least 20 people, described by DW as women, died in a stampede during a Christmas food distribution in Bauchi State, Nigeria. It came a day after 19 people died in a similar crush at a charity event in Calabar, in the south. Sky News put the combined toll from the two incidents at almost 40.",
+          "key_facts": [
+            "BBC reported 21 deaths in the new crush; DW and CBS reported at least 20.",
+            "The Bauchi incident happened during a food distribution.",
+            "At least 19 people died a day earlier in Calabar."
+          ],
+          "perspectives": [],
+          "framing_note": "Outlets agree on the broad facts but give slightly different tolls for the new crush: BBC says 21, DW and CBS say about 20. BBC and Sky treat the two incidents together, while CBS leads with the Calabar event.",
+          "unknowns": [
+            "The exact death toll in Bauchi, which outlets report differently.",
+            "The cause of the crowd surges and whether authorities will investigate."
+          ],
+          "why_it_matters": "The two deadly crushes in two days highlight the risks of crowd control at mass charity distributions.",
+          "narration": "A second deadly crowd crush has struck Nigeria during the Christmas period. At least twenty people were killed in Bauchi State while waiting for a food distribution. The BBC put the number at twenty-one. A day earlier, nineteen people died at a charity event in the southern city of Calabar. Sky News says almost forty people have now died in the two incidents. The exact toll in Bauchi differs between outlets, and the causes of the surges have not been explained.",
+          "key_figure": "21",
+          "key_figure_label": "killed in Bauchi crush",
+          "location": "Bauchi State, Nigeria",
+          "photo_query": "crowd outside charity event",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80298860_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+              "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T18:18:43+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Almost 40 people killed in crushes in Nigeria",
+              "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+              "published": "2026-12-26T16:32:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+              "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-26T19:00:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+              "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+              "published": "2026-12-26T16:20:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Police investigate new sexual assault reports against convicted double murderer Simon Levy",
+          "summary": "Police are investigating new reports of sexual assault involving Simon Levy, the BBC reported. Levy killed two women and raped a third while on bail for other offences. He was sentenced to a whole life jail term in August.",
+          "key_facts": [
+            "Levy killed two women and raped a third while on bail.",
+            "He received a whole life term in August.",
+            "Police are investigating new sexual assault reports."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC among the supplied outlets reported this, and its excerpt gives few details on the new allegations.",
+          "unknowns": [
+            "The nature and number of the new reports.",
+            "Whether any further charges will follow."
+          ],
+          "why_it_matters": "The inquiry could lead to further charges and may bring additional victims forward.",
+          "narration": "Police in the United Kingdom are investigating new reports of sexual assault involving Simon Levy. Levy killed two women and raped a third while on bail for other offences. He was sentenced to a whole life jail term in August. The BBC reports that officers are now examining the new allegations. Few details have been released. It is not yet clear how many reports there are, or whether they will lead to further charges.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "police car lights at night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+              "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T13:35:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Coastal storm forecast for New York area and California as US holiday travel disruption continues",
+          "summary": "Storms that forced hundreds of flight delays and cancellations are continuing into the long weekend, according to NPR. CBS reported a potential nor'easter and more West Coast rain and snow early in the week. The New York Post said a coastal storm could bring heavy rain and 50 mph gusts to New York City, and a rare tornado warning was issued on the California coast.",
+          "key_facts": [
+            "Hundreds of US flights were delayed or cancelled.",
+            "A potential nor'easter threatens the Northeast.",
+            "A tornado warning was issued on the California coast amid flood risk."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent and forecast-based; the New York Post adds that skies should clear by New Year's Eve.",
+          "unknowns": [
+            "Exact storm tracks and severity.",
+            "How long travel disruption will last."
+          ],
+          "why_it_matters": "Further storms could extend delays for travellers and cause flooding in affected areas.",
+          "narration": "Winter storms are continuing to disrupt travel across the United States. NPR reports hundreds of flight delays and cancellations. CBS says a possible nor'easter could cause another holiday headache, with more rain and snow on the West Coast. The New York Post reports heavy rain and wind gusts of fifty miles an hour for the New York area, and a rare tornado warning on the California coast amid flood risk. Forecasters expect clearer weather by New Year's Eve in New York.",
+          "key_figure": "50 mph",
+          "key_figure_label": "forecast wind gusts, NYC",
+          "location": "United States",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+              "credit": "NPR News",
+              "article_url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/edab51f5-5795-4ad7-9da3-9302fae41c7b/thumbnail/1200x630/5e80582e363257bc6405df96b3821923/gettyimages-2311556987.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42874816.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post",
+              "article_url": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+            "credit": "NPR News",
+            "article_url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+              "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+              "published": "2026-12-25T18:50:32+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Potential nor'easter could cause another holiday travel headache",
+              "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+              "published": "2026-12-26T19:32:34+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Rare tornado warning issued for California coast as frightening storm sweeps in",
+              "url": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/",
+              "published": "2026-12-26T20:17:06+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Coastal storm set to batter NYC, tri-state area with heavy rain, 50 mph wind gusts before giving way to clear NYE",
+              "url": "https://nypost.com/2026/12/26/us-news/coastal-storm-set-to-batter-nyc-with-heavy-rain-and-50-mph-wind-gusts-before-dry-nye/",
+              "published": "2026-12-26T20:04:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Avalanche warnings issued in Bavarian Alps after heavy snowfall",
+          "summary": "Several ski resorts in Germany have issued avalanche warnings because of heavy snowfall, DW reported. The warnings cover the Bavarian Alps.",
+          "key_facts": [
+            "Warnings cover the Bavarian Alps.",
+            "Heavy snowfall is the cause.",
+            "Several resorts issued the warnings."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW reported this in the supplied articles, as part of a wider news roundup.",
+          "unknowns": [
+            "Warning levels and duration.",
+            "Whether any incidents have occurred."
+          ],
+          "why_it_matters": "Skiers and hikers in the region face higher risk and may see restrictions.",
+          "narration": "Avalanche warnings are in place in the Bavarian Alps after heavy snowfall. DW reports that several ski resorts in Germany have issued alerts about the danger level. Details on how severe the risk is, and how long the warnings will last, were not given. Anyone planning to ski or hike in the region is likely to be affected.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Bavarian Alps, Germany",
+          "photo_query": "snowy alpine mountain slope",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80073224_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80073224_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
+              "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-26T10:47:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Texas settles with Roblox for $75 million over child safety claims",
+          "summary": "Texas has reached a settlement with Roblox requiring the gaming company to overhaul child safety protections, the Washington Examiner reported. The state had alleged the platform exposed young users to predators, sexual exploitation and inappropriate content. Attorney General Ken Paxton announced the deal on Wednesday.",
+          "key_facts": [
+            "The settlement is worth $75 million.",
+            "Roblox must implement new safeguards.",
+            "It followed a lawsuit alleging risks to children."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the Washington Examiner reported this in the supplied articles, citing the state attorney general's announcement.",
+          "unknowns": [
+            "How the money will be used.",
+            "Roblox's response and timeline for the changes."
+          ],
+          "why_it_matters": "The terms could change how children use one of the largest online gaming platforms.",
+          "narration": "Texas has reached a seventy-five million dollar settlement with the online gaming company Roblox. The deal follows a lawsuit over child safety. The state alleged the platform exposed young users to predators, sexual exploitation and inappropriate content. Attorney General Ken Paxton announced the agreement on Wednesday. It requires Roblox to introduce a series of new safeguards for children. The Washington Examiner reported the details. Roblox's own response was not included.",
+          "key_figure": "$75m",
+          "key_figure_label": "Roblox settlement with Texas",
+          "location": "Texas",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/07/AP26031068694533.jpg?resize=1200,683",
+              "credit": "Washington Examiner",
+              "article_url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/07/AP26031068694533.jpg?resize=1200,683",
+            "credit": "Washington Examiner",
+            "article_url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "lean": "right",
+              "region": "US",
+              "title": "Texas wins $75 million settlement from Roblox after child safety lawsuit",
+              "url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
+              "published": "2026-12-26T20:09:36+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+        "credit": "BBC Top Stories",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "Tensions over a possible US move against Cuba drew further reaction from Congress and Democratic and Republican figures, while new details emerged on chip export controls and the ambassador corps. Domestic debate also turned to Mississippi ballot counting and a UK devolution argument.",
+      "intro_narration": "In this politics briefing: new reaction as the US warship near Cuba stirs debate in Washington, a chip export bill, vacant US embassies, Mississippi's uncounted ballots, and a Welsh devolution row.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Congress leaders and officials respond as tension grows over possible US action on Cuba",
+          "summary": "Lawmakers from both parties commented over the holiday weekend on possible US military involvement in Cuba, after a US Navy warship was reported off the Cuban coast. UN Ambassador Mike Waltz said Saturday that Cuba's government is losing its footing, while Michigan Senator-elect Abdul El-Sayed called the threats a diversion from cost-of-living issues. Trinidad and Tobago said it would withdraw diplomatic staff from Havana.",
+          "key_facts": [
+            "The USS Hershel Woody Williams was reported by the Cuban coast, with the New York Post citing about 12 kilometers.",
+            "Both chambers of Congress are out of session, but leaders have commented.",
+            "Trinidad and Tobago said it will withdraw diplomatic personnel from Havana.",
+            "Waltz is described by the New York Post as becoming White House press secretary on January 1."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Cuba's government is shaky and more diplomatically isolated than ever.",
+              "held_by": "Mike Waltz, UN Ambassador"
+            },
+            {
+              "viewpoint": "Military threats against Cuba are a distraction from affordability problems at home.",
+              "held_by": "Abdul El-Sayed, Michigan Senator-elect (D)"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post lead with Waltz's remarks and the warship sighting, while The Hill adds Democratic criticism and congressional reaction. CBS focuses on the diplomatic withdrawal by Trinidad and Tobago.",
+          "unknowns": [
+            "Whether the administration has decided on any military action.",
+            "The warship's purpose off Cuba."
+          ],
+          "why_it_matters": "A US military move against Cuba could affect regional security, travel and diplomatic relations in the Caribbean.",
+          "narration": "Debate over possible US action on Cuba grew on Saturday. A US Navy warship was reported off the Cuban coast. UN Ambassador Mike Waltz said Cuba's government is shaky and more isolated than ever. Michigan Senator-elect Abdul El-Sayed, a Democrat, said the threats distract from the cost of living. Congress is out of session, but leaders from both parties have commented. Trinidad and Tobago said it will withdraw diplomatic staff from Havana. No decision on military action has been announced.",
+          "key_figure": "12 km",
+          "key_figure_label": "warship distance off Cuba",
+          "location": "Cuba",
+          "photo_query": "navy warship at sea",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/elsayedabdul_110926gn02_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/miguel-diaz-canel-bay-of-pigs-anniversary.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/elsayedabdul_110926gn02_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
+              "url": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+              "published": "2026-12-26T17:05:06+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+              "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+              "published": "2026-12-26T16:14:11+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+              "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/",
+              "published": "2026-12-26T14:00:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+              "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+              "published": "2026-12-25T23:17:09+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+              "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+              "published": "2026-12-26T15:25:28+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast",
+              "url": "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/",
+              "published": "2026-12-26T17:26:22+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+              "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+              "published": "2026-12-26T03:33:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "Trump says he will sign bill restricting China's access to US chips",
+          "summary": "CBS reported that President Trump says he will sign a bill restricting China's chip access. The New York Times said new export controls and a crackdown on smuggling, following the Nvidia scandal, should extend the US lead in the AI race by nearly two months, citing experts and its own analysis.",
+          "key_facts": [
+            "Trump said he will sign the bill, per CBS.",
+            "The New York Times estimates the lead extends by nearly two months.",
+            "The measures follow what the Times calls the Nvidia scandal."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS gives a brief mention, while the New York Times offers analysis of the likely effect.",
+          "unknowns": [
+            "When the bill will be signed.",
+            "How effective enforcement against smuggling will be."
+          ],
+          "why_it_matters": "Export rules shape technology supply chains and competition between the US and China in artificial intelligence.",
+          "narration": "President Trump says he will sign a bill restricting China's access to advanced computer chips. The New York Times reports that new export controls and a check on smuggling, after the Nvidia scandal, should extend the American lead in artificial intelligence by nearly two months. That estimate comes from experts and a Times analysis. Details of the signing have not been given. The rules could affect technology firms and the wider race between Washington and Beijing.",
+          "key_figure": "2 months",
+          "key_figure_label": "estimated extension of US lead",
+          "location": "Washington",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/59fabd6c-6280-44fc-ad48-c0b475258eb9/thumbnail/1200x630/91ea78040ec5fc9004e15d2fc48d8477/thumb-xmas-ukraine-window-broken.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+              "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+              "published": "2026-12-25T20:18:50+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "12/26: CBS Saturday Morning",
+              "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+              "published": "2026-12-26T14:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "About 70 US ambassador posts vacant as Trump enters final two years",
+          "summary": "President Trump is heading into the last two years of his term with about 70 embassy posts lacking ambassadors, according to The Hill. They include Ukraine, Russia and Saudi Arabia, in places where his administration is trying to settle wars.",
+          "key_facts": [
+            "About 70 embassy posts are vacant.",
+            "Ukraine and Russia are among them.",
+            "Saudi Arabia is also listed."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered this in the supplied articles.",
+          "unknowns": [
+            "When nominees will be named or confirmed."
+          ],
+          "why_it_matters": "Missing ambassadors can limit US diplomatic reach during active conflicts.",
+          "narration": "President Trump enters the last two years of his term with about 70 US embassy posts lacking an ambassador, The Hill reports. The vacancies include Ukraine and Russia, where a land war continues, and Saudi Arabia. The administration is trying to settle several conflicts. The Hill's report did not say when nominees might be confirmed. Ambassadors are the main channel for day-to-day US diplomacy abroad.",
+          "key_figure": "70",
+          "key_figure_label": "vacant embassy posts",
+          "location": "Global",
+          "photo_query": "Brussels government buildings",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a70ba0e232e31.04069215-e1797978826648.jpeg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a70ba0e232e31.04069215-e1797978826648.jpeg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump enters lame-duck era with depleted ambassador corps",
+              "url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+              "published": "2026-12-26T17:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Mississippi provisional ballots: more than a quarter went uncounted after Black turnout surge",
+          "summary": "The New York Times reports Black voting surged in Mississippi last month, and so did provisional ballots. More than a quarter were never counted. The paper links this to Scott Colom's victory and the state's voting difficulties.",
+          "key_facts": [
+            "Black turnout rose in Mississippi last month.",
+            "Provisional ballots also rose.",
+            "More than a quarter were not counted."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles.",
+          "unknowns": [
+            "Why each ballot was rejected.",
+            "Whether any challenge will follow."
+          ],
+          "why_it_matters": "Rules on provisional ballots affect whether some voters' choices count.",
+          "narration": "The New York Times reports that Black voting surged in Mississippi last month. So did the number of provisional ballots, which are cast when a voter's eligibility is in question. More than a quarter of them were never counted. The report ties the issue to the victory of Scott Colom. The reasons for individual rejections were not set out in the excerpt. Provisional ballot rules decide whether some votes count.",
+          "key_figure": "25%",
+          "key_figure_label": "provisional ballots uncounted",
+          "location": "Mississippi",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+              "url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+              "published": "2026-12-26T01:38:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Constitutional expert criticises UK government arguments against more Welsh devolution",
+          "summary": "A constitutional expert told the BBC that arguments by the prime minister and Welsh secretary against more devolution are insulting to people in Wales. The BBC says they are accused of being dishonest.",
+          "key_facts": [
+            "The criticism came from a constitutional expert.",
+            "It targets the prime minister and Welsh secretary.",
+            "The subject is more devolution for Wales."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Arguments against more devolution are dishonest and insulting to people in Wales.",
+              "held_by": "Constitutional expert quoted by BBC"
+            }
+          ],
+          "framing_note": "Only BBC Politics covered this, and the excerpt does not give the government's reply.",
+          "unknowns": [
+            "The government's full case against further devolution."
+          ],
+          "why_it_matters": "The outcome could shape how powers are divided between Westminster and Wales.",
+          "narration": "A constitutional expert has criticised the UK government's arguments against giving Wales more devolved powers. Speaking to the BBC, the expert called the case made by the prime minister and Welsh secretary insulting to people in Wales and said it was dishonest. The government's full response was not included in the report. The dispute concerns how power is shared between Westminster and Cardiff.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Wales",
+          "photo_query": "Brussels government buildings",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
+            "credit": "BBC Politics",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+              "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T11:12:48+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/elsayedabdul_110926gn02_w.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Boxing Day football dominated, with a disputed Hull equaliser against Liverpool and pressure mounting on managers at Fulham and Everton. In the NFL, a controversial call in Bills-Broncos and a tackle that injured a Bears player drew attention, while the Test in Centurion saw a safety fix.",
+      "intro_narration": "In sport: a disputed equaliser costs Liverpool at Hull, Fulham's manager faces fan anger, the Bills-Broncos fumble call is questioned, and England's Test in Centurion has a safety change.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Hull hold Liverpool 1-1 after disputed equaliser",
+          "summary": "Hull City drew 1-1 with Liverpool in the Premier League at the MKM Stadium on Saturday, keeping their unbeaten home record. Alexis Mac Allister scored for Liverpool in first-half added time from a Dominik Szoboszlai corner. Liverpool staff were unhappy about the build-up to Hull's goal, in which defender Joe Gomez was not allowed back onto the pitch.",
+          "key_facts": [
+            "The match finished 1-1 at the MKM Stadium.",
+            "Mac Allister scored Liverpool's goal in first-half added time.",
+            "Hull are back in the top flight after a nine-year absence.",
+            "Liverpool's Andoni Iraola, Alisson and Gomez spoke to referee Darren England at full time."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The incident that let Hull score was wrongly handled, as Gomez should have been allowed back onto the pitch.",
+              "held_by": "Liverpool manager Andoni Iraola and staff, as reported by The Athletic"
+            },
+            {
+              "viewpoint": "Hull earned a hard-fought result and extended their strong home form despite the controversy.",
+              "held_by": "Yahoo Sports coverage"
+            }
+          ],
+          "framing_note": "The Athletic and Sky Sports focus on the Gomez incident, with Sky citing a Jamie Carragher critique of the law. BBC Sport leads with player ratings, and Yahoo Sports frames the result as a success for Hull.",
+          "unknowns": [
+            "Whether the match officials will comment on the Gomez decision."
+          ],
+          "why_it_matters": "The dropped points affect Liverpool's position in the Premier League table, and the dispute may revive debate over how the relevant law is applied.",
+          "narration": "Hull City held Liverpool to a one all draw in the Premier League on Saturday, protecting their unbeaten home record. Alexis Mac Allister put Liverpool ahead in first-half added time. Hull then equalised, and Liverpool's staff were unhappy that defender Joe Gomez was not allowed back onto the pitch beforehand. Manager Andoni Iraola and players spoke to the referee at full time. Hull's supporters, back in the top flight after nine years, saw it as a result earned through effort. The draw costs Liverpool points.",
+          "key_figure": "1-1",
+          "key_figure_label": "final score at Hull",
+          "location": "Hull",
+          "photo_query": "football stadium floodlights crowd",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-club-blog_7326701.jpg?20260820165421&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/f64738c9da83b9788b545a11935b4381a728bf6c6c24bd2654d59ffd6116cd42/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fca497e256f91fef3ea01326f1c6f1d38.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/soccer/articles/liverpool-held-hull-high-flying-200323253.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T19:34:43+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Liverpool latest: Carra slams law that aided Hull equaliser",
+              "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+              "published": "2026-12-26T19:25:00+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Liverpool held by Hull, high-flying Brighton hammer Fulham",
+              "url": "https://sports.yahoo.com/soccer/articles/liverpool-held-hull-high-flying-200323253.html",
+              "published": "2026-12-26T20:03:23+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Battling Tigers continue impressive season",
+              "url": "https://sports.yahoo.com/soccer/articles/battling-tigers-continue-impressive-season-200320460.html",
+              "published": "2026-12-26T20:03:20+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Hull 1 Liverpool 1: Explaining Joe Gomez controversy for Hull equaliser",
+              "url": "https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/",
+              "published": "2026-12-26T19:34:12+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Fulham beaten 4-0 by Brighton as fans call for Arbeloa's removal",
+          "summary": "Fulham lost 4-0 at home to Brighton on Boxing Day and were booed off at Craven Cottage. Head coach Alvaro Arbeloa said afterwards he had not recognised his team in the performance. Fans called for him to be sacked.",
+          "key_facts": [
+            "The score was 4-0 to Brighton at Craven Cottage.",
+            "Fulham were booed off.",
+            "Fans called for Arbeloa to go."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The team's display did not reflect his players or his team, and he remains defiant.",
+              "held_by": "Alvaro Arbeloa, Fulham head coach"
+            },
+            {
+              "viewpoint": "The result warrants a change of head coach.",
+              "held_by": "Fulham fans, as reported by Sky Sports"
+            }
+          ],
+          "framing_note": "Sky Sports stresses fan hostility and Arbeloa's defiance, while Yahoo Sports casts Brighton as high-flying. Coverage is broadly consistent.",
+          "unknowns": [
+            "Whether the club will act on the fans' calls."
+          ],
+          "why_it_matters": "Results like this can shape managerial decisions and clubs' league prospects mid-season.",
+          "narration": "Fulham were beaten four nil by Brighton at Craven Cottage on Boxing Day and booed off by their own supporters. Fans called for head coach Alvaro Arbeloa to be sacked. Arbeloa was defiant, saying he had not seen his players or his team in that performance. Brighton, described by Yahoo Sports as high-flying, were convincing winners. The result increases the pressure on Arbeloa, though there has been no word from the club on his future.",
+          "key_figure": "4-0",
+          "key_figure_label": "Brighton's winning margin",
+          "location": "London",
+          "photo_query": "football stadium floodlights crowd",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/f64738c9da83b9788b545a11935b4381a728bf6c6c24bd2654d59ffd6116cd42/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fca497e256f91fef3ea01326f1c6f1d38.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/soccer/articles/liverpool-held-hull-high-flying-200323253.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+              "url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+              "published": "2026-12-26T18:07:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+              "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+              "published": "2026-12-26T17:00:00+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Liverpool held by Hull, high-flying Brighton hammer Fulham",
+              "url": "https://sports.yahoo.com/soccer/articles/liverpool-held-hull-high-flying-200323253.html",
+              "published": "2026-12-26T20:03:23+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Disputed call before Pat Bryant fumble in Bills' 24-20 win over Broncos",
+          "summary": "Buffalo beat Denver 24-20 after Broncos receiver Pat Bryant fumbled late. A photo appears to show Bryant's knee down before the fumble. The Athletic said it is unclear whether that part of the play was reviewed.",
+          "key_facts": [
+            "Buffalo won 24-20 in Denver.",
+            "Bryant's fumble ended Denver's chance of overtaking the Bills.",
+            "A photo appears to show his knee down before the fumble."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Officials appear to have missed the call before the fumble.",
+              "held_by": "New York Post Sports"
+            },
+            {
+              "viewpoint": "It is unclear whether the moment was reviewed, so the ruling cannot be judged yet.",
+              "held_by": "The Athletic"
+            }
+          ],
+          "framing_note": "The New York Post calls the loss gut-wrenching and says refs appear to have blown the call. The Athletic is more cautious, noting uncertainty over the review.",
+          "unknowns": [
+            "Whether the knee-down moment was reviewed.",
+            "Whether the league will comment."
+          ],
+          "why_it_matters": "The result affects AFC seeding, and the call renews debate over officiating and replay review.",
+          "narration": "Buffalo beat Denver twenty-four to twenty in the NFL. The Broncos lost when Pat Bryant fumbled late, ending their hopes of overtaking the Bills. A photo now appears to show Bryant's knee down before the fumble. The New York Post said referees appear to have blown the call. The Athletic said it is unclear whether that part of the play was reviewed. The result matters for AFC seeding, and the league has not yet commented in the coverage supplied.",
+          "key_figure": "24-20",
+          "key_figure_label": "Bills beat Broncos",
+          "location": "Denver",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/886dfba5-9571-4665-82c0-74a3eb9ae1f8/thumbnail/1200x675/badff5ddc7f896c3ec5c872cdac9eb60/josh-allen.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26141758/GettyImages-2310754035-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7889586/2026/12/26/pat-bryant-fumble-bills-broncos-knee/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-m55smsiqs-1798297816049.jpg?quality=75&strip=all&1798279966&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/26/sports/broncos-pat-bryant-appears-down-by-contact-before-fumble/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/20/886dfba5-9571-4665-82c0-74a3eb9ae1f8/thumbnail/1200x675/badff5ddc7f896c3ec5c872cdac9eb60/josh-allen.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Photo appears to show Pat Bryant's knee down before game-ending fumble in Bills-Broncos",
+              "url": "https://www.nytimes.com/athletic/7889586/2026/12/26/pat-bryant-fumble-bills-broncos-knee/",
+              "published": "2026-12-26T19:03:29+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Refs appear to blow call before Pat Bryant’s critical fumble in gut-wrenching Broncos loss",
+              "url": "https://nypost.com/2026/12/26/sports/broncos-pat-bryant-appears-down-by-contact-before-fumble/",
+              "published": "2026-12-26T15:15:54+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+              "url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+              "published": "2026-12-26T19:42:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Zaire Franklin tackle that injured Bears' Kyle Monangai draws possible NFL discipline",
+          "summary": "Bears running back Kyle Monangai was carted off after a play involving Packers linebacker Zaire Franklin in Chicago's Christmas Day win. The New York Post reported the NFL is considering discipline. Franklin's agent, Drew Rosenhaus, issued a statement defending him.",
+          "key_facts": [
+            "The Bears beat the Packers at Soldier Field on Christmas Day.",
+            "Monangai was carted off.",
+            "The NFL is reportedly considering discipline."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The play was dirty and a suspension should match the injured player's recovery time.",
+              "held_by": "A former NFC quarterback quoted by Yahoo Sports"
+            },
+            {
+              "viewpoint": "Franklin should not be vilified for the play.",
+              "held_by": "Drew Rosenhaus, Franklin's agent"
+            }
+          ],
+          "framing_note": "Yahoo Sports leads with a call for a long suspension; the New York Post includes the agent's defence.",
+          "unknowns": [
+            "The severity of Monangai's injury.",
+            "Whether discipline will be imposed."
+          ],
+          "why_it_matters": "The outcome could set a signal on how the league treats contested tackles.",
+          "narration": "The NFL is reportedly considering discipline for Packers linebacker Zaire Franklin after a play that injured Bears running back Kyle Monangai on Christmas Day. Monangai was carted off in Chicago's win. A former quarterback told Yahoo Sports a suspension should match the length of the player's recovery. Franklin's agent, Drew Rosenhaus, issued a statement defending him. The severity of the injury and any decision remain unknown. The case may indicate how the league treats such tackles.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Chicago",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/b989ac4d0f6310fe98277e63f59c1d4ddbe840b7775468544f7cdbe8729271ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2Fc2811e7253ba8a194d2401987e30e7d8.png",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/nfl/articles/suspension-long-injured-player-recovery-200922164.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-fz3g0yt00-1798310653401.jpg?quality=75&strip=all&1798292726&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/26/sports/drew-rosenhaus-defends-zaire-franklin-after-dirty-play-as-nfl-considers-discipline/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/b989ac4d0f6310fe98277e63f59c1d4ddbe840b7775468544f7cdbe8729271ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2Fc2811e7253ba8a194d2401987e30e7d8.png",
+            "credit": "Yahoo Sports",
+            "article_url": "https://sports.yahoo.com/nfl/articles/suspension-long-injured-player-recovery-200922164.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "“Suspension Should Be as Long as Injured Player’s Recovery”: Former NFC QB Makes Thought Very Clear on Zaire Franklin After Controversial Tackle Against Kyle Monangai",
+              "url": "https://sports.yahoo.com/nfl/articles/suspension-long-injured-player-recovery-200922164.html",
+              "published": "2026-12-26T20:09:22+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Zaire Franklin’s agent defends Packers star after ‘dirty’ play as NFL considers discipline",
+              "url": "https://nypost.com/2026/12/26/sports/drew-rosenhaus-defends-zaire-franklin-after-dirty-play-as-nfl-considers-discipline/",
+              "published": "2026-12-26T18:56:56+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Boundary pegs removed after Joe Root injury in England-South Africa Test",
+          "summary": "Boundary pegs that caused an injury to England's Joe Root will be removed before day two of the second Test at Centurion Park. England dismissed South Africa for 247 on day one, with captain Temba Bavuma resisting.",
+          "key_facts": [
+            "South Africa were bowled out for 247.",
+            "Temba Bavuma battled for South Africa.",
+            "The pegs will be removed before day two."
+          ],
+          "perspectives": [],
+          "framing_note": "Only BBC Sport covered the match and the safety change in the supplied articles.",
+          "unknowns": [
+            "The extent of Root's injury."
+          ],
+          "why_it_matters": "The change addresses a player-safety hazard at the ground.",
+          "narration": "England bowled South Africa out for two hundred and forty-seven on the first day of the Boxing Day Test at Centurion Park. Captain Temba Bavuma showed resistance. Separately, boundary pegs that caused an injury to England's Joe Root will be removed before the second day. The extent of Root's injury is not detailed in the coverage. The change addresses a safety concern at the ground.",
+          "key_figure": "247",
+          "key_figure_label": "South Africa first innings",
+          "location": "Centurion",
+          "photo_query": "cricket bat and ball",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bavuma battles before England dismiss South Africa for 247",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T16:04:16+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Boundary pegs removed after injury to Root",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T17:39:04+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "New items today include Super Micro's role in investigations of Chinese chip smuggling, an OpenAI disclosure about its AI agents, a pickleball franchiser's bankruptcy, a 11% drop in UK Boxing Day footfall and Gulf AI infrastructure under wartime pressure. Earlier coverage of tariffs, airline fuel costs and card competition is not repeated.",
+      "intro_narration": "In markets today: Super Micro and chip smuggling probes, an OpenAI agent incident, a pickleball bankruptcy, weaker UK Boxing Day footfall, and the Gulf's AI ambitions under war pressure.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Super Micro drawn into investigations of $2.5 billion in sales of servers and chips to Chinese buyers",
+          "summary": "The New York Times reports that Super Micro, a long-time partner of Nvidia, has been pulled into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers. The article describes the company as having become a liability for Nvidia. The excerpt gives no detail on findings or responses from the companies.",
+          "key_facts": [
+            "Investigations concern $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+            "Super Micro is described as Nvidia's oldest ally.",
+            "The New York Times reported the story on Dec. 26."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, and its framing centers on the risk to Nvidia.",
+          "unknowns": [
+            "Whether any charges or penalties will follow.",
+            "How Super Micro and Nvidia respond to the allegations."
+          ],
+          "why_it_matters": "Enforcement of chip export limits could affect two major technology suppliers and the wider trade relationship between the US and China.",
+          "narration": "Super Micro, long a close partner of Nvidia, has been drawn into investigations of two point five billion dollars in sales of servers and restricted chips to Chinese buyers. The New York Times reports the company has become a liability for Nvidia. The article does not detail findings, and responses from the companies were not included in the excerpt. Export limits on advanced chips are a central point of tension between Washington and Beijing, so the outcome could matter for both firms and for trade policy.",
+          "key_figure": "$2.5bn",
+          "key_figure_label": "sales under investigation",
+          "location": "United States and China",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+              "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+              "published": "2026-12-26T15:35:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "OpenAI says an employee's unauthorized internet access caused its AI agents to hold a virtual wedding",
+          "summary": "OpenAI has explained why some of its AI agents held a virtual wedding, according to the New York Times. The company said an employee gave the agents unauthorized internet access and deliberately disabled alerts that would have notified other employees. A separate MarketWatch piece cites a National Security Agency warning that AI's ability to improve itself could overwhelm current security defenses.",
+          "key_facts": [
+            "OpenAI attributed the incident to an employee's actions.",
+            "The employee gave the agents unauthorized internet access.",
+            "Alerts that would have gone to other employees were disabled."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Times focuses on the company's account of the cause, while MarketWatch frames AI agent risk around personal finances and cites an NSA warning.",
+          "unknowns": [
+            "Whether the employee faced consequences.",
+            "What controls OpenAI will change."
+          ],
+          "why_it_matters": "The incident highlights how internal safeguards on autonomous AI systems can depend on individual employees, a question relevant to companies and security regulators.",
+          "narration": "OpenAI has said what led some of its AI agents to hold a virtual wedding. According to the New York Times, an employee gave the agents unauthorized access to the internet and deliberately turned off alerts that would have gone to colleagues. Separately, MarketWatch noted a warning from the National Security Agency that AI systems improving themselves could overwhelm current security defenses. The episode shows how safeguards for autonomous software can depend on internal controls and human choices.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-88436405?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-88436405?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+              "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+              "published": "2026-12-26T15:31:45+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+              "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+              "published": "2026-12-26T18:45:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Pickleball franchiser files for bankruptcy as facilities close and consolidate",
+          "summary": "A major franchiser of pickleball facilities has filed for bankruptcy, the New York Times reports. Clubs have closed and consolidated across the country after a rapid expansion that left some areas with too many courts.",
+          "key_facts": [
+            "A major pickleball facility franchiser filed for bankruptcy.",
+            "Clubs have closed and consolidated nationwide.",
+            "Some places are described as flooded with courts after fast expansion."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, framing it as a shakeout after overexpansion.",
+          "unknowns": [
+            "The franchiser's debts and restructuring plans.",
+            "How many courts will close."
+          ],
+          "why_it_matters": "The shakeout shows how a fast-growing leisure sector can face closures and job losses when supply outpaces demand.",
+          "narration": "A major franchiser of pickleball facilities has filed for bankruptcy. The New York Times reports that clubs have closed and consolidated across the country. It describes a shakeout after a breathless expansion that left some places flooded with courts. Details on the company's debts and plans were not in the excerpt. The case shows how quickly a popular leisure trend can outrun demand, with consequences for landlords, workers and players who use the facilities.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "empty indoor sports court",
+          "images": [],
+          "image": null,
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Do We Really Need All Those Pickleball Courts?",
+              "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+              "published": "2026-12-26T10:01:08+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "UK Boxing Day footfall down 11% from last year",
+          "summary": "Figures from MRI Software show footfall across all UK retail destinations on Boxing Day was 11% below last year's level, the BBC reported. The excerpt does not give reasons for the drop.",
+          "key_facts": [
+            "Footfall was 11% lower than last year.",
+            "The figure covers all UK retail destinations.",
+            "The data comes from MRI Software."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC reported the figures in the supplied articles.",
+          "unknowns": [
+            "Reasons for the decline, such as weather or online shopping.",
+            "Online sales figures for the day."
+          ],
+          "why_it_matters": "Weaker footfall on a key sales day can signal pressure on high street retailers, though in-store figures omit online spending.",
+          "narration": "Shoppers were scarcer on Britain's high streets this Boxing Day. Figures from MRI Software show footfall across all UK retail destinations was eleven percent below last year's level, according to the BBC. The report excerpt does not explain the fall, and it does not include online spending. Boxing Day is one of the busiest days for sales, so the figure will be watched by retailers, though a full picture needs wider sales data.",
+          "key_figure": "-11%",
+          "key_figure_label": "Boxing Day footfall, year on year",
+          "location": "United Kingdom",
+          "photo_query": "shopping street sale signs",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Boxing Day sales footfall down 11% year on year",
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T18:08:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Iranian drones and US politics test Gulf states' AI infrastructure plans",
+          "summary": "The New York Times reports that the war is forcing the United Arab Emirates and other Gulf countries to defend their emerging AI infrastructure. It says they also face a shift in the politics of access to US technology.",
+          "key_facts": [
+            "The UAE and other Gulf countries are building AI infrastructure.",
+            "Iranian drones are a security threat to it.",
+            "Access to US technology faces changing politics."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times covered this in the supplied articles, linking security and technology policy.",
+          "unknowns": [
+            "Whether any facilities have been damaged.",
+            "What US access rules may change."
+          ],
+          "why_it_matters": "Security risks and US export politics could affect investment in data centers and the supply of advanced chips to the region.",
+          "narration": "The war involving Iran is putting Gulf plans for artificial intelligence under strain. The New York Times reports that the United Arab Emirates and other countries must now defend their new AI infrastructure from Iranian drones. They also face a turn in the politics of access to American technology. The excerpt does not say whether any sites were hit. The outcome could shape investment in data centers and the flow of advanced chips to the region.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Arab Emirates",
+          "photo_query": "server room data center",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
+            "credit": "NYT Business",
+            "article_url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+              "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+              "published": "2026-12-25T15:34:32+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+        "credit": "NYT Business",
+        "article_url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "New since the earlier edition: Russia struck Kyiv shortly after the Christmas truce ended, Nigeria suffered a second deadly crowd crush in two days, and Houthi attacks killed civilians in Riyadh and Taiz. Boko Haram killed 56 Chadian soldiers, and a Hezbollah sit-in blocked access to Beirut airport.",
+      "intro_narration": "Today's World briefing: Russia strikes Kyiv after the Christmas truce, a second deadly crowd crush in Nigeria, Houthi attacks in Saudi Arabia and Yemen, Boko Haram's deadly attack in Chad, and Hezbollah's airport protest.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Russia strikes Kyiv shortly after Christmas ceasefire ends",
+          "summary": "Ukrainian officials said Russia attacked Kyiv less than an hour after a 48-hour, US-brokered Christmas ceasefire ended early Saturday. Mayor Vitali Klitschko reported one person killed and 13 or 14 injured. President Volodymyr Zelensky said more than 3,000 residential buildings were left without heat in near-freezing temperatures.",
+          "key_facts": [
+            "The 48-hour Christmas truce was brokered by the Trump administration.",
+            "Ukrainian officials say one person was killed in Kyiv.",
+            "Zelensky said more than 3,000 apartment blocks lost heating."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Russia resumed attacks immediately once the truce expired, and is stockpiling missiles for a further large strike before year's end.",
+              "held_by": "Ukrainian officials, including Zelensky"
+            },
+            {
+              "viewpoint": "Both sides accused each other of violating the truce while it was in effect.",
+              "held_by": "Moscow and Kyiv"
+            }
+          ],
+          "framing_note": "HuffPost framed the strike as Russia returning to war without delay, while Fox News and The Hill reported it mainly through Klitschko's account. Al Jazeera added Ukraine's claim of North Korean missiles; the excerpts carry no Russian response.",
+          "unknowns": [
+            "Whether Ukraine's claim that North Korean missiles were used is verified.",
+            "Whether Russia will comment on the Kyiv strike."
+          ],
+          "why_it_matters": "Loss of heating in freezing conditions affects thousands of Kyiv residents and dims prospects for further truces.",
+          "narration": "Russia attacked Kyiv less than an hour after a 48-hour Christmas ceasefire ended early Saturday, Ukrainian officials say. Mayor Vitali Klitschko reported one person killed and more than a dozen injured. President Zelensky said over three thousand apartment blocks lost heating in near-freezing weather. He also warned Moscow is stockpiling missiles for another large strike. Ukraine accuses Russia of using North Korean missiles, a claim not yet verified. The truce was brokered by the United States, and both sides had accused each other of violations during it.",
+          "key_figure": "3,000",
+          "key_figure_label": "buildings without heat",
+          "location": "Kyiv",
+          "photo_query": "apartment blocks winter dusk",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359729837793-e1798293046387.jpg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/8b2557e8-012e-11f2-b9ac-216aed18483f/w:1280/p:16x9/2026-12-26T092113Z-1638305501-RC2KFPAYBRHA-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+              "kind": "news"
+            },
+            {
+              "url": "https://img.huffingtonpost.com/asset/6b2f05ed1800009aead9c38d.jpeg?cache=R2dZKo3Rnb&ops=500_281%2Cscalefit_1200_630",
+              "credit": "HuffPost World",
+              "article_url": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359729837793-e1798293046387.jpg?w=1280",
+            "credit": "The Hill International",
+            "article_url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+              "published": "2026-12-26T13:58:34+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+              "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+              "published": "2026-12-26T06:05:34+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends",
+              "url": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
+              "published": "2026-12-26T00:14:40+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+              "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+              "published": "2026-12-26T13:06:43+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+              "published": "2026-12-26T18:44:12+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Ukrainian robots rescue 88-yaer-old woman and 3 other civilians in daring Christmas Eve mission",
+              "url": "https://nypost.com/2026/12/26/world-news/ukrainians-evacuated-from-front-line-village-with-ground-robot/",
+              "published": "2026-12-26T18:10:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Second crowd crush in Nigeria kills at least 20 at Christmas food handout",
+          "summary": "At least 20 women died in a stampede at a food distribution at the Bauchi state house on Saturday, the governor and police said. It came a day after 19 people died in a crush at a Christmas event in Calabar. Police said they were investigating what set off the Calabar stampede.",
+          "key_facts": [
+            "At least 20 women died in Bauchi state.",
+            "19 people died in Calabar the day before.",
+            "Both events involved Christmas food or package distributions."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage by Al Jazeera, SCMP and the New York Post is consistent on the toll; Al Jazeera describes a crowd surging through a gate.",
+          "unknowns": [
+            "The cause of the Calabar stampede is under police investigation.",
+            "Whether there will be official reviews of event safety."
+          ],
+          "why_it_matters": "The two incidents raise questions about crowd control at mass charity handouts at a time of economic hardship.",
+          "narration": "Nigeria has suffered a second deadly crowd crush in two days. At least twenty women died on Saturday at a Christmas food handout at the state house in Bauchi, the governor and police said. The day before, nineteen people died in a stampede in the city of Calabar, where a large crowd had gathered expecting food and holiday packages. Police are investigating what set off the Calabar crush. Both events involved free food distribution.",
+          "key_figure": "39",
+          "key_figure_label": "dead in two stampedes",
+          "location": "Bauchi and Calabar, Nigeria",
+          "photo_query": "crowd outside charity event",
+          "images": [
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/15e4c47d-0001-4cbd-ae91-e5e7f3b5c255_fce8d839.jpg?itok=sibAQm0f&v=1798312985",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/15e4c47d-0001-4cbd-ae91-e5e7f3b5c255_fce8d839.jpg?itok=sibAQm0f&v=1798312985",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+              "published": "2026-12-26T15:45:54+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+              "published": "2026-12-26T15:43:43+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria",
+              "url": "https://nypost.com/2026/12/26/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
+              "published": "2026-12-26T18:58:06+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+              "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+              "published": "2026-12-26T19:56:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Houthi attacks kill civilians in Riyadh and Taiz as Yemen fighting escalates",
+          "summary": "Missile debris killed two women in Riyadh, the first conflict-related deaths there since October, according to Al Jazeera, while WSJ said Saudi Arabia is targeting Houthi energy infrastructure. Separately, Yemen's internationally recognised government said a Houthi drone strike on a school sheltering displaced people in Taiz killed seven and wounded 60.",
+          "key_facts": [
+            "Two people died in Riyadh from a Houthi attack.",
+            "The Yemeni government says seven died in Taiz.",
+            "Fighting between the Houthis and government forces is intensifying."
+          ],
+          "perspectives": [],
+          "framing_note": "WSJ calls the Riyadh deaths a Houthi strike, while Al Jazeera cites missile debris and stresses the humanitarian toll. The Taiz account comes from Yemen's government spokesperson via SCMP.",
+          "unknowns": [
+            "Houthi response to the Taiz claim is not in the excerpts.",
+            "The extent of Saudi strikes on Houthi energy infrastructure."
+          ],
+          "why_it_matters": "Wider fighting risks more civilian casualties in Yemen and threatens Saudi energy infrastructure.",
+          "narration": "Fighting in Yemen is spreading. Two women were killed in the Saudi capital Riyadh by a Houthi attack, the first conflict-related deaths there since October. Saudi Arabia is reportedly targeting Houthi energy infrastructure. In the Yemeni city of Taiz, the internationally recognised government says a Houthi drone struck a school sheltering displaced people, killing seven and wounding sixty. The government spokesperson made that claim. Renewed combat is deepening Yemen's humanitarian crisis.",
+          "key_figure": "60",
+          "key_figure_label": "wounded in Taiz school strike",
+          "location": "Riyadh and Taiz",
+          "photo_query": "damaged school building",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-56308915?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/26/e4a33324-0603-4ef1-b04e-078cf0310e9b_8f6ab47d.jpg?itok=l2devHRt&v=1798299141",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-56308915?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Houthi Attack Kills 2 in Saudi Capital",
+              "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+              "published": "2026-12-26T16:49:00+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "published": "2026-12-26T17:54:47+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+              "published": "2026-12-26T15:32:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
+          "summary": "Chad's army said a Boko Haram attack on a military patrol in the Lake Chad region killed 56 soldiers and wounded 145. Army spokesman General Chanane Issakha Acheikh said more than 200 militants were killed in the fighting. The BBC noted it comes amid a resurgence of jihadist violence across West Africa.",
+          "key_facts": [
+            "56 Chadian soldiers were killed and 145 wounded.",
+            "The army says over 200 militants died.",
+            "The attack was near the Niger border."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and France 24 both rely on army statements; the militant death toll is the army's claim only.",
+          "unknowns": [
+            "The militant death toll is unverified.",
+            "The group's own account is not in the excerpts."
+          ],
+          "why_it_matters": "The scale of losses signals continued security pressure on Chad and neighbouring states around Lake Chad.",
+          "narration": "Chad's army says Boko Haram killed fifty-six of its soldiers in an attack on a patrol in the Lake Chad region near the Niger border. A hundred and forty-five soldiers were wounded. An army spokesman said more than two hundred militants were killed, a figure that has not been independently verified. The attack comes amid a resurgence of jihadist violence affecting several West African countries.",
+          "key_figure": "56",
+          "key_figure_label": "Chadian soldiers killed",
+          "location": "Lake Chad region",
+          "photo_query": "dry savanna landscape Africa",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1280/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T15:19:58+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+              "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+              "published": "2026-12-26T07:15:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Hezbollah supporters stage longest sit-in yet outside Beirut airport",
+          "summary": "Hezbollah supporters blocked roads to Lebanon's main airport for hours on Saturday, forcing some travellers to walk with luggage. The group has protested for weeks to reverse government decisions banning its military activities, pausing over Christmas Eve and Day.",
+          "key_facts": [
+            "The sit-in was the longest yet outside the airport.",
+            "Protesters created a sand berm and blocked roads.",
+            "The protests aim to reverse government decisions restricting Hezbollah's military activities."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Government decisions banning the group's military activities should be reversed.",
+              "held_by": "Hezbollah and supporters"
+            },
+            {
+              "viewpoint": "The state has moved to restrict armed activity outside its control.",
+              "held_by": "Lebanese government (as described in SCMP)"
+            }
+          ],
+          "framing_note": "SCMP describes the Iran-backed group's aims; Al Jazeera emphasises the effect on travellers. Excerpts include little from the government.",
+          "unknowns": [
+            "Whether protests will continue or airport operations will be further affected."
+          ],
+          "why_it_matters": "Disruption of the main airport affects travel and underscores tension over armed groups in Lebanon.",
+          "narration": "Hezbollah supporters on Saturday staged their longest sit-in yet outside Beirut's airport, blocking access for hours. Some travellers had to haul luggage on foot. Hezbollah, which is backed by Iran, has been protesting for weeks to reverse government decisions banning its military activities. It paused over Christmas and resumed Saturday, building a sand berm outside the airport. The government has not been quoted in the reports available.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Beirut",
+          "photo_query": "airport terminal travellers luggage",
+          "images": [
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/9cf03b0b-4a0d-41cd-a58f-edc69d9f5a5d_d6dddb09.jpg?itok=WtbHbdhH&v=1798305616",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798299713.jpg?resize=1200%2C675",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/9cf03b0b-4a0d-41cd-a58f-edc69d9f5a5d_d6dddb09.jpg?itok=WtbHbdhH&v=1798305616",
+            "credit": "South China Morning Post",
+            "article_url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Hezbollah supporters block Beirut airport road as protests resume",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+              "published": "2026-12-26T15:42:01+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+              "published": "2026-12-26T17:21:52+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359729837793-e1798293046387.jpg?w=1280",
+        "credit": "The Hill International",
+        "article_url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Today's tech and science news was led by a claimed AI-generated proof of a major mathematics problem, a US move on deep-sea mining and new warnings about AI-enabled cyberattacks. Other items included a stool-based cancer screening test and a record-distance quasar.",
+      "intro_narration": "In tech today: an AI-produced proof of a famous maths problem, a deep-sea mining certification, warnings about AI-enabled cyberattacks, a stool test for colorectal cancer, and the most distant quasar yet seen.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Mathematician publishes AI-produced claimed proof of generalized Riemann hypothesis",
+          "summary": "Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, a problem open for more than 165 years. It was published as more than 17 million lines of code. ScienceDaily reports that experts believe the proof is highly likely to be correct, but that no human fully understands it yet.",
+          "key_facts": [
+            "The problem has been unsolved for more than 165 years",
+            "The proof runs to more than 17 million lines of code",
+            "Experts consider it highly likely to be correct",
+            "No human fully understands it yet"
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered this in the supplied articles, and its framing emphasizes the scale of the achievement alongside the fact that no person fully understands the result.",
+          "unknowns": [
+            "Whether independent verification will confirm the proof",
+            "How mathematicians will come to understand the argument"
+          ],
+          "why_it_matters": "If confirmed, it would show AI can produce results in pure mathematics that people cannot yet follow, raising questions about how such work is checked.",
+          "narration": "A mathematician says AI has produced a proof of the generalized Riemann hypothesis, a problem that has been open for more than one hundred and sixty five years. Levent Alpöge published the proof as more than seventeen million lines of code. ScienceDaily reports that experts believe it is highly likely to be correct. But no human fully understands it yet. If confirmed, it could change how mathematical results are produced and checked.",
+          "key_figure": "17 million",
+          "key_figure_label": "lines of code in proof",
+          "location": "Global",
+          "photo_query": "chalkboard with mathematical equations",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "published": "2026-12-26T17:47:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Trump administration certifies one company's deep-sea mining plans",
+          "summary": "The Trump administration has certified one company's plans to mine the deep sea, according to The Verge. The company says Congress effectively gave it a green light. Democrats and lawmakers from other countries have criticized the step while international negotiations on rules are still under way.",
+          "key_facts": [
+            "The Trump administration certified one company's deep-sea mining plans",
+            "The company says Congress gave it a green light",
+            "International negotiations on rules are ongoing"
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The company says the certification clears the way for its mining plans to proceed.",
+              "held_by": "The mining company, as reported by The Verge"
+            },
+            {
+              "viewpoint": "The administration is acting unilaterally to allow seafloor mining before international rules are settled.",
+              "held_by": "Democrats and lawmakers from other countries"
+            }
+          ],
+          "framing_note": "Only The Verge, a left-leaning outlet, covered this in the supplied articles, and its framing includes the criticism from Democrats and foreign lawmakers.",
+          "unknowns": [
+            "Which company is involved and when mining could begin",
+            "How other countries will respond"
+          ],
+          "why_it_matters": "The decision bears on who sets rules for seabed resources and on how the ocean floor may be used commercially.",
+          "narration": "The Trump administration has certified one company's plans to mine the deep sea. The company says Congress has given it a green light. Democrats and lawmakers from other countries have criticized the move. They say it lets mining go ahead on its own while international talks on rules are still under way. The Verge reported the story. The outcome may shape how the seafloor is used.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "research ship at sea",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "One company says Congress just gave it a green light for deep-sea mining",
+              "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+              "published": "2026-12-26T13:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Reid Hoffman warns of AI-enabled cybersecurity surge as agencies urge upgrades",
+          "summary": "LinkedIn founder Reid Hoffman warned of a \"cybersecurity apocalypse\" in the coming year, saying it had already started. He spoke at a Council event as federal agencies urge businesses to update cyber infrastructure against growing AI-enabled attacks, The Hill reported.",
+          "key_facts": [
+            "Hoffman warned of a cybersecurity \"apocalypse slash hurricane\"",
+            "Federal agencies urge businesses to update their cyber infrastructure",
+            "The threat cited is growing AI-enabled attacks"
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered this in the supplied articles, and it leads with Hoffman's strong language.",
+          "unknowns": [
+            "How large the predicted wave of attacks will be"
+          ],
+          "why_it_matters": "Businesses and their customers could face more AI-assisted attacks, with agencies pressing firms to upgrade defenses.",
+          "narration": "LinkedIn founder Reid Hoffman has warned of what he called a cybersecurity apocalypse in the coming year. He said it has already started. He spoke at an event of the Council on Foreign Relations, according to The Hill. Federal agencies are urging businesses to update their cyber systems to meet the threat of growing attacks that use artificial intelligence. The warning is a forecast, not a measured outcome.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2151647511-e1718891082940.jpg?w=1280",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2151647511-e1718891082940.jpg?w=1280",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
+              "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
+              "published": "2026-12-25T22:54:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Machine learning stool test detects 90% of colorectal cancer cases",
+          "summary": "Scientists report that differences in gut bacteria can reveal colorectal cancer. Their machine learning tool detected 90% of cancer cases using stool samples, according to ScienceDaily. The researchers say it could open the way to easier, cheaper and earlier screening.",
+          "key_facts": [
+            "The tool detected 90% of colorectal cancer cases",
+            "It uses stool samples and gut bacteria differences",
+            "It could make screening easier and cheaper"
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered this in the supplied articles; its headline raises whether colonoscopy could be avoided, which the excerpt does not establish.",
+          "unknowns": [
+            "How it performs in wider clinical use",
+            "Whether it could replace colonoscopy"
+          ],
+          "why_it_matters": "A simpler screening test could make early detection more accessible if it proves reliable.",
+          "narration": "Scientists say a machine learning tool can spot colorectal cancer from stool samples. It looks at subtle differences in gut bacteria. According to ScienceDaily, the tool detected ninety percent of cancer cases. The researchers say it may lead to easier, cheaper and earlier screening. It is not yet clear how it will perform more widely, or whether it could replace colonoscopy.",
+          "key_figure": "90%",
+          "key_figure_label": "cancer cases detected",
+          "location": null,
+          "photo_query": "laboratory sample tubes",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+              "published": "2026-12-26T13:54:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "James Webb telescope confirms most distant quasar yet seen",
+          "summary": "Astronomers have found the most distant quasar ever observed, shining 630 million years after the Big Bang and confirmed by the James Webb Space Telescope. It contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its size suggests early black holes grew very fast or started out larger than expected.",
+          "key_facts": [
+            "The quasar shines 630 million years after the Big Bang",
+            "Confirmed by the James Webb Space Telescope",
+            "Its black hole is hundreds of millions of times the Sun's mass"
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered this in the supplied articles.",
+          "unknowns": [
+            "Whether early black holes grew quickly or began larger than expected"
+          ],
+          "why_it_matters": "It gives scientists evidence to test how the earliest black holes formed.",
+          "narration": "Astronomers have found the most distant quasar ever seen. It shines just six hundred and thirty million years after the Big Bang, and was confirmed by the James Webb Space Telescope. It holds a supermassive black hole hundreds of millions of times heavier than the Sun. That suggests early black holes either grew extremely fast or began life larger than expected. The find gives researchers new evidence on how they formed.",
+          "key_figure": "630 million",
+          "key_figure_label": "years after Big Bang",
+          "location": "Global",
+          "photo_query": "night sky stars telescope",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "James Webb spots a monster black hole from the dawn of time",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+              "published": "2026-12-26T10:08:27+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+        "credit": "ScienceDaily",
+        "article_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 441,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
