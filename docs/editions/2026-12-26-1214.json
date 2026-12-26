@@ -1,0 +1,2439 @@
+{
+  "date": "2026-12-26",
+  "edition_id": "2026-12-26-1214",
+  "edition_label": "Midday edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-26T11:14:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Deadly natural disasters and disease dominated the general news, with landslides killing dozens in Peru and Ecuador and Congo's Ebola outbreak passing 7,000 deaths. A stampede at a charity event in Nigeria and a fatal care home fire in Brazil added to a day of major accidents, while heavy rain was forecast for the UK.",
+      "intro_narration": "Today's general briefing covers deadly landslides in Peru and Ecuador, Congo's record Ebola outbreak, a stampede in Nigeria, a care home fire in Brazil, and heavy rain after a mild Christmas in Britain.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Landslides in Peru and Ecuador kill dozens",
+          "summary": "Mudslides and floods linked to the El Niño weather phenomenon have killed dozens of people in South America. In southeastern Peru, the death toll from a mudslide that struck on Monday night rose to 73, with around 60 people unaccounted for. In Ecuador's northwestern Esmeraldas region, officials said at least 17 people died after torrential rain.",
+          "key_facts": [
+            "Peru's death toll from the mudslide stands at 73, according to official reports.",
+            "About 60 people remain missing in Peru.",
+            "The Peruvian slide buried vehicles on a highway about 1,400 kilometres southeast of Lima.",
+            "At least 17 people died in floods and landslides in Ecuador's Esmeraldas region, officials said."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is consistent. France 24 and DW give figures and attribute the weather to El Niño, while Sky News offers a shorter combined report without detail.",
+          "unknowns": [
+            "How many of the roughly 60 missing people in Peru will be found alive.",
+            "Whether the Ecuador toll will rise."
+          ],
+          "why_it_matters": "Highway burials and destroyed homes disrupt transport and shelter in affected regions, and El Niño-linked rain may bring further risk.",
+          "narration": "Landslides linked to the El Niño weather pattern have killed dozens of people in South America. In southeastern Peru, a mudslide on Monday night buried vehicles on a highway. Officials say the death toll has reached seventy three, and around sixty people are still missing. In Ecuador, floods and landslides in the Esmeraldas region have killed at least seventeen people, according to government officials. Torrential rain destroyed homes and blocked roads. Rescue work continues, and the numbers could still change.",
+          "key_figure": "73",
+          "key_figure_label": "dead in Peru mudslide",
+          "location": "Peru and Ecuador",
+          "photo_query": "mudslide rescue workers",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80296612_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1280/p:16x9/EN-20261226-101220-101342-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 5,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Landslides in South America kill dozens",
+              "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+              "published": "2026-12-26T07:45:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Ecuador floods and landslides kill at least 17",
+              "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-26T03:09:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Peru mudslide death toll rises to 73",
+              "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+              "published": "2026-12-26T09:37:55+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+              "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+              "published": "2026-12-26T08:25:23+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+              "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+              "published": "2026-12-25T18:45:39+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Congo Ebola outbreak death toll passes 7,000",
+          "summary": "Government data released on Saturday show Ebola has killed more than 7,000 people in the Democratic Republic of Congo. The country's 17th outbreak, declared on May 15, is the worst so far. France 24 reports it is caused by a species of Ebola with no approved vaccine or treatment, and DW reports medical experts are concerned about limited surveillance and access to care in North Kivu province.",
+          "key_facts": [
+            "More than 7,000 deaths have been recorded, per government data.",
+            "The outbreak was declared on May 15.",
+            "It is Congo's 17th Ebola outbreak and the worst to date.",
+            "No approved vaccine or treatment exists for the species involved, according to France 24."
+          ],
+          "perspectives": [],
+          "framing_note": "DW and France 24 report the same figure. DW stresses surveillance and access gaps in North Kivu, while France 24 highlights the lack of an approved vaccine.",
+          "unknowns": [
+            "The true scale of infections given reported gaps in surveillance.",
+            "When the outbreak might be contained."
+          ],
+          "why_it_matters": "A large outbreak without an approved vaccine strains health systems and raises the risk of spread to other areas.",
+          "narration": "Ebola has now killed more than seven thousand people in the Democratic Republic of Congo, according to government data released on Saturday. It is the country's seventeenth outbreak and the worst so far. It was declared on May fifteenth. France 24 reports there is no approved vaccine or treatment for this species of the virus. DW says medical experts are worried about weak surveillance and limited access to care in North Kivu province.",
+          "key_figure": "7,000+",
+          "key_figure_label": "Ebola deaths in Congo",
+          "location": "North Kivu, DR Congo",
+          "photo_query": "hospital corridor medical staff",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80159145_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1280/p:16x9/AP26329472702714.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80159145_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Congo: Ebola outbreak death toll tops 7,000",
+              "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-26T10:48:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+              "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+              "published": "2026-12-26T10:12:49+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Stampede at Christmas charity event in Nigeria leaves many dead",
+          "summary": "A stampede at a Christmas Day gathering in Calabar, Cross River State, killed at least 19 people, CBS News reported, with 12 others injured. The event was organised by a senator. DW said police are investigating whether the gathering, described as an alleged food drive, was planned or the result of misinformation.",
+          "key_facts": [
+            "At least 19 people died, according to CBS News.",
+            "Another 12 people were reported injured.",
+            "The event took place in Calabar, Cross River State, on Christmas Day.",
+            "Police are investigating how the crowd formed."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS News stresses the casualty figures and the senator's role as organiser. DW describes an alleged food drive and focuses on whether it was planned or driven by misinformation.",
+          "unknowns": [
+            "The final death toll.",
+            "Whether the event was officially planned or the crowd gathered because of misinformation."
+          ],
+          "why_it_matters": "The investigation may shape how organisers and authorities manage crowds at charity distributions.",
+          "narration": "A stampede at a Christmas Day charity event in Calabar, in Nigeria's Cross River State, has left at least nineteen people dead. CBS News says twelve others were injured. The event was organised by a senator. DW reports it was described as a food drive. Police are investigating whether the gathering was planned, or whether misinformation drew the crowd. Other details, including the final toll, are not yet confirmed.",
+          "key_figure": "19",
+          "key_figure_label": "killed, at least",
+          "location": "Calabar, Nigeria",
+          "photo_query": "crowd outside charity event",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80296352_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80296352_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Nigeria: Christmas Day stampede leaves many dead",
+              "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-25T18:50:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+              "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+              "published": "2026-12-25T19:51:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Fire at Brazilian retirement home kills at least 13",
+          "summary": "At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night, DW reported. Authorities are investigating the cause of the blaze.",
+          "key_facts": [
+            "At least 13 people died.",
+            "The fire broke out on Christmas night.",
+            "The home is in southern Brazil.",
+            "The cause is under investigation."
+          ],
+          "perspectives": [],
+          "framing_note": "Only DW among the supplied outlets covered this story, so details are limited.",
+          "unknowns": [
+            "The cause of the fire.",
+            "The number and condition of the injured."
+          ],
+          "why_it_matters": "The investigation may raise questions about fire safety in care homes housing vulnerable residents.",
+          "narration": "A fire at a retirement home in southern Brazil on Christmas night has killed at least thirteen people. Others were injured. That is according to DW. Authorities have not yet said what caused the blaze, and an investigation is under way. Few other details have been reported so far, including how many people were hurt and how seriously.",
+          "key_figure": "13",
+          "key_figure_label": "killed, at least",
+          "location": "Southern Brazil",
+          "photo_query": "fire engine at night",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80296700_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80296700_6.jpg",
+            "credit": "DW Top Stories",
+            "article_url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-top-1022-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Fire at retirement home in Brazil leaves several dead",
+              "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-26T08:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Heavy rain and strong winds forecast for UK after mild Christmas",
+          "summary": "Forecasters warned of heavy rain, strong winds and possible flooding across the UK on Boxing Day. It follows what the BBC and Sky News described as an exceptionally mild Christmas Day, one of the mildest on record according to Sky News.",
+          "key_facts": [
+            "Heavy rain and strong winds are forecast for Boxing Day.",
+            "Possible flooding was flagged by forecasters.",
+            "Christmas Day was exceptionally mild."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News report consistently, with the BBC focusing on disruption to plans and Sky on flood risk and the record-mild comparison.",
+          "unknowns": [
+            "Which areas will see the worst flooding."
+          ],
+          "why_it_matters": "Wet and windy weather may disrupt travel and Boxing Day events and raise flood risk in some areas.",
+          "narration": "After one of the mildest Christmas Days on record, the UK is bracing for a change. Forecasters say heavy rain and strong winds will arrive on Boxing Day. Sky News reports there is a risk of flooding, and the BBC says plans for the day could be disrupted. Travellers and anyone heading out are advised to check local forecasts.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United Kingdom",
+          "photo_query": "rain on city street",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+              "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T10:09:42+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Heavy rain and possible flooding on way after very mild Christmas Day",
+              "url": "https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433",
+              "published": "2026-12-26T03:22:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957",
+        "credit": "Sky News",
+        "article_url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "US politics on Christmas weekend was dominated by reports of a US Navy warship near Cuba, a dispute between the House Oversight Committee's incoming chair and the Justice Department over Epstein records, and President Trump's Christmas message on crime. Other stories included a fast-tracked vote on Trump's Washington building projects and early jockeying over the 2028 election.",
+      "intro_narration": "Today in politics: a US warship is spotted off Cuba, a clash over Epstein files, Trump's Christmas crime message, a Washington building dispute, and early 2028 positioning.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "US Navy warship spotted off Cuba as Pentagon reportedly weighs options",
+          "summary": "A video verified by Reuters, filmed by cruise ship passengers on Thursday, showed the USS Hershel \"Woody\" Williams off the coast of Cuba. The sighting raised concerns of a possible US military operation. Cuba's UN ambassador warned against an invasion and called for negotiations.",
+          "key_facts": [
+            "The USS Hershel \"Woody\" Williams was seen off Cuba on Thursday.",
+            "Reuters verified the video, which was taken by cruise ship passengers.",
+            "The New York Post put the ship about 12 kilometers from the coast.",
+            "Cuba's UN ambassador Ernesto Soberón Guzman urged talks instead of military action."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A military operation is unpredictable, and the two countries should negotiate instead. Cuba says it is ready to respond.",
+              "held_by": "Cuban UN ambassador Ernesto Soberón Guzman"
+            }
+          ],
+          "framing_note": "The Hill and the New York Post both link the sighting to fears of a strike. The Hill also gives space to Cuba's response, while the Post focuses on the ship's position.",
+          "unknowns": [
+            "Whether any US military operation against Cuba is planned.",
+            "The ship's mission."
+          ],
+          "why_it_matters": "Any US military action against Cuba would carry major consequences for regional security and diplomacy.",
+          "narration": "A US Navy warship, the USS Hershel Woody Williams, was seen off the coast of Cuba on Thursday. Passengers on a cruise ship filmed it, and Reuters verified the video. The sighting has raised concerns that an American military operation could be coming. Cuba's ambassador to the United Nations warned against an invasion and called for negotiations. He said you know how a military operation starts, but not how it ends. The Pentagon is reported to be weighing options. The US has not confirmed any plans.",
+          "key_figure": "12 km",
+          "key_figure_label": "reported distance from Cuba",
+          "location": "Cuba",
+          "photo_query": "navy warship at sea",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/6009737-coordinates-video-filmed-located-153076479.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "US Navy warship spotted off the coast of Cuba",
+              "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+              "published": "2026-12-26T04:09:33+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
+              "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
+              "published": "2026-12-25T23:20:35+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+              "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+              "published": "2026-12-26T03:33:40+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "House Oversight chair-elect and Justice Department clash over Epstein records",
+          "summary": "Rep. Robert Garcia, the Democrat who will chair the House Oversight Committee, is disputing the Justice Department's handling of records tied to Jeffrey Epstein. His request, made after Congress voted to override a presidential veto of a second Epstein transparency bill, sought FBI interviews, charging memos and material referencing President Trump. The department rebuffed it, calling it performative, according to the New York Post.",
+          "key_facts": [
+            "Garcia is the incoming chair of the House Oversight Committee.",
+            "Congress voted to override the president's veto of a second Epstein files transparency bill.",
+            "Garcia asked for FBI interviews, charging memos and material referencing Trump.",
+            "The Justice Department rejected the request."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The department is signaling an intent to double down on an illegal White House cover-up of Epstein records.",
+              "held_by": "Rep. Robert Garcia (D-Calif.)"
+            },
+            {
+              "viewpoint": "The request is performative and does not merit compliance as made.",
+              "held_by": "Justice Department, as reported by the New York Post"
+            }
+          ],
+          "framing_note": "The Hill quotes Garcia's accusation of illegality prominently. The New York Post leads with the department's 'performative' rebuttal.",
+          "unknowns": [
+            "Whether the department will release any further records.",
+            "What steps the committee will take next."
+          ],
+          "why_it_matters": "The dispute shapes how far Congress can compel disclosure of federal records on a high-profile criminal case.",
+          "narration": "The incoming Democratic chair of the House Oversight Committee, Robert Garcia, is clashing with the Justice Department over Jeffrey Epstein records. This came after Congress overrode a presidential veto of a second transparency bill. Garcia asked for FBI interviews, charging memos and material referencing President Trump. He says the department is doubling down on an illegal cover-up. The department rejected the request, calling it performative. It is not yet clear whether more records will be released or what the committee will do next.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/garciarobert_022426gn01_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153073065.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/03/garciarobert_022426gn01_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Top House Democrat clashes with Justice Department over Epstein files",
+              "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+              "published": "2026-12-25T22:06:25+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "DOJ rebuffs incoming Dem oversight chairman’s ‘performative’ Epstein files request in pointed response",
+              "url": "https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/",
+              "published": "2026-12-26T00:52:35+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Trump's Christmas message focuses on crime; official says feds could step in on New York",
+          "summary": "President Trump's Christmas Day post on Truth Social withheld greetings from violent criminals and criticized crime in Democratic-run states, according to The Hill, Fox News, the New York Post and the Washington Examiner. Fox reported he said crime is down 90 percent in Washington, D.C. Separately, Director of National Intelligence Jay Clayton said the federal government would step in on crime in New York City if it cannot deliver safety, after a fatal subway beating drew national attention.",
+          "key_facts": [
+            "The message was posted on Truth Social on Christmas Day.",
+            "Trump claimed crime is down 90 percent in Washington, D.C., per Fox News.",
+            "Jay Clayton spoke on Friday about possible federal intervention in New York.",
+            "A fatal beating in a subway station prompted national attention."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Tough enforcement and deportations are needed against violent offenders, and blue states are failing on crime.",
+              "held_by": "Trump and supporters, as reported by Fox News and the Washington Examiner"
+            },
+            {
+              "viewpoint": "The federal government will intervene if the city cannot deliver safety.",
+              "held_by": "Jay Clayton, Director of National Intelligence"
+            }
+          ],
+          "framing_note": "Fox News highlights the crime-reduction claim, the New York Post and Washington Examiner stress the 'sickos' and 'barbarians' language, and The Hill links the message to the midterm losses. The excerpts include no rebuttals from state or city officials.",
+          "unknowns": [
+            "The basis for the 90 percent figure.",
+            "What form any federal intervention in New York would take."
+          ],
+          "why_it_matters": "Threats of federal intervention in cities raise questions about the balance of federal and local authority over policing.",
+          "narration": "President Trump marked Christmas with a Truth Social message focused on crime. He withheld greetings from violent criminals and criticized Democratic-run states. According to Fox News, he said crime is down ninety percent in Washington. Separately, Director of National Intelligence Jay Clayton said the federal government would step in if New York City cannot deliver safety. That followed a fatal beating in a subway station that drew national attention. The excerpts do not include responses from city or state officials, and it is unclear what federal action might look like.",
+          "key_figure": "90%",
+          "key_figure_label": "Trump's claimed DC crime drop",
+          "location": "New York City",
+          "photo_query": "subway platform commuters",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6b03309c0206d3.98680100-e1798244710391.jpeg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-norad-call.jpg",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/trump-christmas-comp.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/25/us-news/trump-targets-nyc-subway-crime-in-fiery-christmas-message-about-blue-state-sickos-illegal-immigrants/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6b03309c0206d3.98680100-e1798244710391.jpeg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+              "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+              "published": "2026-12-26T00:42:49+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump shares Christmas message on crime, midterm losses",
+              "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+              "published": "2026-12-25T18:11:20+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+              "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+              "published": "2026-12-25T16:48:28+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump takes aim at NYC subway crime in fiery Christmas message targeting blue state ‘sickos,’ illegal immigrant ‘barbarians’",
+              "url": "https://nypost.com/2026/12/25/us-news/trump-targets-nyc-subway-crime-in-fiery-christmas-message-about-blue-state-sickos-illegal-immigrants/",
+              "published": "2026-12-25T16:16:28+00:00"
+            },
+            {
+              "name": "Washington Examiner Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
+              "url": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
+              "published": "2026-12-25T17:55:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Planning commission moves to vote on Trump's Washington renovation projects",
+          "summary": "The National Capital Planning Commission is moving toward a New Year's Eve vote on several of President Trump's renovation projects in Washington. Local leaders say the commission is unlawfully trying to fast-track approval before Republicans lose their House and Senate majorities next month. The Hill describes the matter as a legal fight with the city.",
+          "key_facts": [
+            "The vote is planned for New Year's Eve.",
+            "It covers several Trump renovation projects in the capital.",
+            "Local leaders contest the legality of the timeline."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The commission is unlawfully rushing approval before Republicans lose their congressional majorities.",
+              "held_by": "Local DC leaders"
+            }
+          ],
+          "framing_note": "Only The Hill covered this story. The excerpt gives the local leaders' claim and does not include the commission's response.",
+          "unknowns": [
+            "The commission's response to the legality claim.",
+            "Whether the dispute will go to court."
+          ],
+          "why_it_matters": "The outcome affects what gets built in the national capital and how federal and local authorities share planning power.",
+          "narration": "The National Capital Planning Commission is racing toward a New Year's Eve vote on several of President Trump's renovation projects in Washington. Local leaders say the commission is unlawfully fast-tracking approval before Republicans lose their majorities in the House and Senate next month. The Hill describes it as a legal fight with the city. The commission's response was not included in the reporting we reviewed. It is not yet clear whether the dispute will reach the courts.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "The 3 Trump projects at the center of a legal fight with DC",
+              "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "published": "2026-12-25T18:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Republicans weigh Trump's role in 2028 as Democrats' possible candidates test the waters",
+          "summary": "After sweeping GOP midterm losses, former Rep. Marjorie Taylor Greene predicted Trump would be toxic to 2028 candidates, and a Fox News piece quoted Tim Anderson urging the party to break from him over tariffs and Iran. On the Democratic side, the New York Post reported that Sen. Jon Ossoff is weighing a run and Sen. Ruben Gallego sought advice from Joe Biden.",
+          "key_facts": [
+            "Republicans suffered sweeping midterm losses, per The Hill.",
+            "Greene said Trump would be a toxic endorsement in 2028.",
+            "Ossoff has not ruled out a White House run, per the New York Post.",
+            "Gallego said family considerations shape his thinking."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Trump's endorsement could be a liability in 2028, and the party should distance itself from tariffs and its stance on Iran.",
+              "held_by": "Marjorie Taylor Greene and Tim Anderson, as reported by The Hill and Fox News"
+            },
+            {
+              "viewpoint": "The president is fighting for his agenda, touting accomplishments and signaling he will keep fighting.",
+              "held_by": "Trump, as described by The Hill and the New York Times"
+            }
+          ],
+          "framing_note": "The Hill and Fox News feature Republican debate over distance from Trump, while the New York Post concentrates on Democratic hopefuls such as Ossoff and Gallego.",
+          "unknowns": [
+            "Who will actually run in 2028.",
+            "How Trump's popularity will evolve."
+          ],
+          "why_it_matters": "Early positioning shapes party strategy and policy priorities ahead of the next presidential race.",
+          "narration": "Early maneuvering for 2028 is underway. After sweeping midterm losses, former Republican Representative Marjorie Taylor Greene said Trump could be toxic to candidates. Fox News quoted Tim Anderson urging the party to break from him over tariffs and Iran. Among Democrats, the New York Post reports Senator Jon Ossoff has not ruled out a White House run, and Senator Ruben Gallego sought advice from Joe Biden. No one has announced a campaign, and it is unclear how the president's standing will change.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "campaign rally crowd flags",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP25322523575600-e1795611350178.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/trump-campaign-rally-midterms.png",
+              "credit": "Fox News Politics",
+              "article_url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-uvmurjajd-1798220251493.jpg?quality=75&strip=all&1798202272&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/25/us-news/ruben-gallego-enlists-joe-bidens-advice-on-running-for-president-and-being-a-good-father/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP25322523575600-e1795611350178.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 3
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+              "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+              "published": "2026-12-26T01:50:22+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+              "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+              "published": "2026-12-25T19:00:57+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Ruben Gallego enlists Biden’s advice on running for president and being ‘a good father’",
+              "url": "https://nypost.com/2026/12/25/us-news/ruben-gallego-enlists-joe-bidens-advice-on-running-for-president-and-being-a-good-father/",
+              "published": "2026-12-25T18:48:40+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Surging Jon Ossoff weighs 2028 White House run weeks after insisting he had ‘zero interest’ in presidency",
+              "url": "https://nypost.com/2026/12/25/us-news/surging-jon-ossoff-weighs-2028-white-house-run-weeks-after-insisting-he-had-zero-interest-in-presidency/",
+              "published": "2026-12-25T18:40:36+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Forget the donor calls. The big 2028 conversations are happening at home.",
+              "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
+              "published": "2026-12-25T14:00:00+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+              "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+              "published": "2026-12-26T04:12:17+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Christmas Day sport was dominated by the NBA and NFL, with LeBron and Bronny James facing each other for the first time in an NBA game and the Seahawks beating the Rams in a key playoff-race game. Cricket's Boxing Day Tests began in South Africa and Australia, and Jake Paul lost by knockout to Cedric Doumbe in Dubai.",
+      "intro_narration": "Today in sport: LeBron and Bronny James make NBA history, the Seahawks beat the Rams on Christmas night, the Boxing Day Tests begin, and Jake Paul is knocked out in Dubai.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "LeBron and Bronny James become first father and son to face each other in an NBA game",
+          "summary": "LeBron James and his son Bronny James played against each other on Christmas Day, when LeBron's Philadelphia 76ers beat Bronny's Los Angeles Lakers 126-104 in Los Angeles. Outlets describe it as the first time a father and son have opposed each other in an NBA game. The 76ers turned around a double-digit deficit.",
+          "key_facts": [
+            "LeBron James played for the 76ers against the Lakers, for whom his son Bronny plays.",
+            "The 76ers won 126-104 in Los Angeles.",
+            "It is described as the first father-son matchup in NBA history."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports focus on the historic milestone. The Athletic and CBS Sports treat it within the wider Christmas slate. The New York Post covers the Lakers' reaction and runs an opinion column saying LeBron deserved a warmer reception from Lakers fans.",
+          "unknowns": [],
+          "why_it_matters": "The game marks a first in the league's history and drew attention to one of the NBA's biggest holiday fixtures.",
+          "narration": "LeBron James and his son Bronny have made NBA history. On Christmas Day, they played against each other for the first time, in Los Angeles. LeBron's Philadelphia 76ers beat Bronny's Lakers by one hundred twenty-six points to one hundred four, after recovering from a double-digit deficit. It is the first time a father and son have faced each other in an NBA game. Lakers coach JJ Redick took responsibility for part of the loss. The game was one of five on the league's Christmas schedule.",
+          "key_figure": "126-104",
+          "key_figure_label": "76ers beat Lakers",
+          "location": "Los Angeles",
+          "photo_query": "basketball arena empty court",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-lakers-76ers-lebron-james_7441518.jpg?20261226083613&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/thumbnail/1200x675/39d0248fd8e4962624c0919392506380/lebron-james-bronny-getty.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 4,
+            "right": 5
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T08:53:15+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "History! LeBron and Bronny James become first father-son duo to face each other in NBA",
+              "url": "https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights",
+              "published": "2026-12-26T08:18:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "LeBron James plays against son in historic NBA first",
+              "url": "https://www.skysports.com/nba/news/12040/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104",
+              "published": "2026-12-26T09:30:00+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+              "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+              "published": "2026-12-26T06:53:17+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "NBA Christmas live updates: New-look Nuggets beat Warriors; LeBron James torments Lakers in LA return; Wemby saves Spurs",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
+              "published": "2026-12-26T11:00:06+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Walker Kessler says Lakers were ‘punk’d’ in Christmas Day loss to 76ers",
+              "url": "https://nypost.com/2026/12/25/sports/walker-kessler-lakers-punkd-76ers-loss/",
+              "published": "2026-12-26T04:03:55+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Lakers coach takes blame for ‘embarrassing’ part of loss to 76ers",
+              "url": "https://nypost.com/2026/12/25/sports/jj-redick-lakers-transition-defense-76ers-embarrassing/",
+              "published": "2026-12-26T03:42:04+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Why LeBron James’ historic moment on Christmas Day with Bronny almost didn’t happen",
+              "url": "https://nypost.com/2026/12/25/sports/lebron-james-historic-moment-bronny-sixers-lakers/",
+              "published": "2026-12-26T03:30:04+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "LeBron James gifts Austin Reaves special Christmas present after Lakers loss to 76ers",
+              "url": "https://nypost.com/2026/12/25/sports/lebron-james-austin-reaves-jersey-special-christmas-present-lakers-76ers/",
+              "published": "2026-12-26T03:04:15+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Shame on Lakers fans: LeBron James deserved more love in his return to LA",
+              "url": "https://nypost.com/2026/12/25/sports/lakers-fans-lebron-james-la-return/",
+              "published": "2026-12-26T02:37:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Seahawks beat Rams 20-13 on Christmas night",
+          "summary": "The Seattle Seahawks defeated the Los Angeles Rams 20-13 at Lumen Field on Christmas night. The game turned on a stopped Matthew Stafford quarterback sneak on fourth down early in the fourth quarter. Coverage says the result strengthens Seattle's playoff position and damages the Rams' postseason hopes.",
+          "key_facts": [
+            "The final score was 20-13 to Seattle.",
+            "The Rams failed on a fourth-down quarterback sneak from their own 29-yard line early in the fourth quarter.",
+            "The Rams are not mathematically eliminated, per The Athletic."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky Sports and The Athletic frame it as Seattle's resurgence; the New York Post focuses on Rams failures and uses dramatic language about their playoff chances.",
+          "unknowns": [
+            "Whether the Rams can still reach the playoffs."
+          ],
+          "why_it_matters": "The result shapes the NFL playoff race with three weeks left.",
+          "narration": "The Seattle Seahawks beat the Los Angeles Rams twenty to thirteen on Christmas night. The game swung early in the fourth quarter, when the Rams went for it on fourth down from their own twenty-nine-yard line and Matthew Stafford's quarterback sneak was stopped. Seattle then scored. The Athletic says the Seahawks have recovered since a November loss to the 49ers. The Rams are not mathematically out of the playoff race, but the New York Post says their hopes are slim.",
+          "key_figure": "20-13",
+          "key_figure_label": "Seahawks beat Rams",
+          "location": "Seattle",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-jaxon-smith-njigba_7441482.jpg?20261226074734&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/nfl/news/12040/13627441/nfl-seattle-seahawks-pounce-on-los-angeles-rams-costly-gamble-to-win-20-13-and-strengthen-playoff-position",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26001458/AP26360142736079-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7888787/2026/12/26/seahawks-rams-win-playoffs-nfc/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-i74d54ktj-1798257949994.jpg?quality=75&strip=all&1798240009&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/25/sports/rams-loss-seahawks-playoff-hopes-life-support/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-jaxon-smith-njigba_7441482.jpg?20261226074734&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/nfl/news/12040/13627441/nfl-seattle-seahawks-pounce-on-los-angeles-rams-costly-gamble-to-win-20-13-and-strengthen-playoff-position",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Seahawks pounce on Rams' costly gamble to strengthen playoff position",
+              "url": "https://www.skysports.com/nfl/news/12040/13627441/nfl-seattle-seahawks-pounce-on-los-angeles-rams-costly-gamble-to-win-20-13-and-strengthen-playoff-position",
+              "published": "2026-12-26T07:31:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Seahawks saved their season in 19 days. Now, they look like a team nobody wants to face",
+              "url": "https://www.nytimes.com/athletic/7888787/2026/12/26/seahawks-rams-win-playoffs-nfc/",
+              "published": "2026-12-26T10:30:34+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways",
+              "url": "https://www.nytimes.com/athletic/7888726/2026/12/26/nfl-christmas-day-takeaways-packers-bears-bills-broncos-rams-seahawks/",
+              "published": "2026-12-26T10:30:25+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Rams took what feels like one final hit in Christmas loss to the Seahawks",
+              "url": "https://www.nytimes.com/athletic/7888799/2026/12/26/rams-loss-seahawks-christmas-sean-mcvay-matthew-stafford/",
+              "published": "2026-12-26T10:30:23+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
+              "url": "https://nypost.com/2026/12/25/sports/rams-loss-seahawks-playoff-hopes-life-support/",
+              "published": "2026-12-26T04:37:04+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Rams studs and duds: Matthew Stafford, Sean McVay falter in crushing Christmas Day loss to Seahawks",
+              "url": "https://nypost.com/2026/12/25/sports/rams-studs-and-duds-matthew-stafford-sean-mcvay-falter-in-crushing-christmas-day-loss-to-seahawks/",
+              "published": "2026-12-26T04:16:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Bears clinch playoff place and Bills edge toward AFC top seed after Christmas wins",
+          "summary": "The Chicago Bears secured a playoff place and the Buffalo Bills moved closer to the AFC top seed following victories around Christmas Day. The Bills beat the Broncos after a late DJ Moore catch from Josh Allen. The Athletic says the Bears and Lions are both in the playoff field.",
+          "key_facts": [
+            "The Bears have secured a playoff spot.",
+            "The Bills are closing in on the AFC top seed.",
+            "Buffalo's win came against Denver, ending the Broncos' record close-game streak."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport summarizes the standings picture. The Athletic and New York Post focus on the Bills' decisive play. The New York Post also covers Bears criticism of Zaire Franklin over a play that injured Kyle Monangai, which Franklin said was unintentional.",
+          "unknowns": [
+            "The extent of Kyle Monangai's injury; CBS Sports reports Chicago fears an MCL injury but believes the ACL is intact."
+          ],
+          "why_it_matters": "Seeding affects home-field advantage in the NFL playoffs.",
+          "narration": "The Chicago Bears have secured a playoff spot, and the Buffalo Bills are closing in on the top seed in the AFC. Buffalo beat Denver after a late catch by DJ Moore from a Josh Allen pass. The Athletic notes the Bears and Lions are in the playoff field. Chicago also faces an injury worry: running back Kyle Monangai was carted off after a tackle by Zaire Franklin, who said he did not intend to hurt him.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "football stadium rainy night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/25/a74a889c-f989-4dae-bc33-0956d2e4457f/thumbnail/1200x675/f0ca958b0077842ebc2edef051550968/kyle-monangai-bears.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/25235138/2026-12-25T224339Z_1798728889_MT1USATODAY30661926_RTRMADP_3_NFL-BUFFALO-BILLS-AT-DENVER-BRONCOS-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7888762/2026/12/26/josh-allen-dj-moore-bills-broncos/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 2,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T10:13:49+00:00"
+            },
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+              "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+              "published": "2026-12-25T23:13:17+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Bills' DJ Moore rebounds from injury, plays hero with epic catch: 'Pure willpower'",
+              "url": "https://www.nytimes.com/athletic/7888762/2026/12/26/josh-allen-dj-moore-bills-broncos/",
+              "published": "2026-12-26T11:00:52+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Broncos' record close-game streak ends, but title hopes remain intact",
+              "url": "https://www.nytimes.com/athletic/7888748/2026/12/26/broncos-close-game-streak-ends-nfl/",
+              "published": "2026-12-26T10:45:10+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways",
+              "url": "https://www.nytimes.com/athletic/7888726/2026/12/26/nfl-christmas-day-takeaways-packers-bears-bills-broncos-rams-seahawks/",
+              "published": "2026-12-26T10:30:25+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Bears eviscerate Zaire Franklin for ‘dirty’ play that injured Kyle Monangai: ‘What are you doing, bro?’",
+              "url": "https://nypost.com/2026/12/25/sports/bears-eviscerate-zaire-franklin-for-dirty-play-that-injured-kyle-monangai/",
+              "published": "2026-12-26T02:28:37+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Josh Allen gets revenge on Broncos, Ja’Quan McMillian with unreal touchdown in Bills thriller",
+              "url": "https://nypost.com/2026/12/25/sports/josh-allen-gets-revenge-on-broncos-with-christmas-day-win/",
+              "published": "2026-12-26T02:10:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "England take four early wickets on first day of second Test against South Africa",
+          "summary": "England took four South African wickets in the morning session on day one of the second Test at Centurion. England are without Asa Tribe, who was ruled out of the rest of the tour after an eye operation on Christmas Eve. The Athletic notes England have gone back to naming their team at the toss.",
+          "key_facts": [
+            "South Africa were four wickets down in the morning session.",
+            "Asa Tribe is out for the rest of the tour after eye surgery.",
+            "The match is at SuperSport Park, Centurion."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky Sports offers live match coverage; BBC Sport and Sky report the Tribe injury, and The Athletic looks at England's team-selection approach.",
+          "unknowns": [
+            "Tribe's recovery timeline."
+          ],
+          "why_it_matters": "The result affects the outcome of the series.",
+          "narration": "England made a strong start in the second Test against South Africa at Centurion, taking four wickets in the morning session of day one. England are without Asa Tribe, who is out of the rest of the tour after an eye operation on Christmas Eve. The Athletic reports England are again naming their team at the toss rather than two days earlier. Elsewhere, Australia were eighty-one for three against New Zealand at the Melbourne Cricket Ground.",
+          "key_figure": "4",
+          "key_figure_label": "South Africa wickets early",
+          "location": "Centurion",
+          "photo_query": "cricket bat and ball",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-highlights-robinson_7441573.jpg?20261226100308&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/watch/video/13627466/highlights-four-wickets-england-make-blistering-start-to-second-test",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26032846/GettyImages-2310301906.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7887694/2026/12/26/cricket-england-toss-root-stokes-lineup/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 6,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Tribe out of tour after Christmas Eve eye surgery",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T09:43:10+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Highlights: Four wickets! England make excellent start to second Test!",
+              "url": "https://www.skysports.com/watch/video/13627466/highlights-four-wickets-england-make-blistering-start-to-second-test",
+              "published": "2026-12-26T10:03:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "South Africa four wickets down as England impress at Centurion LIVE!",
+              "url": "https://www.skysports.com/cricket/live-blog/12040/13627435/south-africa-vs-england-second-test-day-one-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+              "published": "2026-12-26T07:15:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Scorecard: South Africa vs England, second Test, Centurion",
+              "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+              "published": "2026-12-26T07:50:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "England's Tribe ruled out of Test series after emergency eye surgery",
+              "url": "https://www.skysports.com/cricket/news/12040/13627356/south-africa-vs-england-cricket-asa-tribe-ruled-out-of-rest-of-test-series-after-illness-and-eye-surgery",
+              "published": "2026-12-25T09:30:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Why England have reverted to naming their Test team at the toss",
+              "url": "https://www.nytimes.com/athletic/7887694/2026/12/26/cricket-england-toss-root-stokes-lineup/",
+              "published": "2026-12-26T11:00:39+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Australia reach 81-3 as rain affects third Test against New Zealand",
+              "url": "https://www.skysports.com/cricket/news/12040/13627453/kyle-jamieson-takes-100th-test-wicket-for-new-zealand-as-australia-reach-81-3-as-rain-affects-first-day-of-third-test",
+              "published": "2026-12-26T08:27:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Cedric Doumbe knocks out Jake Paul in Dubai",
+          "summary": "French kickboxer Cedric Doumbe beat Jake Paul by knockout when they boxed in Dubai on Christmas Eve, according to Sky Sports. Doumbe said the result shows Paul underestimated him.",
+          "key_facts": [
+            "The fight took place in Dubai on Christmas Eve.",
+            "Doumbe won by knockout.",
+            "Sky Sports described it as a heavy knockout loss for Paul."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky Sports in this set covered the fight, quoting Doumbe's account.",
+          "unknowns": [
+            "Paul's response and future plans are not given."
+          ],
+          "why_it_matters": "The result affects the standing of a prominent crossover boxing figure.",
+          "narration": "Jake Paul has lost by knockout to French kickboxing star Cedric Doumbe. The two boxed in Dubai on Christmas Eve. Sky Sports describes it as a heavy defeat for Paul. Doumbe said afterward that the fight showed Paul had really underestimated him. The coverage supplied does not include a response from Paul, and it is not yet clear what comes next for either fighter.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Dubai",
+          "photo_query": "boxing ring empty arena",
+          "images": [
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-jake-paul-cedric-doumbe_7441542.jpg?20261226092903&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/boxing/news/12040/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e0.365dm.com/26/12/1600x900/skysports-jake-paul-cedric-doumbe_7441542.jpg?20261226092903&outputformat=webp",
+            "credit": "Sky Sports",
+            "article_url": "https://www.skysports.com/boxing/news/12040/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Doumbe: KSI face-off shows Paul really underestimated me",
+              "url": "https://www.skysports.com/boxing/news/12040/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory",
+              "published": "2026-12-26T09:50:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "Coverage on Christmas Day was thin, with the most substantive items covering US trade measures, the economic fallout of the Iran war, and strain in the hedge fund and premium card industries. Several stories rest on a single outlet's brief excerpt.",
+      "intro_narration": "In Markets: a US tariff on coal imports and a China warning over a chip law, war-driven costs for airlines and Qatar's gas trade, and hedge funds hit by AI swings.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "China warns of economic disruption over US chip law as Trump acknowledges trade war risk",
+          "summary": "China has warned of global economic chaos over a US chip law, the BBC reported. The BBC said President Donald Trump acknowledged the legislation would \"likely cause a large-scale trade war, and worse\". The excerpt gives no further detail on the law's provisions.",
+          "key_facts": [
+            "BBC Business reported China's warning on December 25, 2026.",
+            "The warning concerns a US law on chips.",
+            "The BBC quotes Trump as saying the legislation would likely cause a large-scale trade war."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The US chip law risks global economic chaos.",
+              "held_by": "Chinese government, as reported by the BBC"
+            },
+            {
+              "viewpoint": "The legislation would likely cause a large-scale trade war, and worse.",
+              "held_by": "President Trump, as quoted by the BBC"
+            }
+          ],
+          "framing_note": "Only the BBC covered this in the supplied articles, so no comparison between outlets is possible. Its excerpt stresses the warning and Trump's own acknowledgement.",
+          "unknowns": [
+            "What the law requires and when it takes effect.",
+            "What measures China might take in response."
+          ],
+          "why_it_matters": "A trade conflict over semiconductors could affect prices, supply chains and company earnings well beyond the two countries.",
+          "narration": "China has warned of global economic chaos over a new American law on computer chips. The BBC reports that President Donald Trump himself acknowledged the legislation would, in his words, likely cause a large-scale trade war, and worse. Details of what the law requires were not included in the report, and it is not yet clear how China might respond. The dispute matters because semiconductors sit at the heart of many industries, and a trade conflict could affect prices, supply chains and company earnings around the world.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "US and China",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+            "credit": "BBC Business",
+            "article_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "China warns of global economic chaos over US chip law",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T14:01:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "Trump imposes 100% tariff on anthracite coal imports, citing national security",
+          "summary": "President Donald Trump issued a 100% tariff on imports of anthracite coal, a type used in steelmaking, the New York Post reported. The administration cited national security concerns and the aim of protecting Pennsylvania's mining sector.",
+          "key_facts": [
+            "The tariff rate is 100%.",
+            "It applies to anthracite coal imports.",
+            "The stated reasons are national security and protecting Pennsylvania mining."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Post covered this in the supplied articles, and its excerpt presents the administration's stated rationale without reaction from steelmakers or trading partners.",
+          "unknowns": [
+            "When the tariff takes effect.",
+            "Which countries supply the affected coal.",
+            "How steel producers will be affected."
+          ],
+          "why_it_matters": "Tariffs on a steelmaking input can change costs for producers and, potentially, prices for buyers of steel.",
+          "narration": "President Donald Trump has issued a one hundred percent tariff on imports of anthracite coal, a type used in steelmaking. The New York Post reports the White House cited national security and the need to protect Pennsylvania's mining sector. The supplied reports did not say when the tariff starts, which countries supply the coal, or how steel makers will respond. Tariffs on raw materials can change production costs, which may in turn affect what buyers pay for steel.",
+          "key_figure": "100%",
+          "key_figure_label": "tariff on anthracite coal",
+          "location": "United States",
+          "photo_query": "coal mine rail cars",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153068349.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153068349.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trump issues 100% tariff on imports of coal used in steelmaking for ‘additional National Security’",
+              "url": "https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/",
+              "published": "2026-12-25T22:21:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Iran war raises airline fuel costs and reshapes Qatar's gas trade",
+          "summary": "The New York Post, citing a report, said flights to or through the Persian Gulf flew an average of 100 extra miles between March and October, totaling 46 million extra miles, while jet fuel costs rose by $120 billion. The New York Times reported that Qatar, which before the war shipped virtually all its seaborne gas through the Strait of Hormuz, is now buying gas from America. The Times also said the war is forcing Gulf states to defend their AI infrastructure.",
+          "key_facts": [
+            "Gulf-bound or transiting flights flew about 46 million extra miles between March and October.",
+            "Jet fuel costs rose by $120 billion, per the report cited by the Post.",
+            "Qatar previously sent nearly all its seaborne gas through the Strait of Hormuz.",
+            "Qatar is now buying gas from the US."
+          ],
+          "perspectives": [],
+          "framing_note": "The New York Post focuses on aviation costs, while the New York Times examines Qatar's gas strategy and Gulf AI investment. Neither excerpt discusses the other's angle.",
+          "unknowns": [
+            "Who produced the airline cost report and how it was calculated.",
+            "The scale of Qatar's US gas purchases."
+          ],
+          "why_it_matters": "Higher fuel and rerouting costs and shifting energy flows can feed into airfares, energy prices and company costs.",
+          "narration": "The war involving Iran is changing the economics of travel and energy. The New York Post, citing a report, says flights to or through the Persian Gulf flew forty-six million extra miles between March and October, while jet fuel costs rose by one hundred twenty billion dollars. The New York Times reports Qatar, which once shipped nearly all its gas through the Strait of Hormuz, is now buying gas from America. These shifts can influence fares, energy prices and business costs.",
+          "key_figure": "$120bn",
+          "key_figure_label": "added jet fuel costs",
+          "location": "Persian Gulf",
+          "photo_query": "airport departures board delays",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062075.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062075.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
+              "url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+              "published": "2026-12-25T19:00:49+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+              "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+              "published": "2026-12-25T22:56:26+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+              "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+              "published": "2026-12-25T15:34:32+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Multimanager hedge funds hit by market swings tied to artificial intelligence in 2026",
+          "summary": "The Wall Street Journal reported that multimanager hedge funds, including Balyasny, Hudson Bay and Walleye, were caught off guard by market turbulence linked to AI in 2026. The funds are built to withstand market swings. They told investors they are responding.",
+          "key_facts": [
+            "Balyasny, Hudson Bay and Walleye are named.",
+            "The funds were affected during 2026.",
+            "The funds say they are adjusting."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the Wall Street Journal covered this in the supplied articles, and it relies on the funds' own statements to investors for the response.",
+          "unknowns": [
+            "The size of the losses.",
+            "What changes the funds are making."
+          ],
+          "why_it_matters": "Losses at large funds that are designed to be market-neutral bear on the investors who back them, including pensions and endowments.",
+          "narration": "Hedge funds that are designed to weather market swings had a rough year. The Wall Street Journal reports that multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard by turbulence linked to artificial intelligence in twenty twenty-six. The funds say they are responding, though the excerpt gives no figures on losses or details of the changes. The story matters for investors who rely on such funds to limit risk.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "stock market trading floor",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-88924859?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-88924859?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+              "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+              "published": "2026-12-25T10:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Premium credit card competition intensifies, with higher costs expected for American Express",
+          "summary": "The Wall Street Journal reported that card companies have stepped up efforts to win customers willing to pay $500 or more in annual fees. The article says this competition carries a steep price for American Express.",
+          "key_facts": [
+            "The fee level cited is $500 or more per year.",
+            "Card companies have intensified their pursuit of premium customers.",
+            "American Express is described as facing a high cost."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the Wall Street Journal covered this, and its excerpt frames the competition from American Express's perspective.",
+          "unknowns": [
+            "The size of the expected costs.",
+            "How rivals' offers compare."
+          ],
+          "why_it_matters": "Competition for high-fee cardholders can change rewards, fees and company profits.",
+          "narration": "Competition for wealthy credit card customers is heating up. The Wall Street Journal reports that card companies have stepped up efforts to attract people willing to pay five hundred dollars or more in annual fees. The paper says the contest comes at a steep price for American Express. The excerpt does not give the size of those costs. The shift could change rewards, fees and profits across the card industry.",
+          "key_figure": "$500",
+          "key_figure_label": "minimum annual card fee",
+          "location": "United States",
+          "photo_query": "credit cards on table",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-39056880?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-39056880?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+              "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+              "published": "2026-12-25T15:19:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "credit": "BBC Business",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "US-Cuba tensions drew in regional governments and China, while Finland said a downed object was likely a Russian cruise missile and Russia and Ukraine traded blame over a Christmas truce. Sudan accused Ethiopia of aggression through the RSF, and Bangladesh braced for unrest ahead of Sheikh Hasina's planned return.",
+      "intro_narration": "In World today: rising tension between the United States and Cuba, a suspected Russian missile in Finnish airspace, the shaky Christmas truce in Ukraine, a Sudan-Ethiopia dispute, and unrest in Bangladesh.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Tensions between US and Cuba rise as Trinidad and Tobago pulls diplomats and China objects",
+          "summary": "Trinidad and Tobago said it would withdraw diplomatic personnel from Havana and downgrade relations with immediate effect, citing concern about possible US military intervention in Cuba. Al Jazeera reported a US warship near Cuban waters after reports of US drills close to Guantanamo Bay. China's foreign ministry said the US must stop threatening Cuba.",
+          "key_facts": [
+            "Trinidad and Tobago announced on Thursday night that it was withdrawing diplomats from Havana.",
+            "The downgrade took effect immediately.",
+            "Al Jazeera reported the USS Hershel 'Woody' Williams was seen near Cuban waters.",
+            "BBC says sanctions and escalating threats of military action by President Trump have pushed tensions to a new high."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Cuba's tensions with Washington are driven by US sanctions and threats of force, which should stop.",
+              "held_by": "China's foreign ministry"
+            },
+            {
+              "viewpoint": "The risk of US military intervention is serious enough to justify pulling diplomatic staff from Havana; its prime minister has been a vocal supporter of the US position.",
+              "held_by": "Trinidad and Tobago government"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post stress the diplomatic downgrade as a sign of mounting US military tensions. Al Jazeera focuses on the warship and China's reaction, while the BBC and WSJ give background on sanctions and Cuba's leadership.",
+          "unknowns": [
+            "Whether the US plans any military action against Cuba.",
+            "Whether other governments will follow Trinidad and Tobago."
+          ],
+          "why_it_matters": "A military confrontation in the Caribbean could affect regional security, migration and trade.",
+          "narration": "Tension between the United States and Cuba is rising. Trinidad and Tobago said it is withdrawing diplomats from Havana, effective immediately, citing fears of a possible American military intervention. Al Jazeera reported a US warship near Cuban waters. China's foreign ministry said Washington must stop threatening Cuba. The BBC says economic sanctions and threats of military action from President Trump have pushed tensions to a new high. It is not clear whether any military action is planned. Any escalation could affect security and trade in the Caribbean.",
+          "key_figure": "50 years",
+          "key_figure_label": "Trinidad-Cuba ties downgraded",
+          "location": "Cuba",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-23334457?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/12/AP25332591004405-e1765826205645.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/ap-trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Why are tensions high between the US and Cuba right now?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-25T14:55:53+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
+              "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
+              "published": "2026-12-26T03:00:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Cuba’s Long Wait for Liberty",
+              "url": "https://www.wsj.com/opinion/cubas-long-wait-for-liberty-5680ebd7?mod=rss_worldnews",
+              "published": "2026-12-25T16:50:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+              "url": "https://thehill.com/policy/international/ap-trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+              "published": "2026-12-25T19:49:19+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "China says US must ‘stop threatening Cuba’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+              "published": "2026-12-26T10:24:52+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+              "published": "2026-12-26T09:35:41+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+              "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+              "published": "2026-12-25T23:15:50+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Trinidad and Tobago withdraws diplomatic ties with Cuba amid US military action",
+              "url": "https://nypost.com/2026/12/25/world-news/trinidad-and-tobago-withdraws-diplomatic-ties-with-cuba-amid-us-military-action/",
+              "published": "2026-12-26T01:40:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Finland says object shot down in its airspace was likely a Russian cruise missile",
+          "summary": "Finnish President Alexander Stubb said it was highly likely that an object shot down over Finland on Wednesday was a Russian cruise missile carrying explosives. Finland's foreign ministry summoned Russia's ambassador over what it called a serious and exceptional violation. WSJ reported a second airspace breach on Friday by a Russian military aircraft.",
+          "key_facts": [
+            "A Finnish fighter jet shot down the object on Wednesday.",
+            "Stubb said Finland is not facing a direct military threat.",
+            "Stubb said there was no reason to believe it was a deliberate act against Finland so far.",
+            "The missile type was named as a Kh-101, used in attacks on Ukraine."
+          ],
+          "perspectives": [],
+          "framing_note": "Outlets largely agree on the facts. NYT and HuffPost stress Stubb's view that it was not deliberate, while WSJ emphasizes the second reported violation.",
+          "unknowns": [
+            "How the missile entered Finnish airspace.",
+            "Details of the Friday breach, reported only by WSJ in these excerpts.",
+            "Russia's response."
+          ],
+          "why_it_matters": "The incident shows how the war in Ukraine can spill into NATO-adjacent states and raises security concerns in northern Europe.",
+          "narration": "Finland says an object shot down in its airspace on Wednesday was very likely a Russian cruise missile carrying explosives. President Alexander Stubb said Finland faces no direct military threat and that there is no reason to believe the incident was a deliberate act against his country. Finland summoned Russia's ambassador. The Wall Street Journal reports a Russian military aircraft also breached Finnish airspace on Friday. An investigation continues. The case shows how the war in Ukraine can spill across borders.",
+          "key_figure": "2",
+          "key_figure_label": "reported airspace violations this week",
+          "location": "Finland",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-65649329?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323487137385-e1798203328761.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1280/p:16x9/AP26357548306738.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-65649329?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+              "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "published": "2026-12-25T22:58:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+              "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+              "published": "2026-12-25T12:58:02+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+              "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+              "published": "2026-12-25T14:42:36+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+              "published": "2026-12-25T17:47:16+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Finnish President Says Downed Object Was Likely A Russian Cruise Missile",
+              "url": "https://www.huffpost.com/entry/finland-russia-downed-object_n_6b2e617ee4b08783e2772782",
+              "published": "2026-12-25T12:36:33+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Russia and Ukraine trade accusations over violations of Christmas ceasefire",
+          "summary": "A 48-hour US-brokered Christmas truce was reported to be largely holding, though Kyiv and Moscow each accused the other of violations. Zelenskyy said Russia used drones, artillery and firearms along the line of contact. Kremlin spokesman Dmitry Peskov said the truce was holding, and the New York Post reported two deaths in Russian attacks.",
+          "key_facts": [
+            "The ceasefire is the first of three planned around the holidays.",
+            "Negotiations to end the war remain deadlocked.",
+            "Both sides accuse the other of violations.",
+            "The New York Post reported two people killed in Russian attacks."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Russia violated the truce with drones, artillery and firearms.",
+              "held_by": "Ukrainian President Zelenskyy"
+            },
+            {
+              "viewpoint": "The truce is holding despite Ukrainian accusations of thousands of attacks.",
+              "held_by": "Kremlin spokesman Dmitry Peskov"
+            }
+          ],
+          "framing_note": "France 24 describes the truce as largely holding, while Fox News says it appeared to unravel and the New York Post highlights deaths. WSJ describes life in Kyiv under blackouts.",
+          "unknowns": [
+            "The scale of violations, which remains disputed.",
+            "Whether the next planned truces will go ahead."
+          ],
+          "why_it_matters": "The truce's fate affects civilians facing attacks and blackouts and signals prospects for wider peace talks.",
+          "narration": "A US-brokered Christmas ceasefire between Russia and Ukraine was reported to be largely holding, but both sides accuse the other of violations. President Zelenskyy said Russia used drones, artillery and firearms along the front. Kremlin spokesman Dmitry Peskov said the truce was holding. The New York Post reported two people killed in Russian attacks. It is the first of three planned holiday truces. Talks to end the war remain deadlocked.",
+          "key_figure": "48 hours",
+          "key_figure_label": "planned ceasefire length",
+          "location": "Ukraine",
+          "photo_query": null,
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-62425478?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/russian-tanks-kyiv.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-62425478?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 3
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+              "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+              "published": "2026-12-25T12:27:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Kyiv, Moscow trade blame over ceasefire violations",
+              "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+              "published": "2026-12-25T11:33:43+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+              "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+              "published": "2026-12-25T15:27:46+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Two killed in Russian attacks on Ukraine during Christmas ceasefire agreement: officials",
+              "url": "https://nypost.com/2026/12/25/world-news/two-killed-in-russian-attacks-on-ukraine-during-christmas-ceasefire-agreement-officials/",
+              "published": "2026-12-25T23:05:05+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russia and Ukraine swap accusations over Christmas cease-fire",
+              "url": "https://nypost.com/2026/12/25/world-news/russia-and-ukraine-swap-accusations-over-christmas-cease-fire/",
+              "published": "2026-12-25T16:20:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Sudan accuses Ethiopia of aggression through the RSF; Addis Ababa denies it",
+          "summary": "Sudan said Ethiopian aggression through the Rapid Support Forces amounted to a declaration of war. Sudan's army said RSF fighters launched cross-border attacks from Ethiopia into Gedaref state, killing and wounding dozens. Ethiopia rejected attempts to attribute the attacks to its state and called for a ceasefire.",
+          "key_facts": [
+            "The attacks were reported in Sudan's Gedaref state.",
+            "The Sudanese army said dozens of fighters were killed or wounded.",
+            "Ethiopia rejects responsibility and calls for a ceasefire."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The RSF attacks from Ethiopian territory are Ethiopian aggression and a declaration of war.",
+              "held_by": "Sudanese government and army"
+            },
+            {
+              "viewpoint": "The RSF attacks cannot be attributed to the Ethiopian state; a ceasefire is needed.",
+              "held_by": "Ethiopian government"
+            }
+          ],
+          "framing_note": "Al Jazeera presents both governments' positions, while the New York Post reports mainly the Sudanese military's account.",
+          "unknowns": [
+            "Whether the RSF operated from Ethiopian territory.",
+            "Whether Ethiopian authorities had any involvement."
+          ],
+          "why_it_matters": "A widening of the Sudan war into a regional conflict would deepen the humanitarian crisis.",
+          "narration": "Sudan says Ethiopian aggression through the Rapid Support Forces is a declaration of war. Sudan's army said RSF fighters attacked positions in Gedaref state from across the border, and that dozens were killed or wounded. Ethiopia rejects attempts to blame its state for the attacks and calls for a ceasefire. It is not confirmed where the fighters operated from. A wider conflict could deepen the humanitarian crisis.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Sudan-Ethiopia border",
+          "photo_query": "border road dry landscape",
+          "images": [
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153058048.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/25/world-news/sudans-military-says-rsf-launched-cross-border-attacks-from-ethiopia-killing-injuring-dozens-of-fighters/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
+            "credit": "Al Jazeera",
+            "article_url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "What’s happening along the Sudan-Ethiopia border?",
+              "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+              "published": "2026-12-26T09:48:32+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+              "published": "2026-12-26T07:55:15+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Sudan’s military says RSF launched cross-border attacks from Ethiopia — killing, injuring dozens of fighters",
+              "url": "https://nypost.com/2026/12/25/world-news/sudans-military-says-rsf-launched-cross-border-attacks-from-ethiopia-killing-injuring-dozens-of-fighters/",
+              "published": "2026-12-25T16:24:33+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Bangladesh sees protests ahead of ex-PM Sheikh Hasina's planned return",
+          "summary": "Thousands of supporters of ousted prime minister Sheikh Hasina protested ahead of her planned Monday return. Police told Al Jazeera 15,000 had rallied, with some blocking highways and throwing Molotov cocktails. DW reported unrest in her stronghold of Gopalganj.",
+          "key_facts": [
+            "Hasina is planning to return on Monday.",
+            "Police say 15,000 supporters have rallied.",
+            "Some protesters blocked highways and threw Molotov cocktails, according to police."
+          ],
+          "perspectives": [],
+          "framing_note": "Al Jazeera relies on police figures, while DW reports from Gopalganj and speaks to Hasina's supporters.",
+          "unknowns": [
+            "Whether the return will go ahead.",
+            "How authorities will respond."
+          ],
+          "why_it_matters": "Unrest could affect stability in Bangladesh and the country's politics.",
+          "narration": "Bangladesh is bracing for the possible return of former prime minister Sheikh Hasina on Monday. Police say fifteen thousand of her supporters have rallied, with some blocking highways and throwing Molotov cocktails. DW reports unrest in her stronghold of Gopalganj. It is not clear whether the return will go ahead or how authorities will respond. The situation could affect political stability in Bangladesh.",
+          "key_figure": "15,000",
+          "key_figure_label": "supporters rallied, police say",
+          "location": "Bangladesh",
+          "photo_query": "Dhaka city street",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80103754_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80103754_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+              "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-25T13:34:00+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+              "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+              "published": "2026-12-26T10:25:09+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Technology and science coverage on a quiet holiday period ranged from cybersecurity and AI in creative work to corporate turmoil in the car and chip industries, with science stories on Arctic whales and an unusual galaxy. Several items rest on a single outlet's short excerpt, so detail is limited.",
+      "intro_narration": "In this Tech briefing: cyberattacks lead the Social Security Administration to cut state access, German voice actors push back on AI dubbing, Volkswagen's losses, whales in the Arctic, and a Hubble galaxy.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "Social Security Administration cuts ties with state unemployment systems after cyberattacks",
+          "summary": "The Social Security Administration has cut its connection to state unemployment systems after cyberattacks hit a dozen states, Fox News Tech reported. The report says new claims are at risk of delays.",
+          "key_facts": [
+            "Cyberattacks reportedly hit a dozen states.",
+            "The Social Security Administration cut ties with state unemployment systems.",
+            "New claims may face delays."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News Tech covered this in the supplied articles, and the excerpt gives few details, so comparison with other outlets is not possible.",
+          "unknowns": [
+            "Who carried out the attacks.",
+            "How long the disconnection will last.",
+            "How many claimants are affected."
+          ],
+          "why_it_matters": "People filing new unemployment claims in affected states could face delays in receiving benefits.",
+          "narration": "The Social Security Administration has cut its connection to state unemployment systems. This follows cyberattacks that hit a dozen states, according to Fox News Tech. The report says new unemployment claims are at risk of delays. The excerpt does not say who was behind the attacks or how long the disconnection will last. For people who are filing new claims, that could mean waiting longer for benefits. Other outlets in this review did not cover the story, so details remain limited.",
+          "key_figure": "12",
+          "key_figure_label": "states hit by cyberattacks",
+          "location": "United States",
+          "photo_query": "laptop padlock cybersecurity",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Social Security cuts state access after cyberattacks",
+              "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+              "published": "2026-12-25T16:31:24+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "German dubbing actors object to contract they fear could lead to AI replacing them",
+          "summary": "Hundreds of German dubbing actors have for months objected to a contract they fear could eventually see them replaced by artificial intelligence, the BBC reported.",
+          "key_facts": [
+            "Hundreds of dubbing actors are objecting.",
+            "The objections have lasted for months.",
+            "The actors fear eventual replacement by AI."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The contract could pave the way for AI to replace human dubbing performers.",
+              "held_by": "German dubbing actors"
+            }
+          ],
+          "framing_note": "Only the BBC covered this in the supplied articles, and the excerpt presents the actors' concerns; the other party's position is not included.",
+          "unknowns": [
+            "The contract's exact terms.",
+            "The position of the company or companies offering the contract."
+          ],
+          "why_it_matters": "The dispute reflects wider questions about how AI may affect work in creative industries.",
+          "narration": "Hundreds of voice actors in Germany who dub films and series have spent months objecting to a contract. They fear it could eventually let artificial intelligence replace them. The BBC reports the concern, though the excerpt does not detail the contract's terms or give the view of the other side. The dispute is one example of wider questions about how AI may change creative jobs, and what protections performers can seek.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Germany",
+          "photo_query": "microphone recording studio",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+              "credit": "BBC Technology",
+              "article_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+            "credit": "BBC Technology",
+            "article_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "lean": "center",
+              "region": "UK",
+              "title": "German voice actors who fear being dubbed out of existence by AI",
+              "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-26T00:15:05+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Volkswagen reports $6.5 billion quarterly loss amid pressure from China's auto industry",
+          "summary": "Volkswagen Group is reeling from a $6.5 billion quarterly loss, The Verge reported in an opinion-style piece. It describes the company as facing a threat from China's automotive industry.",
+          "key_facts": [
+            "Volkswagen reported a $6.5 billion quarterly loss.",
+            "The Verge links the company's difficulties to China's auto sector."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Verge, in a commentary-style piece, covered this; its framing of Volkswagen as a warning sign for the wider industry is the author's interpretation.",
+          "unknowns": [
+            "Whether the company's difficulties will deepen.",
+            "How other carmakers are affected."
+          ],
+          "why_it_matters": "Trouble at a major carmaker could affect jobs, suppliers and car prices.",
+          "narration": "Volkswagen Group is under pressure. The Verge reports a quarterly loss of six point five billion dollars for the German carmaker. The outlet's piece links the company's troubles to competition from China's car industry, and argues money alone cannot fix them. That is the author's interpretation, and no other outlet in this review covered it. The outcome matters for workers, suppliers and car buyers.",
+          "key_figure": "$6.5bn",
+          "key_figure_label": "quarterly loss",
+          "location": "Germany",
+          "photo_query": "car factory assembly line",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Volkswagen is the canary in China’s automotive coal mine",
+              "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+              "published": "2026-12-25T12:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Researchers report 16,000 baleen whales feeding off East Greenland as sea ice retreats",
+          "summary": "ScienceDaily reports that rising ocean temperatures and disappearing sea ice have made East Greenland a feeding area for about 16,000 baleen whales. They are benefiting from shifting fish abundance, and their arrival could reshape the Arctic food web.",
+          "key_facts": [
+            "About 16,000 baleen whales are involved.",
+            "Warmer seas and less sea ice are cited as causes.",
+            "Researchers say the Arctic food web could change."
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered it; the excerpt frames the change as a feeding opportunity while noting possible disruption.",
+          "unknowns": [
+            "Long-term effects on other Arctic species."
+          ],
+          "why_it_matters": "The finding shows how climate change is altering marine ecosystems and could affect fisheries and wildlife management.",
+          "narration": "Sixteen thousand baleen whales have found a new feeding ground off East Greenland. ScienceDaily reports that rising ocean temperatures and vanishing sea ice have changed the area. The whales are benefiting from a shift in fish numbers. But their arrival could dramatically reshape the Arctic food web. The long-term effects on other species are not yet clear. The finding shows how a warming climate is changing life in the ocean.",
+          "key_figure": "16,000",
+          "key_figure_label": "baleen whales",
+          "location": "East Greenland",
+          "photo_query": "whale tail ocean",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+              "published": "2026-12-25T15:33:18+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Hubble image shows galaxy whose center rotates perpendicular to its disk",
+          "summary": "NASA's Hubble Space Telescope photographed a spiral galaxy whose inner stars and gas rotate perpendicular to the rest of the galaxy, ScienceDaily reported. Scientists suspect an ancient galactic merger.",
+          "key_facts": [
+            "Hubble photographed the galaxy.",
+            "Its inner stars and gas rotate perpendicular to the rest.",
+            "Scientists suspect an ancient merger."
+          ],
+          "perspectives": [],
+          "framing_note": "Only ScienceDaily covered it; the merger is described as a suspicion, not a settled finding.",
+          "unknowns": [
+            "Whether a merger caused the arrangement."
+          ],
+          "why_it_matters": "Such observations help astronomers test ideas about how galaxies form and change.",
+          "narration": "The Hubble Space Telescope has photographed a galaxy with an odd feature. Its inner stars and gas spin perpendicular to the rest of the galaxy. ScienceDaily reports that scientists suspect an ancient merger with another galaxy may be responsible. That explanation has not been confirmed. Observations like this help astronomers test ideas about how galaxies form and evolve over billions of years.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "night sky stars telescope",
+          "images": [
+            {
+              "url": "https://www.sciencedaily.com/images/1920/spiral-galaxy-ngc-4698.webp",
+              "credit": "ScienceDaily",
+              "article_url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencedaily.com/images/1920/spiral-galaxy-ngc-4698.webp",
+            "credit": "ScienceDaily",
+            "article_url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "lean": "center",
+              "region": "US",
+              "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+              "published": "2026-12-25T13:46:57+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+        "credit": "Fox News Tech",
+        "article_url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 397,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
