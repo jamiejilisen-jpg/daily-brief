@@ -187,3 +187,40 @@ def test_rate_limit_is_retried_with_retry_after(monkeypatch):
     monkeypatch.setattr(tts.time, "sleep", sleeps.append)
     assert tts._post_with_retry("https://x").status_code == 200
     assert sleeps == [3.0, 4]
+
+
+def _tone(seconds, rate=24000):
+    return (b"\x00\x20" * int(seconds * rate))
+
+
+def _quiet(seconds, rate=24000):
+    return b"\x00\x00" * int(seconds * rate)
+
+
+def test_whole_recording_captions_snap_to_pauses():
+    text = "Dit is de eerste zin van het bericht. Daarna volgt de tweede zin."
+    pcm = _tone(2.2) + _quiet(0.4) + _tone(1.6)
+    segments, duration = tts.align_sentences(text, pcm, 24000)
+    assert len(segments) == 2 and duration == 4.2
+    assert abs(segments[0]["end"] - 2.2) < 0.05 and abs(segments[1]["start"] - 2.6) < 0.05
+    assert segments[1]["end"] == 4.2 and segments[1]["text_start"] == text.index("Daarna")
+
+
+def test_gemini_failure_falls_back_and_stops_trying(tmp_path):
+    class Broken(tts.Gemini):
+        calls = 0
+
+        def synthesize_whole(self, text, voice):
+            Broken.calls += 1
+            raise RuntimeError("quota")
+
+    class Chirp:
+        def synthesize_pcm(self, sentence, voice):
+            return _tone(1.0), 24000
+
+    stories = [{"id": f"s{i}", "narration": "Een korte zin."} for i in range(8)]
+    edition = {"date": "2026-12-28", "channel": "nl/nl", "topics": [{"id": "t", "stories": stories}]}
+    provider = Broken("key", fallback=Chirp(), fallback_voices=("a", "b"))
+    tts.add_audio(edition, tmp_path, provider, provider.voices)
+    assert all(s["audio"]["segments"] for s in stories)
+    assert Broken.calls <= tts.GEMINI_GIVE_UP_AFTER + 1

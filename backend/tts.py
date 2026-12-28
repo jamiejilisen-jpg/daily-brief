@@ -65,6 +65,13 @@ SILENCE_THRESHOLD = 400  # 16-bit amplitude treated as silence when trimming
 WORDS_PER_SECOND = 2.6  # typical news-reading pace, for spotting bad takes
 MAX_TAKES = 3
 
+# Dutch: Gemini TTS reads a whole story in one go, with a newsreader style.
+GEMINI_MODEL = "gemini-3.8-flash-lite-tts"
+GEMINI_VOICES = ("Kore", "Charon")  # female, male
+GEMINI_STYLE = ("A calm, clear Dutch newsreader on public radio. Neutral and trustworthy, steady pace, "
+                "natural emphasis, smooth flow between sentences.")
+GEMINI_GIVE_UP_AFTER = 3  # failures in a row, then the rest of the run uses the fallback voice
+
 
 # ---------- Providers ----------
 
@@ -134,6 +141,35 @@ class Google:
             },
         )
         return read_wav(base64.b64decode(resp.json()["audioContent"]))
+
+
+class Gemini:
+    """Gemini TTS (Dutch). Records a whole story in one request, which sounds more natural than
+    sentence by sentence. If it fails, the `fallback` voice (Google Chirp) records the clip."""
+
+    def __init__(self, api_key: str, model: str = GEMINI_MODEL, voices=GEMINI_VOICES,
+                 fallback=None, fallback_voices=None):
+        self.api_key, self.model, self.voices = api_key, model, voices
+        self.fallback, self.fallback_voices = fallback, fallback_voices
+        self.failures = 0
+
+    def synthesize_whole(self, text: str, voice: str) -> tuple[bytes, int]:
+        """Returns (16-bit mono PCM, sample rate) for a whole text."""
+        body = {
+            "model": self.model,
+            "input": [{"type": "user_input", "content": [
+                {"type": "text", "text": text,
+                 "annotations": [{"type": "speech_metadata", "style": GEMINI_STYLE}]}]}],
+            "response_format": {"type": "audio"},
+            "generation_config": {"speech_config": [{"voice": voice}]},
+        }
+        resp = _post_with_retry("https://generativelanguage.googleapis.com/v1beta/interactions",
+                                attempts=4, headers={"x-goog-api-key": self.api_key}, json=body)
+        audio = [c for step in resp.json().get("steps", []) if step.get("type") == "model_output"
+                 for c in step.get("content", []) if c.get("type") == "audio"]
+        if not audio:
+            raise ValueError("no audio in the answer")
+        return read_wav(base64.b64decode(audio[-1]["data"]))
 
 
 def make_provider():
@@ -265,6 +301,74 @@ def render_by_sentence(provider, text: str, voice: str) -> tuple[bytes, list[dic
     return encode_mp3(b"".join(pcm_parts), sample_rate), segments, round(cursor, 3)
 
 
+def find_pauses(pcm: bytes, sample_rate: int, min_seconds: float = 0.18) -> list[tuple[float, float]]:
+    """(start, end) in seconds of the silences inside a recording."""
+    samples = array.array("h")
+    samples.frombytes(pcm)
+    if sys.byteorder == "big":
+        samples.byteswap()
+    window = max(1, int(sample_rate * 0.02))
+    pauses, start = [], None
+    for i in range(0, len(samples), window):
+        chunk = samples[i:i + window]
+        quiet = max(max(chunk), -min(chunk)) <= SILENCE_THRESHOLD
+        if quiet and start is None:
+            start = i
+        elif not quiet and start is not None:
+            if (i - start) / sample_rate >= min_seconds:
+                pauses.append((start / sample_rate, i / sample_rate))
+            start = None
+    return pauses
+
+
+def align_sentences(text: str, pcm: bytes, sample_rate: int) -> tuple[list[dict], float]:
+    """Caption timings for a recording of the whole text: each sentence boundary is expected
+    in proportion to the characters before it, and snapped to the nearest pause."""
+    spans = sentence_spans(text)
+    duration = len(pcm) / 2 / sample_rate
+    total = sum(b - a for a, b in spans)
+    pauses = find_pauses(pcm, sample_rate)
+    segments, start, spoken = [], 0.0, 0
+    for n, (a, b) in enumerate(spans):
+        spoken += b - a
+        if n == len(spans) - 1:
+            end, next_start = duration, duration
+        else:
+            expected = duration * spoken / total
+            near = [p for p in pauses if p[0] > start and abs((p[0] + p[1]) / 2 - expected) <= 2.0]
+            if near:
+                end, next_start = min(near, key=lambda p: abs((p[0] + p[1]) / 2 - expected))
+            else:
+                end = next_start = max(start, expected)
+        segments.append({"start": round(start, 3), "end": round(end, 3),
+                         "text_start": utf16_offset(text, a), "text_end": utf16_offset(text, b)})
+        start = next_start
+    return segments, round(duration, 3)
+
+
+def render_whole(provider, text: str, voice: str) -> tuple[bytes, list[dict], float]:
+    """Record the whole text in one go; returns (mp3, segments, duration in seconds)."""
+    if not sentence_spans(text):
+        raise ValueError("no speakable text")
+    expected = len(text.split()) / WORDS_PER_SECOND
+    best = None
+    for _ in range(MAX_TAKES):
+        pcm, rate = provider.synthesize_whole(text, voice)
+        pcm = trim_silence(pcm, rate)
+        ratio = len(pcm) / 2 / rate / expected
+        # Far too long means a stutter or a repeat; far too short means words were skipped.
+        score = abs(ratio - 1)
+        if pcm and (best is None or score < best[0]):
+            best = (score, pcm, rate)
+        if 0.65 <= ratio <= 1.5:
+            break
+    if best is None:
+        raise ValueError("silent recording")
+    _, pcm, rate = best
+    segments, duration = align_sentences(text, pcm, rate)
+    return encode_mp3(pcm, rate), segments, duration
+
+
 # ---------- Edition ----------
 
 def clips_in_feed_order(edition: dict) -> list[tuple[str, dict, str, str]]:
@@ -295,7 +399,25 @@ def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> d
         voice = voices[0] if presenter == "A" else voices[1]
         clip: dict = {"presenter": presenter}
         try:
-            if hasattr(provider, "synthesize_pcm"):
+            if isinstance(provider, Gemini):
+                audio = None
+                if provider.failures < GEMINI_GIVE_UP_AFTER:
+                    try:
+                        gemini_voice = provider.voices[0 if presenter == "A" else 1]
+                        audio, segments, duration = render_whole(provider, text, gemini_voice)
+                        provider.failures = 0
+                    except Exception as exc:
+                        provider.failures += 1
+                        print(f"  ! {clip_id}: Gemini voice failed: {exc}"[:200], file=sys.stderr)
+                        if not provider.fallback:
+                            raise
+                if audio is None:
+                    if not provider.fallback:
+                        raise ValueError("Gemini voice unavailable")
+                    other = provider.fallback_voices[0 if presenter == "A" else 1]
+                    audio, segments, duration = render_by_sentence(provider.fallback, text, other)
+                clip.update(segments=segments, duration=duration)
+            elif hasattr(provider, "synthesize_pcm"):
                 audio, segments, duration = render_by_sentence(provider, text, voice)
                 clip.update(segments=segments, duration=duration)
             else:
@@ -310,7 +432,7 @@ def add_audio(edition: dict, site: Path, provider, voices: tuple[str, str]) -> d
     failed = {}
     total = 0
     # Google limits requests per minute and records sentence by sentence, so fewer at once.
-    workers = 2 if hasattr(provider, "synthesize_pcm") else 4
+    workers = 2 if hasattr(provider, "synthesize_pcm") or isinstance(provider, Gemini) else 4
     with ThreadPoolExecutor(max_workers=workers) as pool:
         for clip_id, size, error in pool.map(render, enumerate(clips)):
             if error:
@@ -340,6 +462,10 @@ def main() -> int:
         return 0
     edition = json.loads(path.read_text(encoding="utf-8"))
     voices = voices_for_language(provider, voices, edition.get("language", "en"))
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if edition.get("language") == "nl" and key and os.environ.get("TTS_PROVIDER_NL", "").strip() != "google":
+        provider = Gemini(key, fallback=provider, fallback_voices=voices)
+        voices = provider.voices
     print(f"Voices for {args.channel or 'root'}: {voices[0]}, {voices[1]}")
     add_audio(edition, site, provider, voices)
     payload = json.dumps(edition, ensure_ascii=False, indent=2)

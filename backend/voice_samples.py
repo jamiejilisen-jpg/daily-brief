@@ -12,16 +12,13 @@ import httpx
 import tts
 
 LIVE = "https://jamiejilisen-jpg.github.io/daily-brief/nl/nl/edition.json"
-STYLE = ("A calm, clear Dutch newsreader on public radio. Neutral and trustworthy, steady pace, "
-         "natural emphasis, smooth flow between sentences.")
-
 
 def gemini(model: str, voice: str, text: str) -> tuple[bytes, int]:
     body = {
         "model": model,
         "input": [{"type": "user_input", "content": [
             {"type": "text", "text": text,
-             "annotations": [{"type": "speech_metadata", "style": STYLE}]}]}],
+             "annotations": [{"type": "speech_metadata", "style": tts.GEMINI_STYLE}]}]}],
         "response_format": {"type": "audio"},
         "generation_config": {"speech_config": [{"voice": voice}]},
     }
