@@ -32,6 +32,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+            Group {
                 if AppConfig.premiumEnabled {
                 Section {
                     if subscriptions.isPremium {
@@ -63,19 +64,26 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Picker("Language", selection: $newsLanguage) {
+                    Picker(selection: $newsLanguage) {
                         ForEach(ReaderSettings.languages, id: \.code) { language in
                             Text(language.name).tag(language.code)
                         }
+                    } label: {
+                        SettingsLabel(Text("Language"), symbol: "character.bubble.fill", color: .blue)
                     }
                     ForEach(ReaderSettings.regions.filter { ReaderSettings.isAvailable(region: $0.id, language: newsLanguage) },
                             id: \.id) { region in
-                        Toggle(regionLabel(region.id, region.name), isOn: regionBinding(region.id))
-                            .disabled(isOnlyRegion(region.id))
+                        Toggle(isOn: regionBinding(region.id)) {
+                            SettingsLabel(Text(verbatim: regionLabel(region.id, region.name)),
+                                          symbol: "newspaper.fill", color: region.id == "nl" ? .orange : .cyan)
+                        }
+                        .disabled(isOnlyRegion(region.id))
                     }
-                    Button("Show the welcome page again") {
+                    Button {
                         welcomeDone = false
                         dismiss()
+                    } label: {
+                        SettingsLabel(Text("Show the welcome page again"), symbol: "hand.wave.fill", color: .indigo)
                     }
                 } header: {
                     Text("News")
@@ -84,12 +92,16 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Picker("Reading speed", selection: $speed) {
+                    Picker(selection: $speed) {
                         ForEach(ReaderSettings.speeds, id: \.self) { value in
                             Text(value == 1 ? "Normal (1×)" : ReaderSettings.speedLabel(value)).tag(value)
                         }
+                    } label: {
+                        SettingsLabel(Text("Reading speed"), symbol: "gauge.with.needle.fill", color: .purple)
                     }
-                    Toggle("Play the next story automatically", isOn: $autoAdvance)
+                    Toggle(isOn: $autoAdvance) {
+                        SettingsLabel(Text("Play the next story automatically"), symbol: "forward.fill", color: .green)
+                    }
                 } header: {
                     Text("Listening")
                 } footer: {
@@ -97,18 +109,24 @@ struct SettingsView: View {
                 }
 
                 Section("Captions") {
-                    Toggle("Show captions", isOn: $showCaptions)
+                    Toggle(isOn: $showCaptions) {
+                        SettingsLabel(Text("Show captions"), symbol: "captions.bubble.fill", color: .red)
+                    }
                     if showCaptions {
-                        Picker("Caption style", selection: $captionStyle) {
+                        Picker(selection: $captionStyle) {
                             ForEach(CaptionStyle.allCases) { style in
                                 Text(style.title).tag(style)
                             }
+                        } label: {
+                            SettingsLabel(Text("Caption style"), symbol: "textformat", color: .yellow)
                         }
                     }
                 }
 
                 Section {
-                    Toggle("Slow zoom on photos", isOn: $photoMotion)
+                    Toggle(isOn: $photoMotion) {
+                        SettingsLabel(Text("Slow zoom on photos"), symbol: "photo.fill", color: .mint)
+                    }
                 } header: {
                     Text("Photos")
                 } footer: {
@@ -128,8 +146,11 @@ struct SettingsView: View {
                 if !topics.isEmpty {
                     Section {
                         ForEach(topics) { topic in
-                            Toggle(settingsTitle(topic), isOn: topicBinding(topic.id))
-                                .disabled(!subscriptions.isPremium || isLastVisible(topic.id))
+                            Toggle(isOn: topicBinding(topic.id)) {
+                                SettingsLabel(Text(verbatim: settingsTitle(topic)), symbol: "number",
+                                              color: TopicStyle.accent(topic.id))
+                            }
+                            .disabled(!subscriptions.isPremium || isLastVisible(topic.id))
                         }
                         if !subscriptions.isPremium {
                             Button("Choose topics with Premium") { showingPaywall = true }
@@ -149,7 +170,7 @@ struct SettingsView: View {
 
                 Section("About") {
                     Button { showingAbout = true } label: {
-                        Label("About Daily Brief", systemImage: "info.circle")
+                        SettingsLabel(Text("About Daily Brief"), symbol: "info", color: .gray)
                     }
                     LabeledContent("Version", value: Self.version)
                         .contentShape(Rectangle())
@@ -169,9 +190,11 @@ struct SettingsView: View {
                         .foregroundStyle(.secondary)
                 }
             }
+            .listRowBackground(Theme.card)
+            }
             .sheet(isPresented: $showingAbout) { AboutView(edition: edition) }
+            .themedScreen()
             .navigationTitle("Settings")
-            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { dismiss() }
@@ -187,6 +210,7 @@ struct SettingsView: View {
                 Button("Remove all", role: .destructive) { saved.removeAll() }
             }
         }
+        .preferredColorScheme(.dark)
     }
 
     private var hiddenTopics: Set<String> { ReaderSettings.hiddenTopics(hiddenTopicsStored) }
@@ -240,5 +264,31 @@ struct SettingsView: View {
         let short = info?["CFBundleShortVersionString"] as? String ?? "?"
         let build = info?["CFBundleVersion"] as? String ?? "?"
         return "\(short) (\(build))"
+    }
+}
+
+/// A row title with a colored icon, like the iPhone's own Settings.
+private struct SettingsLabel: View {
+    let title: Text
+    let symbol: String
+    let color: Color
+
+    init(_ title: Text, symbol: String, color: Color) {
+        self.title = title
+        self.symbol = symbol
+        self.color = color
+    }
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol)
+                .font(.footnote.weight(.bold))
+                .foregroundStyle(.black.opacity(0.75))
+                .frame(width: 28, height: 28)
+                .background(color, in: RoundedRectangle(cornerRadius: 8))
+                .accessibilityHidden(true)
+            title
+                .foregroundStyle(.white)
+        }
     }
 }

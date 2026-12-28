@@ -175,6 +175,7 @@ struct FeedView: View {
         .sheet(isPresented: $showingList, onDismiss: { narrator.resume() }) {
             EditionView()
                 .environment(store)
+                .environment(saved)
                 .onAppear { narrator.pause() }
         }
         .sheet(isPresented: $showingSettings, onDismiss: { narrator.resume() }) {
