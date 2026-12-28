@@ -100,3 +100,19 @@ Subscription group: **Daily Brief Premium**
 
 Display name (both): "Daily Brief Premium". Description: "Earlier editions, unlimited saves, choose topics."
 Each subscription also needs a review screenshot: take one of the paywall (⋯ → Settings → Daily Brief Premium).
+
+## What's New in 1.1
+
+**English**
+
+- New List screen: all of today's stories, with topic filters and search.
+- New Saved screen: your stories with filters and search, sorted into this week and earlier.
+- A fresh look for Settings.
+- A more natural Dutch newsreader voice.
+
+**Nederlands**
+
+- Nieuw overzicht: alle verhalen van vandaag, met filters per onderwerp en zoeken.
+- Nieuw scherm Bewaard: je verhalen met filters en zoeken, verdeeld in deze week en eerder.
+- Een frisse stijl voor Instellingen.
+- Een natuurlijkere Nederlandse nieuwsstem.
