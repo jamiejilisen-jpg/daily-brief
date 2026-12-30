@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "edition_id": "2026-12-29-2321",
-  "edition_label": "Avondeditie",
+  "date": "2026-12-30",
+  "edition_id": "2026-12-30-1311",
+  "edition_label": "Middageditie",
   "region": "nl",
   "language": "nl",
   "channel": "nl-nl",
-  "generated_at": "2026-12-29T22:21:22+00:00",
+  "generated_at": "2026-12-30T12:11:28+00:00",
   "model": "claude-sonnet-5-5",
   "is_sample": false,
   "methodology": "Daily Brief leest RSS-feeds van media uit het hele politieke spectrum en uit meerdere landen. Een AI-model (Claude) groepeert artikelen over dezelfde gebeurtenis, gebruikt alleen feiten die de artikelen melden, schrijft betwiste beweringen toe aan wie ze doet en beschrijft hoe media het verhaal brachten. De politieke kleur van media is een benadering. Elk verhaal linkt naar de bronnen; lees die voor het volledige beeld. AI-samenvattingen kunnen fouten bevatten.",
@@ -14,62 +14,74 @@
       "id": "nl-news",
       "title": "Algemeen",
       "short_title": "Algemeen",
-      "overview": "Een cyberincident bij BNG Bank en andere banken verstoort betalingen aan gemeenten en uitkeringsgerechtigden, terwijl het eerste vuurwerkverbod rond de jaarwisseling tot grenscontroles en een crash leidt. Daarnaast speelt in Duitsland een dodelijke explosie in Leverkusen en is er een nieuwe stap in de zaak rond de dood van een gevangenbewaarder.",
-      "intro_narration": "Het nieuws in Nederland: de storing bij BNG Bank blijft duren, het vuurwerkverbod leidt tot controles aan de grens, en in Leverkusen is een verdachte aangehouden na een explosie.",
+      "overview": "Het binnenlandse nieuws wordt gedomineerd door de eerste jaarwisseling met een landelijk vuurwerkverbod en door de cyberproblemen bij meerdere banken. Daarnaast speelt de uitspraak van de Raad van State over CO2-opslag onder de Noordzee en de aanklacht tegen de Flydubai-copiloot.",
+      "intro_narration": "Dit is het overzicht van Algemeen. We bespreken de eerste jaarwisseling met vuurwerkverbod, de cyberproblemen bij banken, de uitspraak over CO2-opslag en de aanklacht tegen de Flydubai-copiloot.",
       "stories": [
         {
           "id": "nl-news-1",
-          "headline": "BNG Bank verwacht ook woensdag nog geen herstel na cyberincident",
-          "summary": "Door een beveiligingsincident bij BNG Bank kunnen veel gemeenten sinds maandag geen uitkeringen en leefgeld uitbetalen. De bank liet dinsdagavond weten ook woensdag nog geen herstel te verwachten. Eerder op dinsdag haalden meerdere banken diensten offline na signalen van een cyberdreiging. NIBC en Ayvens Bank zijn volgens De Telegraaf weer volledig operationeel.",
+          "headline": "Eerste jaarwisseling met landelijk vuurwerkverbod: gemeenten melden vaak minder overlast",
+          "summary": "Voor het eerst geldt in Nederland tijdens de jaarwisseling een landelijk vuurwerkverbod, dat sinds 1 augustus van kracht is. Gemeenten melden volgens NOS en NRC overwegend minder overlast, maar op sommige plekken juist meer. Nederlanders kopen vuurwerk in Duitsland, waar de politie bij controles onder meer 580 kilo afpakte.",
           "key_facts": [
-            "BNG Bank verwacht woensdag nog geen herstel van de dienstverlening.",
-            "Gemeenten die bij BNG Bank bankieren kunnen geen uitkeringen of leefgeld uitbetalen.",
-            "Het is onduidelijk hoeveel gemeenten precies zijn getroffen.",
-            "In Amsterdam ontvangen vijfhonderd kwetsbare inwoners hun leefgeld een dag later, meldt Het Parool.",
-            "Bewoners van Midden-Groningen kunnen leefgeld contant ophalen bij het gemeentehuis, meldt AD."
+            "Het landelijke vuurwerkverbod geldt sinds 1 augustus.",
+            "Het aantal ontheffingen voor plekken waar vuurwerk mag, is volgens AD opgelopen tot ongeveer zeventig.",
+            "De politie nam bij de grens bij Drenthe 580 kilo vuurwerk in beslag, meldt RTV Drenthe via NOS.",
+            "Categorie 1-vuurwerk blijft toegestaan."
           ],
-          "perspectives": [],
-          "framing_note": "NOS en De Telegraaf richten zich op de verstoring en de gevolgen voor gemeenten en klanten. AD voegt praktische uitleg over saldo en spaargeld toe en citeert economen over de kwetsbaarheid van de sector. NRC plaatst het incident in een jaar vol cyberincidenten.",
+          "perspectives": [
+            {
+              "viewpoint": "Het verbod lijkt effect te hebben: bewoners ervaren minder overlast en mensen zijn bang hun voorraad kwijt te raken.",
+              "held_by": "Verschillende gemeenten, via NOS en AD"
+            },
+            {
+              "viewpoint": "Het beeld is nog onzeker: er kan ook minder worden gemeld, en de echte test is oudejaarsnacht zelf.",
+              "held_by": "Gemeentelijke bronnen, geciteerd door NRC en AD"
+            },
+            {
+              "viewpoint": "Wangedrag door gebruikers heeft de sector de doodklap bezorgd en de branche had zich anders moeten opstellen.",
+              "held_by": "Leo Groeneveld, vuurwerkimporteur Lesli, via AD"
+            }
+          ],
+          "framing_note": "NOS, NRC en AD benadrukken allemaal de onzekerheid achter de dalende meldingen. De Telegraaf richt zich vooral op wat nog wel mag en waar centrale shows zijn, AD ook op de geschiedenis van het verbod en de sector.",
           "unknowns": [
-            "Hoeveel gemeenten precies zijn getroffen.",
-            "Wat de oorzaak van het incident is en wanneer de dienstverlening herstelt."
+            "Of de daling in meldingen een echte daling in knallen weerspiegelt of minder meldingsbereidheid.",
+            "Hoe de jaarwisseling zelf zal verlopen."
           ],
-          "why_it_matters": "Mensen die afhankelijk zijn van uitkering of leefgeld van hun gemeente krijgen dit geld mogelijk later of op een andere manier.",
-          "narration": "Bij BNG Bank is een beveiligingsincident ontstaan. Veel gemeenten kunnen daardoor geen uitkeringen en leefgeld uitbetalen. De bank verwacht dat de problemen ook woensdag nog duren. Hoeveel gemeenten getroffen zijn, is niet duidelijk. In Amsterdam krijgen vijfhonderd kwetsbare inwoners hun geld een dag later. In Midden-Groningen kunnen mensen contant geld ophalen bij het gemeentehuis. Andere banken haalden dinsdag ook diensten offline. Twee daarvan werken volgens De Telegraaf weer volledig. De oorzaak is nog niet bekend.",
-          "key_figure": "500",
-          "key_figure_label": "Amsterdammers leefgeld later",
+          "why_it_matters": "Het verbod raakt iedereen die oud en nieuw viert en kan de belasting voor hulpdiensten en de overlast in wijken veranderen.",
+          "narration": "Voor het eerst geldt tijdens de jaarwisseling een landelijk vuurwerkverbod. Het verbod geldt sinds 1 augustus. Veel gemeenten zeggen tegen NOS en NRC dat er minder overlast is gemeld. Op een paar plekken is het juist drukker. Of er echt minder wordt geknald, is niet zeker, want er kan ook minder worden gemeld. Intussen kopen Nederlanders vuurwerk in Duitsland. Alleen in Drenthe pakte de politie 580 kilo af. Ongeveer zeventig plekken hebben een ontheffing. Oudejaarsnacht moet laten zien hoe het verbod uitpakt.",
+          "key_figure": "580 kilo",
+          "key_figure_label": "afgepakt vuurwerk Drenthe",
           "location": "Nederland",
-          "photo_query": "bank building entrance",
+          "photo_query": "fireworks over city skyline",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/5/8/L/S/H/V/Dj43aaWb986oyssFcoYmsunwKKPiwmQ5E3dTcwf/8x292x3984x2241-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/3/4/R/a/4/b/HxQvpW9skiXdTMcggNm8jGGMPvT9Jm21tuN1QE6/8x250x3984x2241-1280x720.jpg",
               "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645685",
+              "article_url": "https://nos.nl/l/2645801",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/MTM0YTUwYzBiZjI5YjhiNzhlYTcvZGlvLzI2NTI1MTAxMS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/contant-geld-ter-illustratie",
+              "url": "https://images.ad.nl/MmExN2Y0YTg1OThjYzZmZjE1ZTcvZGlvLzI4MTcwMDk0NS9mb2N1cy1hbmQtZmlsbC8wLjQzLzAuNjgvMTIwMC82MzA/tot-nu-toe-is-er-dit-jaar-minder-vuurwerkoverlast",
               "credit": "AD Binnenland",
-              "article_url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-bewoners-midden-groningen-kunnen-leefgeld-contant-ophalen-bij-gemeentehuis~ad49bec9/",
+              "article_url": "https://www.ad.nl/binnenland/vuurwerkverbod-lijkt-effect-te-hebben-maar-of-dat-zo-blijft-tijdens-oud-en-nieuw-is-onzeker~a732602d/",
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/5ff7c4-combi-banken-offline.jpg/alternates/BASE_SIXTEEN_NINE/Combi%20-%20Banken%20offline.jpg",
-              "credit": "De Telegraaf",
-              "article_url": "https://www.telegraaf.nl/financieel/bng-bank-verwacht-woensdag-nog-geen-herstel-van-dienstverlening/166831520.html",
+              "url": "https://images.nrc.nl/LaIBQwbWWfhz7k2V0AGkLutqrWo=/1200x627/smart/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29161314/301226BIN_2040356811_vuurwerk.jpg",
+              "credit": "NRC",
+              "article_url": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/5/8/L/S/H/V/Dj43aaWb986oyssFcoYmsunwKKPiwmQ5E3dTcwf/8x292x3984x2241-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/3/4/R/a/4/b/HxQvpW9skiXdTMcggNm8jGGMPvT9Jm21tuN1QE6/8x250x3984x2241-1280x720.jpg",
             "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645685",
+            "article_url": "https://nos.nl/l/2645801",
             "kind": "news"
           },
           "coverage": {
-            "left": 3,
-            "center": 4,
-            "right": 1
+            "left": 1,
+            "center": 8,
+            "right": 2
           },
           "blindspot": null,
           "sources": [
@@ -77,49 +89,161 @@
               "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
-              "url": "https://nos.nl/l/2645685",
-              "published": "2026-12-28T21:14:26+00:00"
+              "title": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
+              "url": "https://nos.nl/l/2645801",
+              "published": "2026-12-29T21:22:59+00:00"
+            },
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland",
+              "url": "https://nos.nl/l/2645759",
+              "published": "2026-12-29T14:56:58+00:00"
+            },
+            {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
+              "url": "https://nos.nl/l/2645811",
+              "published": "2026-12-29T23:23:15+00:00"
             },
             {
               "name": "AD Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "LIVE Cyberproblemen banken | Bewoners Midden-Groningen kunnen leefgeld contant ophalen bij gemeentehuis",
-              "url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-bewoners-midden-groningen-kunnen-leefgeld-contant-ophalen-bij-gemeentehuis~ad49bec9/",
-              "published": "2026-12-29T18:09:00+00:00"
+              "title": "Vuurwerkverbod lijkt effect te hebben, maar of dat zo blijft tijdens oud en nieuw is onzeker",
+              "url": "https://www.ad.nl/binnenland/vuurwerkverbod-lijkt-effect-te-hebben-maar-of-dat-zo-blijft-tijdens-oud-en-nieuw-is-onzeker~a732602d/",
+              "published": "2026-12-30T07:00:00+00:00"
             },
             {
               "name": "AD Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Cyberincident bij banken: dit gebeurt er met je saldo en spaargeld",
-              "url": "https://www.ad.nl/economie/cyberincident-bij-banken-dit-gebeurt-er-met-je-saldo-en-spaargeld~a354e940/",
-              "published": "2026-12-29T17:30:00+00:00"
+              "title": "Boegbeeld vuurwerksector: ‘Wangedrag is de doodklap voor vuurwerk geweest, niet de brave huisvader’",
+              "url": "https://www.ad.nl/binnenland/boegbeeld-vuurwerksector-wangedrag-is-de-doodklap-voor-vuurwerk-geweest-niet-de-brave-huisvader~a90a5daa/",
+              "published": "2026-12-30T06:30:00+00:00"
             },
             {
-              "name": "De Telegraaf",
-              "lean": "lean_right",
+              "name": "AD Binnenland",
+              "lean": "center",
               "region": "NL",
-              "title": "BNG Bank verwacht woensdag nog geen herstel van dienstverlening",
-              "url": "https://www.telegraaf.nl/financieel/bng-bank-verwacht-woensdag-nog-geen-herstel-van-dienstverlening/166831520.html",
-              "published": "2026-12-29T19:48:34+00:00"
+              "title": "Aantal ontheffingen voor vuurwerk opgelopen tot zo’n zeventig",
+              "url": "https://www.ad.nl/binnenland/aantal-ontheffingen-voor-vuurwerk-opgelopen-tot-zon-zeventig~a3e53590/",
+              "published": "2026-12-30T04:38:00+00:00"
             },
             {
               "name": "NRC",
               "lean": "lean_left",
               "region": "NL",
-              "title": "Aan het eind van een jaar vol cyberincidenten zijn nu banken aan de beurt",
-              "url": "https://www.nrc.nl/nieuws/2026/12/29/aan-het-eind-van-eenjaar-vol-cyberincidentenzijn-nu-banken-aan-de-beurt-a4944824",
-              "published": "2026-12-29T15:59:37+00:00"
+              "title": "Aantal meldingen van knallen en vuurwerkoverlast op de meeste plekken ‘flink gedaald’",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827",
+              "published": "2026-12-30T10:20:27+00:00"
             },
             {
-              "name": "Het Parool",
-              "lean": "left",
+              "name": "De Telegraaf",
+              "lean": "lean_right",
               "region": "NL",
-              "title": "Vijfhonderd kwetsbare Amsterdammers ontvangen leefgeld een dag later door cyberincident bij BNG Bank",
-              "url": "https://www.parool.nl/amsterdam/vijfhonderd-kwetsbare-amsterdammers-ontvangen-leefgeld-een-dag-later-door-cyberincident-bij-bng-bank~b975df17/",
-              "published": "2026-12-29T12:28:00+00:00"
+              "title": "Vuurwerkverbod moet zorgen voor rustige jaarwisseling: dit mag je nog wél afsteken",
+              "url": "https://www.telegraaf.nl/nieuws/vuurwerkverbod-moet-zorgen-voor-rustige-jaarwisseling-dit-mag-je-nog-wel-afsteken/166862943.html",
+              "published": "2026-12-30T10:35:00+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Hij begon 20 jaar geleden over een vuurwerkverbod, en bleef volhouden: ‘Het is een lange weg geweest’",
+              "url": "https://www.ad.nl/binnenland/hij-begon-20-jaar-geleden-over-een-vuurwerkverbod-en-bleef-volhouden-het-is-een-lange-weg-geweest~aa42fd75/",
+              "published": "2026-12-30T09:30:00+00:00"
+            },
+            {
+              "name": "De Telegraaf",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "In deze gemeenten worden officiële centrale vuurwerkshows gehouden",
+              "url": "https://www.telegraaf.nl/binnenland/in-deze-gemeenten-worden-officiele-centrale-vuurwerkshows-gehouden/166875837.html",
+              "published": "2026-12-30T10:42:31+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Negen woningen ontruimd in Heeswijk-Dinther, verdachte vuurwerkbom blijkt geen explosief",
+              "url": "https://www.ad.nl/binnenland/negen-woningen-ontruimd-in-heeswijk-dinther-verdachte-vuurwerkbom-blijkt-geen-explosief~a925dfef/",
+              "published": "2026-12-30T07:47:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-news-2",
+          "headline": "Meerdere banken kampen met cyberproblemen, NIBC sluit spaarplatform opnieuw",
+          "summary": "Klanten van NIBC Bank kunnen woensdag opnieuw niet bij hun spaarrekening, omdat de bank het spaarplatform vanwege aanhoudende cyberactiviteit sloot. Ook Ayvens Bank is volgens AD opnieuw offline en BNG verwacht woensdag geen herstel. AD meldt dat vijf banken op dezelfde dag offline gingen door een zwakte in de beveiliging.",
+          "key_facts": [
+            "NIBC sloot het spaarplatform dinsdag en woensdag uit voorzorg.",
+            "Volgens AD gingen vijf Nederlandse banken op dezelfde dag offline.",
+            "BNG verwacht woensdag geen herstel."
+          ],
+          "perspectives": [],
+          "framing_note": "NU.nl, Het Parool en AD berichten feitelijk over de storingen. AD gaat verder met een liveblog en economen die waarschuwen voor risico's in de financiële sector.",
+          "unknowns": [
+            "De precieze oorzaak en omvang van de cyberactiviteit.",
+            "Wanneer alle systemen weer volledig werken."
+          ],
+          "why_it_matters": "Klanten van de getroffen banken kunnen tijdelijk niet bij hun spaargeld.",
+          "narration": "Meerdere Nederlandse banken hebben last van cyberproblemen. NIBC Bank sloot woensdag opnieuw het spaarplatform. De bank zegt dat dit uit voorzorg gebeurt vanwege aanhoudende cyberactiviteit. Klanten komen tijdelijk niet bij hun spaarrekening. Volgens AD ligt ook Ayvens Bank weer plat en verwacht BNG woensdag geen herstel. Eerder gingen volgens de krant vijf banken op één dag offline door een zwakte in de beveiliging. Economen noemen de situatie een risico voor de financiële sector. Waardoor het precies komt, is nog niet duidelijk.",
+          "key_figure": "5",
+          "key_figure_label": "banken tegelijk offline",
+          "location": "Nederland",
+          "photo_query": "server room data center",
+          "images": [
+            {
+              "url": "https://images.nu.nl/m/tk6xwboaxd5d_wd1280/0/115/8256/4644/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/economie/6421330/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/YWM1OGNkODgxNzBiNmJjOGI0MTUvZGlvLzI1NTg5NDk5MS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/afbeelding-ter-illustratie",
+              "credit": "AD Binnenland",
+              "article_url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-nibc-en-ayvens-bank-opnieuw-plat-door-verhoogde-cyberactiviteit-bng-verwacht-ook-woensdag-geen-herstel~ad49bec9/",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.parool.nl/281712701/feature-crop/1200/630/afbeelding",
+              "credit": "Het Parool",
+              "article_url": "https://www.parool.nl/nederland/spaarplatform-nibc-bank-opnieuw-plat-om-verhoogde-cyberactiviteit~be6c71e8/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.nu.nl/m/tk6xwboaxd5d_wd1280/0/115/8256/4644/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.jpg",
+            "credit": "NU.nl",
+            "article_url": "https://www.nu.nl/economie/6421330/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "NIBC haalt opnieuw spaarplatform uit de lucht wegens verhoogde cyberactiviteit",
+              "url": "https://www.nu.nl/economie/6421330/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.html",
+              "published": "2026-12-30T08:33:08+00:00"
+            },
+            {
+              "name": "AD Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "LIVE Cyberproblemen banken | NIBC en Ayvens Bank opnieuw plat door verhoogde cyberactiviteit, BNG verwacht ook woensdag geen herstel",
+              "url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-nibc-en-ayvens-bank-opnieuw-plat-door-verhoogde-cyberactiviteit-bng-verwacht-ook-woensdag-geen-herstel~ad49bec9/",
+              "published": "2026-12-30T11:29:00+00:00"
             },
             {
               "name": "AD Binnenland",
@@ -133,254 +257,148 @@
               "name": "Het Parool",
               "lean": "left",
               "region": "NL",
-              "title": "Drie Nederlandse banken offline: waarom dit best eens vaker zou kunnen gebeuren",
-              "url": "https://www.parool.nl/nederland/drie-nederlandse-banken-offline-waarom-dit-best-eens-vaker-zou-kunnen-gebeuren~b7a63885/",
-              "published": "2026-12-29T14:36:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-news-2",
-          "headline": "Nederlander crasht in Duitsland na vlucht voor vuurwerkcontrole",
-          "summary": "Een 34-jarige Nederlandse automobilist is dinsdagavond gewond geraakt bij een crash in het Duitse Bunde, vlak over de grens. Volgens de politie ging hij er met hoge snelheid vandoor bij een voertuigcontrole. NU.nl meldt dat de man zwaargewond is en mogelijk op de vlucht was na het negeren van een stopsignaal. Sinds 1 augustus geldt in Nederland een vuurwerkverbod en in Duitsland begon de verkoop maandagnacht.",
-          "key_facts": [
-            "De man is 34 jaar en raakte gewond in Bunde.",
-            "Hij ontvluchtte een voertuigcontrole aan de Nederlands-Duitse grens.",
-            "Sinds 1 augustus geldt in Nederland een vuurwerkverbod.",
-            "Volgens RTV Drenthe nam de politie in één nacht 580 kilo vuurwerk af."
-          ],
-          "perspectives": [],
-          "framing_note": "RTL Nieuws en De Telegraaf koppelen de crash aan een vuurwerkcontrole, NU.nl spreekt van een mogelijke vlucht voor de politie na het negeren van een stopsignaal. AD en NOS belichten de controles en de verkoop van vuurwerk over de grens.",
-          "unknowns": [
-            "Hoe ernstig de verwondingen precies zijn: NU.nl spreekt van zwaargewond.",
-            "Of er vuurwerk in de auto lag."
-          ],
-          "why_it_matters": "Reizigers die vuurwerk uit Duitsland meenemen kunnen in Nederland te maken krijgen met controles en inbeslagname.",
-          "narration": "Een 34-jarige Nederlander is gewond geraakt bij een crash in het Duitse Bunde, vlak over de grens. Volgens de politie ging hij er met hoge snelheid vandoor bij een voertuigcontrole. NU.nl schrijft dat hij zwaargewond is. In Nederland geldt sinds augustus een vuurwerkverbod. In Duitsland begon de verkoop maandagnacht. Veel Nederlanders staken de grens over. Volgens RTV Drenthe nam de politie in één nacht 580 kilo vuurwerk af. Gemeenten melden verschillend over overlast: op veel plekken minder, op andere plaatsen juist meer.",
-          "key_figure": "580 kilo",
-          "key_figure_label": "vuurwerk afgepakt in Drenthe",
-          "location": "Bunde, Duitsland",
-          "photo_query": "police car lights at night",
-          "images": [
-            {
-              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/29/NOORDERNIEUWS_20261229_Automobilist_zwaargewond_na_politieachtervolging_vuurwerkcontrole_Bad_Nieuweschans_1.jpg?itok=coAT-oLj&offsetX=0&offsetY=29&cropWidth=1917&cropHeight=1078&width=2048&height=1152&impolicy=dynamic",
-              "credit": "RTL Nieuws",
-              "article_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673152/automobilist-vlucht-vuurwerk-en-crasht",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/kckxcwrayog8_wd1280/0/0/1920/1080/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-mogelijk-voor-politie.jpg",
-              "credit": "NU.nl",
-              "article_url": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-mogelijk-voor-politie.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.cdn.nos.nl/8/G/Y/w/Y/A/U8kcFCiSfeWpCNAgDoQsBWELDjPMbEzT3rcS8J4/8x105x3984x2241-1280x720.jpg",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645759",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/29/NOORDERNIEUWS_20261229_Automobilist_zwaargewond_na_politieachtervolging_vuurwerkcontrole_Bad_Nieuweschans_1.jpg?itok=coAT-oLj&offsetX=0&offsetY=29&cropWidth=1917&cropHeight=1078&width=2048&height=1152&impolicy=dynamic",
-            "credit": "RTL Nieuws",
-            "article_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673152/automobilist-vlucht-vuurwerk-en-crasht",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 7,
-            "right": 1
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "RTL Nieuws",
-              "lean": "center",
-              "region": "NL",
-              "title": "Nederlander (34) crasht met auto na vlucht voor vuurwerkcontrole",
-              "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673152/automobilist-vlucht-vuurwerk-en-crasht",
-              "published": "2026-12-29T22:15:12+00:00"
-            },
-            {
-              "name": "De Telegraaf",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Nederlandse automobilist (34) crasht na vlucht voor vuurwerkcontrole bij Duitse grens",
-              "url": "https://www.telegraaf.nl/buitenland/nederlandse-automobilist-34-crasht-na-vlucht-voor-vuurwerkcontrole-bij-duitse-grens/166870705.html",
-              "published": "2026-12-29T22:03:26+00:00"
-            },
-            {
-              "name": "NU.nl",
-              "lean": "center",
-              "region": "NL",
-              "title": "Zware crash over grens bij Bad Nieuweschans, auto vluchtte mogelijk voor politie",
-              "url": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-mogelijk-voor-politie.html",
-              "published": "2026-12-29T22:08:32+00:00"
-            },
-            {
-              "name": "NU.nl",
-              "lean": "center",
-              "region": "NL",
-              "title": "Video | Auto ligt verfrommeld in Duitse sloot na crash tijdens achtervolging",
-              "url": "https://www.nu.nl/333657/video/auto-ligt-verfrommeld-in-duitse-sloot-na-zware-crash-tijdens-politieachtervolging.html",
-              "published": "2026-12-29T21:21:56+00:00"
-            },
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland",
-              "url": "https://nos.nl/l/2645759",
-              "published": "2026-12-29T14:56:58+00:00"
-            },
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Vrouw met Duits vuurwerk betwist dat ze Nederland in reed: ‘Ik zag alleen een bordje met Nederland erop’",
-              "url": "https://www.ad.nl/binnenland/vrouw-met-duits-vuurwerk-betwist-dat-ze-nederland-in-reed-ik-zag-alleen-een-bordje-met-nederland-erop~ab4c759a/",
-              "published": "2026-12-29T13:46:00+00:00"
-            },
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
-              "url": "https://nos.nl/l/2645801",
-              "published": "2026-12-29T21:22:59+00:00"
-            },
-            {
-              "name": "AD Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Verstopt in het bos en 2700 kilo in één loods: zoveel illegaal vuurwerk is nu al ontdekt door politie",
-              "url": "https://www.ad.nl/binnenland/verstopt-in-het-bos-en-2700-kilo-in-een-loods-zoveel-illegaal-vuurwerk-is-nu-al-ontdekt-door-politie~ad5f676d/",
-              "published": "2026-12-29T18:45:09+00:00"
+              "title": "Spaarplatform NIBC Bank opnieuw plat om verhoogde cyberactiviteit",
+              "url": "https://www.parool.nl/nederland/spaarplatform-nibc-bank-opnieuw-plat-om-verhoogde-cyberactiviteit~be6c71e8/",
+              "published": "2026-12-30T08:55:00+00:00"
             }
           ]
         },
         {
           "id": "nl-news-3",
-          "headline": "Verdachte aangehouden na dodelijke explosie in Leverkusen",
-          "summary": "Na de explosie van een flatgebouw in het Duitse Leverkusen is een 56-jarige bewoner aangehouden. Het dodental is volgens RTL Nieuws gestegen naar vier en er wordt nog gezocht naar vermisten. NRC meldt dat de man zwaargewond in het ziekenhuis ligt en nog niet kon worden verhoord.",
+          "headline": "Raad van State: CO2-opslagproject Aramis mag doorgaan, maar kabinet moet extra onderzoek doen",
+          "summary": "De Raad van State heeft het beroep van milieuorganisatie MOB tegen de vergunningen voor het CO2-opslagproject Aramis onder de Noordzee niet gehonoreerd. De vergunningen waren volgens de Raad niet onzorgvuldig of onredelijk, maar het kabinet moet enkele milieugevolgen beter onderzoeken. Daarvoor krijgt het een half jaar, wat vertraging oplevert.",
           "key_facts": [
-            "De explosie vond maandag plaats in Leverkusen.",
-            "Een 56-jarige bewoner is aangehouden.",
-            "Het dodental staat op vier, meldt RTL Nieuws.",
-            "Er wordt nog gezocht naar vermisten."
+            "Het project slaat CO2 op in lege gasvelden onder de Noordzee.",
+            "MOB stelt dat het project verduurzaming van de industrie vertraagt.",
+            "Het kabinet krijgt een half jaar voor extra onderzoek."
           ],
-          "perspectives": [],
-          "framing_note": "RTL Nieuws en Het Parool noemen de man als verdachte of mogelijke veroorzaker, NRC is terughoudender en spreekt van mogelijke betrokkenheid en onduidelijke oorzaak.",
+          "perspectives": [
+            {
+              "viewpoint": "Het project vertraagt de verduurzaming van de industrie en moet worden tegengehouden.",
+              "held_by": "Milieuorganisatie MOB"
+            },
+            {
+              "viewpoint": "De vergunningen zijn zorgvuldig verleend, met aanvullend onderzoek naar de gevolgen voor de natuur.",
+              "held_by": "Raad van State"
+            }
+          ],
+          "framing_note": "NU.nl benadrukt dat het kabinet verder kan, RTL Nieuws en NRC leggen de nadruk op de vertraging.",
           "unknowns": [
-            "De oorzaak van de explosie.",
-            "Het motief, als dat er is.",
-            "Het aantal vermisten."
+            "Hoe lang de vertraging precies wordt.",
+            "Wat het aanvullende onderzoek oplevert."
           ],
-          "why_it_matters": "De uitkomst van het onderzoek bepaalt of het om een opzettelijke daad gaat en wat dit betekent voor de bewoners en nabestaanden.",
-          "narration": "In het Duitse Leverkusen is een flatgebouw ingestort na een explosie. Volgens RTL Nieuws zijn er vier doden en wordt nog gezocht naar vermisten. Een 56-jarige bewoner is aangehouden. NRC meldt dat hij zwaargewond in het ziekenhuis ligt en nog niet kon worden verhoord. De politie onderzoekt of hij betrokken was. De oorzaak van de explosie en een eventueel motief zijn nog onduidelijk. Nederlandse media volgen het onderzoek van de Duitse politie.",
-          "key_figure": "4",
-          "key_figure_label": "doden volgens RTL Nieuws",
-          "location": "Leverkusen, Duitsland",
-          "photo_query": "fire engine at night",
+          "why_it_matters": "Het project is bedoeld om industriële CO2-uitstoot te verminderen, dus de uitspraak raakt klimaatbeleid en de industrie.",
+          "narration": "De Raad van State heeft uitspraak gedaan over Aramis, het project voor CO2-opslag onder de Noordzee. Milieuorganisatie MOB wilde het tegenhouden, omdat het de verduurzaming van de industrie zou vertragen. De Raad ging daar niet in mee. De vergunningen waren niet onzorgvuldig of onredelijk. Wel moet het kabinet enkele gevolgen voor het milieu beter onderzoeken. Daarvoor krijgt het een half jaar. Het project mag dus doorgaan, maar loopt vertraging op.",
+          "key_figure": "6 maanden",
+          "key_figure_label": "extra onderzoekstijd",
+          "location": "Noordzee",
+          "photo_query": "offshore gas platform sea",
           "images": [
             {
-              "url": "https://screenshots.rtl.nl/screenshot/l/2048x1152/3acbb050-40ba-4a2c-bea5-dc310caa434d.jpg",
+              "url": "https://images.cdn.nos.nl/7/8/x/b/e/J/GDJepEvWJSbZ8P3t8Jwx466H9DhbZ8JxSb9ztAV/8x4x1904x1071-1280x720.jpg",
+              "credit": "NOS Binnenland",
+              "article_url": "https://nos.nl/l/2645818",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/mp4x8pta4f1b_wd1280/5/771/5995/3373/co2-opslag-porthos.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/klimaat/6421339/kabinet-kan-verder-met-co2-opslag-extra-onderzoek-naar-gevolgen-natuur.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/CO2.jpg?itok=ctG5aTL_&offsetX=0&offsetY=0&cropWidth=1023&cropHeight=575&width=2048&height=1152&impolicy=dynamic",
               "credit": "RTL Nieuws",
-              "article_url": "https://www.rtl.nl/nieuws/buitenland/video/3acbb050-40ba-4a2c-bea5-dc310caa434d/verslaggever-56-jarige-man-aangehouden",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nrc.nl/wguu9PKKuZKMinS7AWQGPoVvL78=/1200x627/smart/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29164334/291226VER_2040360806_leverkusen.jpg",
-              "credit": "NRC",
-              "article_url": "https://www.nrc.nl/nieuws/2026/12/29/duitse-politie-onderzoekt-mogelijke-betrokkenheid-flatbewoner-bij-dodelijke-explosie-leverkusen-a4944833",
-              "kind": "news"
-            },
-            {
-              "url": "https://image.parool.nl/281686966/feature-crop/1200/630/afbeelding",
-              "credit": "Het Parool",
-              "article_url": "https://www.parool.nl/wereld/nog-twee-lichamen-gevonden-in-puin-van-flatgebouw-in-leverkusen-politie-verdenkt-56-jarige-bewoner-van-explosie~bdae01687/",
+              "article_url": "https://www.rtl.nl/nieuws/economie/artikel/5673215/aramis-opslag-co2-raad-van-state-vertraging",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://screenshots.rtl.nl/screenshot/l/2048x1152/3acbb050-40ba-4a2c-bea5-dc310caa434d.jpg",
-            "credit": "RTL Nieuws",
-            "article_url": "https://www.rtl.nl/nieuws/buitenland/video/3acbb050-40ba-4a2c-bea5-dc310caa434d/verslaggever-56-jarige-man-aangehouden",
+            "url": "https://images.cdn.nos.nl/7/8/x/b/e/J/GDJepEvWJSbZ8P3t8Jwx466H9DhbZ8JxSb9ztAV/8x4x1904x1071-1280x720.jpg",
+            "credit": "NOS Binnenland",
+            "article_url": "https://nos.nl/l/2645818",
             "kind": "news"
           },
           "coverage": {
-            "left": 2,
-            "center": 1,
+            "left": 1,
+            "center": 3,
             "right": 0
           },
           "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
+              "name": "NOS Binnenland",
+              "lean": "center",
+              "region": "NL",
+              "title": "Wekdienst 30/12: Uitspraak over CO2-opslagproject Noordzee • Gevangenenruil tussen Rusland en Oekraïne",
+              "url": "https://nos.nl/l/2645818",
+              "published": "2026-12-30T05:46:38+00:00"
+            },
+            {
+              "name": "NU.nl",
+              "lean": "center",
+              "region": "NL",
+              "title": "Kabinet kan verder met CO2-opslag, extra onderzoek naar gevolgen natuur",
+              "url": "https://www.nu.nl/klimaat/6421339/kabinet-kan-verder-met-co2-opslag-extra-onderzoek-naar-gevolgen-natuur.html",
+              "published": "2026-12-30T10:09:45+00:00"
+            },
+            {
               "name": "RTL Nieuws",
               "lean": "center",
               "region": "NL",
-              "title": "Verslaggever: '56-jarige man aangehouden voor explosie Leverkusen'",
-              "url": "https://www.rtl.nl/nieuws/buitenland/video/3acbb050-40ba-4a2c-bea5-dc310caa434d/verslaggever-56-jarige-man-aangehouden",
-              "published": "2026-12-29T20:16:59+00:00"
+              "title": "Raad van State vertraagt Aramis-project voor CO2-opslag onder zee",
+              "url": "https://www.rtl.nl/nieuws/economie/artikel/5673215/aramis-opslag-co2-raad-van-state-vertraging",
+              "published": "2026-12-30T11:25:06+00:00"
             },
             {
               "name": "NRC",
               "lean": "lean_left",
               "region": "NL",
-              "title": "Duitse politie onderzoekt mogelijke betrokkenheid flatbewoner bij dodelijke explosie Leverkusen",
-              "url": "https://www.nrc.nl/nieuws/2026/12/29/duitse-politie-onderzoekt-mogelijke-betrokkenheid-flatbewoner-bij-dodelijke-explosie-leverkusen-a4944833",
-              "published": "2026-12-29T16:40:41+00:00"
-            },
-            {
-              "name": "Het Parool",
-              "lean": "left",
-              "region": "NL",
-              "title": "‘Nog twee lichamen gevonden in puin van flatgebouw in Leverkusen’, politie verdenkt 56-jarige bewoner van explosie",
-              "url": "https://www.parool.nl/wereld/nog-twee-lichamen-gevonden-in-puin-van-flatgebouw-in-leverkusen-politie-verdenkt-56-jarige-bewoner-van-explosie~bdae01687/",
-              "published": "2026-12-29T18:21:00+00:00"
+              "title": "Aramis-project Rotterdamse haven na uitspraak rechter opnieuw vertraagd, maar mag wel doorgaan",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/aramis-project-rotterdamse-haven-na-uitspraak-rechter-opnieuw-vertraagd-maar-mag-wel-doorgaan-a4944890",
+              "published": "2026-12-30T11:27:33+00:00"
             }
           ]
         },
         {
           "id": "nl-news-4",
-          "headline": "Drie mannen verdacht van poging tot moord na dood man in Poortugaal",
-          "summary": "Drie mannen zijn aangehouden na de dood van een 39-jarige man uit Rotterdam in Poortugaal. Hij reed zondagavond met steekwonden met zijn auto een woning binnen en overleed. De verdachten zijn twee mannen van 19 uit Poortugaal en een 18-jarige uit Spijkenisse. Zijn familie zegt in shock te zijn.",
+          "headline": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
+          "summary": "Het Openbaar Ministerie van de Verenigde Arabische Emiraten heeft de copiloot aangeklaagd die eind september een toestel van Flydubai van Dubai naar Tel Aviv wilde laten neerstorten. De aanklacht luidt vliegtuigkaping, poging tot moord en het promoten van terrorisme. Volgens het OM was er sprake van een vooropgezet terroristisch plan.",
           "key_facts": [
-            "De man was 39 jaar en overleed zondagavond.",
-            "Hij zat met steekwonden achter het stuur.",
-            "Drie mannen van 18 en 19 jaar zijn verdacht van poging tot moord of doodslag.",
-            "Hij laat een vrouw en vijf kinderen achter."
+            "Het ging om een vlucht van Dubai naar Tel Aviv eind september.",
+            "De aanklacht omvat kaping, poging tot moord en promoten van terrorisme.",
+            "Het OM meldt dit via het staatspersbureau."
           ],
           "perspectives": [],
-          "framing_note": "NOS meldt vooral de verdenking en aanhoudingen, RTL Nieuws geeft ruimte aan de reactie van de familie.",
+          "framing_note": "NOS en NU.nl geven dezelfde kern. NU.nl vermeldt daarnaast dat de man Al Qaida zou hebben verheerlijkt.",
           "unknowns": [
-            "Het motief en de toedracht van het steekincident."
+            "Wanneer de rechtszaak begint.",
+            "De details van het vermeende plan buiten het OM-bericht."
           ],
-          "why_it_matters": "De zaak raakt een dorpsgemeenschap en laat zien hoe het onderzoek naar geweld in de regio verloopt.",
-          "narration": "In Poortugaal is een 39-jarige man uit Rotterdam overleden. Hij reed zondagavond met steekwonden zijn auto een woning binnen. De politie heeft drie mannen aangehouden: twee van negentien uit Poortugaal en een achttienjarige uit Spijkenisse. Zij worden verdacht van poging tot moord of doodslag. De man laat een vrouw en vijf kinderen achter. Zijn familie zegt in shock te zijn en vraagt om rust en privacy. Het motief is nog niet bekend.",
-          "key_figure": "39",
-          "key_figure_label": "jaar oud, slachtoffer",
-          "location": "Poortugaal",
-          "photo_query": "police car lights at night",
+          "why_it_matters": "De zaak raakt de veiligheid van de luchtvaart en laat zien hoe justitie in de Emiraten een dergelijk incident aanpakt.",
+          "narration": "De justitie van de Verenigde Arabische Emiraten heeft de copiloot aangeklaagd die eind september een vliegtuig van Flydubai wilde laten neerstorten. Het toestel vloog van Dubai naar Tel Aviv. De aanklacht luidt vliegtuigkaping, poging tot moord en het promoten van terrorisme. Volgens het Openbaar Ministerie was er sprake van een vooropgezet terroristisch plan. Dat meldt het staatspersbureau. NU.nl schrijft dat hij terreurgroep Al Qaida zou hebben verheerlijkt. Wanneer de zaak voorkomt, is nog niet bekend.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Dubai",
+          "photo_query": "passenger airplane in flight",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/7/A/c/Q/5/G/H6gqPaskbhB8Kw7gRepJTHdPDdjncXT8Rb3r4RQ/0x0x960x540-960x540.webp",
+              "url": "https://images.cdn.nos.nl/2/G/C/5/i/e/YdeEwmujRgRWmaSBgjy11QBHXEZG4bpUPKEqn12/0x174x4000x2250-1280x720.jpg",
               "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645684",
+              "article_url": "https://nos.nl/l/2645866",
               "kind": "news"
             },
             {
-              "url": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/29/WhatsApp%20Image%202026-12-29%20at%2019.46.08.jpeg?itok=R9eCtJf3&width=2048&height=1152&impolicy=semi_dynamic",
-              "credit": "RTL Nieuws",
-              "article_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673140/familie-ben-reageert-na-fataal-steekincident-poortugaal-verlies",
+              "url": "https://images.nu.nl/m/0cbxc81a9czu_wd1280/0/638/6293/3540/vae-vervolgt-piloot-die-vliegtuig-wilde-laten-crashen-in-israel.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/buitenland/6421341/vae-vervolgt-piloot-die-vliegtuig-wilde-laten-crashen-in-israel.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/7/A/c/Q/5/G/H6gqPaskbhB8Kw7gRepJTHdPDdjncXT8Rb3r4RQ/0x0x960x540-960x540.webp",
+            "url": "https://images.cdn.nos.nl/2/G/C/5/i/e/YdeEwmujRgRWmaSBgjy11QBHXEZG4bpUPKEqn12/0x174x4000x2250-1280x720.jpg",
             "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645684",
+            "article_url": "https://nos.nl/l/2645866",
             "kind": "news"
           },
           "coverage": {
@@ -394,91 +412,77 @@
               "name": "NOS Binnenland",
               "lean": "center",
               "region": "NL",
-              "title": "Drie mannen verdacht van poging tot moord op man die met steekwonden woning binnenreed",
-              "url": "https://nos.nl/l/2645684",
-              "published": "2026-12-28T21:00:57+00:00"
+              "title": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
+              "url": "https://nos.nl/l/2645866",
+              "published": "2026-12-30T11:36:07+00:00"
             },
             {
-              "name": "RTL Nieuws",
+              "name": "NU.nl",
               "lean": "center",
               "region": "NL",
-              "title": "Familie Ben, die met steekwonden woning in reed, in shock: 'Verlies is enorm'",
-              "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673140/familie-ben-reageert-na-fataal-steekincident-poortugaal-verlies",
-              "published": "2026-12-29T20:00:43+00:00"
+              "title": "VAE vervolgt piloot die vliegtuig wilde laten crashen in Israël",
+              "url": "https://www.nu.nl/buitenland/6421341/vae-vervolgt-piloot-die-vliegtuig-wilde-laten-crashen-in-israel.html",
+              "published": "2026-12-30T10:03:07+00:00"
             }
           ]
         },
         {
           "id": "nl-news-5",
-          "headline": "Zaak tegen verdachte van doodschieten gevangenbewaarder: OM ziet geen opwelling",
-          "summary": "Bij de eerste zitting heeft het Openbaar Ministerie gezegd dat Amin D. niet in een opwelling handelde toen hij op 25 september de 61-jarige gevangenbewaarder Marcel doodschoot op een terras in Amsterdam-Noord. De rechtbank ziet volgens NOS genoeg aanwijzingen. De 37-jarige verdachte zat in 2021 vast in het Justitieel Complex Zaanstad, waar het slachtoffer werkte.",
+          "headline": "Rechtbank: gemeente Almelo mag bijzondere bijstand niet laten bepalen door AI-advies",
+          "summary": "De rechter heeft ingegrepen nadat de gemeente Almelo een AI-chatbot had gevraagd om advies over bijzondere bijstand. Een man kreeg daardoor slechts één mes, één vork en één lepel. De rechter oordeelde dat dit naar menselijke maatstaven ontoereikend is.",
           "key_facts": [
-            "Het slachtoffer was 61 jaar en werkte bij Justitieel Complex Zaanstad.",
-            "De schietpartij was op 25 september in Amsterdam-Noord.",
-            "De verdachte is 37 jaar.",
-            "Het OM denkt dat de daad niet in een opwelling gebeurde."
+            "De gemeente Almelo gebruikte een AI-chatbot bij een bijstandsbeslissing.",
+            "De man kreeg één mes, één vork en één lepel.",
+            "De rechter noemde dit ontoereikend."
           ],
-          "perspectives": [
-            {
-              "viewpoint": "De verdachte handelde niet in een opwelling; er zijn genoeg aanwijzingen voor de zaak.",
-              "held_by": "Openbaar Ministerie en rechtbank Amsterdam"
-            }
-          ],
-          "framing_note": "Binnen de aangeleverde artikelen is dit alleen door NOS behandeld; de verdediging komt in de tekst niet aan het woord.",
+          "perspectives": [],
+          "framing_note": "Dit verhaal komt alleen in de aangeleverde artikelen van NU.nl voor, zodat vergelijking met andere media niet mogelijk is.",
           "unknowns": [
-            "Het standpunt van de verdediging.",
-            "Het motief van de verdachte."
+            "Of de gemeente haar werkwijze aanpast.",
+            "Hoe vaak gemeenten AI voor zulke beslissingen gebruiken."
           ],
-          "why_it_matters": "De zaak raakt de veiligheid van gevangenispersoneel en bepaalt of het om voorbedachte rade gaat.",
-          "narration": "In Amsterdam is de rechtszaak begonnen tegen Amin D. Hij wordt verdacht van het doodschieten van een 61-jarige gevangenbewaarder op een terras in Amsterdam-Noord. Dat gebeurde op 25 september. Volgens het Openbaar Ministerie handelde de man niet in een opwelling. De rechtbank ziet genoeg aanwijzingen voor de verdenking. Het slachtoffer werkte bij Justitieel Complex Zaanstad, waar de verdachte in 2021 vastzat. Het standpunt van de verdediging werd in het bericht niet genoemd.",
-          "key_figure": "61",
-          "key_figure_label": "jaar oud, slachtoffer",
-          "location": "Amsterdam-Noord",
-          "photo_query": "courtroom wooden bench",
+          "why_it_matters": "De uitspraak laat zien dat overheden bij beslissingen over uitkeringen verantwoordelijk blijven voor de uitkomst, ook als ze AI gebruiken.",
+          "narration": "De rechter heeft de gemeente Almelo teruggefloten. De gemeente had een AI-chatbot om hulp gevraagd bij het bepalen van bijzondere bijstand. Een man kreeg daardoor maar één mes, één vork en één lepel. De rechter oordeelde dat dit naar menselijke maatstaven ontoereikend is. Het bericht komt van NU.nl. Het is nog niet bekend of de gemeente haar werkwijze aanpast. De zaak laat zien dat gemeenten verantwoordelijk blijven voor beslissingen over bijstand, ook als zij daarbij AI gebruiken.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Almelo",
+          "photo_query": "courtroom gavel legal documents",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/4/2/s/Q/E/g/qGvJyeMeDZdPg6pUyg91PF3WSe6BK1FUyuWTULc/2x307x2752x1548-1280x720.jpg",
-              "credit": "NOS Binnenland",
-              "article_url": "https://nos.nl/l/2645737",
+              "url": "https://images.nu.nl/m/ovyxfq9ai3kp_wd1280/9/0/6231/3505/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.jpg",
+              "credit": "NU.nl",
+              "article_url": "https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/4/2/s/Q/E/g/qGvJyeMeDZdPg6pUyg91PF3WSe6BK1FUyuWTULc/2x307x2752x1548-1280x720.jpg",
-            "credit": "NOS Binnenland",
-            "article_url": "https://nos.nl/l/2645737",
+            "url": "https://images.nu.nl/m/ovyxfq9ai3kp_wd1280/9/0/6231/3505/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.jpg",
+            "credit": "NU.nl",
+            "article_url": "https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 2,
+            "center": 1,
             "right": 0
           },
-          "blindspot": null,
+          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
           "sources": [
             {
-              "name": "NOS Binnenland",
+              "name": "NU.nl",
               "lean": "center",
               "region": "NL",
-              "title": "OM: verdachte schoot cipier Marcel (61) niet in opwelling dood op terras Amsterdam",
-              "url": "https://nos.nl/l/2645737",
-              "published": "2026-12-29T12:07:12+00:00"
-            },
-            {
-              "name": "NOS Binnenland",
-              "lean": "center",
-              "region": "NL",
-              "title": "Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord",
-              "url": "https://nos.nl/l/2645697",
-              "published": "2026-12-29T05:38:19+00:00"
+              "title": "Almelo teruggefloten na AI-advies om man in bijstand slechts één mes te geven",
+              "url": "https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html",
+              "published": "2026-12-30T11:53:32+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/5/8/L/S/H/V/Dj43aaWb986oyssFcoYmsunwKKPiwmQ5E3dTcwf/8x292x3984x2241-1280x720.jpg",
+        "url": "https://images.cdn.nos.nl/3/4/R/a/4/b/HxQvpW9skiXdTMcggNm8jGGMPvT9Jm21tuN1QE6/8x250x3984x2241-1280x720.jpg",
         "credit": "NOS Binnenland",
-        "article_url": "https://nos.nl/l/2645685",
+        "article_url": "https://nos.nl/l/2645801",
         "kind": "news"
       }
     },
@@ -486,50 +490,52 @@
       "id": "nl-sport",
       "title": "Sport",
       "short_title": "Sport",
-      "overview": "Op het WK darts vielen dinsdag Van Gerwen, Van Barneveld en Greaves af, waardoor Wattimena de laatste Nederlander is. NEC presenteerde Titz als opvolger van Schreuder en Del Grosso won zijn eerste wereldbekermanche in het veldrijden.",
-      "intro_narration": "Dit is het sportnieuws: Nederlandse dartsers sneuvelen op het WK, NEC haalt Titz binnen, Del Grosso wint in Besançon, Man City laat punten liggen en Verstappen wordt weer verkozen.",
+      "overview": "Op het WK darts in Londen vielen Van Gerwen en Van Barneveld af, waardoor alleen Wattimena nog over is. Verder sprak het nieuws over de trainerswissel bij NEC, het afscheid van Nunnink bij Oranje, de eerste wereldbekerzege van Del Grosso en het bootongeluk rond Santos-doelman Diógenes.",
+      "intro_narration": "Dit is het sportnieuws. We bespreken de Nederlandse uitschakelingen op het WK darts, de nieuwe trainer van NEC, de wereldbekerzege van Del Grosso, het afscheid van Nunnink en de tragedie rond Diógenes.",
       "stories": [
         {
           "id": "nl-sport-1",
           "headline": "Van Gerwen en Van Barneveld uitgeschakeld op WK darts, Wattimena enige Nederlander over",
-          "summary": "Op het WK darts in Londen zijn Michael van Gerwen en Raymond van Barneveld dinsdag in de derde ronde uitgeschakeld. Van Gerwen verloor met 4-2 van Ryan Joyce, Van Barneveld met 4-1 van Stephen Bunting. Eerder was al Gian van Veen, nummer twee van de wereld, met 4-3 onderuit gegaan tegen Daryl Gurney. Jermaine Wattimena is de enige Nederlander die de laatste zestien haalde.",
+          "summary": "Op het WK darts in Londen zijn Michael van Gerwen en Raymond van Barneveld dinsdag in de derde ronde uitgeschakeld. Van Gerwen verloor met 4-2 van Ryan Joyce, Van Barneveld met 4-1 van Stephen Bunting. Jermaine Wattimena is de enige Nederlander in de laatste zestien. Van Gerwen valt volgens NU.nl voor het eerst in vijftien jaar buiten de top zestien van de wereldranglijst.",
           "key_facts": [
-            "Van Gerwen verloor met 4-2 van Ryan Joyce.",
+            "Van Gerwen verloor met 4-2 van Ryan Joyce, de nummer 27 van de wereld.",
             "Van Barneveld verloor met 4-1 van Stephen Bunting en speelde zijn 34ste WK.",
-            "Van Veen verspeelde tegen Gurney een 3-1 voorsprong in sets en verloor met 4-3.",
-            "Wattimena is de enige Nederlander in de laatste zestien."
+            "Wattimena haalde voor het eerst de laatste zestien, bij zijn dertiende deelname.",
+            "Van Gerwen valt buiten de top zestien van de wereldranglijst."
           ],
           "perspectives": [],
-          "framing_note": "NOS en NU.nl beschrijven de uitslagen feitelijk. AD Sport spreekt van een totale deceptie voor de Nederlanders en benadrukt het contrast met het recordaantal deelnemers.",
-          "unknowns": [],
-          "why_it_matters": "Voor het Nederlandse dartspubliek rust de hoop in de verdere rondes grotendeels op één speler.",
-          "narration": "Het WK darts in Londen is voor de meeste Nederlanders voortijdig afgelopen. Michael van Gerwen verloor in de derde ronde met vier-twee van Ryan Joyce. Raymond van Barneveld, negenenvijftig jaar oud, ging met vier-een onderuit tegen Stephen Bunting. Het was zijn vierendertigste WK. Eerder was al Gian van Veen, nummer twee van de wereld, uitgeschakeld door Daryl Gurney. Jermaine Wattimena is nu de enige Nederlander die nog meedoet. AD Sport spreekt van een grote teleurstelling voor het Nederlandse dartsen.",
-          "key_figure": "1",
-          "key_figure_label": "Nederlander nog in toernooi",
+          "framing_note": "De Nederlandse media berichten vergelijkbaar. NOS en De Telegraaf benadrukken de teleurstelling voor Nederland, NU.nl de gevolgen voor de ranglijst en de glimlach van Van Barneveld.",
+          "unknowns": [
+            "Of Van Barneveld zijn laatste WK heeft gespeeld, is niet bevestigd; NU.nl noemt het 'mogelijk'."
+          ],
+          "why_it_matters": "Zonder Van Gerwen en Van Barneveld blijft Wattimena de enige Nederlandse kans op een eerste Nederlandse wereldtitel sinds 2019.",
+          "narration": "Het WK darts in Londen heeft een zware dag voor Nederland achter de rug. Michael van Gerwen verloor in de derde ronde met vier-twee van Ryan Joyce. Raymond van Barneveld ging met vier-één onderuit tegen Stephen Bunting. Daardoor is Jermaine Wattimena de enige Nederlander in de laatste zestien. Hij bereikte die ronde voor het eerst, bij zijn dertiende WK. Van Gerwen valt volgens NU.nl voor het eerst in vijftien jaar buiten de top zestien van de wereldranglijst. De Nederlandse hoop rust nu op Wattimena.",
+          "key_figure": "4-2",
+          "key_figure_label": "Van Gerwen verliest van Joyce",
           "location": "Alexandra Palace, Londen",
           "photo_query": "dartboard close up",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/5/q/Y/G/e/U/5qFuGqstnsQkhMaQEmfwL1QttxDXNirCfnXrbo/5x26x2000x1125-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/3/5/U/y/u/G/WeAr1eaYZozAuDmtHsdEEvXnFHpGJdJFtumMdPA/0x0x1920x1080-1280x720.jpg",
               "credit": "NOS Sport",
               "article_url": "https://nos.nl/l/2645798",
               "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/03pxq9mawd70_wd1280/0/0/5304/2984/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.jpg",
+              "url": "https://images.nu.nl/m/f40xs8dac5zm_wd1280/0/0/3202/1802/van-gerwen-maakt-vrije-val-op-wereldranglijst-een-grote-schok-voor-hem.jpg",
               "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/darts/6421206/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.html",
+              "article_url": "https://www.nu.nl/darts/6421310/van-gerwen-maakt-vrije-val-op-wereldranglijst-een-grote-schok-voor-hem.html",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/OGJhODc1ZWQ5NzVmYTQ2NWJjZTAvZGlvLzI4MTY1Nzc2My9mb2N1cy1hbmQtZmlsbC8wLjQ3LzAuMTcvMTIwMC82MzA/cor-dekker",
+              "url": "https://images.ad.nl/ZWMxY2YxZmQwZTg4NzM4YTEzMjgvZGlvLzI4MTY1NzIyMS9mb2N1cy1hbmQtZmlsbC8wLjQwLzAuMTMvMTIwMC82MzA/jermaine-wattimena",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/darts/luke-littler-pakt-overtuigend-eerste-set-tegen-cor-dekker-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/",
+              "article_url": "https://www.ad.nl/darts/jermaine-wattimena-enige-overgebleven-nederlander-bekijk-hier-de-route-naar-de-finale~a67d3fee/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/5/q/Y/G/e/U/5qFuGqstnsQkhMaQEmfwL1QttxDXNirCfnXrbo/5x26x2000x1125-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/3/5/U/y/u/G/WeAr1eaYZozAuDmtHsdEEvXnFHpGJdJFtumMdPA/0x0x1920x1080-1280x720.jpg",
             "credit": "NOS Sport",
             "article_url": "https://nos.nl/l/2645798",
             "kind": "news"
@@ -558,175 +564,82 @@
               "published": "2026-12-29T16:53:40+00:00"
             },
             {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Van Gerwen maakt vrije val op wereldranglijst: 'Een grote schok voor hem'",
+              "url": "https://www.nu.nl/darts/6421310/van-gerwen-maakt-vrije-val-op-wereldranglijst-een-grote-schok-voor-hem.html",
+              "published": "2026-12-30T05:36:43+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Ook Michael van Gerwen klaar op WK darts na pijnlijk verlies tegen Ryan Joyce",
+              "url": "https://www.nu.nl/darts/6421299/ook-michael-van-gerwen-klaar-op-wk-darts-na-pijnlijk-verlies-tegen-ryan-joyce.html",
+              "published": "2026-12-29T20:25:55+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Raymond van Barneveld uitgeschakeld op WK darts na nederlaag tegen Bunting",
+              "url": "https://www.nu.nl/darts/6421266/raymond-van-barneveld-uitgeschakeld-op-wk-darts-na-nederlaag-tegen-bunting.html",
+              "published": "2026-12-29T16:43:46+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Glimlach was terug op mogelijk het laatste WK van Raymond van Barneveld",
+              "url": "https://www.nu.nl/darts/6421292/glimlach-was-terug-op-mogelijk-het-laatste-wk-van-raymond-van-barneveld.html",
+              "published": "2026-12-29T18:53:41+00:00"
+            },
+            {
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Mondiale nummer twee Van Veen sneuvelt al in derde ronde op WK darts",
-              "url": "https://nos.nl/l/2645692",
-              "published": "2026-12-28T22:47:35+00:00"
-            },
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Gian van Veen is ziek van WK-uitschakeling: 'Had vorm voor een wereldtitel'",
-              "url": "https://www.nu.nl/darts/6421206/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.html",
-              "published": "2026-12-29T07:36:51+00:00"
-            },
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
-              "url": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
-              "published": "2026-12-28T22:42:28+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Luke Littler pakt overtuigend eerste set tegen Cor Dekker, Cross eerste kwartfinalist na zege op Greaves",
-              "url": "https://www.ad.nl/darts/luke-littler-pakt-overtuigend-eerste-set-tegen-cor-dekker-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/",
-              "published": "2026-12-29T22:13:00+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Michael van Gerwen zakt door het ijs en voegt zich óók in rijtje van Nederlandse decepties op WK darts",
-              "url": "https://www.ad.nl/darts/michael-van-gerwen-zakt-door-het-ijs-en-voegt-zich-ook-in-rijtje-van-nederlandse-decepties-op-wk-darts~a13a3526/",
-              "published": "2026-12-29T21:33:00+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Raymond van Barneveld onderuit op WK darts: en néé, dat ligt niet aan zijn bezoek aan Disney",
-              "url": "https://www.ad.nl/darts/raymond-van-barneveld-onderuit-op-wk-darts-en-nee-dat-ligt-niet-aan-zijn-bezoek-aan-disney~a24ff771/",
-              "published": "2026-12-29T17:00:00+00:00"
+              "title": "'Slimme' Wattimena Nederlands hoop in bange dagen: 'Zeges op Littler omslagpunt'",
+              "url": "https://nos.nl/l/2645819",
+              "published": "2026-12-30T05:52:31+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Raymond van Barneveld kansloos onderuit tegen ijzersterke Stephen Bunting op WK darten",
-              "url": "https://www.telegraaf.nl/sport/darts/raymond-van-barneveld-kansloos-onderuit-tegen-ijzersterke-stephen-bunting-op-wk-darten/166843237.html",
-              "published": "2026-12-29T16:44:05+00:00"
+              "title": "Volgend Nederlands drama op WK darten: ook Michael van Gerwen vliegt uit het toernooi",
+              "url": "https://www.telegraaf.nl/sport/darts/volgend-nederlands-drama-op-wk-darten-ook-michael-van-gerwen-vliegt-uit-het-toernooi/166867272.html",
+              "published": "2026-12-29T20:25:43+00:00"
+            },
+            {
+              "name": "AD Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Jermaine Wattimena enige overgebleven Nederlander, bekijk hier de route naar de finale",
+              "url": "https://www.ad.nl/darts/jermaine-wattimena-enige-overgebleven-nederlander-bekijk-hier-de-route-naar-de-finale~a67d3fee/",
+              "published": "2026-12-30T06:44:00+00:00"
             }
           ]
         },
         {
           "id": "nl-sport-2",
-          "headline": "Beau Greaves uitgeschakeld in achtste finales WK darts door Rob Cross",
-          "summary": "Beau Greaves is dinsdagavond uitgeschakeld in de achtste finales van het WK darts. Zij verloor met 2-4 van landgenoot Rob Cross. Greaves was de eerste vrouw ooit die de laatste zestien van het toernooi bereikte.",
+          "headline": "NEC stelt Christian Titz aan als opvolger van vertrokken Dick Schreuder",
+          "summary": "NEC heeft de 55-jarige Duitser Christian Titz gepresenteerd als nieuwe hoofdtrainer. Hij volgt Dick Schreuder op, die naar Sporting Kansas City vertrekt. Schreuder had op 7 december aangegeven een stap te willen maken. Onder hem werd NEC vorig seizoen derde, waardoor de club voor het eerst in achttien jaar Europees voetbal speelt.",
           "key_facts": [
-            "Eindstand 2-4 in sets tegen Rob Cross.",
-            "Greaves was de eerste vrouw in de laatste zestien van een WK darts.",
-            "Cross is de eerste kwartfinalist."
+            "Titz is per direct hoofdtrainer van NEC.",
+            "Schreuder gaat naar Sporting Kansas City.",
+            "NEC werd vorig seizoen derde.",
+            "Schreuder meldde zijn wens om te vertrekken op 7 december."
           ],
           "perspectives": [],
-          "framing_note": "NOS en AD Sport belichten haar doorbraak en het respect van het publiek; NU.nl noemt het een toernooi om nooit te vergeten. De Volkskrant benadrukt dat zij een mannenbolwerk doorbrak.",
-          "unknowns": [],
-          "why_it_matters": "Haar prestatie is een mijlpaal voor vrouwen in een sport die traditioneel door mannen wordt gedomineerd.",
-          "narration": "Beau Greaves is dinsdagavond uitgeschakeld op het WK darts. In de achtste finales verloor de Engelse met twee-vier van landgenoot Rob Cross. Toch schreef zij geschiedenis. Zij was de eerste vrouw ooit die de laatste zestien van dit toernooi haalde. Oud-dartster Francis Hoenselaar zei vooraf dat het publiek haar met respect behandelt. Cross is de eerste kwartfinalist van het toernooi. Voor Greaves was het volgens NU.nl een toernooi om nooit te vergeten.",
-          "key_figure": "2-4",
-          "key_figure_label": "eindstand tegen Cross",
-          "location": "Londen",
-          "photo_query": "dartboard close up",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/5/5/a/z/J/j/aVZhK5UAKExJoEAVBLbGn278R2PmCuFcSjVrdNA/8x260x3984x2241-1280x720.jpg",
-              "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2645699",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/ggrxc89ai1e9_wd1280/0/594/5670/3190/avontuur-beau-greaves-op-wk-darts-voorbij-na-belabberd-begin-tegen-rob-cross.jpg",
-              "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/darts/6421306/avontuur-beau-greaves-op-wk-darts-voorbij-na-belabberd-begin-tegen-rob-cross.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/OGJhODc1ZWQ5NzVmYTQ2NWJjZTAvZGlvLzI4MTY1Nzc2My9mb2N1cy1hbmQtZmlsbC8wLjQ3LzAuMTcvMTIwMC82MzA/cor-dekker",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/darts/luke-littler-pakt-overtuigend-eerste-set-tegen-cor-dekker-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/5/5/a/z/J/j/aVZhK5UAKExJoEAVBLbGn278R2PmCuFcSjVrdNA/8x260x3984x2241-1280x720.jpg",
-            "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2645699",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 1,
-            "center": 4,
-            "right": 0
-          },
-          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "NOS Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Ex-dartsters over WK-sensatie Greaves: 'Valt op dat publiek haar met respect behandelt'",
-              "url": "https://nos.nl/l/2645699",
-              "published": "2026-12-29T06:00:12+00:00"
-            },
-            {
-              "name": "NU.nl Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Avontuur Beau Greaves op WK darts voorbij na belabberd begin tegen Rob Cross",
-              "url": "https://www.nu.nl/darts/6421306/avontuur-beau-greaves-op-wk-darts-voorbij-na-belabberd-begin-tegen-rob-cross.html",
-              "published": "2026-12-29T21:53:44+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Luke Littler pakt overtuigend eerste set tegen Cor Dekker, Cross eerste kwartfinalist na zege op Greaves",
-              "url": "https://www.ad.nl/darts/luke-littler-pakt-overtuigend-eerste-set-tegen-cor-dekker-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/",
-              "published": "2026-12-29T22:13:00+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Oude beelden duiken op: Michael van Gerwen voorspelt grote toekomst voor 12-jarige Beau Greaves",
-              "url": "https://www.ad.nl/darts/oude-beelden-duiken-op-michael-van-gerwen-voorspelt-grote-toekomst-voor-12-jarige-beau-greaves~a6af4357/",
-              "published": "2026-12-29T12:00:00+00:00"
-            },
-            {
-              "name": "de Volkskrant Sport",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Sensatie Beau Greaves doorbreekt mannenbolwerk op WK darts: ‘Als ze helemaal in haar flow zit, is ze daar heel moeilijk uit te krijgen’",
-              "url": "https://www.volkskrant.nl/sport/sensatie-beau-greaves-doorbreekt-mannenbolwerk-op-wk-darts-als-ze-helemaal-in-haar-flow-zit-is-ze-daar-heel-moeilijk-uit-te-krijgen~b8858f36/",
-              "published": "2026-12-29T14:59:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-sport-3",
-          "headline": "NEC stelt Christian Titz aan als opvolger van naar Kansas City vertrokken Schreuder",
-          "summary": "NEC heeft de 55-jarige Duitser Christian Titz gepresenteerd als nieuwe hoofdtrainer. Hij volgt Dick Schreuder op, die naar Sporting Kansas City vertrekt. Titz tekent tot de zomer van 2029. Schreuder behaalde vorig seizoen met NEC de derde plaats.",
-          "key_facts": [
-            "Titz is 55 jaar en tekent tot zomer 2029.",
-            "Schreuder tekent bij Sporting Kansas City tot medio 2030.",
-            "NEC werd vorig seizoen derde en speelt voor het eerst in achttien jaar Europees voetbal.",
-            "Schreuder meldde op 7 december dat hij weg wilde."
-          ],
-          "perspectives": [],
-          "framing_note": "NOS besteedt aandacht aan het tumultueuze vertrek, onder meer een uitgelekt spraakbericht van de algemeen directeur. De Telegraaf wijst op Titz' beperkte ervaring op het hoogste niveau; Voetbal International geeft ruimte aan zijn visie.",
+          "framing_note": "NOS belicht ook het tumult rond het vertrek, onder meer een uitgelekt spraakbericht van directeur Wilco van Schaik. AD richt zich op de eerste indruk van Titz.",
           "unknowns": [
-            "Hoe Titz het spel van NEC zal vormgeven in de tweede seizoenshelft."
+            "De volledige inhoud en gevolgen van het uitgelekte spraakbericht zijn in de aangeleverde teksten niet uitgewerkt."
           ],
-          "why_it_matters": "Voor NEC bepaalt de opvolging het vervolg van een seizoen met Europees voetbal.",
-          "narration": "NEC heeft een nieuwe trainer. Het is de Duitser Christian Titz, vijfenvijftig jaar oud. Hij tekent tot de zomer van 2029. Hij volgt Dick Schreuder op, die naar Sporting Kansas City in de Verenigde Staten vertrekt. Onder Schreuder werd NEC vorig seizoen derde. Daardoor speelt de club voor het eerst in achttien jaar Europees voetbal. De Telegraaf wijst erop dat Titz weinig ervaring heeft op het hoogste niveau. Technisch directeur Carlos Aalbers zegt dat zijn speelstijl lijkt op die van Schreuder.",
-          "key_figure": "2029",
-          "key_figure_label": "contract Titz tot",
+          "why_it_matters": "De trainerswissel bepaalt hoe NEC, dat Europees voetbal speelt, het vervolg van het seizoen ingaat.",
+          "narration": "NEC heeft een nieuwe trainer. Het is de 55-jarige Duitser Christian Titz, die per direct begint. Hij volgt Dick Schreuder op, die naar Sporting Kansas City in Amerika vertrekt. Schreuder liet op zeven december weten een stap te willen maken. Onder hem werd NEC vorig seizoen derde, een historische prestatie. Daardoor speelt de club voor het eerst in achttien jaar Europees voetbal. Het vertrek veroorzaakte onrust binnen de club, onder meer door een uitgelekt spraakbericht van directeur Wilco van Schaik.",
+          "key_figure": "22 dagen",
+          "key_figure_label": "van aankondiging tot opvolger",
           "location": "Nijmegen",
           "photo_query": "football stadium floodlights crowd",
           "images": [
@@ -743,9 +656,9 @@
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/NGE2MTM5OWExZGY1YzA3MzM4NTQvZGlvLzI4MDg1Njk1NC9mb2N1cy1hbmQtZmlsbC8wLjU4LzAuMzYvMTIwMC82MzA/dick-schreuder",
+              "url": "https://images.ad.nl/NWYzNjU2NzVhMDhhN2YzNGIyZWUvZGlvLzI4MTcwMjc1NS9mb2N1cy1hbmQtZmlsbC8wLjY1LzAuMjkvMTIwMC82MzA/christian-titz-is-de-nieuwe-trainer-van-nec",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/dick-schreuder-vertrekt-definitief-naar-amerika-nec-presenteert-direct-opvolger~a2083191/",
+              "article_url": "https://www.ad.nl/voetbal/geinspireerd-door-cruijff-fan-van-goaltune-en-misverstand-over-boekhoorn-nieuwe-trainer-raakt-meteen-verbluft-van-nec~af8a6b57/",
               "kind": "news"
             }
           ],
@@ -757,10 +670,10 @@
           },
           "coverage": {
             "left": 0,
-            "center": 5,
-            "right": 3
+            "center": 4,
+            "right": 0
           },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": null,
           "sources": [
             {
               "name": "NOS Sport",
@@ -790,62 +703,31 @@
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Dick Schreuder vertrekt definitief naar Amerika, NEC presenteert direct opvolger",
-              "url": "https://www.ad.nl/voetbal/dick-schreuder-vertrekt-definitief-naar-amerika-nec-presenteert-direct-opvolger~a2083191/",
-              "published": "2026-12-29T14:24:00+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Christian Titz is na een paar minuten al overtuigd van NEC",
-              "url": "https://www.vi.nl/pro/christian-titz-is-na-paar-minuten-al-overtuigd-van-nec",
-              "published": "2026-12-29T20:40:52+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Nieuwe NEC-trainer Christian Titz: ’Ik ben geïnspireerd door Johan Cruijff’",
-              "url": "https://www.telegraaf.nl/sport/voetbal/nieuwe-nec-trainer-christian-titz-ik-ben-genspireerd-door-johan-cruijff/166862754.html",
-              "published": "2026-12-29T17:00:16+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "NEC presenteert Duitser Christian Titz (55) als opvolger van Dick Schreuder",
-              "url": "https://www.telegraaf.nl/sport/voetbal/nec-presenteert-duitser-christian-titz-55-als-opvolger-van-dick-schreuder/166781513.html",
-              "published": "2026-12-29T14:29:52+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Dick Schreuder wordt begin januari in Kansas City verwacht voor aftrap van zijn American Dream",
-              "url": "https://www.telegraaf.nl/sport/voetbal/dick-schreuder-wordt-begin-januari-in-kansas-city-verwacht-voor-aftrap-van-zijn-american-dream/166841274.html",
-              "published": "2026-12-29T11:42:58+00:00"
+              "title": "Geïnspireerd door Cruijff, fan van goaltune en misverstand over Boekhoorn: nieuwe trainer raakt meteen verbluft van NEC",
+              "url": "https://www.ad.nl/voetbal/geinspireerd-door-cruijff-fan-van-goaltune-en-misverstand-over-boekhoorn-nieuwe-trainer-raakt-meteen-verbluft-van-nec~af8a6b57/",
+              "published": "2026-12-30T07:45:00+00:00"
             }
           ]
         },
         {
-          "id": "nl-sport-4",
-          "headline": "Del Grosso wint wereldbeker veldrijden in Besançon, Bäckstedt wint bij de vrouwen",
-          "summary": "Tibor Del Grosso heeft in Besançon zijn eerste wereldbekerzege behaald en de leiding in het klassement overgenomen van Michael Vanthourenhout. De 23-jarige Nederlands kampioen versloeg op een modderig parcours de Belgen Vanthourenhout en Wyseure. Bij de vrouwen won Zoe Bäckstedt voor Lucinda Brand en Lison Desprez. Mathieu van der Poel en Wout van Aert waren afwezig.",
+          "id": "nl-sport-3",
+          "headline": "Del Grosso en Bäckstedt winnen wereldbeker veldrijden in Besançon",
+          "summary": "Tibor Del Grosso heeft in Besançon zijn eerste wereldbekerzege bij de elite behaald. De 23-jarige Nederlands kampioen reed solo weg en nam volgens NOS de leiding in de stand. Bij de vrouwen won Zoe Bäckstedt uit Wales, voor Lucinda Brand en Lison Desprez.",
           "key_facts": [
-            "Het was Del Grosso's eerste wereldbekerzege na negen podiumplaatsen.",
-            "Vanthourenhout werd tweede, Wyseure derde.",
-            "Bäckstedt won bij de vrouwen, Brand werd tweede op 34 seconden."
+            "Del Grosso won na negen eerdere podiumplaatsen bij de elite.",
+            "Het was zijn eerste zege van het seizoen.",
+            "Bäckstedt won, Brand werd tweede op 34 seconden.",
+            "De wedstrijd werd in de modder verreden."
           ],
           "perspectives": [],
-          "framing_note": "De bronnen zijn consistent; De Telegraaf citeert Del Grosso over een bijzondere dag en NOS belicht ook de vrouwenwedstrijd.",
+          "framing_note": "NOS en NU.nl melden dezelfde uitkomst; NU.nl legt de nadruk op de nederlaag van Brand, NOS op de prestaties van de winnaars.",
           "unknowns": [],
-          "why_it_matters": "De zege geeft Del Grosso de leiding in het wereldbekerklassement.",
-          "narration": "Tibor Del Grosso heeft in het Franse Besançon zijn eerste wereldbekerwedstrijd in het veldrijden gewonnen. De drieëntwintigjarige Nederlands kampioen reed door de modder solo naar de zege. Hij kwam voor de Belgen Michael Vanthourenhout en Joran Wyseure. Daarmee nam hij ook de leiding in het wereldbekerklassement over. Mathieu van der Poel en Wout van Aert deden niet mee. Bij de vrouwen won de Welshe Zoe Bäckstedt, voor Lucinda Brand.",
-          "key_figure": "1e",
-          "key_figure_label": "eerste wereldbekerzege Del Grosso",
-          "location": "Besançon, Frankrijk",
-          "photo_query": "cyclocross racer on muddy track",
+          "why_it_matters": "Del Grosso neemt de leiding in de wereldbeker, wat zijn positie in het klassement bepaalt.",
+          "narration": "Tibor Del Grosso heeft zijn eerste wereldbekerwedstrijd veldrijden bij de elite gewonnen. In de modder van Besançon reed de 23-jarige Nederlands kampioen solo naar de zege. Het was zijn tiende podiumplaats, maar zijn eerste overwinning. Volgens de NOS is hij nu ook de nieuwe leider in de wereldbeker. Bij de vrouwen won Zoe Bäckstedt uit Wales. Lucinda Brand werd tweede, op vierendertig seconden. Lison Desprez werd derde.",
+          "key_figure": "34 sec",
+          "key_figure_label": "achterstand Brand op winnares",
+          "location": "Besançon",
+          "photo_query": "cyclocross rider in mud",
           "images": [
             {
               "url": "https://images.cdn.nos.nl/7/5/j/1/2/b/omdNwn9yjAfCbrEn6sT7ESRKJPBUyrCPgajJDLG/341x60x3264x1836-1280x720.jpg",
@@ -858,12 +740,6 @@
               "credit": "NU.nl Sport",
               "article_url": "https://www.nu.nl/sport-overig/6421269/tibor-del-grosso-soleert-naar-eerste-veldritzege-van-seizoen.html",
               "kind": "news"
-            },
-            {
-              "url": "https://images.ad.nl/NDBkOGUyOWM1MTNmYjYwNmMwMTQvZGlvLzI4MTcwMDM0NS9mb2N1cy1hbmQtZmlsbC8wLjY4LzAuMTYvMTIwMC82MzA/tibor-del-grosso",
-              "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/wielrennen/tibor-del-grosso-wint-eerste-veldrit-en-pakt-leiding-in-wereldbeker~a106a47f/",
-              "kind": "news"
             }
           ],
           "image": {
@@ -874,10 +750,10 @@
           },
           "coverage": {
             "left": 0,
-            "center": 4,
-            "right": 1
+            "center": 3,
+            "right": 0
           },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": null,
           "sources": [
             {
               "name": "NOS Sport",
@@ -902,73 +778,57 @@
               "title": "Tibor Del Grosso soleert naar eerste veldritzege van seizoen",
               "url": "https://www.nu.nl/sport-overig/6421269/tibor-del-grosso-soleert-naar-eerste-veldritzege-van-seizoen.html",
               "published": "2026-12-29T15:21:37+00:00"
-            },
-            {
-              "name": "AD Sport",
-              "lean": "center",
-              "region": "NL",
-              "title": "Tibor Del Grosso wint eerste veldrit en pakt leiding in wereldbeker",
-              "url": "https://www.ad.nl/wielrennen/tibor-del-grosso-wint-eerste-veldrit-en-pakt-leiding-in-wereldbeker~a106a47f/",
-              "published": "2026-12-29T15:35:51+00:00"
-            },
-            {
-              "name": "De Telegraaf Sport",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Tibor del Grosso grijpt de macht na zege in veldrit Besançon: ’Een heel speciale dag’",
-              "url": "https://www.telegraaf.nl/sport/wielrennen/tibor-del-grosso-grijpt-de-macht-na-zege-in-veldrit-besancon-een-heel-speciale-dag/166850353.html",
-              "published": "2026-12-29T15:22:44+00:00"
             }
           ]
         },
         {
-          "id": "nl-sport-5",
-          "headline": "Manchester City speelt gelijk bij Everton, Spurs en Brighton delen de punten",
-          "summary": "Manchester City bleef dinsdag bij Everton steken op 0-0 en liet punten liggen in de titelstrijd. Doelman Gerónimo Rulli, die Donnarumma verving, speelde zijn eerste Premier League-duel. Tottenham en Brighton eindigden op 1-1. Leeds United won bij Hull City en staat in de top vier.",
+          "id": "nl-sport-4",
+          "headline": "Hockeyster Laura Nunnink stopt als international na 205 interlands",
+          "summary": "Laura Nunnink beëindigt haar interlandcarrière bij Oranje. De 31-jarige middenvelder van Den Bosch speelde 205 interlands en won twee keer olympisch goud. Tot het einde van het seizoen speelt ze door bij haar club.",
           "key_facts": [
-            "Everton-Manchester City eindigde in 0-0.",
-            "Rulli verving Donnarumma, die op de bank begon.",
-            "Tottenham-Brighton eindigde in 1-1.",
-            "Leeds United nam de vierde plaats in."
+            "Nunnink is 31 jaar.",
+            "Ze speelde 205 interlands sinds haar debuut in 2013.",
+            "Ze won olympisch goud in Tokio en Parijs.",
+            "Ze blijft tot het einde van het seizoen bij Den Bosch."
           ],
           "perspectives": [],
-          "framing_note": "Voetbal International en AD Sport benadrukken de gemiste punten van City en de keuze voor Rulli; NOS focust op Spurs-Brighton.",
+          "framing_note": "De berichtgeving van NOS, NU.nl en AD is eensluidend; AD citeert Nunnink over haar carrière.",
           "unknowns": [],
-          "why_it_matters": "De puntverliezen beïnvloeden de strijd om de titel en de Champions League-plaatsen.",
-          "narration": "Manchester City heeft in de Premier League punten laten liggen. Bij Everton bleef het nul-nul. Trainer Maresca zette doelman Donnarumma op de bank. Gerónimo Rulli maakte zijn debuut en redde een aantal keer knap. Tottenham en Brighton deelden de punten met een een-een gelijkspel. Leeds United won bij Hull City en staat nu in de top vier, die recht geeft op de Champions League. De puntverliezen van City zijn van belang in de titelstrijd.",
-          "key_figure": "0-0",
-          "key_figure_label": "Everton - Manchester City",
-          "location": "Liverpool",
-          "photo_query": "football stadium rainy night",
+          "why_it_matters": "Het Nederlandse hockeyteam verliest een ervaren speelster uit twee olympisch gouden ploegen.",
+          "narration": "Hockeyster Laura Nunnink stopt als international. De eenendertigjarige middenvelder van Den Bosch speelde tweehonderdvijf interlands voor Oranje. Ze debuteerde in 2013 en won twee keer olympisch goud, in Tokio en in Parijs. Bij haar club gaat ze in ieder geval door tot het einde van het seizoen. Het nationale elftal maakte het nieuws woensdag bekend via sociale media. Nunnink zegt in het AD dat ze deze carrière absoluut had getekend als ze er aan het begin voor had kunnen kiezen.",
+          "key_figure": "205",
+          "key_figure_label": "interlands voor Oranje",
+          "location": null,
+          "photo_query": "hockey sticks and ball on pitch",
           "images": [
             {
-              "url": "https://images.cdn.nos.nl/5/F/K/M/r/T/2z6xXU2RAwXunwq1kTufwwvyRRTh3D3zXBVn8NL/1x160x2320x1305-1280x720.jpg",
+              "url": "https://images.cdn.nos.nl/7/T/6/W/j/i/P73P6Fs1qDfiALqoDDh88f2kEXMXmFNiFu18wH/755x140x3024x1701-1280x720.jpg",
               "credit": "NOS Sport",
-              "article_url": "https://nos.nl/l/2645806",
+              "article_url": "https://nos.nl/l/2645832",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/YmMyYjBjY2QxZmI4YmM2MWI3NTUvZGlvLzI4MTcwNTczMy9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/ayyoub-bouaddi-en-kiernan-dewsbury-hall",
+              "url": "https://images.nu.nl/m/46oxo58a0eja_wd1280/1/0/4281/2409/hockeyster-laura-nunnink-zet-na-205-duels-punt-achter-interlandcarriere.jpg",
+              "credit": "NU.nl Sport",
+              "article_url": "https://www.nu.nl/sport-overig/6421319/hockeyster-laura-nunnink-zet-na-205-duels-punt-achter-interlandcarriere.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.ad.nl/NGFkYTRhMTJlNzlmMzRmNjJmZmIvZGlvLzI0NzI3MjIyOS9mb2N1cy1hbmQtZmlsbC8wLjQ2LzAuMjYvMTIwMC82MzA/laura-nunnink-met-de-gouden-medaille-op-de-olympische-spelen-van-2024-in-parijs",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/voetbal/manchester-city-en-brighton-laten-punten-liggen-leeds-united-knap-vierde-na-ruime-zege~a30ffe95/",
-              "kind": "news"
-            },
-            {
-              "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/29/b7cd0f958fe4f76da0fb395a08bd1e1c980b2157.jpg?width=1200",
-              "credit": "Voetbal International",
-              "article_url": "https://www.vi.nl/nieuws/tandeloos-man-city-bijt-zich-ondanks-sterke-rol-rulli-stuk-op-everton",
+              "article_url": "https://www.ad.nl/andere-sporten/hockeyster-nunnink-31-stopt-als-international-als-ik-aan-begin-had-kunnen-tekenen-voor-deze-carriere-had-ik-dat-absoluut-gedaan~a5a004be/",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.cdn.nos.nl/5/F/K/M/r/T/2z6xXU2RAwXunwq1kTufwwvyRRTh3D3zXBVn8NL/1x160x2320x1305-1280x720.jpg",
+            "url": "https://images.cdn.nos.nl/7/T/6/W/j/i/P73P6Fs1qDfiALqoDDh88f2kEXMXmFNiFu18wH/755x140x3024x1701-1280x720.jpg",
             "credit": "NOS Sport",
-            "article_url": "https://nos.nl/l/2645806",
+            "article_url": "https://nos.nl/l/2645832",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 5,
+            "center": 3,
             "right": 0
           },
           "blindspot": null,
@@ -977,124 +837,120 @@
               "name": "NOS Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Spurs en Brighton houden punt over aan duel vol oude bekenden",
-              "url": "https://nos.nl/l/2645806",
-              "published": "2026-12-29T21:40:27+00:00"
+              "title": "Hockeyster Nunnink stopt na 205 interlands bij Oranje",
+              "url": "https://nos.nl/l/2645832",
+              "published": "2026-12-30T08:26:14+00:00"
+            },
+            {
+              "name": "NU.nl Sport",
+              "lean": "center",
+              "region": "NL",
+              "title": "Hockeyster Laura Nunnink zet na 205 duels punt achter interlandcarrière",
+              "url": "https://www.nu.nl/sport-overig/6421319/hockeyster-laura-nunnink-zet-na-205-duels-punt-achter-interlandcarriere.html",
+              "published": "2026-12-30T07:29:07+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Manchester City en Brighton laten punten liggen, Leeds United knap vierde na ruime zege",
-              "url": "https://www.ad.nl/voetbal/manchester-city-en-brighton-laten-punten-liggen-leeds-united-knap-vierde-na-ruime-zege~a30ffe95/",
-              "published": "2026-12-29T22:10:00+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Tandeloos Man City bijt zich ondanks sterke rol Rulli stuk op Everton",
-              "url": "https://www.vi.nl/nieuws/tandeloos-man-city-bijt-zich-ondanks-sterke-rol-rulli-stuk-op-everton",
-              "published": "2026-12-29T22:10:18+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Verguisde Marmoush helpt en benadeelt Spurs, Leeds droomt van Champions League",
-              "url": "https://www.vi.nl/nieuws/bekritiseerde-marmoush-helpt-en-benadeelt-spurs-leeds-droomt-van-champions-league",
-              "published": "2026-12-29T21:29:11+00:00"
-            },
-            {
-              "name": "Voetbal International",
-              "lean": "center",
-              "region": "NL",
-              "title": "Maresca grijpt in bij Man City: blunderende Donnarumma is basisplaats kwijt",
-              "url": "https://www.vi.nl/nieuws/maresca-grijpt-in-bij-man-city-blunderende-donnarumma-is-basisplaats-kwijt",
-              "published": "2026-12-29T20:02:01+00:00"
+              "title": "Hockeyster Nunnink (31) stopt als international: ‘Als ik aan begin had kunnen tekenen voor deze carrière had ik dat absoluut gedaan’",
+              "url": "https://www.ad.nl/andere-sporten/hockeyster-nunnink-31-stopt-als-international-als-ik-aan-begin-had-kunnen-tekenen-voor-deze-carriere-had-ik-dat-absoluut-gedaan~a5a004be/",
+              "published": "2026-12-30T08:23:00+00:00"
             }
           ]
         },
         {
-          "id": "nl-sport-6",
-          "headline": "Teambazen kiezen Verstappen voor zesde jaar op rij tot beste F1-coureur",
-          "summary": "De teambazen in de Formule 1 hebben Max Verstappen voor het zesde jaar op rij gekozen tot beste coureur van het seizoen. Hij werd tweede in het kampioenschap, achter de 20-jarige Kimi Antonelli. De teambazen gaven anoniem hun punten.",
+          "id": "nl-sport-5",
+          "headline": "Santos-doelman Diógenes vermist na bootongeluk, moeder en zoontje omgekomen",
+          "summary": "Bij een bootongeluk in de Braziliaanse staat Rio de Janeiro zijn dinsdagavond drie mensen omgekomen: de moeder en de elf maanden oude zoon van Santos-doelman Diógenes en de oppas. De 25-jarige keeper wordt vermist. Ploeggenoot Neymar reageerde op sociale media.",
           "key_facts": [
-            "Het is de zesde keer op rij dat Verstappen wordt gekozen.",
-            "Verstappen werd tweede in het kampioenschap.",
-            "Kimi Antonelli werd wereldkampioen."
+            "Drie mensen kwamen om het leven.",
+            "Diógenes is 25 jaar en wordt vermist.",
+            "Het ongeluk gebeurde dinsdagavond in de staat Rio de Janeiro.",
+            "Volgens het AD waren 25 personen betrokken."
           ],
           "perspectives": [],
-          "framing_note": "De Nederlandse media melden dit consistent en feitelijk.",
-          "unknowns": [],
-          "why_it_matters": "De uitslag toont hoe de teams zelf de prestaties beoordelen, los van de eindstand.",
-          "narration": "Max Verstappen is door de teambazen in de Formule 1 opnieuw gekozen tot beste coureur van het seizoen. Het is de zesde keer op rij. De coureur van Red Bull werd dit jaar tweede in het kampioenschap. De wereldtitel ging naar de twintigjarige Kimi Antonelli. De teambazen mochten hun punten anoniem geven. Verstappen kreeg de meeste stemmen.",
-          "key_figure": "6",
-          "key_figure_label": "keer op rij verkozen",
-          "location": null,
-          "photo_query": "Formula 1 car in pit lane",
+          "framing_note": "De Telegraaf spreekt van een ongeval met twee plezierboten, NOS van een kapseizende speedboot; AD noemt 25 betrokkenen. De Telegraaf telt het aantal vermisten anders omschreven.",
+          "unknowns": [
+            "Het lot van Diógenes is onbekend.",
+            "De toedracht van het ongeluk is niet duidelijk."
+          ],
+          "why_it_matters": "De zoektocht houdt Brazilië en de voetbalwereld bezig en raakt direct een clubgenoot van Neymar.",
+          "narration": "In Brazilië is een tragisch bootongeluk gebeurd. Dinsdagavond kwamen in de staat Rio de Janeiro drie mensen om het leven. Het gaat om de moeder en het elf maanden oude zoontje van Santos-doelman Diógenes, en om de oppas. De vijfentwintigjarige keeper zelf wordt nog vermist. Volgens het AD waren vijfentwintig mensen bij het ongeluk betrokken. Ploeggenoot Neymar schreef op sociale media over de zoektocht. Verschillende media beschrijven het ongeluk net iets anders; wat er precies gebeurde, is nog niet duidelijk.",
+          "key_figure": "3",
+          "key_figure_label": "doden bij bootongeluk",
+          "location": "Rio de Janeiro, Brazilië",
+          "photo_query": "speedboat on open water",
           "images": [
             {
-              "url": "https://images.nu.nl/m/bl7xwxea6hui_wd1280/0/0/5705/3210/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.jpg",
-              "credit": "NU.nl Sport",
-              "article_url": "https://www.nu.nl/formule-1/6421252/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.html",
+              "url": "https://images.cdn.nos.nl/3/4/x/n/U/F/FfpX1ZzskU5sjiixPAFZdGGAWTvV5nDU1375wac/1x73x2000x1125-1280x720.jpg",
+              "credit": "NOS Voetbal",
+              "article_url": "https://nos.nl/l/2645855",
               "kind": "news"
             },
             {
-              "url": "https://images.ad.nl/ODljZWViYThmMWU3YjM0NDdhZWIvZGlvLzI4MTIzNDc1MS9mb2N1cy1hbmQtZmlsbC8wLjU2LzAuMTMvMTIwMC82MzA/max-verstappen",
+              "url": "https://images.ad.nl/YmEyM2E4M2I4NDA1YTFiOTQ4MmEvZGlvLzI4MTcxMTEwNS9mb2N1cy1hbmQtZmlsbC8wLjcyLzAuMTgvMTIwMC82MzA/beelden-na-het-bootongeval-inzet-neymar-en-diogenes",
               "credit": "AD Sport",
-              "article_url": "https://www.ad.nl/formule-1/teambazen-kiezen-max-verstappen-opnieuw-tot-beste-formule-1-coureur~a7defe27/",
+              "article_url": "https://www.ad.nl/voetbal/moeder-11-maanden-oude-zoon-en-nanny-al-overleden-ploeggenoot-neymar-al-halve-dag-vermist-na-tragisch-bootongeval~af4adb6d/",
               "kind": "news"
             },
             {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/opt8xk-f1-abu-dhabi-grand-prix-2026-practice-3-and-qualifying/alternates/BASE_SIXTEEN_NINE/F1%20Abu%20Dhabi%20Grand%20Prix%202026%20Practice%203%20And%20Qualifying",
-              "credit": "De Telegraaf Sport",
-              "article_url": "https://www.telegraaf.nl/sport/autosport/teambazen-kiezen-max-verstappen-weer-tot-beste-formule-1-coureur/166858968.html",
+              "url": "https://webp.vi.cdn.pxr.nl/news/2026/12/30/b19d4bd30363ed4d9c5c07653f52a507a4be84ac.jpg?width=1200",
+              "credit": "Voetbal International",
+              "article_url": "https://www.vi.nl/nieuws/familietragedie-in-brazilie-noodkreet-neymar-na-vermissing-teamgenoot",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/bl7xwxea6hui_wd1280/0/0/5705/3210/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.jpg",
-            "credit": "NU.nl Sport",
-            "article_url": "https://www.nu.nl/formule-1/6421252/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.html",
+            "url": "https://images.cdn.nos.nl/3/4/x/n/U/F/FfpX1ZzskU5sjiixPAFZdGGAWTvV5nDU1375wac/1x73x2000x1125-1280x720.jpg",
+            "credit": "NOS Voetbal",
+            "article_url": "https://nos.nl/l/2645855",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 2,
+            "center": 3,
             "right": 1
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "NU.nl Sport",
+              "name": "NOS Voetbal",
               "lean": "center",
               "region": "NL",
-              "title": "Max Verstappen door teambazen voor zesde jaar op rij verkozen tot beste coureur",
-              "url": "https://www.nu.nl/formule-1/6421252/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.html",
-              "published": "2026-12-29T11:50:27+00:00"
+              "title": "Doelman Braziliaanse club Santos vermist na bootongeluk, zoontje omgekomen",
+              "url": "https://nos.nl/l/2645855",
+              "published": "2026-12-30T10:31:29+00:00"
             },
             {
               "name": "AD Sport",
               "lean": "center",
               "region": "NL",
-              "title": "Teambazen kiezen Max Verstappen opnieuw tot beste Formule 1-coureur",
-              "url": "https://www.ad.nl/formule-1/teambazen-kiezen-max-verstappen-opnieuw-tot-beste-formule-1-coureur~a7defe27/",
-              "published": "2026-12-29T15:49:00+00:00"
+              "title": "Moeder, 11 maanden oude zoon en nanny al overleden: ploeggenoot Neymar al halve dag vermist na tragisch bootongeval",
+              "url": "https://www.ad.nl/voetbal/moeder-11-maanden-oude-zoon-en-nanny-al-overleden-ploeggenoot-neymar-al-halve-dag-vermist-na-tragisch-bootongeval~af4adb6d/",
+              "published": "2026-12-30T06:14:00+00:00"
+            },
+            {
+              "name": "Voetbal International",
+              "lean": "center",
+              "region": "NL",
+              "title": "Familietragedie in Brazilië: noodkreet Neymar na vermissing teamgenoot",
+              "url": "https://www.vi.nl/nieuws/familietragedie-in-brazilie-noodkreet-neymar-na-vermissing-teamgenoot",
+              "published": "2026-12-30T07:58:00+00:00"
             },
             {
               "name": "De Telegraaf Sport",
               "lean": "lean_right",
               "region": "NL",
-              "title": "Teambazen kiezen Max Verstappen weer tot beste Formule 1-coureur",
-              "url": "https://www.telegraaf.nl/sport/autosport/teambazen-kiezen-max-verstappen-weer-tot-beste-formule-1-coureur/166858968.html",
-              "published": "2026-12-29T15:50:27+00:00"
+              "title": "Tragedie in Brazilië: ploeggenoot van Neymar vermist bij bootongeluk, zoontje, moeder en oppas komen om",
+              "url": "https://www.telegraaf.nl/sport/voetbal/tragedie-in-brazilie-ploeggenoot-van-neymar-vermist-bij-bootongeluk-zoontje-moeder-en-oppas-komen-om/166873183.html",
+              "published": "2026-12-30T07:27:25+00:00"
             }
           ]
         }
       ],
       "image": {
-        "url": "https://images.cdn.nos.nl/5/q/Y/G/e/U/5qFuGqstnsQkhMaQEmfwL1QttxDXNirCfnXrbo/5x26x2000x1125-1280x720.jpg",
+        "url": "https://images.cdn.nos.nl/3/5/U/y/u/G/WeAr1eaYZozAuDmtHsdEEvXnFHpGJdJFtumMdPA/0x0x1920x1080-1280x720.jpg",
         "credit": "NOS Sport",
         "article_url": "https://nos.nl/l/2645798",
         "kind": "news"
@@ -1104,31 +960,40 @@
       "id": "nl-economy",
       "title": "Markten",
       "short_title": "Markten",
-      "overview": "Een golf van cyberincidenten legde dinsdag bij meerdere Nederlandse en Belgische banken online diensten stil, met gevolgen voor gemeenten en kwetsbare burgers. Daarnaast bereikte de AEX een nieuw record en kondigde de EU een importverbod aan op Russisch lng.",
-      "intro_narration": "In het marktenoverzicht: de cyberstoringen bij banken breiden zich uit, de AEX sluit op een recordstand, en het Europese verbod op Russisch gas dwingt Moskou tot nieuwe afnemers.",
+      "overview": "Een cyberincident bij BNG Bank en storingen bij spaarbanken NIBC en Ayvens bepaalden het economische nieuws, terwijl de AEX op een recordstand sloot. Verder kwam de Raad van State met kritiek op de vergunningen voor CO2-opslag onder de Noordzee, daalden de industrieprijzen en verloor de euro terrein.",
+      "intro_narration": "Dit is het marktenoverzicht. We bespreken de storing bij BNG Bank en spaarbanken, de recordstand van de AEX, uitstel voor het CO2-project Aramis, dalende industrieprijzen en de zwakke euro.",
       "stories": [
         {
           "id": "nl-economy-1",
-          "headline": "Cyberstoringen bij banken breiden uit; ook Waterschapsbank en InsingerGilissen offline",
-          "summary": "Na BNG Bank, Ayvens en NIBC hebben ook de Waterschapsbank en InsingerGilissen dinsdag hun online systemen uit voorzorg uitgeschakeld. NU.nl meldt dat dit samenhangt met een fout in het softwareplatform JBoss. NIBC meldt dat klanten weer kunnen inloggen op hun spaarrekening. De Nederlandsche Bank volgt de situatie en adviseert contant geld in huis te hebben.",
+          "headline": "Cyberincident bij BNG Bank legt betalingen van gemeenten stil",
+          "summary": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten sinds dinsdag 29 december uitkeringen en leefgeld niet of later uitbetalen. Ook sommige woningcorporaties kunnen rekeningen niet betalen. De bank meldt dat de dienstverlening woensdag nog niet is hersteld. Schuldhulpverleners vragen schuldeisers om coulance.",
           "key_facts": [
-            "Ayvens, NIBC, BNG, de Waterschapsbank en InsingerGilissen namen systemen preventief uit de lucht.",
-            "NIBC-klanten kunnen weer inloggen, maar geen nieuwe spaarrekening openen.",
-            "Ook de Belgische banken Degroof Petercam en Nagelmackers gingen uit voorzorg offline.",
-            "De Nederlandsche Bank volgt de storingen nauwlettend."
+            "BNG Bank kampt sinds dinsdag met een beveiligingsincident.",
+            "Het klantportaal is woensdag nog niet beschikbaar.",
+            "Minstens zestien gemeenten kregen problemen met uitkeringen.",
+            "Betaalpassen voor leefgeld werken niet."
           ],
-          "perspectives": [],
-          "framing_note": "NU.nl en de Telegraaf wijzen op een softwarezwakte als oorzaak; de NOS stelt dat de precieze oorzaak onbekend is. De Telegraaf en FD leggen de nadruk op de rol van AI bij hacken.",
+          "perspectives": [
+            {
+              "viewpoint": "Schuldeisers moeten coulant zijn, omdat mensen zonder buffer door de storing in problemen komen met vaste lasten.",
+              "held_by": "NVVK, branchevereniging voor schuldhulp"
+            },
+            {
+              "viewpoint": "De bank zegt dat klanten de hele dag geen geld kunnen overmaken of rekeningen kunnen inzien en dat herstel nog niet is gelukt.",
+              "held_by": "BNG Bank"
+            }
+          ],
+          "framing_note": "NOS en NU.nl beschrijven vooral de praktische gevolgen en de oorzaak als onbekend. De Telegraaf kiest een dramatischer toon met woorden als 'paniek' en legt de nadruk op daklozen en bijstandsgerechtigden.",
           "unknowns": [
-            "De exacte oorzaak van de storingen en of er data is buitgemaakt.",
-            "Wanneer alle systemen weer volledig werken."
+            "De precieze oorzaak van het incident",
+            "Wanneer de dienstverlening volledig is hersteld"
           ],
-          "why_it_matters": "Klanten kunnen tijdelijk minder makkelijk bij hun geld en het raakt het vertrouwen in digitale bankdiensten.",
-          "narration": "Het aantal banken met problemen groeit. Na BNG Bank, Ayvens en NIBC haalden ook de Waterschapsbank en InsingerGilissen hun online systemen uit de lucht. Ook twee Belgische banken deden dat uit voorzorg. NU.nl meldt een fout in het softwareplatform JBoss. De NOS zegt dat de precieze oorzaak nog niet bekend is. NIBC-klanten kunnen weer inloggen op hun spaarrekening. De Nederlandsche Bank houdt de storingen in de gaten en adviseert om contant geld in huis te hebben.",
-          "key_figure": "5",
-          "key_figure_label": "Nederlandse banken getroffen",
+          "why_it_matters": "Mensen die van uitkering of leefgeld afhankelijk zijn, kunnen later geld krijgen en vaste lasten moeilijker betalen.",
+          "narration": "Bij BNG Bank is een cyberincident gaande. De bank is een belangrijke betaler voor gemeenten. Sinds dinsdag kunnen uitkeringen en leefgeld daardoor te laat of niet worden uitbetaald. Ook sommige woningcorporaties kunnen rekeningen niet voldoen. Woensdag was het klantportaal nog steeds onbereikbaar. De bank verwacht dat het probleem de hele dag duurt. Schuldhulpverleners vragen schuldeisers om coulant te zijn. De oorzaak van het incident is nog niet bekend. Voor mensen zonder financiële buffer kan de storing grote gevolgen hebben.",
+          "key_figure": "16",
+          "key_figure_label": "gemeenten met uitkeringsproblemen",
           "location": "Nederland",
-          "photo_query": "bank app on smartphone",
+          "photo_query": "bank building closed entrance",
           "images": [
             {
               "url": "https://images.cdn.nos.nl/5/6/g/E/8/7/nBxrDLfzw7VJ4VsEKVWG93EfqhQi4K86FucBuJf/8x157x3984x2241-1280x720.jpg",
@@ -1137,15 +1002,15 @@
               "kind": "news"
             },
             {
-              "url": "https://images.nu.nl/m/aiyx9cnaxznb_wd1280/0/678/6500/3657/meerdere-nederlandse-banken-uit-voorzorg-offline-door-softwarefout.jpg",
+              "url": "https://images.nu.nl/m/3pcxmr9aa8jl_wd1280/0/172/8256/4644/bng-bank-nog-steeds-onbereikbaar-door-cyberincident.jpg",
               "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6421284/meerdere-nederlandse-banken-uit-voorzorg-offline-door-softwarefout.html",
+              "article_url": "https://www.nu.nl/economie/6421350/bng-bank-nog-steeds-onbereikbaar-door-cyberincident.html",
               "kind": "news"
             },
             {
-              "url": "https://images.fd.nl/cdda7d5d8c8b552ecb986201c71c06181f6c5f11.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
-              "credit": "FD",
-              "article_url": "https://fd.nl/financiele-markten/1623856/europese-banken-trekken-stekker-uit-onlinediensten-maar-nederlandse-bankensector-blijft-weerbaar",
+              "url": "https://images.ad.nl/NWU3NzE3ZTIyZTEzN2Q2Y2NiMjYvZGlvLzI1OTgwMzE3MS9mb2N1cy1hbmQtZmlsbC8wLjE5LzAuMjMvMTIwMC82MzA/afbeelding-ter-illustratie",
+              "credit": "AD Geld",
+              "article_url": "https://www.ad.nl/economie/cyberincident-bij-banken-dit-gebeurt-er-met-je-saldo-en-spaargeld~a354e940/",
               "kind": "news"
             }
           ],
@@ -1157,8 +1022,8 @@
           },
           "coverage": {
             "left": 1,
-            "center": 8,
-            "right": 2
+            "center": 9,
+            "right": 3
           },
           "blindspot": null,
           "sources": [
@@ -1171,154 +1036,12 @@
               "published": "2026-12-29T16:50:40+00:00"
             },
             {
-              "name": "NOS Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens en NIBC",
-              "url": "https://nos.nl/l/2645693",
-              "published": "2026-12-28T23:37:16+00:00"
-            },
-            {
               "name": "NU.nl Economie",
               "lean": "center",
               "region": "NL",
-              "title": "Meerdere Nederlandse banken uit voorzorg offline door softwarefout",
-              "url": "https://www.nu.nl/economie/6421284/meerdere-nederlandse-banken-uit-voorzorg-offline-door-softwarefout.html",
-              "published": "2026-12-29T16:10:34+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Klanten NIBC hebben na cyberdreiging weer toegang tot hun spaarrekening",
-              "url": "https://www.nu.nl/economie/6421263/klanten-nibc-hebben-na-cyberdreiging-weer-toegang-tot-hun-spaarrekening.html",
-              "published": "2026-12-29T13:38:15+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "DNB volgt storingen nauwlettend en adviseert om contant geld in huis te hebben",
-              "url": "https://www.nu.nl/economie/6421251/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.html",
-              "published": "2026-12-29T11:40:46+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Ook Belgische banken offline uit vrees voor cyberaanvallen",
-              "url": "https://www.nu.nl/economie/6421235/ook-belgische-banken-offline-uit-vrees-voor-cyberaanvallen.html",
-              "published": "2026-12-29T10:18:54+00:00"
-            },
-            {
-              "name": "NU.nl Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Inloggen bij meerdere banken niet mogelijk door cyberincidenten",
-              "url": "https://www.nu.nl/economie/6421216/inloggen-bij-meerdere-banken-niet-mogelijk-door-cyberincidenten.html",
-              "published": "2026-12-29T08:08:05+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Europese banken trekken stekker uit onlinediensten na golf cyberaanvallen",
-              "url": "https://fd.nl/financiele-markten/1623856/europese-banken-trekken-stekker-uit-onlinediensten-maar-nederlandse-bankensector-blijft-weerbaar",
-              "published": "2026-12-29T17:54:11+00:00"
-            },
-            {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Hoe kan AI in hemelsnaam een bank hacken? Gratis software blijkt goudmijn voor cybercriminelen",
-              "url": "https://www.telegraaf.nl/lifestyle/tech/hoe-kan-ai-in-hemelsnaam-een-bank-hacken-gratis-software-blijkt-goudmijn-voor-cybercriminelen/166836906.html",
-              "published": "2026-12-29T14:15:00+00:00"
-            },
-            {
-              "name": "De Telegraaf Financieel",
-              "lean": "lean_right",
-              "region": "NL",
-              "title": "Getroffen banken trekken stekker uit systemen: ’Preventieve maatregel om verdere risico’s te beperken’",
-              "url": "https://www.telegraaf.nl/financieel/getroffen-banken-trekken-stekker-uit-systemen-preventieve-maatregel-om-verdere-risicos-te-beperken/166829083.html",
-              "published": "2026-12-29T13:20:00+00:00"
-            },
-            {
-              "name": "de Volkskrant Economie",
-              "lean": "lean_left",
-              "region": "NL",
-              "title": "Drie Nederlandse banken tijdelijk uit de lucht door cyberdreigingen",
-              "url": "https://www.volkskrant.nl/economie/drie-nederlandse-banken-tijdelijk-uit-de-lucht-door-cyberdreigingen~ba90883c/",
-              "published": "2026-12-29T15:09:00+00:00"
-            }
-          ]
-        },
-        {
-          "id": "nl-economy-2",
-          "headline": "Storing bij BNG Bank raakt gemeenten, woningcorporaties en mensen met leefgeld",
-          "summary": "Door het beveiligingsincident bij BNG Bank hebben gemeenten problemen met het uitbetalen van uitkeringen. Volgens NU.nl zijn minstens zestien gemeenten getroffen, en kunnen ook woningcorporaties sommige rekeningen niet betalen. De bank verwacht dat de storing ook woensdag nog niet is verholpen.",
-          "key_facts": [
-            "Bijna alle gemeenten gebruiken BNG voor uitkeringen.",
-            "Betaalpassen voor leefgeld, onder meer voor daklozen, werken niet.",
-            "De NVVK vraagt schuldeisers coulant te zijn.",
-            "De bank verwacht geen oplossing op dinsdag; woensdag evenmin."
-          ],
-          "perspectives": [
-            {
-              "viewpoint": "Schuldeisers moeten coulant zijn, omdat mensen zonder buffer door de storing in problemen komen.",
-              "held_by": "NVVK, branchevereniging voor schuldhulp"
-            }
-          ],
-          "framing_note": "De NOS stelt dat de gevolgen bij de meeste uitkeringen meevallen, behalve bij leefgeld. De Telegraaf spreekt van paniek en benadrukt de situatie van kwetsbare groepen.",
-          "unknowns": [
-            "Wanneer de uitbetalingen hersteld zijn.",
-            "Hoeveel mensen precies te laat betaald krijgen."
-          ],
-          "why_it_matters": "Mensen die van uitkering of leefgeld afhankelijk zijn, kunnen vaste lasten mogelijk niet op tijd betalen.",
-          "narration": "De storing bij BNG Bank raakt vooral gemeenten. Zij gebruiken de bank om uitkeringen te betalen. Volgens NU.nl zijn minstens zestien gemeenten getroffen. Ook woningcorporaties kunnen sommige rekeningen niet voldoen. Betaalpassen met leefgeld, onder meer voor daklozen, werken niet. De NOS meldt dat de gevolgen bij de meeste uitkeringen meevallen. De branchevereniging NVVK vraagt schuldeisers om coulant te zijn. De bank verwacht dat het probleem ook woensdag nog niet is opgelost.",
-          "key_figure": "16",
-          "key_figure_label": "gemeenten minstens getroffen",
-          "location": "Nederland",
-          "photo_query": "bank app on smartphone",
-          "images": [
-            {
-              "url": "https://images.cdn.nos.nl/5/6/g/E/8/7/nBxrDLfzw7VJ4VsEKVWG93EfqhQi4K86FucBuJf/8x157x3984x2241-1280x720.jpg",
-              "credit": "NOS Economie",
-              "article_url": "https://nos.nl/l/2645777",
-              "kind": "news"
-            },
-            {
-              "url": "https://images.nu.nl/m/2hcxljdaps5j_wd1280/0/864/8248/4640/storing-bij-bng-bank-naar-verwachting-ook-woensdag-niet-verholpen.jpg",
-              "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6421297/storing-bij-bng-bank-naar-verwachting-ook-woensdag-niet-verholpen.html",
-              "kind": "news"
-            },
-            {
-              "url": "https://prod-img.telegraaf.nl/public/incoming/73k8bu-anp-85616268.jpg/alternates/BASE_SIXTEEN_NINE/ANP-85616268.jpg",
-              "credit": "De Telegraaf Financieel",
-              "article_url": "https://www.telegraaf.nl/financieel/paniek-door-storing-bij-bng-bank-uitkeringen-mogelijk-later-daklozen-kunnen-niet-bij-leefgeld/166832246.html",
-              "kind": "news"
-            }
-          ],
-          "image": {
-            "url": "https://images.cdn.nos.nl/5/6/g/E/8/7/nBxrDLfzw7VJ4VsEKVWG93EfqhQi4K86FucBuJf/8x157x3984x2241-1280x720.jpg",
-            "credit": "NOS Economie",
-            "article_url": "https://nos.nl/l/2645777",
-            "kind": "news"
-          },
-          "coverage": {
-            "left": 0,
-            "center": 5,
-            "right": 1
-          },
-          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
-          "sources": [
-            {
-              "name": "NOS Economie",
-              "lean": "center",
-              "region": "NL",
-              "title": "Storing bij drie banken raakt spaarders en gemeenten: vier vragen en antwoorden",
-              "url": "https://nos.nl/l/2645777",
-              "published": "2026-12-29T16:50:40+00:00"
+              "title": "BNG Bank nog steeds onbereikbaar door cyberincident",
+              "url": "https://www.nu.nl/economie/6421350/bng-bank-nog-steeds-onbereikbaar-door-cyberincident.html",
+              "published": "2026-12-30T11:48:45+00:00"
             },
             {
               "name": "NU.nl Economie",
@@ -1327,6 +1050,14 @@
               "title": "Storing bij BNG Bank naar verwachting ook woensdag niet verholpen",
               "url": "https://www.nu.nl/economie/6421297/storing-bij-bng-bank-naar-verwachting-ook-woensdag-niet-verholpen.html",
               "published": "2026-12-29T18:36:31+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Meerdere Nederlandse banken uit voorzorg offline door softwarefout",
+              "url": "https://www.nu.nl/economie/6421284/meerdere-nederlandse-banken-uit-voorzorg-offline-door-softwarefout.html",
+              "published": "2026-12-29T16:10:34+00:00"
             },
             {
               "name": "NU.nl Economie",
@@ -1348,6 +1079,14 @@
               "name": "NU.nl Economie",
               "lean": "center",
               "region": "NL",
+              "title": "DNB volgt storingen nauwlettend en adviseert om contant geld in huis te hebben",
+              "url": "https://www.nu.nl/economie/6421251/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.html",
+              "published": "2026-12-29T11:40:46+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
               "title": "Gemeenten kunnen uitkeringen niet uitbetalen door cyberincident bij BNG Bank",
               "url": "https://www.nu.nl/economie/6421238/gemeenten-kunnen-uitkeringen-niet-uitbetalen-door-cyberincident-bij-bng-bank.html",
               "published": "2026-12-29T10:36:28+00:00"
@@ -1356,36 +1095,164 @@
               "name": "De Telegraaf Financieel",
               "lean": "lean_right",
               "region": "NL",
+              "title": "LIVE | Bank Nederlandse gemeenten nog de hele dag uit de lucht",
+              "url": "https://www.telegraaf.nl/binnenland/live-bank-nederlandse-gemeenten-nog-de-hele-dag-uit-de-lucht/166874271.html",
+              "published": "2026-12-30T11:20:00+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "BNG Bank verwacht woensdag nog geen herstel van dienstverlening",
+              "url": "https://www.telegraaf.nl/financieel/bng-bank-verwacht-woensdag-nog-geen-herstel-van-dienstverlening/166831520.html",
+              "published": "2026-12-29T19:48:34+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
               "title": "Paniek door storing bij BNG Bank: uitkeringen mogelijk later, daklozen kunnen niet bij leefgeld",
               "url": "https://www.telegraaf.nl/financieel/paniek-door-storing-bij-bng-bank-uitkeringen-mogelijk-later-daklozen-kunnen-niet-bij-leefgeld/166832246.html",
               "published": "2026-12-29T15:45:00+00:00"
+            },
+            {
+              "name": "de Volkskrant Economie",
+              "lean": "lean_left",
+              "region": "NL",
+              "title": "Drie Nederlandse banken tijdelijk uit de lucht door cyberdreigingen",
+              "url": "https://www.volkskrant.nl/economie/drie-nederlandse-banken-tijdelijk-uit-de-lucht-door-cyberdreigingen~ba90883c/",
+              "published": "2026-12-29T15:09:00+00:00"
+            },
+            {
+              "name": "AD Geld",
+              "lean": "center",
+              "region": "NL",
+              "title": "Cyberincident bij banken: dit gebeurt er met je saldo en spaargeld",
+              "url": "https://www.ad.nl/economie/cyberincident-bij-banken-dit-gebeurt-er-met-je-saldo-en-spaargeld~a354e940/",
+              "published": "2026-12-29T17:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "nl-economy-2",
+          "headline": "Spaarplatform NIBC en Ayvens opnieuw beperkt bereikbaar na cyberdreiging",
+          "summary": "Spaarbank NIBC heeft woensdag zijn spaarplatform opnieuw ontoegankelijk gemaakt, een dag nadat het kortstondig was hersteld. Het bedrijf noemt aanhoudende cyberactiviteit als reden. Ayvens maakte het overboeken van spaargeld ook weer onmogelijk, al meldde de bank later dat overboekingen weer konden.",
+          "key_facts": [
+            "NIBC haalde het spaarplatform dinsdag uit voorzorg offline.",
+            "Dinsdagmiddag was het kort weer toegankelijk.",
+            "Woensdag was het weer afgesloten.",
+            "Het openen van nieuwe spaarrekeningen was niet mogelijk."
+          ],
+          "perspectives": [],
+          "framing_note": "NOS en FD melden de nieuwe afsluiting als terugval. De Telegraaf benadrukt kritiek van een crisismanager op de communicatie van Ayvens en NIBC.",
+          "unknowns": [
+            "Hoe lang de beperkingen duren",
+            "Of de storingen met elkaar samenhangen"
+          ],
+          "why_it_matters": "Honderdduizenden spaarders kunnen tijdelijk niet bij hun spaargeld.",
+          "narration": "Ook bij spaarbanken zijn problemen. NIBC haalde dinsdag zijn spaarplatform uit voorzorg offline vanwege een verhoogde cyberdreiging. Dinsdagmiddag kwam het weer online, maar woensdag was het opnieuw niet bereikbaar. De bank noemt aanhoudende cyberactiviteit. Ook Ayvens beperkte overboekingen van spaargeld, al meldde de bank later dat die weer mogelijk waren. Een crisismanager vindt in de Telegraaf dat de banken slecht communiceren. Voor honderdduizenden spaarders blijft het ongemakkelijk. De Nederlandsche Bank volgt de storingen nauwlettend.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Nederland",
+          "photo_query": "laptop screen code closeup",
+          "images": [
+            {
+              "url": "https://images.cdn.nos.nl/7/E/u/9/B/F/q6iHKeswMQW6nFPKooBZ2dYjcyf29XjbLxr6Z8R/304x800x2656x1494-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2645833",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.nu.nl/m/q0vxitia9w6p_wd1280/0/520/6240/3510/klanten-nibc-hebben-na-cyberdreiging-weer-toegang-tot-hun-spaarrekening.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6421263/klanten-nibc-hebben-na-cyberdreiging-weer-toegang-tot-hun-spaarrekening.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.fd.nl/c95a6d590435fe2b9ad1e40c4bc9b5f091b8b018.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/bedrijfsleven/1623948/spaarplatform-nibc-opnieuw-afgesloten-vanwege-aanhoudende-cyberactiviteit",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.cdn.nos.nl/7/E/u/9/B/F/q6iHKeswMQW6nFPKooBZ2dYjcyf29XjbLxr6Z8R/304x800x2656x1494-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2645833",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 1
+          },
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
+          "sources": [
+            {
+              "name": "NOS Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Spaarrekeningen bij NIBC en overboekingen bij Ayvens toch weer ontoegankelijk",
+              "url": "https://nos.nl/l/2645833",
+              "published": "2026-12-30T08:28:07+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "Klanten NIBC hebben na cyberdreiging weer toegang tot hun spaarrekening",
+              "url": "https://www.nu.nl/economie/6421263/klanten-nibc-hebben-na-cyberdreiging-weer-toegang-tot-hun-spaarrekening.html",
+              "published": "2026-12-29T13:38:15+00:00"
+            },
+            {
+              "name": "FD",
+              "lean": "center",
+              "region": "NL",
+              "title": "Spaarplatform NIBC opnieuw afgesloten ‘vanwege aanhoudende cyberactiviteit’",
+              "url": "https://fd.nl/bedrijfsleven/1623948/spaarplatform-nibc-opnieuw-afgesloten-vanwege-aanhoudende-cyberactiviteit",
+              "published": "2026-12-30T09:12:48+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Spaarders lang in onzekerheid door gebrekkige communicatie bij Ayvens en NIBC: ’Hebben ze het wel onder controle?’",
+              "url": "https://www.telegraaf.nl/financieel/spaarders-lang-in-onzekerheid-door-gebrekkige-communicatie-bij-ayvens-en-nibc-hebben-ze-het-wel-onder-controle/166856288.html",
+              "published": "2026-12-30T09:30:00+00:00"
+            },
+            {
+              "name": "NU.nl Economie",
+              "lean": "center",
+              "region": "NL",
+              "title": "DNB volgt storingen nauwlettend en adviseert om contant geld in huis te hebben",
+              "url": "https://www.nu.nl/economie/6421251/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.html",
+              "published": "2026-12-29T11:40:46+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-3",
-          "headline": "AEX sluit op nieuw recordniveau, Nasdaq verliest",
-          "summary": "De AEX sloot dinsdag met een kleine winst op de hoogste slotstand ooit, meldt de Telegraaf. Volgens het FD temperden beleggers de winst in de sloturen. In de Verenigde Staten was de stemming minder goed, vooral rond technologiebedrijven.",
+          "headline": "AEX sluit op recordstand, Nasdaq verliest",
+          "summary": "De AEX bereikte dinsdag een hoogste slotstand ooit en haalde woensdagochtend opnieuw een record van 1151 punten. FD spreekt van een eindejaarsrally. In de VS was de stemming dinsdag minder goed, vooral bij techbedrijven.",
           "key_facts": [
-            "De AEX bereikte een hoogste slotstand ooit.",
-            "De winst was klein.",
-            "De Nasdaq verloor.",
-            "2026 is volgens het FD een bovengemiddeld beursjaar."
+            "De AEX sloot dinsdag op een recordstand.",
+            "Woensdagochtend was de koers 1151 punten.",
+            "De Nasdaq verloor dinsdag."
           ],
           "perspectives": [],
-          "framing_note": "FD blikt vooruit met optimisme voor 2027 en kijkt terug op oorlog en AI-euforie; de Telegraaf benadrukt de zwakte in de VS.",
+          "framing_note": "FD en De Telegraaf melden het record feitelijk. De Telegraaf zet er de zwakte in de VS naast.",
           "unknowns": [],
-          "why_it_matters": "Het record is relevant voor beleggers en pensioenvermogen, hoewel dagkoersen weinig zeggen over de toekomst.",
-          "narration": "De AEX sloot dinsdag op de hoogste stand ooit, na een kleine winst. Volgens het FD temperden beleggers de winst in de laatste uren van de handel. In de Verenigde Staten was de stemming minder goed. De techbeurs Nasdaq verloor, vooral door technologiebedrijven. Het FD noemt 2026 een bovengemiddeld beursjaar, met optimistische verwachtingen voor 2027. Dat jaar werd gevormd door de oorlog in het Midden-Oosten, de AI-boom en renteverhogingen van centrale banken.",
-          "key_figure": null,
-          "key_figure_label": null,
+          "why_it_matters": "Een hogere beurs raakt beleggers en pensioenfondsen, maar zegt weinig over de economie als geheel.",
+          "narration": "De Amsterdamse beurs sluit het jaar sterk af. De AEX bereikte dinsdag een hoogste slotstand ooit. Woensdagochtend noteerde de index een nieuw record van 1151 punten. Financieel Dagblad spreekt van een eindejaarsrally. In de Verenigde Staten was de stemming dinsdag minder goed. De technologiebeurs Nasdaq verloor, vooral door techbedrijven. Voor beleggers en pensioenfondsen is een hogere beurs gunstig, maar koersen kunnen ook weer dalen.",
+          "key_figure": "1151",
+          "key_figure_label": "AEX recordstand, punten",
           "location": "Amsterdam",
           "photo_query": "stock exchange trading screen",
           "images": [
             {
-              "url": "https://images.fd.nl/bbd13ad1308f0565fadb8d9d1d814cf34b0eccfa.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "url": "https://images.fd.nl/6e9ddb3c2764eeb740f27fa097e4d805b3bfb3b2.png?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
               "credit": "FD",
-              "article_url": "https://fd.nl/financiele-markten/1623851/aex-index-scherpt-record-aan-beleggers-temperen-winst-in-sloturen",
+              "article_url": "https://fd.nl/financiele-markten/1623990/live-weet-aex-eindejaarsrally-voort-te-zetten",
               "kind": "news"
             },
             {
@@ -1396,14 +1263,14 @@
             }
           ],
           "image": {
-            "url": "https://images.fd.nl/bbd13ad1308f0565fadb8d9d1d814cf34b0eccfa.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+            "url": "https://images.fd.nl/6e9ddb3c2764eeb740f27fa097e4d805b3bfb3b2.png?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
             "credit": "FD",
-            "article_url": "https://fd.nl/financiele-markten/1623851/aex-index-scherpt-record-aan-beleggers-temperen-winst-in-sloturen",
+            "article_url": "https://fd.nl/financiele-markten/1623990/live-weet-aex-eindejaarsrally-voort-te-zetten",
             "kind": "news"
           },
           "coverage": {
             "left": 0,
-            "center": 2,
+            "center": 1,
             "right": 1
           },
           "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
@@ -1412,17 +1279,9 @@
               "name": "FD",
               "lean": "center",
               "region": "NL",
-              "title": "AEX-index scherpt record aan, beleggers temperen winst in sloturen",
-              "url": "https://fd.nl/financiele-markten/1623851/aex-index-scherpt-record-aan-beleggers-temperen-winst-in-sloturen",
-              "published": "2026-12-29T17:31:03+00:00"
-            },
-            {
-              "name": "FD",
-              "lean": "center",
-              "region": "NL",
-              "title": "Oorlog en AI-euforie: het beursjaar 2026 in negen grafieken",
-              "url": "https://fd.nl/financiele-markten/1623838/ai-euforie-en-onrust-het-beursjaar-2026-in-negen-grafieken",
-              "published": "2026-12-29T11:19:31+00:00"
+              "title": "Live: AEX bereikt recordstand van 1151 punten",
+              "url": "https://fd.nl/financiele-markten/1623990/live-weet-aex-eindejaarsrally-voort-te-zetten",
+              "published": "2026-12-30T06:14:34+00:00"
             },
             {
               "name": "De Telegraaf Financieel",
@@ -1436,122 +1295,154 @@
         },
         {
           "id": "nl-economy-4",
-          "headline": "EU-verbod op Russisch lng gaat in; Rusland zoekt andere kopers",
-          "summary": "Vanaf januari verbiedt de Europese Unie de import van Russisch vloeibaar aardgas. Moskou zegt al nieuwe afnemers te hebben gevonden. Het is volgens NU.nl de vraag of die de Europese markt kunnen vervangen.",
+          "headline": "Raad van State: vergunningen CO2-opslag Aramis moeten worden verbeterd",
+          "summary": "De Raad van State vraagt het kabinet gebreken in de vergunningen voor het CO2-opslagproject Aramis onder de Noordzee te herstellen. Milieuorganisatie MOB had bezwaar gemaakt. De Raad verzet zich niet tegen het besluit om CO2 op te slaan. Aramis noemt de punten snel oplosbaar.",
           "key_facts": [
-            "Het importverbod geldt vanaf januari.",
-            "Het gaat om vloeibaar aardgas (lng).",
-            "Rusland zegt nieuwe afnemers te hebben."
+            "Aramis wil CO2 opslaan in lege gasvelden onder de Noordzee.",
+            "MOB maakte bezwaar.",
+            "De Raad van State ziet twee gebreken.",
+            "Het besluit om CO2 op te slaan wordt niet aangevochten."
           ],
           "perspectives": [
             {
-              "viewpoint": "Er zijn al nieuwe kopers gevonden voor het gas.",
-              "held_by": "Russische regering"
+              "viewpoint": "De bezwaren zijn klein en oplosbaar; de Raad van State steunt de technologie principieel.",
+              "held_by": "Aramis"
+            },
+            {
+              "viewpoint": "Er zijn gebreken in de vergunningen en het proces.",
+              "held_by": "MOB en de Raad van State"
             }
           ],
-          "framing_note": "NU.nl legt de nadruk op de vraag of Rusland de markt kan vervangen; de Volkskrant spreekt van een nieuwe wereldwijde strijd om gas.",
+          "framing_note": "NOS en FD benadrukken de vertraging en gebreken. De Telegraaf citeert Aramis en legt de nadruk op optimisme en steun voor de technologie.",
           "unknowns": [
-            "Of de nieuwe kopers de Europese vraag kunnen vervangen.",
-            "Gevolgen voor gasprijzen."
+            "Hoe lang het herstel van de gebreken duurt"
           ],
-          "why_it_matters": "Het verschuift handelsstromen van gas en kan invloed hebben op energieprijzen.",
-          "narration": "Vanaf januari verbiedt de Europese Unie de import van Russisch vloeibaar aardgas. Rusland moet een deel van zijn lng dan elders verkopen. Moskou zegt al nieuwe afnemers te hebben gevonden. NU.nl wijst erop dat het de vraag is of die de Europese markt kunnen vervangen. De Volkskrant schrijft dat wereldwijd een nieuwe strijd om gas begint. Wat dit betekent voor de energieprijzen, is nog niet duidelijk.",
+          "why_it_matters": "Vertraging kan de plannen van industrie voor CO2-reductie beïnvloeden.",
+          "narration": "Het CO2-opslagproject Aramis loopt vertraging op. De Raad van State wil dat het kabinet gebreken in de vergunningen herstelt. Milieuorganisatie MOB had bezwaar gemaakt. De Raad verzet zich niet tegen het besluit om CO2 onder de Noordzee op te slaan. Aramis zegt dat de punten snel oplosbaar zijn en gaat optimistisch verder. Volgens de milieuorganisatie en de Raad was het proces niet in orde. Het project is bedoeld voor CO2 van de industrie, dus de vertraging raakt klimaatplannen.",
           "key_figure": null,
           "key_figure_label": null,
-          "location": "Europa en Rusland",
-          "photo_query": "liquefied natural gas tanker",
+          "location": "Noordzee",
+          "photo_query": "offshore platform at sea",
           "images": [
             {
-              "url": "https://images.nu.nl/m/hpvxk3mab9qa_wd1280/0/238/5715/3215/rusland-zoekt-nieuwe-kopers-voor-gas-nu-eu-de-deur-sluit.jpg",
-              "credit": "NU.nl Economie",
-              "article_url": "https://www.nu.nl/economie/6421224/rusland-zoekt-nieuwe-kopers-voor-gas-nu-eu-de-deur-sluit.html",
+              "url": "https://images.cdn.nos.nl/5/H/V/1/z/S/MqKcfsac23HdUN5yYUCAezB7N41SEyfRRtSG9iD/0x0x1920x1080-1280x720.jpg",
+              "credit": "NOS Economie",
+              "article_url": "https://nos.nl/l/2645856",
               "kind": "news"
             },
             {
-              "url": "https://image.volkskrant.nl/281698534/feature-crop/1200/630/afbeelding",
-              "credit": "de Volkskrant Economie",
-              "article_url": "https://www.volkskrant.nl/economie/door-de-europese-ban-van-russisch-lng-begint-wereldwijd-een-nieuwe-dans-om-gas~b1b2ef31/",
+              "url": "https://images.fd.nl/1cca511b9427ce8d2c455ce49705d0daedd4a88e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=1280&h=720&fm=jpg&cs=tinysrgb",
+              "credit": "FD",
+              "article_url": "https://fd.nl/bedrijfsleven/1623944/doorgang-prestigieus-co-opslagproject-aramis-voorlopig-nog-onzeker",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/udtpfu-anp-526985905-1.jpg/alternates/BASE_SIXTEEN_NINE/ANP-526985905%201.jpg",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/voortgang-prestigeproject-voor-opslag-vuile-uitstoot-industrie-in-noordzee-vertraagd-bezwaren-klein-en-oplosbaar/166876520.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://images.nu.nl/m/hpvxk3mab9qa_wd1280/0/238/5715/3215/rusland-zoekt-nieuwe-kopers-voor-gas-nu-eu-de-deur-sluit.jpg",
-            "credit": "NU.nl Economie",
-            "article_url": "https://www.nu.nl/economie/6421224/rusland-zoekt-nieuwe-kopers-voor-gas-nu-eu-de-deur-sluit.html",
+            "url": "https://images.cdn.nos.nl/5/H/V/1/z/S/MqKcfsac23HdUN5yYUCAezB7N41SEyfRRtSG9iD/0x0x1920x1080-1280x720.jpg",
+            "credit": "NOS Economie",
+            "article_url": "https://nos.nl/l/2645856",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 1,
-            "right": 0
+            "left": 0,
+            "center": 2,
+            "right": 1
           },
-          "blindspot": "Geen van de rechts georiënteerde media in onze bronnen bracht dit.",
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "NU.nl Economie",
+              "name": "NOS Economie",
               "lean": "center",
               "region": "NL",
-              "title": "Rusland zoekt nieuwe kopers voor gas nu EU de deur sluit",
-              "url": "https://www.nu.nl/economie/6421224/rusland-zoekt-nieuwe-kopers-voor-gas-nu-eu-de-deur-sluit.html",
-              "published": "2026-12-29T09:09:11+00:00"
+              "title": "Uitstel voor grootschalige CO2-opslag onder de Noordzee",
+              "url": "https://nos.nl/l/2645856",
+              "published": "2026-12-30T10:44:49+00:00"
             },
             {
-              "name": "de Volkskrant Economie",
-              "lean": "lean_left",
+              "name": "FD",
+              "lean": "center",
               "region": "NL",
-              "title": "Door de Europese ban van Russisch lng begint wereldwijd een nieuwe dans om gas",
-              "url": "https://www.volkskrant.nl/economie/door-de-europese-ban-van-russisch-lng-begint-wereldwijd-een-nieuwe-dans-om-gas~b1b2ef31/",
-              "published": "2026-12-29T14:18:56+00:00"
+              "title": "Doorgang prestigieus CO₂-opslagproject Aramis voorlopig nog onzeker",
+              "url": "https://fd.nl/bedrijfsleven/1623944/doorgang-prestigieus-co-opslagproject-aramis-voorlopig-nog-onzeker",
+              "published": "2026-12-30T09:36:40+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Voortgang prestigeproject voor opslag vuile uitstoot industrie in Noordzee vertraagd: ’Bezwaren klein en oplosbaar’",
+              "url": "https://www.telegraaf.nl/financieel/voortgang-prestigeproject-voor-opslag-vuile-uitstoot-industrie-in-noordzee-vertraagd-bezwaren-klein-en-oplosbaar/166876520.html",
+              "published": "2026-12-30T10:19:00+00:00"
             }
           ]
         },
         {
           "id": "nl-economy-5",
-          "headline": "Goudprijs daalt in 2026 met 17 procent",
-          "summary": "De prijs van goud is dit jaar met 17 procent gedaald, meldt de Volkskrant. Een van de oorzaken is de concurrentie van staatsobligaties.",
+          "headline": "Industrieprijzen dalen in november voor het eerst sinds juni",
+          "summary": "De afzetprijzen van de Nederlandse industrie zijn in november met 1,7 procent gedaald ten opzichte van oktober, meldt het CBS. Dat komt door sterk gedaalde olieprijzen. Het is de eerste daling sinds juni. De euro sluit 2026 volgens de Telegraaf af rond het laagste niveau in bijna twee jaar.",
           "key_facts": [
-            "De goudprijs daalde in 2026 met 17 procent.",
-            "Staatsobligaties vormen concurrentie voor goud."
+            "Afzetprijzen daalden 1,7 procent op maandbasis.",
+            "De daling komt door lagere olieprijzen.",
+            "Het is de eerste daling sinds juni.",
+            "De euro staat rond het laagste niveau in bijna twee jaar."
           ],
           "perspectives": [],
-          "framing_note": "Alleen de Volkskrant berichtte hierover, in een kort bericht zonder verdere details.",
-          "unknowns": [
-            "Het prijsniveau waarop goud nu staat."
-          ],
-          "why_it_matters": "Beleggers in goud zien hun waarde dalen, terwijl obligaties aantrekkelijker zijn geworden.",
-          "narration": "De goudprijs is dit jaar met zeventien procent gedaald. Dat meldt de Volkskrant. Volgens de krant komt dat mede door de concurrentie van staatsobligaties. Die bieden beleggers een alternatief voor goud. Andere media schreven er dinsdag niet over, dus verdere details ontbreken nog. Voor beleggers die goud bezitten betekent de daling een lagere waarde van hun bezit.",
-          "key_figure": "-17%",
-          "key_figure_label": "goudprijs in 2026",
-          "location": "Global",
-          "photo_query": "gold bars close up",
+          "framing_note": "De databerichtgeving is feitelijk. De euro-opinie komt van een Telegraaf-columnist.",
+          "unknowns": [],
+          "why_it_matters": "Lagere producentenprijzen kunnen op termijn doorwerken in consumentenprijzen.",
+          "narration": "De prijzen die Nederlandse industriebedrijven vragen zijn in november gedaald. Volgens het CBS gingen de afzetprijzen met één komma zeven procent omlaag ten opzichte van oktober. Het is de eerste daling sinds juni. De oorzaak is de sterk gedaalde olieprijs. Daarnaast sluit de euro het jaar af rond het laagste niveau in bijna twee jaar, schrijft De Telegraaf. Lagere producentenprijzen kunnen later ook in de winkel merkbaar worden.",
+          "key_figure": "-1,7%",
+          "key_figure_label": "afzetprijzen industrie, op maandbasis",
+          "location": "Nederland",
+          "photo_query": "industrial factory chimneys",
           "images": [
             {
-              "url": "https://image.volkskrant.nl/269560633/feature-crop/1200/630/afbeelding",
-              "credit": "de Volkskrant Economie",
-              "article_url": "https://www.volkskrant.nl/economie/daling-goudprijs-met-17-procent-in-2026-mede-door-concurrentie-van-staatsobligaties~be11f899/",
+              "url": "https://images.nu.nl/m/31lxtfjaqcdz_wd1280/0/0/6414/3608/prijzen-in-de-nederlandse-industrie-dalen-voor-het-eerst-sinds-juni.jpg",
+              "credit": "NU.nl Economie",
+              "article_url": "https://www.nu.nl/economie/6421324/prijzen-in-de-nederlandse-industrie-dalen-voor-het-eerst-sinds-juni.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://prod-img.telegraaf.nl/public/incoming/1rf1fx-de-telegraaf/alternates/BASE_SIXTEEN_NINE/De%20Telegraaf",
+              "credit": "De Telegraaf Financieel",
+              "article_url": "https://www.telegraaf.nl/financieel/joost-derks-drie-zaken-die-de-euro-in-2027-omhoog-kunnen-helpen/166861304.html",
               "kind": "news"
             }
           ],
           "image": {
-            "url": "https://image.volkskrant.nl/269560633/feature-crop/1200/630/afbeelding",
-            "credit": "de Volkskrant Economie",
-            "article_url": "https://www.volkskrant.nl/economie/daling-goudprijs-met-17-procent-in-2026-mede-door-concurrentie-van-staatsobligaties~be11f899/",
+            "url": "https://images.nu.nl/m/31lxtfjaqcdz_wd1280/0/0/6414/3608/prijzen-in-de-nederlandse-industrie-dalen-voor-het-eerst-sinds-juni.jpg",
+            "credit": "NU.nl Economie",
+            "article_url": "https://www.nu.nl/economie/6421324/prijzen-in-de-nederlandse-industrie-dalen-voor-het-eerst-sinds-juni.html",
             "kind": "news"
           },
           "coverage": {
-            "left": 1,
-            "center": 0,
-            "right": 0
+            "left": 0,
+            "center": 1,
+            "right": 1
           },
-          "blindspot": "Tot nu toe door één medium in onze bronnen gemeld.",
+          "blindspot": "Geen van de links georiënteerde media in onze bronnen bracht dit.",
           "sources": [
             {
-              "name": "de Volkskrant Economie",
-              "lean": "lean_left",
+              "name": "NU.nl Economie",
+              "lean": "center",
               "region": "NL",
-              "title": "Daling goudprijs met 17 procent in 2026, mede door concurrentie van staatsobligaties",
-              "url": "https://www.volkskrant.nl/economie/daling-goudprijs-met-17-procent-in-2026-mede-door-concurrentie-van-staatsobligaties~be11f899/",
-              "published": "2026-12-29T13:38:46+00:00"
+              "title": "Prijzen in de Nederlandse industrie dalen voor het eerst sinds juni",
+              "url": "https://www.nu.nl/economie/6421324/prijzen-in-de-nederlandse-industrie-dalen-voor-het-eerst-sinds-juni.html",
+              "published": "2026-12-30T08:08:26+00:00"
+            },
+            {
+              "name": "De Telegraaf Financieel",
+              "lean": "lean_right",
+              "region": "NL",
+              "title": "Joost Derks: drie zaken die de euro in 2027 omhoog kunnen helpen",
+              "url": "https://www.telegraaf.nl/financieel/joost-derks-drie-zaken-die-de-euro-in-2027-omhoog-kunnen-helpen/166861304.html",
+              "published": "2026-12-30T06:00:00+00:00"
             }
           ]
         }
@@ -1565,10 +1456,10 @@
     }
   ],
   "diagnostics": {
-    "articles_considered": 246,
+    "articles_considered": 253,
     "failed_sources": {},
     "skipped_topics": {
-      "nl-politics": "only 2 articles fetched"
+      "nl-politics": "only 1 articles fetched"
     }
   }
 }

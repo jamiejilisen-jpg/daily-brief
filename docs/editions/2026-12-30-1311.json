@@ -1,0 +1,2776 @@
+{
+  "date": "2026-12-30",
+  "edition_id": "2026-12-30-1311",
+  "edition_label": "Midday edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-30T12:11:28+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "A suspected deliberate blast brought down an apartment building in Leverkusen, Germany, killing eight, while a Brazilian goalkeeper remains missing after a boating accident that killed three. Severe storms hit California and Latin America, and a murder charge was brought in south-east London.",
+      "intro_narration": "Today in General: the deadly building collapse in Leverkusen, a missing Brazilian goalkeeper after a boat accident, a major winter storm in California, El Niño flooding in South America, and a murder charge in London.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Eight killed in Leverkusen building collapse; police investigate possible deliberate blast",
+          "summary": "The death toll from the collapse of an apartment building in Leverkusen, Germany, has risen to eight, including a seven-year-old girl. Police suspect a resident may have deliberately caused an explosion. They are examining footage that appears to show a glow in the building before it fell.",
+          "key_facts": [
+            "At least eight people died in the collapse.",
+            "A seven-year-old girl was among the dead.",
+            "Police are investigating a resident in connection with a possible deliberate blast.",
+            "Police are examining footage that appears to show a glow inside the building beforehand."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News both say a resident is under investigation, with Sky saying police suspect a deliberate blast and the BBC highlighting the footage. DW says a resident may have caused the explosion deliberately, a more cautious wording.",
+          "unknowns": [
+            "Whether the explosion was deliberate has not been confirmed.",
+            "The motive and the identity of the resident have not been given in the excerpts.",
+            "Whether further victims remain unaccounted for."
+          ],
+          "why_it_matters": "The investigation will determine whether the collapse was a deliberate act, which bears on the response for survivors and residents of similar buildings.",
+          "narration": "German police are investigating after an apartment building collapsed in Leverkusen. At least eight people were killed, including a seven-year-old girl. Police suspect a resident may have deliberately caused an explosion. Officers are examining footage that appears to show a glow inside the building before it came down. Outlets including the BBC, Sky News and DW report that the suspicion has not been confirmed. The motive is not yet known. The inquiry will establish what caused the blast and whether anyone else was involved.",
+          "key_figure": "8",
+          "key_figure_label": "people killed in collapse",
+          "location": "Leverkusen, Germany",
+          "photo_query": "fire engine at night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-explosion_7444210.jpg?20261230070734",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/80306932_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Resident investigated after eight killed in German building collapse",
+              "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T11:30:30+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Resident suspected of causing deliberate blast in fatal building collapse",
+              "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+              "published": "2026-12-30T07:04:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Leverkusen collapse kills eight as police investigate blast",
+              "url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-30T07:18:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Santos goalkeeper Diógenes missing after boat accident that killed three",
+          "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro on Tuesday. Three other people died. Teammate Neymar made an emotional appeal for him to be found, and Santos said it was monitoring developments.",
+          "key_facts": [
+            "The accident happened east of Rio de Janeiro on Tuesday.",
+            "Three people were killed.",
+            "The Santos goalkeeper is missing."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage by the BBC, Sky News and the New York Post is consistent. Sky emphasises Neymar's appeal, and the Post notes the club's statement.",
+          "unknowns": [
+            "The cause of the accident.",
+            "The goalkeeper's whereabouts and condition.",
+            "The identities of those killed."
+          ],
+          "why_it_matters": "The search continues for a professional footballer, and the accident highlights the risks of boating for families and friends.",
+          "narration": "A Brazilian footballer is missing after a boating accident east of Rio de Janeiro. Santos goalkeeper Diogenes Vinicius da Silva has not been found. Three other people died in the accident, which happened on Tuesday. Teammate Neymar made an emotional plea for him to be found. Santos said it was closely monitoring developments. The cause of the accident has not been given. The search for the goalkeeper continues.",
+          "key_figure": "3",
+          "key_figure_label": "people killed in accident",
+          "location": "Rio de Janeiro, Brazil",
+          "photo_query": "football goalkeeper gloves close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-diogenes-satos-football_7444289.jpg?20261230112359",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153314590.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post",
+              "article_url": "https://nypost.com/2026/12/30/sports/brazilian-soccer-star-diogenes-vinicius-missing-after-boating-accident-that-killed-3/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Brazilian player Diogenes missing after fatal boat accident",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T08:23:09+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Goalkeeper missing after fatal boating accident",
+              "url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
+              "published": "2026-12-30T11:19:00+00:00"
+            },
+            {
+              "name": "New York Post",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Brazilian soccer star Diógenes Vinicius missing after boating accident that killed 3",
+              "url": "https://nypost.com/2026/12/30/sports/brazilian-soccer-star-diogenes-vinicius-missing-after-boating-accident-that-killed-3/",
+              "published": "2026-12-30T11:38:30+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Major winter storm reaches California as nor'easter leaves several dead on East Coast",
+          "summary": "A large winter storm began moving through California late Tuesday, bringing several days of heavy rain, strong winds and high surf, with flooding and blizzard conditions possible. Officials say it could force the postponement of the Rose Parade in Pasadena for the first time in its 138-year history. On the East Coast, Monday's nor'easter killed at least several people, mostly from falling trees.",
+          "key_facts": [
+            "The California storm began late Tuesday and is expected to last several days.",
+            "Flooding and blizzard conditions are possible.",
+            "The Rose Parade could be postponed for the first time in 138 years.",
+            "Monday's nor'easter killed at least several people."
+          ],
+          "perspectives": [],
+          "framing_note": "NPR and CBS News cover the storms, with CBS adding the Rose Parade question and the East Coast deaths. Sky News separately reported a Hawaii wildfire.",
+          "unknowns": [
+            "Whether the Rose Parade will be postponed.",
+            "The total damage and casualties from the storms."
+          ],
+          "why_it_matters": "Floods, snow and high winds could disrupt travel and New Year plans for many people in the western United States.",
+          "narration": "A large winter storm is moving through California. It began late Tuesday and is expected to bring several days of heavy rain, strong winds and high surf. Flooding and blizzard conditions are possible. Officials say the storm could force the postponement of the Rose Parade in Pasadena, which would be a first in its 138 year history. On the East Coast, Monday's nor'easter killed at least several people, mostly from falling trees.",
+          "key_figure": "138",
+          "key_figure_label": "years of Rose Parade history",
+          "location": "California, US",
+          "photo_query": "rain on city street",
+          "images": [
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
+              "credit": "NPR News",
+              "article_url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
+            "credit": "NPR News",
+            "article_url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+              "published": "2026-12-30T06:06:05+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Officials say storm could force decision on whether to postpone Rose Parade",
+              "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+              "published": "2026-12-30T05:24:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+              "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/",
+              "published": "2026-12-30T00:29:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "El Niño brings flooding and deadly mudslide to Latin America",
+          "summary": "El Niño is intensifying extreme weather across South America, according to France 24. In southern Paraguay, authorities have ordered some residents to evacuate as flooding pushes the Paraguay River to record levels. A mudslide in Peru earlier this month killed more than 70 people, with dozens still missing.",
+          "key_facts": [
+            "The Paraguay River has reached record levels.",
+            "Some Paraguayan residents have been ordered to evacuate.",
+            "A mudslide in Peru killed more than 70 people.",
+            "Dozens remain missing in Peru."
+          ],
+          "perspectives": [],
+          "framing_note": "This story appears only in France 24 among the supplied articles.",
+          "unknowns": [
+            "The final number of missing in Peru.",
+            "How long the flooding in Paraguay will last."
+          ],
+          "why_it_matters": "Flooding and landslides threaten homes and lives across the region.",
+          "narration": "El Niño is intensifying extreme weather across South America, France 24 reports. In southern Paraguay, authorities have ordered some residents to leave their homes as storms and flooding push the Paraguay River to record levels. In Peru, a mudslide earlier this month killed more than 70 people. Dozens are still missing. The coverage comes from a single outlet in the material reviewed.",
+          "key_figure": "70+",
+          "key_figure_label": "killed in Peru mudslide",
+          "location": "South America",
+          "photo_query": "rain on city street",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:1280/p:16x9/EN-20261230-121114-121243-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/el-nino-batters-latin-america",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:1280/p:16x9/EN-20261230-121114-121243-CS.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/el-nino-batters-latin-america",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "El Nino batters Latin America",
+              "url": "https://www.france24.com/en/el-nino-batters-latin-america",
+              "published": "2026-12-30T11:39:13+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Man charged with murder of Dulwich tennis club chair Melanie Carew",
+          "summary": "A man has been charged with the murder of Melanie Carew, 69, chair of a local tennis club in Dulwich, south-east London. She was found dead at a home, and a man was arrested on suspicion of murder. Tributes describe her as lovely and cheerful.",
+          "key_facts": [
+            "Melanie Carew was 69.",
+            "She chaired a tennis club in south-east London.",
+            "A man has been charged with her murder."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC and Sky News report consistently, with Sky including tributes to her character.",
+          "unknowns": [
+            "The identity of the accused is not given in the excerpts.",
+            "The circumstances of her death."
+          ],
+          "why_it_matters": "The charge moves the case into the courts and leaves a local community mourning.",
+          "narration": "A man has been charged with the murder of Melanie Carew in Dulwich, south-east London. She was sixty nine and chaired her local tennis club. She was found dead at a home, and a man was arrested on suspicion of murder. Tributes describe her as lovely and cheerful. The BBC and Sky News both report the charge. Further details about the case have not been given.",
+          "key_figure": "69",
+          "key_figure_label": "age of victim",
+          "location": "Dulwich, London",
+          "photo_query": "police car lights at night",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Top Stories",
+              "article_url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-melanie-carew-murder-victim_7444295.png?20261230111049",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Top Stories",
+            "article_url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Top Stories",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man charged with murder of woman in Dulwich",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T10:28:17+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man charged with murder of tennis club chair",
+              "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594",
+              "published": "2026-12-30T09:15:00+00:00"
+            },
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+              "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
+              "published": "2026-12-29T09:15:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
+        "credit": "BBC Top Stories",
+        "article_url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "The US strikes on Cuba dominated political coverage, prompting debate in Congress, at the UN and among the public over their justification and legality. Elsewhere, new Medicaid work rules, a court ruling on Truth Social and plans for AI executives to testify before Congress drew attention.",
+      "intro_narration": "In politics today: the fallout from US strikes on Cuba, a push in Congress over war powers, Medicaid work rules starting Friday, a court ruling on Truth Social, and AI chiefs due before Congress.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "US strikes Cuba, citing drone and security threats; UN meets in emergency session",
+          "summary": "President Trump announced on Monday that predawn US airstrikes had hit a Cuban military facility and a naval shipyard. The administration cited Cuba's drone program and its position near shipping lanes. UN Secretary-General António Guterres told the Security Council the strikes violated international law, and US Ambassador Mike Waltz defended them.",
+          "key_facts": [
+            "Trump announced the strikes on Monday, saying they hit a military facility and a naval shipyard.",
+            "The UN Security Council held an emergency meeting on Tuesday.",
+            "Guterres called the strikes a violation of international law.",
+            "Trump said Secretary of State Marco Rubio is holding talks with the Cuban government."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strikes targeted drones and weapons that threatened the US homeland and regional security, and Cuba must change course to see the embargo lifted.",
+              "held_by": "Trump administration, including Defense Secretary Pete Hegseth and Ambassador Mike Waltz"
+            },
+            {
+              "viewpoint": "The strikes violate international law, and the UK has seen no evidence justifying them.",
+              "held_by": "UN Secretary-General António Guterres and UK Prime Minister Andy Burnham"
+            },
+            {
+              "viewpoint": "The administration has offered few details showing Cuba threatened Gulf of Mexico shipping.",
+              "held_by": "Energy experts cited by The Hill"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post stressed Cuba's drones, Iran links and support from Cuban exiles, while The New York Times and The Hill focused on the lack of evidence, the link to Russia and China, and public distrust. CBS highlighted the UN clash and world leaders' condemnation.",
+          "unknowns": [
+            "What evidence exists that Cuban drones threatened US territory or shipping.",
+            "What specific demands the US has made of Cuba.",
+            "Whether further military action will follow."
+          ],
+          "why_it_matters": "The strikes raise the risk of wider conflict in the Caribbean and test the limits of presidential military authority and US standing with allies.",
+          "narration": "The United States struck Cuba on Monday, hitting a military facility and a naval shipyard, President Trump said. The administration says Cuban drones and weapons posed a threat. At the United Nations, Secretary-General Antonio Guterres called the strikes a violation of international law, and Britain says it has seen no evidence to justify them. Energy experts say few details back the shipping claim. Trump says Secretary of State Marco Rubio is holding good talks with Havana. The strikes raise questions about regional stability and US relations with allies.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cuba",
+          "photo_query": "US-Cuba tensions rise as Trump weighs military action",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/CubaEnergy_Frazin_AP_RamonEspinosa.jpg?w=1440",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Politics",
+              "article_url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/b5176b56-1241-4cce-a8e2-3a62c138a774/30982708-c638-4b8b-a983-7d8094c07524/1280x720/match/image.jpg",
+              "credit": "Politico",
+              "article_url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/CubaEnergy_Frazin_AP_RamonEspinosa.jpg?w=1440",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 6,
+            "center": 4,
+            "right": 8
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump's shipping justification for Cuba strikes draws skepticism from energy experts",
+              "url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/",
+              "published": "2026-12-30T11:00:00+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Haley criticizes President Trump for military strikes against Cuba",
+              "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+              "published": "2026-12-30T02:31:33+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
+              "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+              "published": "2026-12-30T02:11:17+00:00"
+            },
+            {
+              "name": "BBC Politics",
+              "lean": "center",
+              "region": "UK",
+              "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T15:51:58+00:00"
+            },
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "What’s next after the Cuba strikes",
+              "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+              "published": "2026-12-29T10:45:00+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+              "published": "2026-12-30T01:13:03+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+              "published": "2026-12-30T02:25:01+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+              "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+              "published": "2026-12-29T20:01:57+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "12/29: CBS Evening News",
+              "url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
+              "published": "2026-12-29T23:30:00+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "World leaders denounce U.S. airstrikes on Cuba",
+              "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+              "published": "2026-12-29T14:32:00+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+              "url": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+              "published": "2026-12-30T03:07:41+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Cuba strike was likely months or years in the making, not a last-minute move, former SOCOM advisor says",
+              "url": "https://www.foxnews.com/politics/cuba-strike-months-years-making-not-last-minute-move-former-socom-advisor-says",
+              "published": "2026-12-29T19:58:55+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
+              "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
+              "published": "2026-12-29T18:55:45+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
+              "url": "https://www.foxnews.com/politics/us-cant-rule-out-iran-using-cuba-another-launchpad-terror-plots-after-maduro-ouster-expert-warns",
+              "published": "2026-12-29T17:45:27+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+              "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+              "published": "2026-12-29T17:24:38+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump's Havana strike lights fuse on war powers showdown",
+              "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+              "published": "2026-12-29T10:00:38+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
+              "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/",
+              "published": "2026-12-30T04:53:18+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "US Ambassador to UN Mike Waltz tells Security Council ‘four things’ Cuba must do to get decades-old embargo lifted",
+              "url": "https://nypost.com/2026/12/29/us-news/us-ambassador-to-un-mike-waltz-tells-security-council-four-things-cuba-must-do-to-get-decades-old-embargo-lifted/",
+              "published": "2026-12-29T17:16:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "House Democrats prepare war powers push over Cuba strikes; polls show opposition",
+          "summary": "House Democrats are preparing a new effort to restrict President Trump's war powers after the Cuba strikes, according to the New York Post. Impeachment was not discussed on a Monday call. Polls cited by the Post and The New York Times show most Americans oppose the strikes, with wide partisan gaps, while some Democrats and Republicans have taken differing stances.",
+          "key_facts": [
+            "House Democrats held an emergency conference call Monday night.",
+            "Two polls cited by the Post show most Americans oppose the strikes.",
+            "Nikki Haley criticized the strikes; Democratic Rep. Haley Stevens backed them."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Congress should restrict presidential war powers over Cuba.",
+              "held_by": "House Democrats"
+            },
+            {
+              "viewpoint": "The president has Article II authority to act against threats.",
+              "held_by": "Trump administration supporters, per Fox News"
+            },
+            {
+              "viewpoint": "The strikes depart from a focus on limited government and a defense that puts Americans first.",
+              "held_by": "Nikki Haley"
+            }
+          ],
+          "framing_note": "Fox News framed the issue as a legal dispute over Article II powers, while the Post emphasized Democratic strategy and polling. The New York Times stressed growing public distrust of military actions.",
+          "unknowns": [
+            "Whether a war powers measure can win enough votes.",
+            "Final details of the polling."
+          ],
+          "why_it_matters": "The dispute could shape how far presidents can use force without congressional approval.",
+          "narration": "House Democrats are preparing a new push to limit President Trump's war powers after the Cuba strikes. The New York Post reports impeachment was not discussed on a Monday call. Administration supporters say the president has authority under Article Two of the Constitution. Nikki Haley, a Republican, criticized the strikes, while Democratic Representative Haley Stevens backed them. Polls cited by the Post show most Americans opposed, with a wide partisan divide. The outcome could shape how far presidents can use force without Congress.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2024/11/AP24237095004398-e1731603067854.jpg?w=1440",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/ro-khanna-trump-impeachment-cuba-strikes-comp.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2024/11/AP24237095004398-e1731603067854.jpg?w=1440",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "House Democrats ready new push to restrict Trump war powers over Cuba attack",
+              "url": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/",
+              "published": "2026-12-29T18:18:03+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Most Americans oppose US airstrikes on Cuba: polls",
+              "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
+              "published": "2026-12-29T19:50:10+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+              "published": "2026-12-29T22:49:36+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump's Havana strike lights fuse on war powers showdown",
+              "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+              "published": "2026-12-29T10:00:38+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Haley criticizes President Trump for military strikes against Cuba",
+              "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+              "published": "2026-12-30T02:31:33+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Dem Rep. Haley Stevens backs Trump’s Cuba strikes, calls on Havana to ‘disarm and stand down’",
+              "url": "https://nypost.com/2026/12/29/us-news/haley-stevens-backs-trumps-cuba-strikes-calls-on-havana-to-disarm-and-stand-down/",
+              "published": "2026-12-29T14:20:53+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "Medicaid work requirements begin in a wave of states on Friday",
+          "summary": "A wave of states will begin enforcing new Medicaid work rules on Friday, The New York Times reports. Hospitals and nonprofits are working to help recipients stay enrolled, but they expect chaos.",
+          "key_facts": [
+            "Enforcement begins Friday in multiple states.",
+            "Hospitals and nonprofits are trying to help recipients keep coverage."
+          ],
+          "perspectives": [],
+          "framing_note": "The story appeared only in The New York Times in this selection; other outlets did not cover it.",
+          "unknowns": [
+            "How many people will lose coverage.",
+            "Which states are affected."
+          ],
+          "why_it_matters": "Medicaid recipients could lose health coverage if they cannot meet or document the requirements.",
+          "narration": "New work requirements for Medicaid begin Friday in a wave of states. The New York Times reports that hospitals and nonprofit groups are scrambling to help recipients stay enrolled. They expect chaos as families try to meet the new rules and show proof. How many people could lose coverage is not yet clear. The change affects people who rely on Medicaid for health care.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "United States",
+          "photo_query": "hospital corridor medical staff",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30nat-medicaid-cuts-pvqz/30nat-medicaid-cuts-pvqz-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30nat-medicaid-cuts-pvqz/30nat-medicaid-cuts-pvqz-mediumSquareAt3X.jpg",
+            "credit": "NYT Politics",
+            "article_url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Work Requirements Are Coming for Medicaid. Are Families Ready?",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html",
+              "published": "2026-12-30T10:00:47+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Judge says Trump's paid early access to Truth Social posts likely unconstitutional",
+          "summary": "A federal judge, J. Paul Oetken, ruled Tuesday that President Trump's paid service offering Wall Street early access to market-moving Truth Social posts likely violates First and Fifth Amendment rights. He cited a decades-old appeals court decision on government-created monopolies.",
+          "key_facts": [
+            "Judge J. Paul Oetken issued the written ruling Tuesday.",
+            "The service offers paid early access to the president's posts."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered this in the supplied articles, so no comparison is possible.",
+          "unknowns": [
+            "Whether the administration will appeal.",
+            "What the ruling requires in practice."
+          ],
+          "why_it_matters": "The ruling could affect how government information reaches financial markets.",
+          "narration": "A federal judge ruled Tuesday that President Trump's paid service giving Wall Street early access to his Truth Social posts likely violates the First and Fifth Amendments. Judge J. Paul Oetken cited a forty-year-old appeals court decision about government monopolies. The ruling concerns posts that can move markets. Whether the administration will appeal is not yet known.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "New York",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Column_122826_Stirewalt_AP_AlexBrandon.jpg?w=1440",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Column_122826_Stirewalt_AP_AlexBrandon.jpg?w=1440",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+              "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+              "published": "2026-12-29T23:05:16+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Five AI company CEOs to testify before Congress in February",
+          "summary": "The House Energy and Commerce Committee announced that five leading AI company CEOs will testify in February. Incoming chairman Frank Pallone said Congress is ready to deliver strong, enforceable guardrails. The New York Post said Elon Musk and Mark Zuckerberg are among those expected.",
+          "key_facts": [
+            "Five CEOs are due to testify in February.",
+            "The House Energy and Commerce Committee announced it Tuesday.",
+            "Frank Pallone is the incoming chairman."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Americans want rules of the road for AI, and Congress should set enforceable guardrails.",
+              "held_by": "Rep. Frank Pallone"
+            }
+          ],
+          "framing_note": "CBS reported the announcement plainly; the New York Post named Musk and Zuckerberg and quoted Pallone.",
+          "unknowns": [
+            "The full list of CEOs.",
+            "What legislation might follow."
+          ],
+          "why_it_matters": "Hearings could shape future regulation of AI technology.",
+          "narration": "Five chief executives of leading artificial intelligence companies will testify before Congress in February, the House Energy and Commerce Committee said. The New York Post reports Elon Musk and Mark Zuckerberg are among them. Incoming chairman Frank Pallone said Americans want rules of the road for AI and that Congress is ready to deliver strong, enforceable guardrails. The hearings could shape future regulation.",
+          "key_figure": "5",
+          "key_figure_label": "AI CEOs testifying",
+          "location": "Washington",
+          "photo_query": "server room data center",
+          "images": [
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/97b11bdb-636b-4d1a-b4ca-ea6aed5aab06/thumbnail/1200x630/27efdef6cd17969a8e25eee5eb1467b8/gettyimages-2297781337.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/musk-zuckerberg-ai-congress-comp.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/29/us-news/elon-musk-mark-zuckerberg-among-ai-moguls-set-to-appear-before-congress/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/97b11bdb-636b-4d1a-b4ca-ea6aed5aab06/thumbnail/1200x630/27efdef6cd17969a8e25eee5eb1467b8/gettyimages-2297781337.jpg",
+            "credit": "CBS Politics",
+            "article_url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "AI CEOs to testify before Congress in February",
+              "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+              "published": "2026-12-29T16:40:19+00:00"
+            },
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Elon Musk, Mark Zuckerberg among AI moguls set to appear before Congress",
+              "url": "https://nypost.com/2026/12/29/us-news/elon-musk-mark-zuckerberg-among-ai-moguls-set-to-appear-before-congress/",
+              "published": "2026-12-29T16:07:41+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/CubaEnergy_Frazin_AP_RamonEspinosa.jpg?w=1440",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Rain ended the third Test between Australia and New Zealand in a draw, while England's cricketers prepare for a deciding Test in South Africa. In other sport, the World Darts Championship produced upsets and Leeds rose into the Premier League top four, and the NBA saw a major trade.",
+      "intro_narration": "In sport: rain forces a draw in Melbourne, England regroup for Cape Town, upsets at the World Darts Championship, Leeds climb to fourth, and a blockbuster NBA trade.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Rain forces draw in third Test between Australia and New Zealand in Melbourne",
+          "summary": "Rain on the fifth day in Melbourne ended the third Test between Australia and New Zealand as a draw. BBC Sport reported that New Zealand had been denied the chance to seal a series victory. Sky Sports said Australia's Steve Smith was cryptic about his future after the match.",
+          "key_facts": [
+            "The third Test in Melbourne ended in a draw because of rain on day five.",
+            "BBC Sport said New Zealand had a chance to win the series.",
+            "Sky Sports said Steve Smith gave a cryptic answer about his Australia future."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport focuses on New Zealand's lost chance of a series win, while Sky Sports focuses on Steve Smith's comments about his future.",
+          "unknowns": [
+            "What Steve Smith intends to do about his Australia future."
+          ],
+          "why_it_matters": "The draw affects the outcome of the series between two leading Test nations and raises questions about a senior Australian batter's plans.",
+          "narration": "Rain in Melbourne brought the third Test between Australia and New Zealand to a draw on the fifth day. BBC Sport reports that New Zealand had been denied the chance to seal a series victory. Sky Sports says the match drifted to a draw, with a thrilling finish prevented by the weather. After the game, Australia's Steve Smith was cryptic when asked about his future. He did not spell out his plans, so it remains unclear what he intends to do.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Melbourne",
+          "photo_query": "cricket stadium at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-steve-smith-australia-test-cricket_7444224.jpg?20261230072432&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Rain denies New Zealand chance of victory against Australia",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T09:34:15+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Smith cryptic on Australia future as rain prevents thrilling finish vs NZ",
+              "url": "https://www.skysports.com/cricket/news/12040/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish",
+              "published": "2026-12-30T07:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "England assess batting order before deciding Test in Cape Town after heavy defeat in Centurion",
+          "summary": "England face a deciding Test in Cape Town starting on Sunday after being heavily beaten in Centurion, according to The Athletic. Coach Stephen Fleming said England will discuss moving Joe Root and Harry Brook higher in the batting order, BBC Sport reported. Commentary pieces point to concerns about the top seven and spin options.",
+          "key_facts": [
+            "The deciding Test in Cape Town starts on Sunday.",
+            "England were heavily beaten in Centurion.",
+            "Coach Stephen Fleming said a discussion will be held on moving Joe Root and Harry Brook up the order."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport frames the issue as a long-term batting fix needing time, while The Athletic and Sky Sports focus on immediate selection questions and the bounce-back after the defeat.",
+          "unknowns": [
+            "Whether Root and Brook will actually bat higher.",
+            "Who will bat at number three and what spin options England choose."
+          ],
+          "why_it_matters": "The result in Cape Town will decide the series and shape how England's Test side is judged under its new coach.",
+          "narration": "England are preparing for a deciding Test against South Africa in Cape Town, which starts on Sunday. They were heavily beaten in Centurion. Coach Stephen Fleming says England will discuss moving Joe Root and Harry Brook higher in the batting order. A BBC Sport analysis argues the top seven needs time to fix. The Athletic lists open questions, including who bats at number three and which spin options to pick. The series rests on this match.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cape Town",
+          "photo_query": "cricket stadium at dusk",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3a87/live/6348c5e0-0438-11f2-867a-3f6d23f2a099.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-dan-lawrence-england-test-cricket_7444259.jpg?20261230092440&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30040705/GettyImages-2311527221-scaled-e1798621661179.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7897135/2026/12/30/cricket-england-no3-spin-smith-brook-cape-town/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3a87/live/6348c5e0-0438-11f2-867a-3f6d23f2a099.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "England to discuss moving Root and Brook up order",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T12:00:07+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T19:13:29+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "England floored by 'punch in the nose' and must get back up in Cape Town",
+              "url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider",
+              "published": "2026-12-30T11:00:00+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The issues England must address ahead of Cape Town: From who bats No 3 to spin options",
+              "url": "https://www.nytimes.com/athletic/7897135/2026/12/30/cricket-england-no3-spin-smith-brook-cape-town/",
+              "published": "2026-12-30T12:00:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Cross beats Greaves and Littler advances as Van Gerwen exits World Darts Championship",
+          "summary": "At the World Darts Championship at Alexandra Palace, Rob Cross ended Beau Greaves' run, BBC Sport reported. Luke Littler beat Cor Dekker 4-1 to reach the quarter-finals, where he will face Cross. Michael van Gerwen went out early and, according to Sky Sports, dropped out of the world's top 16.",
+          "key_facts": [
+            "Rob Cross beat Beau Greaves.",
+            "Luke Littler beat Cor Dekker 4-1 and meets Cross in the quarter-finals.",
+            "Michael van Gerwen exited early and dropped out of the top 16, Sky Sports said."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport highlights Greaves' historic run, while Sky Sports focuses on Van Gerwen's exit and Littler's win.",
+          "unknowns": [],
+          "why_it_matters": "The results reshape the title race and the world rankings in the sport's biggest tournament.",
+          "narration": "There were upsets at the World Darts Championship at Alexandra Palace. Rob Cross ended the run of Beau Greaves, whose progress BBC Sport described as historic. Luke Littler beat Cor Dekker four legs to one and will now face Cross in the quarter-finals. Michael van Gerwen went out early. Sky Sports reports that he has dropped out of the world's top sixteen as a result. Three-time champion John Part said Van Gerwen must decide what he wants from the game.",
+          "key_figure": "4-1",
+          "key_figure_label": "Littler's win over Dekker",
+          "location": "Alexandra Palace, London",
+          "photo_query": "dartboard close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-michael-van-gerwen_7444270.jpg?20261230095700&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/darts/news/12040/13628597/michael-van-gerwen-must-decide-what-he-wants-after-shock-world-darts-championship-exit-to-ryan-joyce",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 7,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cross ends Greaves' dream run as Littler marches on",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T23:45:50+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "'She's world class' - Greaves' historic run is just the start",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T22:21:16+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'An opportunity missed' - Van Gerwen must decide what he wants from darts",
+              "url": "https://www.skysports.com/darts/news/12040/13628597/michael-van-gerwen-must-decide-what-he-wants-after-shock-world-darts-championship-exit-to-ryan-joyce",
+              "published": "2026-12-30T11:05:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'I wasn't playing that well' - Littler explains fiery moments in win over Dekker",
+              "url": "https://www.skysports.com/darts/news/12040/13628560/luke-littler-explains-fiery-moments-in-world-darts-championship-win-over-cor-dekker-in-fourth-round",
+              "published": "2026-12-30T07:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "'A big struggle' - MVG drops out of world's top 16 after shock early exit",
+              "url": "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+              "published": "2026-12-29T23:54:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Littler eases past Dekker to set up quarter-final with Cross",
+              "url": "https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights",
+              "published": "2026-12-29T23:19:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "World Darts Championship LIVE! Gurney vs Anderson headlines afternoon action",
+              "url": "https://www.skysports.com/darts/live-blog/12040/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
+              "published": "2026-12-30T12:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Leeds beat Hull 5-0 to move into Premier League top four",
+          "summary": "Leeds United won 5-0 away at Hull City on Tuesday, ending Hull's unbeaten home league record this season, BBC Sport reported. The result lifted Leeds to fourth in the Premier League, their best position at this stage of a season since 2002. Fans were quoted as dreaming of European football.",
+          "key_facts": [
+            "Leeds won 5-0 away at Hull City.",
+            "Hull's unbeaten home league record ended.",
+            "Leeds are fourth, their best position at this stage since 2002."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage came from BBC Sport only, which presents the result as emphatic and emphasizes fan hopes of European qualification. The article excerpts also place Hull in the Premier League table, which is inconsistent with a league listing, so details should be treated with care.",
+          "unknowns": [
+            "Whether Leeds can sustain their position through the season."
+          ],
+          "why_it_matters": "A top-four finish would bring European football and significant revenue to the club.",
+          "narration": "Leeds United have moved into the top four of the Premier League after a five-nil win over Hull City. BBC Sport reports the result ended Hull's unbeaten home league record this season. It is Leeds' best position at this stage of a season since two thousand and two. Fans are now dreaming of European football. The coverage comes from BBC Sport alone, and a long season remains, so the final league position is far from settled.",
+          "key_figure": "5-0",
+          "key_figure_label": "Leeds win at Hull",
+          "location": "Hull",
+          "photo_query": "football stadium floodlights crowd",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Five-star Leeds thrash Hull to move into top four",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T22:29:08+00:00"
+            },
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T23:12:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Warriors trade for Anthony Davis in deal sending Draymond Green to Wizards",
+          "summary": "The Golden State Warriors made a trade on Tuesday for Anthony Davis, with Draymond Green heading to the Washington Wizards, according to CBS Sports and The Athletic. The New York Post said Rich Paul, head of Klutch Sports, stated the deal had been meant to happen last season. CBS Sports suggested Green may not stay long in Washington.",
+          "key_facts": [
+            "The Warriors acquired Anthony Davis on Tuesday.",
+            "Draymond Green is going to the Wizards in the exchange.",
+            "Rich Paul said the deal was meant to happen last season."
+          ],
+          "perspectives": [],
+          "framing_note": "The Athletic examines why the Warriors acted when they did, CBS Sports looks at Green's future in Washington, and the New York Post highlights the timeline from Rich Paul.",
+          "unknowns": [
+            "How long Green will remain with the Wizards.",
+            "Full terms of the trade."
+          ],
+          "why_it_matters": "The move changes the title outlook for two NBA franchises and affects their supporters and ticket-buyers.",
+          "narration": "The Golden State Warriors have traded for Anthony Davis. Draymond Green is going to the Washington Wizards in the exchange. The Athletic says timing mattered to the Warriors. The New York Post quotes agent Rich Paul, who says the deal was supposed to happen last season. CBS Sports says Green's stay in Washington may be short. Full terms of the trade have not been set out in these reports, so the wider effect on both teams is still unclear.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "San Francisco",
+          "photo_query": "ice hockey arena empty",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/29/e62c229e-452b-4324-b661-b4c0ca172a49/thumbnail/1200x675/60a063a175e0004a2aea2aace038c716/draymond-getty-1.png",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30015250/2026-12-26T021115Z_1834447572_MT1USATODAY30676436_RTRMADP_3_NBA-DENVER-NUGGETS-AT-GOLDEN-STATE-WARRIORS-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7897782/2026/12/30/steph-curry-draymond-green-trade-warriors-nba/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-bx4en9d2s-1798601535638.jpg?quality=75&strip=all&1798583566&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/29/sports/anthony-davis-trade-warriors-different-timeline-surprise-twist/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/29/e62c229e-452b-4324-b661-b4c0ca172a49/thumbnail/1200x675/60a063a175e0004a2aea2aace038c716/draymond-getty-1.png",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+              "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+              "published": "2026-12-29T23:15:31+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "As Steph Curry shined and Draymond Green struggled, Warriors had no other option",
+              "url": "https://www.nytimes.com/athletic/7897782/2026/12/30/steph-curry-draymond-green-trade-warriors-nba/",
+              "published": "2026-12-30T11:36:40+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Your CFP quarterfinals primer, plus the blockbuster AD-for-Draymond deal",
+              "url": "https://www.nytimes.com/athletic/7897757/2026/12/30/cfp-quarterfinals-preview-the-pulse/",
+              "published": "2026-12-30T11:20:21+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Anthony Davis trade to Warriors had different timeline in surprise twist",
+              "url": "https://nypost.com/2026/12/29/sports/anthony-davis-trade-warriors-different-timeline-surprise-twist/",
+              "published": "2026-12-30T03:45:39+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg",
+        "credit": "BBC Sport",
+        "article_url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "U.S. stocks slipped in thin end-of-year trading as Treasury yields rose, with investors awaiting Federal Reserve minutes and the S&P 500 and Dow showing their first 'death crosses' since April 2025. A U.S. strike in Cuba raised concerns about energy shipping, while deals in banking and chips and a corporate rescue in the UK made business headlines.",
+      "intro_narration": "Today in Markets: stocks soften as Treasury yields climb ahead of Fed minutes, a Cuba strike puts energy shipping routes in focus, and Sumitomo Mitsui moves on Yes Bank.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "U.S. stocks slip as Treasury yields rise in light holiday trading",
+          "summary": "U.S. stocks declined on Tuesday as Treasury yields rose and trading stayed light in the final week of the year. Futures were little changed on Wednesday as investors waited for minutes of the Federal Reserve's December policy meeting. MarketWatch reported that the S&P 500 and Dow registered their first 'death crosses' since April 2025.",
+          "key_facts": [
+            "U.S. stocks fell on Dec. 29 as Treasury yields climbed.",
+            "Trading volumes were light in the final week of the year.",
+            "Minutes of the Fed's December meeting are due Wednesday.",
+            "The S&P 500 and Dow saw their first 'death crosses' since April 2025."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "A death cross is more often a lagging indicator, though still worth watching, and a year-end rally may or may not be out of reach.",
+              "held_by": "Analysts cited by MarketWatch"
+            },
+            {
+              "viewpoint": "Tom Lee forecasts the Fed turning neutral in 2027 before it begins loosening policy, sooner than markets expect.",
+              "held_by": "Tom Lee, strategist, via MarketWatch"
+            }
+          ],
+          "framing_note": "WSJ coverage centers on yields, thin trading and the Fed minutes, while MarketWatch focuses on the technical 'death cross' signal and strategist forecasts. The New York Times looks ahead to 2027 forecasts.",
+          "unknowns": [
+            "What the Fed minutes will show about the interest-rate path next year."
+          ],
+          "why_it_matters": "Higher Treasury yields raise borrowing costs and the Fed's signals shape expectations for interest rates on loans and savings.",
+          "narration": "U.S. stocks slipped on Tuesday as Treasury yields rose and trading stayed thin in the last week of the year. Futures were steady on Wednesday ahead of minutes from the Federal Reserve's December meeting. MarketWatch reported that the S&P 500 and the Dow showed their first so-called death crosses since April 2025. Analysts said the signal often lags the market. Strategist Tom Lee expects the Fed to turn neutral in 2027 before easing. Investors want clues on interest rates.",
+          "key_figure": "0.3%",
+          "key_figure_label": "Stoxx 600 opening gain",
+          "location": "Wall Street",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-86382111?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29db-nyse-cmlf/29db-nyse-cmlf-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 10,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+              "published": "2026-12-30T10:08:56+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+              "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+              "published": "2026-12-30T09:36:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+              "published": "2026-12-29T21:35:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+              "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+              "published": "2026-12-29T21:02:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "European Stock Indexes Rise at Open",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+              "published": "2026-12-30T08:37:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+              "published": "2026-12-30T06:09:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Slip as Treasury Yields Climb",
+              "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+              "published": "2026-12-29T19:21:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+              "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+              "published": "2026-12-30T12:01:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+              "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+              "published": "2026-12-30T01:33:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+              "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+              "published": "2026-12-30T11:47:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+              "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+              "published": "2026-12-29T21:20:59+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "U.S. strike in Cuba raises concerns over energy shipping route",
+          "summary": "A U.S. strike on a Cuban port facility has revived geopolitical concerns and pushed Treasury and European yields higher, according to WSJ. Fox Business said the Trump administration stated the strike targeted drones threatening LNG shipping in the Straits of Florida. The New York Times cited analysts saying tensions could raise insurance and freight costs on a route carrying a large share of U.S. energy shipments.",
+          "key_facts": [
+            "The U.S. struck a port facility in Cuba.",
+            "The waters near Cuba carry a large share of U.S. energy shipments.",
+            "American Airlines paused Cuba flights until at least Jan. 2 after an FAA ban.",
+            "The New York Post reported Polymarket bets placed hours before the attack."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike targeted drones that threatened LNG shipping in the Straits of Florida.",
+              "held_by": "Trump administration, via Fox Business"
+            },
+            {
+              "viewpoint": "Rising tensions could increase insurance and freight costs for energy shipments.",
+              "held_by": "Analysts cited by The New York Times"
+            }
+          ],
+          "framing_note": "Fox Business presents the administration's security rationale, while the New York Times emphasizes shipping costs. CNBC covers airline effects and the New York Post covers prediction-market bets.",
+          "unknowns": [
+            "Whether the Polymarket bets reflected improper trading, which was raised only as a concern.",
+            "How long the flight pause and shipping disruption will last."
+          ],
+          "why_it_matters": "Disruption to a major energy route could affect fuel costs and shipping prices.",
+          "narration": "A U.S. strike on a port facility in Cuba has put energy shipping in focus. The Trump administration said the strike targeted drones that threatened liquefied natural gas shipping near Havana. The New York Times cited analysts who warn of higher insurance and freight costs on a route carrying much of America's energy shipments. American Airlines paused Cuba flights until at least January second after an aviation ban. Treasury yields rose as geopolitical worries returned.",
+          "key_figure": "Jan. 2",
+          "key_figure_label": "earliest Cuba flights resume",
+          "location": "Cuba",
+          "photo_query": "US-Cuba tensions rise as Trump weighs military action",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-41796844?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://image.cnbcfm.com/api/v1/image/108577646-1798460653022-gettyimages-461830344-83414334.jpeg?v=1798467337&w=1920&h=1080",
+              "credit": "CNBC",
+              "article_url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/07/0/0/LNG-tanker.jpg?ve=1&tl=1",
+              "credit": "Fox Business Economy",
+              "article_url": "https://www.foxbusiness.com/economy/vital-energy-corridor-runs-just-off-cubas-coast-heres-whats-riding-it",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-41796844?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+              "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+              "published": "2026-12-29T21:02:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+              "published": "2026-12-29T11:19:30+00:00"
+            },
+            {
+              "name": "Fox Business Economy",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "A vital energy corridor runs just off Cuba’s coast. Here’s what’s riding on it.",
+              "url": "https://www.foxbusiness.com/economy/vital-energy-corridor-runs-just-off-cubas-coast-heres-whats-riding-it",
+              "published": "2026-12-29T19:49:26+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+              "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+              "published": "2026-12-29T17:31:00+00:00"
+            },
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Scores of lucrative Polymarket bets placed hours before US attacked Cuba raise concerns: report",
+              "url": "https://nypost.com/2026/12/29/world-news/lucrative-polymarket-bets-placed-before-us-strikes-on-cuba-report/",
+              "published": "2026-12-29T14:50:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Sumitomo Mitsui to take control of India's Yes Bank",
+          "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank, WSJ reported. The plan involves merging its Indian branches with the Indian lender and injecting up to $5.7 billion of capital.",
+          "key_facts": [
+            "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank.",
+            "The deal combines its Indian branches with the lender.",
+            "The capital injection is up to $5.7 billion."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the Wall Street Journal covered this in the supplied articles.",
+          "unknowns": [
+            "Regulatory approvals and timing were not given in the excerpt."
+          ],
+          "why_it_matters": "The deal would deepen foreign bank ownership in India's financial sector.",
+          "narration": "Japan's Sumitomo Mitsui Banking Corporation plans to take control of India's Yes Bank. According to the Wall Street Journal, the plan would merge Sumitomo Mitsui's Indian branches with the Indian lender. It also includes a capital injection of up to five point seven billion dollars. Details on regulatory approvals and timing were not given in the report. The move would deepen foreign bank ownership in India's financial sector.",
+          "key_figure": "$5.7bn",
+          "key_figure_label": "maximum capital injection",
+          "location": "India",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-05711110?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-05711110?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+              "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+              "published": "2026-12-30T11:09:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "Capital markets brace for new wave of AI-linked issuance",
+          "summary": "The Wall Street Journal reported that markets absorbed trillions of dollars in stocks, corporate bonds and Treasurys during the AI boom, and another wave of new issuance is expected to test their limits. Separately, SK Hynix said it plans to buy nearly $7 billion of equipment from ASML for memory-chip production.",
+          "key_facts": [
+            "Markets absorbed trillions in new stocks, corporate bonds and Treasurys.",
+            "More issuance is expected to follow.",
+            "SK Hynix plans to buy nearly $7 billion of ASML equipment."
+          ],
+          "perspectives": [],
+          "framing_note": "These items come from the Wall Street Journal. MarketWatch separately examined AI regulation and Tesla expectations.",
+          "unknowns": [
+            "Whether markets can absorb the expected supply."
+          ],
+          "why_it_matters": "Heavy issuance could influence borrowing costs and investment flows.",
+          "narration": "The Wall Street Journal reports that markets took in trillions of dollars of stocks, corporate bonds and Treasurys during the artificial intelligence boom. Another wave of new issuance is coming, and it will test the limits of demand. In a related sign of AI-linked spending, chipmaker SK Hynix said it plans to buy nearly seven billion dollars of equipment from ASML for memory chips. Heavy supply could affect borrowing costs and investment flows.",
+          "key_figure": "$7bn",
+          "key_figure_label": "SK Hynix ASML purchase",
+          "location": "Global",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-58805669?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-58805669?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+              "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+              "published": "2026-12-29T10:30:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
+              "url": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
+              "published": "2026-12-30T11:31:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+              "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+              "published": "2026-12-30T09:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "UK government hires restructuring advisers as Capita plans cash call",
+          "summary": "Sky News reported that ministers have drafted in restructuring experts for contingency planning at Capita, the London-listed outsourcer, which has outlined plans for an emergency fundraising. BBC reported that discount retailer Poundstretcher is close to administration and has 10 business days of protection from creditors while a new owner is sought.",
+          "key_facts": [
+            "Capita has outlined plans for an emergency fundraising.",
+            "Ministers have brought in restructuring advisers.",
+            "Poundstretcher has 10 business days of creditor protection."
+          ],
+          "perspectives": [],
+          "framing_note": "Each story was reported by a single outlet, Sky News and the BBC respectively.",
+          "unknowns": [
+            "The size of Capita's fundraising.",
+            "Whether a buyer for Poundstretcher is found."
+          ],
+          "why_it_matters": "Capita's government contracts and Poundstretcher's stores could affect public services and jobs.",
+          "narration": "Two British companies are under financial pressure. Sky News reports ministers have brought in restructuring experts to plan for contingencies at Capita, the outsourcer, which has outlined an emergency fundraising. The BBC reports discount retailer Poundstretcher is on the brink of administration. It has ten business days of breathing room from creditors while efforts continue to find a new owner. Outcomes could affect public services and jobs.",
+          "key_figure": "10 days",
+          "key_figure_label": "Poundstretcher creditor breathing room",
+          "location": "United Kingdom",
+          "photo_query": "shopping street sale signs",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731",
+              "credit": "Sky News Business",
+              "article_url": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276",
+              "kind": "news"
+            },
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+              "credit": "BBC Business",
+              "article_url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731",
+            "credit": "Sky News Business",
+            "article_url": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "Sky News Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Government drafts in advisers as outsourcer Capita readies cash call",
+              "url": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276",
+              "published": "2026-12-29T09:38:00+00:00"
+            },
+            {
+              "name": "BBC Business",
+              "lean": "center",
+              "region": "UK",
+              "title": "Discount retailer Poundstretcher on brink of administration",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T16:18:28+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "The US military strike on a Havana shipyard dominated the day, drawing criticism at the UN Security Council and support from some Latin American leaders. Elsewhere, Russia launched a large attack on Ukraine before a New Year ceasefire, and Iran stepped up attacks on shipping near the Strait of Hormuz.",
+      "intro_narration": "Today in world news: the fallout from the US strike on Cuba, a heavy Russian attack on Ukraine before a ceasefire, attacks on shipping near Hormuz, Bangladesh after Hasina, and Turkey's S-400s.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "US strike on Havana shipyard prompts UN debate and reactions abroad",
+          "summary": "The United States struck a naval shipyard and military facility in Havana early on Monday. At an emergency UN Security Council meeting on Tuesday, US ambassador Mike Waltz defended the action, while Cuba said it threatens regional security. President Trump later said the US was having \"extremely good talks\" with Cuba, and Pope Leo XIV called for urgent talks.",
+          "key_facts": [
+            "The strike hit a naval shipyard and military facility in Havana early Monday.",
+            "The UN Security Council held an emergency meeting on Tuesday.",
+            "The State Department raised its Cuba travel advisory to Level 3.",
+            "Cuban President Díaz-Canel spoke by phone with Russian President Putin."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike protected the US homeland from a growing offensive military threat, and Cuban Americans applaud it.",
+              "held_by": "US Ambassador Mike Waltz and the Trump administration"
+            },
+            {
+              "viewpoint": "The strikes are an act of aggression with no legal basis and threaten regional and international security.",
+              "held_by": "Cuban government and more than 100 international law experts"
+            },
+            {
+              "viewpoint": "The presence of potentially threatening weapons does not give a president free rein to launch an attack, and the justification should be questioned.",
+              "held_by": "Rep. Jim Himes and other US Democrats"
+            },
+            {
+              "viewpoint": "Countries that endured communism support regime change in Cuba, and the strike may bring political change.",
+              "held_by": "Wall Street Journal opinion writers and exiled Alina Fernández"
+            }
+          ],
+          "framing_note": "NPR and the NYT stressed doubts over the drone justification and allied criticism, while Fox News and the New York Post focused on the drone threat and Cuban retaliation talk. BBC and the NYT reported Cubans' daily worries, and the WSJ examined the strike's effect on a possible deal.",
+          "unknowns": [
+            "Whether the US and Cuba are negotiating, and on what terms.",
+            "Whether Cuba will retaliate, as its ambassador to Iran suggested it might.",
+            "The evidence for Cuba's drone capabilities, which experts questioned."
+          ],
+          "why_it_matters": "The strike raises tensions in the Caribbean and tests international law debates and US ties with allies, and it affects travel, flights and Cuba's already strained economy.",
+          "narration": "The United States struck a naval shipyard in Havana on Monday. At the UN Security Council, American ambassador Mike Waltz said President Trump acted against a growing offensive military threat. Cuba said the strike endangers regional security, and more than one hundred legal experts called it unlawful. Experts also questioned the drone claims. Mr Trump later spoke of good talks with Cuba, and Pope Leo called for urgent negotiations. Travel warnings have been raised and airlines have cancelled flights, leaving Cubans anxious about what comes next.",
+          "key_figure": "100+",
+          "key_figure_label": "legal experts condemn strike",
+          "location": "Havana, Cuba",
+          "photo_query": "US-Cuba tensions rise as Trump weighs military action",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-06769762?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34e5fd80a9c1.84293405.jpeg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/pope-leo-xiv-cuba-us-negotiations/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 8,
+            "center": 15,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-29T21:34:32+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T06:10:02+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+              "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T01:33:11+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+              "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+              "published": "2026-12-30T02:00:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+              "url": "https://thehill.com/policy/international/pope-leo-xiv-cuba-us-negotiations/",
+              "published": "2026-12-30T11:06:41+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+              "url": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+              "published": "2026-12-29T20:36:55+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Himes warns against idea Trump can launch war over 'scary stuff' in Cuba",
+              "url": "https://thehill.com/homenews/house/6306296-himes-criticizes-trump-cuba-strikes/",
+              "published": "2026-12-29T20:03:37+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Cuban president speaks with Putin following US strikes, discusses strengthening ties",
+              "url": "https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/",
+              "published": "2026-12-29T19:13:50+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN; Schumer sets 120th committee assignments",
+              "url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
+              "published": "2026-12-29T18:54:12+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'",
+              "url": "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
+              "published": "2026-12-29T15:28:43+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+              "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+              "published": "2026-12-30T03:20:20+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+              "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+              "published": "2026-12-29T18:50:03+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+              "published": "2026-12-30T12:02:58+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Life goes on in Havana the day after",
+              "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+              "published": "2026-12-29T21:41:24+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+              "published": "2026-12-29T11:20:54+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+              "published": "2026-12-29T13:03:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+              "published": "2026-12-30T03:55:36+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+              "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+              "published": "2026-12-29T22:45:09+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Putin Phones Cuban President To Express Solidarity Over U.S. Strike",
+              "url": "https://www.huffpost.com/entry/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike_n_6b33dfd0e4b03dba02aae1ba",
+              "published": "2026-12-29T16:40:54+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "FAA Extends Cuba Airspace Ban For U.S. Airlines After Trump's Military Strikes",
+              "url": "https://www.huffpost.com/entry/faa-extends-cuba-airspace-ban-for-us-airlines-after-trumps-military-strikes_n_6b33cc48e4b03dba02aade3f",
+              "published": "2026-12-29T15:23:57+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+              "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+              "published": "2026-12-30T01:32:20+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+              "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+              "published": "2026-12-29T20:33:17+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Cuba weighs ‘military strike’ against US as Iran urges Havana to retaliate for Trump bombing drone facility",
+              "url": "https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/",
+              "published": "2026-12-30T00:35:50+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Cuban officials arresting dissidents, threatening media in clampdown after US strikes",
+              "url": "https://nypost.com/2026/12/29/world-news/cuban-officials-arresting-protesters-activists-in-clampdown/",
+              "published": "2026-12-29T22:00:54+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Look Who’s Behind Trump on Cuba",
+              "url": "https://www.wsj.com/opinion/eastern-europe-america-cuba-policy-43c4e255?mod=rss_worldnews",
+              "published": "2026-12-29T22:39:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Opinion | Cuba and the ‘International Law’ Fantasy",
+              "url": "https://www.wsj.com/opinion/cuba-international-law-united-nations-u-s-donald-trump-36e5869c?mod=rss_worldnews",
+              "published": "2026-12-29T22:48:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "State Department heightens travel warning for Cuba after US strikes",
+              "url": "https://thehill.com/policy/international/6306371-state-department-heightens-travel-warning-cuba-us-strikes/",
+              "published": "2026-12-29T19:27:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Russia launches large attack on Ukraine hours before New Year ceasefire",
+          "summary": "President Zelensky said Russia fired more than 50 missiles and about 350 drones at Ukraine, hours before a 48-hour New Year ceasefire. An attack in Kryvyi Rih trapped 223 miners underground, and power cuts hit Kyiv and nine other regions. Separately, Russia and Ukraine are set to exchange 700 prisoners each.",
+          "key_facts": [
+            "More than 50 missiles and about 350 drones were launched, per Zelensky.",
+            "223 miners were trapped underground in Kryvyi Rih.",
+            "A ceasefire is set for December 31 to January 2.",
+            "Each side is to release 700 prisoners, in an exchange overseen by US envoys."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage is broadly consistent. Fox News and HuffPost highlighted the prisoner swap and unease before the ceasefire, while France 24 and Al Jazeera focused on the strikes and the trapped miners.",
+          "unknowns": [
+            "Whether the miners will be rescued.",
+            "Whether the ceasefire will take effect and hold."
+          ],
+          "why_it_matters": "The attacks worsen power supplies in winter and test a brief truce amid stalled peace efforts.",
+          "narration": "Russia launched more than fifty missiles and about three hundred fifty drones at Ukraine, President Zelensky said, hours before a forty-eight-hour New Year ceasefire was due to begin. In Kryvyi Rih, two hundred twenty-three miners were trapped underground while rescuers worked. Power cuts hit Kyiv and nine other regions. Meanwhile, Russia and Ukraine plan to swap seven hundred prisoners each, in an exchange overseen by American envoys. Diplomatic efforts have not yet produced a breakthrough on ending the war.",
+          "key_figure": "223",
+          "key_figure_label": "miners trapped underground",
+          "location": "Ukraine",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/bfa13482-0436-11f2-80a1-dda51d11c6f2/w:1280/p:16x9/2026-12-30T074238Z-1777446932-RC27IPA98N84-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26360697232965-e1798374768645.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/bfa13482-0436-11f2-80a1-dda51d11c6f2/w:1280/p:16x9/2026-12-30T074238Z-1777446932-RC27IPA98N84-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
+              "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+              "published": "2026-12-30T00:59:52+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+              "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+              "published": "2026-12-30T09:10:03+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump announces 'final' prisoner exchange between Ukraine, Russia",
+              "url": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+              "published": "2026-12-29T16:14:35+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Russia And Ukraine Set To Swap 700 POWs As Kyiv Braces For A Major Missile Strike",
+              "url": "https://www.huffpost.com/entry/russia-ukraine-set-swap-700-pows-as-kyiv-braces-major-missile-strike_n_6b33a66be4b08ac840965064",
+              "published": "2026-12-29T12:32:34+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
+              "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+              "published": "2026-12-29T12:50:34+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Iran steps up attacks on shipping near Strait of Hormuz",
+          "summary": "The Wall Street Journal reported that Iran intensified attacks on ships across several waterways, making it the deadliest month for seafarers since March. Oil futures fell as flows out of the Persian Gulf continued, despite Iran rejecting direct talks with the US. Iran also warned South Korea of consequences over naval operations nearer its shores.",
+          "key_facts": [
+            "Seafarers suffered their deadliest month since March.",
+            "Oil futures settled lower as Gulf flows continued.",
+            "Iran rejected direct talks with the US.",
+            "Iran warned South Korea over expanded naval operations."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Iran is desperate for a deal but is holding out because of Democratic criticism.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "South Korea will face consequences for expanding naval operations closer to Iran's shores.",
+              "held_by": "Iranian government"
+            }
+          ],
+          "framing_note": "The WSJ and HuffPost focused on oil markets and shipping casualties, while Al Jazeera explained Iran's warning to South Korea. The Hill reported Mr Trump's blame of Democrats.",
+          "unknowns": [
+            "How long the attacks will continue.",
+            "Whether any talks will resume."
+          ],
+          "why_it_matters": "Disruption near Hormuz endangers seafarers and could affect global oil supply and prices.",
+          "narration": "Iran has stepped up attacks on shipping around the Strait of Hormuz, according to the Wall Street Journal, making the past month the deadliest for seafarers since March. Oil prices fell, as oil kept flowing out of the Gulf. Iran has rejected direct talks with the United States. President Trump blamed Democrats for the lack of a deal. Iran also warned South Korea of consequences over naval operations near its waters. The conflict matters for sailors and for global fuel prices.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Strait of Hormuz",
+          "photo_query": "oil tanker at sea",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-85249784?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362609180485-e1798560635760.jpg?w=1440",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
+              "kind": "news"
+            },
+            {
+              "url": "https://img.huffingtonpost.com/asset/6b33ac891500009cc3b7f994.jpeg?cache=8j7KLugdEq&ops=1200_630",
+              "credit": "HuffPost World",
+              "article_url": "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-85249784?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
+              "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
+              "published": "2026-12-29T20:47:00+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
+              "url": "https://www.wsj.com/world/middle-east/seafarers-suffer-deadliest-month-since-march-as-iran-steps-up-strikes-78f5e04b?mod=rss_worldnews",
+              "published": "2026-12-29T15:21:00+00:00"
+            },
+            {
+              "name": "HuffPost World",
+              "lean": "left",
+              "region": "US",
+              "title": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
+              "url": "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5",
+              "published": "2026-12-29T12:51:58+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+              "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+              "published": "2026-12-30T10:49:17+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump blames Democratic attacks for failure to reach Iran deal",
+              "url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
+              "published": "2026-12-29T16:22:36+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
+              "url": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews",
+              "published": "2026-12-29T17:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Bangladesh launches security crackdown after Hasina's failed return",
+          "summary": "Bangladeshi authorities began a security operation, saying it aims to eliminate terrorism after former Prime Minister Sheikh Hasina's attempted return from India triggered violence. DW reported the attempt galvanized her supporters and put India in a dilemma. The US Embassy in Dhaka warned Americans to avoid crowds over reports of homemade explosives.",
+          "key_facts": [
+            "Hasina tried to return to Bangladesh from India and failed.",
+            "Violence followed the attempt.",
+            "Authorities launched a security operation.",
+            "The US Embassy issued a warning about crowds."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The operation is needed to eliminate terrorism.",
+              "held_by": "Bangladeshi authorities"
+            }
+          ],
+          "framing_note": "Al Jazeera used the authorities' term 'terrorism' with attribution, DW analysed the political and diplomatic effects, and the New York Post focused on the US travel warning.",
+          "unknowns": [
+            "Whether the attempt will change Bangladeshi politics.",
+            "How India will handle its ties with Hasina and Dhaka."
+          ],
+          "why_it_matters": "Instability in Bangladesh affects residents' safety and relations between Dhaka and New Delhi.",
+          "narration": "Bangladesh has launched a security crackdown after former Prime Minister Sheikh Hasina's failed attempt to return from India. Authorities say the operation aims to eliminate terrorism after violence broke out. Analysts at Deutsche Welle say the attempt galvanized her supporters but may not reshape politics, and that it poses a dilemma for India. The United States embassy in Dhaka has warned citizens to avoid crowds because of reports of homemade explosives.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Bangladesh",
+          "photo_query": "police car lights at night",
+          "images": [
+            {
+              "url": "https://static.dw.com/image/80303176_6.jpg",
+              "credit": "DW World",
+              "article_url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T061643Z_226430314_RC2TGPA8YF6M_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439102.jpg?resize=1920%2C1440",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42932876.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post World",
+              "article_url": "https://nypost.com/2026/12/29/world-news/american-tourists-warned-to-avoid-crowds-in-south-asian-country-over-homemade-bomb-risks/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.dw.com/image/80303176_6.jpg",
+            "credit": "DW World",
+            "article_url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "What did Hasina achieve by trying to enter Bangladesh?",
+              "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-29T15:51:00+00:00"
+            },
+            {
+              "name": "DW World",
+              "lean": "center",
+              "region": "EU",
+              "title": "Hasina's failed return poses a dilemma for India",
+              "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+              "published": "2026-12-29T12:24:00+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+              "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+              "published": "2026-12-30T10:53:25+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "American tourists warned to avoid crowds in South Asian country over homemade bomb risks",
+              "url": "https://nypost.com/2026/12/29/world-news/american-tourists-warned-to-avoid-crowds-in-south-asian-country-over-homemade-bomb-risks/",
+              "published": "2026-12-29T19:15:11+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "Turkey ships out Russian S-400 missile system",
+          "summary": "Turkey's Defence Ministry said the Russian S-400 air defence systems have left the country, and Defence Minister Yasar Guler wrote to US counterpart Pete Hegseth. The purchase had led the US to remove Turkey from the F-35 programme in 2019 and impose sanctions a year later.",
+          "key_facts": [
+            "The Turkish Defence Ministry announced the S-400s left on Wednesday.",
+            "Turkey was removed from the F-35 programme in 2019.",
+            "US sanctions followed a year later."
+          ],
+          "perspectives": [],
+          "framing_note": "The WSJ and SCMP reported the move similarly, with the WSJ stressing years of US-Turkey tension.",
+          "unknowns": [
+            "Where the systems went.",
+            "Whether Turkey will rejoin the F-35 programme."
+          ],
+          "why_it_matters": "The move could ease a long dispute between two NATO allies and affect defence procurement.",
+          "narration": "Turkey says its Russian-made S-400 air defence systems have left the country. The Defence Ministry announced the move on Wednesday and said Defence Minister Yasar Guler had written to his American counterpart, Pete Hegseth. Turkey bought the systems years ago, and the United States removed it from the F-35 fighter jet programme in 2019, then imposed sanctions. The decision follows years of tension between Washington and Ankara.",
+          "key_figure": "2019",
+          "key_figure_label": "year Turkey left F-35 programme",
+          "location": "Turkey",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-58727816?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/30/0c27593f-e371-4c0c-aca0-2b0b3d2cae41_bd1845b9.jpg?itok=wEr7Or1b&v=1798624496",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-58727816?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+              "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+              "published": "2026-12-30T10:56:00+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
+              "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
+              "published": "2026-12-30T09:54:59+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Congressional scrutiny of artificial intelligence leaders and security incidents dominated the day, with a hearing set for February and Google reporting stolen model code. Elsewhere, astronauts completed a repair on the International Space Station and a state government declared an emergency over cyberattacks.",
+      "intro_narration": "Today in tech: AI chief executives are called to testify in Congress, Google reports stolen Gemini code, Wyoming faces cyberattacks, astronauts fix the space station, and PlayStation data is used for AI.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "AI company chiefs to testify before House panel in February; Sanders also seeks Senate testimony",
+          "summary": "The House Energy and Commerce Committee announced that the heads of Anthropic, OpenAI, Meta, SpaceX and Google will appear at a hearing on Feb. 9. Separately, Sen. Bernie Sanders, incoming chair of the Senate health committee, sent letters inviting several of the same executives to appear before his panel in the new Congress.",
+          "key_facts": [
+            "The House hearing is set for Feb. 9.",
+            "Named executives include Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai.",
+            "Sanders sent invitation letters on Tuesday."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill reports the announcements as procedural congressional news, while the New York Times frames the House hearing as the first major one before the new Democratic-led House amid public anxiety about AI.",
+          "unknowns": [
+            "Whether all invited executives will attend.",
+            "Whether the Senate panel will schedule a hearing."
+          ],
+          "why_it_matters": "The hearings could shape how Congress approaches oversight and regulation of artificial intelligence.",
+          "narration": "Congress is preparing to question the leaders of major AI companies. The House Energy and Commerce Committee says the heads of Anthropic, OpenAI, Meta, SpaceX and Google will appear at a hearing on February ninth. Separately, Senator Bernie Sanders, the incoming chair of the Senate health committee, has sent letters inviting several of the same executives to testify. The New York Times describes the House session as the first major hearing of the new Democratic-led House, held amid public concern about AI. It is not yet clear whether every executive will attend.",
+          "key_figure": "Feb. 9",
+          "key_figure_label": "House hearing date",
+          "location": "Washington",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/sandersbernie_111026gn05_w.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/sandersbernie_111026gn05_w.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Sanders invites AI CEOs to testify before Senate Health panel",
+              "url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+              "published": "2026-12-29T20:56:52+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Altman, Musk, Zuckerberg to appear before House panel",
+              "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+              "published": "2026-12-29T16:05:53+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+              "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+              "published": "2026-12-29T21:31:26+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Google says attacker stole code from two Gemini AI models",
+          "summary": "Google said an outsider stole proprietary code from two of its Gemini AI models. The New York Times reported it was the first time a major AI developer has confirmed such a theft by an outside party.",
+          "key_facts": [
+            "Code from two Gemini models was stolen.",
+            "Google confirmed the theft.",
+            "The New York Times described it as a first for a major AI developer."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the New York Times among the supplied articles covered this; The Verge ran a separate feature on AI security incidents during the year.",
+          "unknowns": [
+            "Who the attacker was.",
+            "How the code was obtained and how it may be used."
+          ],
+          "why_it_matters": "The incident raises questions about how well companies can protect valuable AI systems.",
+          "narration": "Google says an attacker stole code from two of its Gemini AI models. The New York Times reports it is the first time a major AI developer has confirmed that its proprietary code was taken by an outsider. Details are limited. It is not yet known who was responsible or how the code was obtained. The case comes as The Verge looks back on a year of AI security incidents, and it raises questions about how well companies can protect their most valuable systems.",
+          "key_figure": "2",
+          "key_figure_label": "Gemini models affected",
+          "location": null,
+          "photo_query": "laptop screen code closeup",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
+            "credit": "NYT Technology",
+            "article_url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+              "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+              "published": "2026-12-29T19:17:00+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The year AI hacked it all",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+              "published": "2026-12-30T12:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Wyoming governor declares emergency after cyberattacks on state agencies",
+          "summary": "Wyoming's governor declared a state of emergency after cyberattacks on state agencies. One incident earlier this month affected the payroll system and delayed payments to vendors and contractors. A later attack led the state to take several websites and online services offline.",
+          "key_facts": [
+            "A state of emergency was declared.",
+            "The payroll system was hit earlier this month.",
+            "Several state websites and services were taken offline."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered this story among the supplied articles.",
+          "unknowns": [
+            "Who was behind the attacks.",
+            "When services will be restored."
+          ],
+          "why_it_matters": "Disruption to payroll and online services shows how cyberattacks can affect public administration and those paid by the state.",
+          "narration": "Wyoming's governor has declared a state of emergency after cyberattacks on state agencies. One incident earlier this month hit the state's payroll system and delayed payments to vendors and contractors. A later attack led the state to take several websites and online services offline. The Hill reported the declaration. It is not yet clear who was responsible or when services will fully return. The attacks show how cyber incidents can disrupt public administration and the people and businesses that depend on state payments.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Wyoming",
+          "photo_query": "server room data center",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24193798850937-e1798550973749.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24193798850937-e1798550973749.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Wyoming governor declares state of emergency after cyberattacks on state agencies",
+              "url": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+              "published": "2026-12-29T13:29:58+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Astronauts complete spacewalk to replace failed cooling pump on space station",
+          "summary": "Astronauts Joshua Kutryk and Anil Menon finished a spacewalk to repair a cooling system that failed last week on the International Space Station. It was their third spacewalk in the past week.",
+          "key_facts": [
+            "The spacewalk replaced a faulty pump.",
+            "Kutryk and Menon performed it.",
+            "It was their third spacewalk in a week."
+          ],
+          "perspectives": [],
+          "framing_note": "Only NPR covered this among the supplied articles; coverage is straightforward.",
+          "unknowns": [
+            "Whether the cooling system is fully restored."
+          ],
+          "why_it_matters": "Working cooling systems are essential to keeping the station's crew and equipment safe.",
+          "narration": "Astronauts have completed a spacewalk to repair a cooling system on the International Space Station. Joshua Kutryk and Anil Menon replaced a faulty pump that failed last week. It was their third spacewalk in the past week. NPR reported the repair as successful. Cooling systems are essential to keeping the crew and equipment safe, so the fix removes a significant concern for the station's operations.",
+          "key_figure": "3",
+          "key_figure_label": "spacewalks in one week",
+          "location": "International Space Station",
+          "photo_query": "astronaut spacewalk Earth orbit",
+          "images": [
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
+              "credit": "NPR Science",
+              "article_url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
+            "credit": "NPR Science",
+            "article_url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "NPR Science",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Spacewalk to replace faulty pump on ISS successful",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+              "published": "2026-12-29T20:40:14+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Sony updated privacy policy allows PlayStation data use for AI training",
+          "summary": "The Verge reports Sony may have used personal data collected from PlayStation accounts to train AI systems for several months. Users were told of the change only last week, in a notification showing an updated privacy policy effective Dec. 26.",
+          "key_facts": [
+            "Sony notified users last week.",
+            "The updated policy permits use of collected data for AI.",
+            "The Verge says use may have begun months earlier."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Verge covered this; its headline states the training has been under way for months, while the excerpt frames this as something Sony may have done.",
+          "unknowns": [
+            "Exactly when training began.",
+            "What categories of data were used."
+          ],
+          "why_it_matters": "The change affects how personal data from millions of gaming accounts can be used.",
+          "narration": "The Verge reports that Sony may have been using personal data from PlayStation accounts to train its AI systems for several months. Users were only told last week. A notification says the updated privacy policy, effective December twenty-sixth, allows the use. The Verge says the practice may have started earlier. It is not clear exactly when training began or which data was used. The change affects how data from gaming accounts can be used.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": null,
+          "photo_query": "smartphone on desk",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "PlayStation has been training AI on your personal data for months",
+              "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+              "published": "2026-12-29T13:57:14+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/sandersbernie_111026gn05_w.jpg?w=1440",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 530,
+    "failed_sources": {},
+    "skipped_topics": {}
+  }
+}
