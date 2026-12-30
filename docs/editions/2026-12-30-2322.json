@@ -1,0 +1,2587 @@
+{
+  "date": "2026-12-30",
+  "edition_id": "2026-12-30-2322",
+  "edition_label": "Evening edition",
+  "region": "intl",
+  "language": "en",
+  "channel": "intl-en",
+  "generated_at": "2026-12-30T22:22:08+00:00",
+  "model": "claude-sonnet-5-5",
+  "is_sample": false,
+  "methodology": "Daily Brief reads RSS feeds from outlets across the political spectrum and from several countries. An AI model (Claude) groups articles about the same event, keeps only facts the articles report, attributes contested claims, and describes how outlets framed the story. Outlet leanings are approximate labels from public media-bias ratings. Every story links to its sources; read them for the full picture. AI summaries can contain mistakes.",
+  "topics": [
+    {
+      "id": "general",
+      "title": "General",
+      "short_title": "General",
+      "overview": "Severe winter weather in California and a US states' settlement with Snap over teen social media harms lead the general news, alongside a court hearing in the Lindsay Clancy case and a London tower block fire. Tributes were paid to Philomena Lee, whose search for her son inspired a film.",
+      "intro_narration": "In the general briefing: a major storm batters California, Snapchat's owner settles with states over teen harms, a hearing in the Lindsay Clancy retrial, a London tower block fire, and the death of Philomena Lee.",
+      "stories": [
+        {
+          "id": "general-1",
+          "headline": "Major winter storm brings heavy rain, snow and avalanche threat to California",
+          "summary": "A large winter storm moving through California since late Tuesday is bringing heavy rain, strong winds, high coastal surf and mountain snow. Some cities have called off New Year's Eve celebrations, and resorts around Lake Tahoe have closed amid an avalanche warning. Forecasters expect conditions to continue through New Year's Day.",
+          "key_facts": [
+            "The storm began moving through California late Tuesday.",
+            "Rain flooded the tarmac at San Francisco airport, according to France 24.",
+            "Resorts around Lake Tahoe closed because of an 'extreme' avalanche threat, the New York Times reported.",
+            "Some cities have cancelled New Year's Eve events."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage from NPR, the New York Times and France 24 is consistent and focuses on disruption to holiday plans. France 24 links the storm to El Niño, while the other outlets in this set do not.",
+          "unknowns": [
+            "The full extent of flooding and snow damage is not yet clear."
+          ],
+          "why_it_matters": "Flooding, avalanche risk and closures could disrupt travel and holiday plans for many people in California.",
+          "narration": "A powerful winter storm is hitting California. It began moving through late Tuesday and is bringing heavy rain, strong winds, high surf along the coast and heavy snow in the mountains. Water covered part of the tarmac at San Francisco airport. Resorts around Lake Tahoe have closed because of an extreme avalanche threat. Several cities have called off New Year's Eve celebrations. Forecasters say wet and windy conditions will continue through New Year's Day. Officials are urging people to check conditions before travelling.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "California",
+          "photo_query": "rain on city street",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+              "credit": "NYT Home",
+              "article_url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
+              "credit": "NPR News",
+              "article_url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+              "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+              "published": "2026-12-30T15:40:00+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+              "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+              "published": "2026-12-30T20:10:28+00:00"
+            },
+            {
+              "name": "NYT Home",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+              "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+              "published": "2026-12-30T18:18:42+00:00"
+            },
+            {
+              "name": "NPR News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "California will ring in the New Year with heavy rain and snow",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+              "published": "2026-12-30T19:57:31+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-2",
+          "headline": "Snap to pay up to $500 million to settle states' claims over teen harms",
+          "summary": "Snap Inc., the owner of Snapchat, has agreed to pay up to $500 million to settle a lawsuit brought by US states. The states alleged the platform was designed to make young users addicted. CBS News reports the deal involves 38 states and requires changes including daily time limits, stronger parental controls and blurring of nudity for teen users.",
+          "key_facts": [
+            "The settlement is worth up to $500 million.",
+            "CBS News says 38 states are party to the agreement.",
+            "Required changes include daily screen time limits and stronger parental controls.",
+            "The suit alleged the app was designed to be addictive for young users."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky News, DW and CBS News all report the settlement in similar terms; CBS News gives the most detail on the number of states and the required product changes.",
+          "unknowns": [
+            "The excerpts do not say whether Snap admitted wrongdoing.",
+            "The timetable for the changes is not given."
+          ],
+          "why_it_matters": "The required changes could alter how teenagers use Snapchat and may influence other cases against social media companies.",
+          "narration": "The company behind Snapchat has agreed to pay up to five hundred million dollars to settle a lawsuit brought by US states. The states claimed the app was designed to make young people addicted. CBS News reports that thirty-eight states are involved. Under the deal, Snap must introduce daily time limits, give parents stronger controls and blur nudity for teenage users. The agreement resolves the claims without a trial. It may shape how other social media companies are treated in similar cases.",
+          "key_figure": "$500m",
+          "key_figure_label": "maximum settlement payout",
+          "location": "United States",
+          "photo_query": "smartphone on desk",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/25/11/1920x1080/skynews-snapchat-facebook_7087173.jpg?20251120225135",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.dw.com/image/61557211_6.jpg",
+              "credit": "DW Top Stories",
+              "article_url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-top-1022-rdf",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/02/c1be6cd4-5ae3-415d-8f0b-652e596b2fe8/thumbnail/1200x630/ef87d5359ff8132e9a46f02dc2a4e173/gettyimages-2293856707.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/25/11/1920x1080/skynews-snapchat-facebook_7087173.jpg?20251120225135",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Snapchat owners to pay up to $500m over claims platform harmed teens",
+              "url": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
+              "published": "2026-12-30T14:14:00+00:00"
+            },
+            {
+              "name": "DW Top Stories",
+              "lean": "center",
+              "region": "EU",
+              "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+              "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-top-1022-rdf",
+              "published": "2026-12-30T19:50:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+              "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+              "published": "2026-12-30T19:20:41+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-3",
+          "headline": "Judge weighs limits on live video of Lindsay Clancy retrial",
+          "summary": "Lindsay Clancy returned to a Massachusetts courtroom on Wednesday for a pretrial hearing ahead of her expected March retrial over the killings of her three children. A judge considered restricting live video footage of the proceedings.",
+          "key_facts": [
+            "The hearing took place Wednesday in Massachusetts.",
+            "The retrial is expected in March.",
+            "The charges relate to the killings of her three children.",
+            "The judge is considering restricting live video coverage."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky News focuses on the question of video restrictions, while CBS News describes the hearing more generally as a pretrial hearing.",
+          "unknowns": [
+            "The judge has not announced a decision on video restrictions.",
+            "The excerpts give no detail on the arguments made for or against restrictions."
+          ],
+          "why_it_matters": "The ruling will determine how much of a high-profile trial the public can watch live.",
+          "narration": "Lindsay Clancy was back in a Massachusetts court on Wednesday for a pretrial hearing. She faces a retrial, expected in March, over the killings of her three children. At the hearing, a judge considered whether to restrict live video footage of the proceedings. No decision was reported in the coverage we reviewed. The outcome will decide how much of the trial the public can watch as it happens.",
+          "key_figure": "3",
+          "key_figure_label": "children killed in case",
+          "location": "Massachusetts",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/11/1920x1080/skynews-lindsay-clancy-clancy-retrial_7407912.jpg?20261116221146",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/judge-considers-restricting-live-video-footage-of-lindsay-clancy-retrial-13628658",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/9812004f-00a7-4ada-8709-20b9578edbe4/thumbnail/1200x630/cda9551116e038215c40dc054f79272b/cbsn-fusion-latest-updates-as-lindsay-clancy-returns-to-court-for-pretrial-hearing-thumbnail.jpg",
+              "credit": "CBS News",
+              "article_url": "https://www.cbsnews.com/video/latest-updates-as-lindsay-clancy-returns-to-court-for-pretrial-hearing/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/11/1920x1080/skynews-lindsay-clancy-clancy-retrial_7407912.jpg?20261116221146",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/judge-considers-restricting-live-video-footage-of-lindsay-clancy-retrial-13628658",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Judge considers restricting live video footage of Lindsay Clancy retrial",
+              "url": "https://news.sky.com/story/judge-considers-restricting-live-video-footage-of-lindsay-clancy-retrial-13628658",
+              "published": "2026-12-30T16:07:00+00:00"
+            },
+            {
+              "name": "CBS News",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Latest updates as Lindsay Clancy returns to court for pretrial hearing",
+              "url": "https://www.cbsnews.com/video/latest-updates-as-lindsay-clancy-returns-to-court-for-pretrial-hearing/",
+              "published": "2026-12-30T19:39:45+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-4",
+          "headline": "Fifteen taken to hospital after London tower block fire",
+          "summary": "A fire broke out inside a flat on the eighth floor of a London tower block on Wednesday. Paramedics treated 17 people for burns and smoke inhalation, and 15 were taken to hospital.",
+          "key_facts": [
+            "The fire started in a flat on the eighth floor.",
+            "Paramedics treated 17 people.",
+            "Fifteen people were taken to hospital.",
+            "Injuries were burns and smoke inhalation."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News among these outlets reported the fire, so details are limited to its account.",
+          "unknowns": [
+            "The cause of the fire has not been stated.",
+            "The condition of the injured is not given."
+          ],
+          "why_it_matters": "The incident will draw attention to fire safety in high-rise housing.",
+          "narration": "A fire broke out in a flat on the eighth floor of a London tower block on Wednesday. Paramedics treated seventeen people for burns and for breathing in smoke. Fifteen of them were taken to hospital. Sky News is the only outlet in our set to report it. The cause of the fire has not been given, and there is no word yet on how seriously those taken to hospital were hurt.",
+          "key_figure": "15",
+          "key_figure_label": "people taken to hospital",
+          "location": "London",
+          "photo_query": "fire engine at night",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-maida-vale-london-fire_7444588.jpg?20261230200237",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-maida-vale-london-fire_7444588.jpg?20261230200237",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Fifteen in hospital after London tower block fire",
+              "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680",
+              "published": "2026-12-30T19:25:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "general-5",
+          "headline": "Philomena Lee, Mother and Baby Homes survivor whose story inspired film, dies aged 93",
+          "summary": "Philomena Lee, an Irish survivor of the Mother and Baby Homes and a campaigner, has died at 93. Her search for her son inspired an Oscar-nominated film. Tributes have been paid to her.",
+          "key_facts": [
+            "Philomena Lee died aged 93.",
+            "She was a survivor of Ireland's Mother and Baby Homes.",
+            "Her search for her son inspired an Oscar-nominated film.",
+            "Tributes have been paid."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Sky News reported this in the supplied articles.",
+          "unknowns": [],
+          "why_it_matters": "Her campaigning helped bring public attention to the treatment of unmarried mothers and their children in Ireland.",
+          "narration": "Philomena Lee has died at the age of ninety-three. She was an Irish survivor of the Mother and Baby Homes and a campaigner. Her search for her son inspired an Oscar-nominated film. Tributes have been paid to her. Her story helped bring wider public attention to how unmarried mothers and their children were treated in Ireland.",
+          "key_figure": "93",
+          "key_figure_label": "age at death",
+          "location": "Ireland",
+          "photo_query": "Irish and British flags",
+          "images": [
+            {
+              "url": "https://e3.365dm.com/26/12/1920x1080/skynews-philomena-lee-philomena-project_7444344.jpg?20261230122601",
+              "credit": "Sky News",
+              "article_url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://e3.365dm.com/26/12/1920x1080/skynews-philomena-lee-philomena-project_7444344.jpg?20261230122601",
+            "credit": "Sky News",
+            "article_url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Sky News",
+              "lean": "center",
+              "region": "UK",
+              "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+              "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+              "published": "2026-12-30T11:45:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
+        "credit": "France 24",
+        "article_url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "short_title": "Politics",
+      "overview": "The Trump administration moved to inform Congress of its Cuba strikes while a former Republican committee chair and a Republican senator voiced differing views on the need for congressional approval, and a House Republican panel issued a Jan. 6 report. Separately, Trump vetoed three bills and a federal court drew attention to a DOJ suit over California immigration laws.",
+      "intro_narration": "In politics today: Trump's formal notice to Congress on the Cuba strikes and the debate over war powers, three presidential vetoes, a House Republican Jan. 6 report, and a Justice Department suit against California.",
+      "stories": [
+        {
+          "id": "politics-1",
+          "headline": "Trump notifies Congress of Cuba strikes as lawmakers dispute need for approval",
+          "summary": "President Trump sent a letter to Senate President Pro Tempore Chuck Grassley formally informing Congress of U.S. strikes on Cuban facilities used to develop and store drones. He said the action was needed to protect Americans and interests at home and abroad. Lawmakers of both parties disagreed on whether congressional authorization was required, and Secretary of State Marco Rubio spoke by phone with Raúl Castro's grandson after the attack.",
+          "key_facts": [
+            "Trump's letter said the operation did not involve U.S. forces on the ground.",
+            "Outgoing House Foreign Affairs chair Brian Mast said no declaration of war is needed.",
+            "Democrats including Sen. Tim Kaine say they will bring war powers resolutions.",
+            "Rubio told Raúl Guillermo Rodríguez Castro the U.S. still sought a deal, according to the New York Times."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The president does not need an approved declaration of war to strike if he believes a country poses a national security threat, and war powers resolutions are not something he needs.",
+              "held_by": "Rep. Brian Mast (R-Fla.)"
+            },
+            {
+              "viewpoint": "Congress should assert its authority through war powers resolutions and its power of the purse, and the Gang of Eight was not briefed in advance.",
+              "held_by": "Sen. Tim Kaine and Sen. Chuck Schumer, Democrats"
+            },
+            {
+              "viewpoint": "The strikes were unnecessary, and the party should instead press sanctions on Russia and pushback on China.",
+              "held_by": "Nikki Haley, Republican former U.N. ambassador"
+            },
+            {
+              "viewpoint": "Presidents including Clinton, Obama and Biden also acted without Congress.",
+              "held_by": "Fox News coverage"
+            }
+          ],
+          "framing_note": "Fox News emphasized Cuba's history of espionage and past presidents acting without Congress, and scrutinized Democrats' Cuba ties; the New York Times and CBS focused on diplomacy, the evidence for the strikes and public unease. The Hill reported the congressional exchange and Republican dissent.",
+          "unknowns": [
+            "Whether Congress will pass war powers resolutions and whether Trump would sign them.",
+            "Whether further military action will follow if no deal is reached.",
+            "Whether China operates the Bejucal facility, which researchers say evidence does not prove."
+          ],
+          "why_it_matters": "The dispute will shape how far Congress can limit presidential use of military force as Democrats prepare to take majorities.",
+          "narration": "President Trump has formally told Congress about U.S. strikes on Cuban facilities used to develop and store drones. His letter said the action protected Americans and did not involve troops on the ground. Republican Congressman Brian Mast says the president does not need a declaration of war. Democrats, including Senator Tim Kaine, plan war powers resolutions, and Chuck Schumer says congressional leaders were not briefed. Republican Nikki Haley called the strikes unnecessary. Secretary of State Marco Rubio has also spoken with Raul Castro's grandson. The outcome could define limits on presidential war powers.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Cuba",
+          "photo_query": "US-Cuba tensions rise as Trump weighs military action",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/mastbrian_090226gn01_w.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg",
+              "credit": "NYT Politics",
+              "article_url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/mastbrian_090226gn01_w.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 3,
+            "center": 3,
+            "right": 4
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
+              "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+              "published": "2026-12-30T21:47:15+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Tillis: Trump's 'wars of choice' a 'recipe for another disaster' in 2028 election",
+              "url": "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
+              "published": "2026-12-30T20:57:48+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump formally informs Congress of Cuba strikes",
+              "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+              "published": "2026-12-30T19:34:09+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+              "published": "2026-12-30T17:43:47+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+              "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+              "published": "2026-12-30T16:55:31+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
+              "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
+              "published": "2026-12-30T13:58:19+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
+              "url": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
+              "published": "2026-12-30T13:00:42+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+              "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+              "published": "2026-12-30T11:00:53+00:00"
+            },
+            {
+              "name": "Fox News Politics",
+              "lean": "right",
+              "region": "US",
+              "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+              "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
+              "published": "2026-12-30T14:54:01+00:00"
+            },
+            {
+              "name": "NYT Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+              "published": "2026-12-30T01:13:03+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-2",
+          "headline": "Trump vetoes three bills, including permitting reform changes and Colorado water project",
+          "summary": "President Trump vetoed three bills on Wednesday. They included changes to a bipartisan permitting reform package and a measure to complete the Arkansas Valley Conduit, a Colorado water pipeline project championed by former Rep. Lauren Boebert. In his veto message on the permitting changes, Trump said they would weaken a core achievement of the original law.",
+          "key_facts": [
+            "Three bills were vetoed on Wednesday.",
+            "One would have completed the Arkansas Valley Conduit in Colorado.",
+            "The water bill was bipartisan.",
+            "Trump said the permitting changes weaken a core achievement of the law."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered the vetoes in the supplied articles, noting the bipartisan support for the water bill.",
+          "unknowns": [
+            "Whether Congress will attempt veto overrides.",
+            "Why Trump vetoed the water bill, which the excerpts do not explain."
+          ],
+          "why_it_matters": "The vetoes affect infrastructure permitting rules and a water supply project for communities in Colorado.",
+          "narration": "President Trump vetoed three bills on Wednesday. One set of changes would have adjusted a bipartisan permitting reform law. Trump said the tweaks would weaken a core achievement of that law. Another bill would have completed the Arkansas Valley Conduit, a Colorado water pipeline championed by former Representative Lauren Boebert and supported across party lines. The vetoes come as Democrats prepare to take majorities in Congress. It is not yet clear whether lawmakers will try to override them.",
+          "key_figure": "3",
+          "key_figure_label": "bills vetoed",
+          "location": "Washington",
+          "photo_query": "government office corridor",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26364062565780-e1798639207578.jpg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26364062565780-e1798639207578.jpg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as 'alternative' to US imperialism as Dems prepare to take majorities",
+              "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+              "published": "2026-12-30T21:12:07+00:00"
+            },
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
+              "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+              "published": "2026-12-30T20:54:55+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-3",
+          "headline": "House Republican panel's Jan. 6 report cites security failures and pipe bomb diversion",
+          "summary": "A Republican-led House select subcommittee released a 107-page report on the Jan. 6, 2021, Capitol attack. It found security and intelligence failures beforehand, including that two pipe bombs diverted law enforcement resources from the Capitol. It faulted the FBI, Secret Service and Defense Department.",
+          "key_facts": [
+            "The report runs 107 pages.",
+            "It was released Wednesday by a Republican-led House panel.",
+            "It calls the two pipe bombs a critical diversion.",
+            "It finds fault with the FBI, Secret Service and Defense Department."
+          ],
+          "perspectives": [],
+          "framing_note": "Only The Hill covered the report in the supplied articles, so no comparison is possible.",
+          "unknowns": [
+            "How the agencies named will respond.",
+            "Whether Democrats or other investigations dispute the findings."
+          ],
+          "why_it_matters": "The findings may inform debate over how federal agencies prepare for and respond to threats at the Capitol.",
+          "narration": "A Republican-led House subcommittee has released a 107-page report on the January sixth attack on the Capitol. It found a series of security and intelligence failures beforehand. The report says two pipe bombs were a critical diversion that pulled law enforcement resources away from the Capitol. It finds fault with the FBI, the Secret Service and the Defense Department. Those agencies have not yet responded in the coverage we reviewed. The report could shape debate about Capitol security.",
+          "key_figure": "107",
+          "key_figure_label": "pages in report",
+          "location": "Washington",
+          "photo_query": "Capitol building dome",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a527c9e2efa94.96626580.jpeg?w=1280",
+              "credit": "The Hill Politics",
+              "article_url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a527c9e2efa94.96626580.jpeg?w=1280",
+            "credit": "The Hill Politics",
+            "article_url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "The Hill Politics",
+              "lean": "center",
+              "region": "US",
+              "title": "Jan. 6 report from House GOP says pipe bombs were 'critical diversion,' finds fault with FBI, Secret Service, DOD",
+              "url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/",
+              "published": "2026-12-30T20:30:06+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-4",
+          "headline": "Justice Department sues California over six immigration enforcement laws",
+          "summary": "The Trump administration sued California, Gov. Gavin Newsom and Attorney General Rob Bonta over six state laws restricting federal immigration agents. The suit alleges the laws violate the Constitution.",
+          "key_facts": [
+            "Six California laws are challenged.",
+            "Defendants include Newsom and Bonta.",
+            "The suit alleges constitutional violations."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The state laws unconstitutionally restrict federal immigration agents.",
+              "held_by": "Trump administration, Justice Department"
+            }
+          ],
+          "framing_note": "Only the New York Post covered it in the supplied articles, using terms such as dangerous laws; California's response is not included.",
+          "unknowns": [
+            "California officials' response.",
+            "Which court will hear the case and when."
+          ],
+          "why_it_matters": "The ruling could decide how far states can limit federal immigration enforcement within their borders.",
+          "narration": "The Trump administration has sued California, Governor Gavin Newsom and Attorney General Rob Bonta. The lawsuit targets six state laws that restrict federal immigration agents. The administration argues the laws violate the Constitution. The coverage we reviewed did not include a response from California officials. The case could help decide how far states can limit federal immigration enforcement.",
+          "key_figure": "6",
+          "key_figure_label": "California laws challenged",
+          "location": "California",
+          "photo_query": "courtroom gavel legal documents",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/2-ICE-SUIT.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Politics",
+              "article_url": "https://nypost.com/2026/12/30/us-news/doj-sues-california-over-six-laws-restricting-immigration-agents/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/2-ICE-SUIT.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Politics",
+            "article_url": "https://nypost.com/2026/12/30/us-news/doj-sues-california-over-six-laws-restricting-immigration-agents/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "New York Post Politics",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "California blasted over dangerous immigration laws in bombshell DOJ lawsuit",
+              "url": "https://nypost.com/2026/12/30/us-news/doj-sues-california-over-six-laws-restricting-immigration-agents/",
+              "published": "2026-12-30T19:38:21+00:00"
+            }
+          ]
+        },
+        {
+          "id": "politics-5",
+          "headline": "Ro Khanna and Andy Beshear plan to announce 2028 presidential runs in January",
+          "summary": "Politico reported that Rep. Ro Khanna and Kentucky Gov. Andy Beshear plan to announce presidential runs in January. The moves would be the first serious steps in a potentially crowded 2028 Democratic primary.",
+          "key_facts": [
+            "Both are Democrats.",
+            "Announcements are planned for January.",
+            "They would be the first serious steps in the 2028 Democratic field."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Politico reported this in the supplied articles; CBS separately covered how potential 2028 candidates responded to the Cuba strikes.",
+          "unknowns": [
+            "Exact dates of the announcements.",
+            "Who else will enter the race."
+          ],
+          "why_it_matters": "Early entries begin to shape the Democratic field and the party's policy debates.",
+          "narration": "Representative Ro Khanna and Governor Andy Beshear plan to announce presidential runs in January, Politico reports. They would be the first serious steps in what could be a crowded Democratic primary for 2028. Exact dates have not been given, and it is unclear who else will enter. Early announcements can start to shape the party's debates.",
+          "key_figure": "2028",
+          "key_figure_label": "election year",
+          "location": "United States",
+          "photo_query": "American flag veterans memorial",
+          "images": [
+            {
+              "url": "https://static.politico.com/6e/c0/267c95304aef8524c247cf9d8337/https-delivery-gettyimages.com/downloads/2278152618",
+              "credit": "Politico",
+              "article_url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+              "kind": "news"
+            },
+            {
+              "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg",
+              "credit": "CBS Politics",
+              "article_url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.politico.com/6e/c0/267c95304aef8524c247cf9d8337/https-delivery-gettyimages.com/downloads/2278152618",
+            "credit": "Politico",
+            "article_url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "Politico",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
+              "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+              "published": "2026-12-30T19:54:16+00:00"
+            },
+            {
+              "name": "CBS Politics",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
+              "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
+              "published": "2026-12-30T12:53:51+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/mastbrian_090226gn01_w.jpg?w=1280",
+        "credit": "The Hill Politics",
+        "article_url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "short_title": "Sport",
+      "overview": "Sport on Wednesday was led by a jockey's record-breaking year and the Lightning's suspension of Nikita Kucherov, alongside a full Premier League night and a doping suspension in the NFL. The darts World Championship moved into its quarter-finals.",
+      "intro_narration": "In sport: Billy Loughnane breaks a jump racing record, the Lightning suspend Nikita Kucherov, Chelsea win at Ipswich in a busy Premier League night, and the Rams suspend a quarterback.",
+      "stories": [
+        {
+          "id": "sport-1",
+          "headline": "Lightning suspend Nikita Kucherov without pay and seek a trade",
+          "summary": "The Tampa Bay Lightning have suspended forward Nikita Kucherov, the reigning NHL MVP, indefinitely without pay and say they are looking for a suitable trade. CBS Sports reports that Kucherov requested a trade earlier this season and that matters came to a head on Tuesday night. Yahoo Sports cites a heated exchange with coach Jon Cooper and tension over contract talks.",
+          "key_facts": [
+            "The suspension is indefinite and without pay.",
+            "Kucherov is the reigning NHL MVP.",
+            "The club says it is working toward a trade.",
+            "CBS Sports says Kucherov asked for a trade earlier this season."
+          ],
+          "perspectives": [],
+          "framing_note": "CBS Sports and The Athletic describe the suspension and the trade search in neutral terms. Yahoo Sports adds the dispute with the coach and the contract talks, and calls it a dramatic end to his tenure.",
+          "unknowns": [
+            "Which team will acquire Kucherov, and when.",
+            "What exactly was said in the exchange with the coach, which only one outlet reports."
+          ],
+          "why_it_matters": "The loss of a leading scorer could reshape the Lightning's season and the trade market for other clubs.",
+          "narration": "Tampa Bay has suspended Nikita Kucherov, the reigning NHL most valuable player. The suspension is indefinite and without pay. The Lightning say they are looking for a suitable trade. CBS Sports reports that Kucherov asked for a trade earlier this season, and that matters came to a head on Tuesday night. Yahoo Sports reports a heated exchange with coach Jon Cooper and tension over contract talks. The club has not named a trade partner. The move could change the Lightning's season and affect other teams looking for a star player.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Tampa, Florida",
+          "photo_query": "ice hockey arena empty",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/c023f95e-a4c1-4b76-afe0-27798ac29a33/thumbnail/1200x675/748420b1cecf6aa01f67ce8fbfe791bf/gettyimages-2311330451-2.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/2401846bf448a6285a12f7e508800cdef4949a0422eb0dd61d0e14819e32a0d8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportswire_miami_241%2F0bbf1182e74bd49244833dcb015817fa.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/nhl/articles/lightning-suspend-nikita-kucherov-indefinitely-221134939.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30155930/2026-12-28T234032Z_1830487328_MT1USATODAY30675552_RTRMADP_3_NHL-TAMPA-BAY-LIGHTNING-AT-CAROLINA-HURRICANES.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7899167/2026/12/30/nikita-kucherov-suspended-tampa-bay-lightning-jon-cooper/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/c023f95e-a4c1-4b76-afe0-27798ac29a33/thumbnail/1200x675/748420b1cecf6aa01f67ce8fbfe791bf/gettyimages-2311330451-2.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Nikita Kucherov, reigning NHL MVP, suspended without pay by Lightning as team looks for 'suitable trade'",
+              "url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
+              "published": "2026-12-30T21:57:47+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Lightning Suspend Nikita Kucherov Indefinitely Without Pay, Will Pursue Trade",
+              "url": "https://sports.yahoo.com/nhl/articles/lightning-suspend-nikita-kucherov-indefinitely-221134939.html",
+              "published": "2026-12-30T22:11:34+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Lightning suspend Nikita Kucherov indefinitely as team works toward trade",
+              "url": "https://www.nytimes.com/athletic/7899167/2026/12/30/nikita-kucherov-suspended-tampa-bay-lightning-jon-cooper/",
+              "published": "2026-12-30T21:05:44+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-2",
+          "headline": "Billy Loughnane passes AP McCoy's record for winners in a calendar year",
+          "summary": "Jockey Billy Loughnane rode his 307th winner of 2026 on Wednesday, passing the 306 set by Sir AP McCoy in 2002. The record is for a calendar year in Great Britain, according to BBC Sport. Sky Sports said he had been chasing personal milestones throughout the year.",
+          "key_facts": [
+            "Loughnane reached 307 winners in 2026.",
+            "McCoy's mark of 306 dates from 2002.",
+            "The record was broken on Wednesday."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports report the record in consistent, factual terms.",
+          "unknowns": [],
+          "why_it_matters": "It resets a benchmark in British jump racing that had stood for more than two decades.",
+          "narration": "Jockey Billy Loughnane has set a new record for winners in a calendar year in Great Britain. On Wednesday he rode his three hundred and seventh winner of 2026. That passed the three hundred and six set by Sir AP McCoy in 2002. Sky Sports said Loughnane had been pursuing personal milestones all year. The record had stood for more than two decades. Both BBC Sport and Sky Sports reported the achievement in similar terms.",
+          "key_figure": "307",
+          "key_figure_label": "winners in 2026",
+          "location": "Great Britain",
+          "photo_query": "racehorses galloping on turf",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4d45/live/97656260-0452-11f2-b858-7d969661e661.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-loughnane-racing_7444267.jpg?20261230094900&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4d45/live/97656260-0452-11f2-b858-7d969661e661.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Loughnane breaks McCoy's record for most winners in a year",
+              "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T19:30:19+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Loughnane breaks record for most winners in a calendar year",
+              "url": "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year",
+              "published": "2026-12-30T09:44:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-3",
+          "headline": "Chelsea beat Ipswich 4-0 as Premier League year ends",
+          "summary": "Chelsea won 4-0 at bottom side Ipswich on Wednesday, with 18-year-old striker Chizaram Ezenwata picked ahead of Welbeck and Estevao by manager Xabi Alonso, as Joao Pedro was only fit for the bench. Elsewhere, Arsenal won at Fulham to go six points clear, Manchester United beat Sunderland 2-0, and Newcastle drew 2-2 with Nottingham Forest after leading by two goals. Brentford beat 10-man Coventry 3-1.",
+          "key_facts": [
+            "Chelsea won 4-0 at Ipswich, who are bottom of the table.",
+            "Manchester United beat Sunderland 2-0.",
+            "Newcastle drew 2-2 with Nottingham Forest after leading 2-0.",
+            "Arsenal are six points clear after winning at Fulham."
+          ],
+          "perspectives": [],
+          "framing_note": "Sky Sports and Yahoo Sports focus on Chelsea's margin, while The Athletic looks at individual talking points such as Ezenwata and Raya's pass. BBC Sport profiles Ezenwata.",
+          "unknowns": [],
+          "why_it_matters": "Results shape the title race and the relegation fight at the midpoint of the season.",
+          "narration": "Chelsea finished the Premier League year with a four-nil win at bottom side Ipswich. Eighteen-year-old striker Chizaram Ezenwata was picked by manager Xabi Alonso. Arsenal won at Fulham to go six points clear. Manchester United beat Sunderland two-nil. Newcastle let slip a two-goal lead and drew two-all with Nottingham Forest, and were booed off. Brentford beat ten-man Coventry three-one. The results shape both the title race and the fight to avoid relegation.",
+          "key_figure": "4-0",
+          "key_figure_label": "Chelsea win at Ipswich",
+          "location": "Ipswich",
+          "photo_query": "football stadium floodlights crowd",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e1.365dm.com/26/12/1920x1080/skysports-morgan-rogers-chelsea_7444768.jpg?20261230220435",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
+              "kind": "news"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/35168e6803963c71ffec5888ed6ca584753094a481a8bcc8197a9badec5bc5e1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fc3bdc8f35bffe256dd3a13e0ce9f7294.jpg",
+              "credit": "Yahoo Sports",
+              "article_url": "https://sports.yahoo.com/soccer/articles/ipswich-town-0-4-chelsea-220713136.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 5,
+            "center": 7,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T20:08:01+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Chelsea cruise to win at bottom side Ipswich LIVE!",
+              "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
+              "published": "2026-12-30T18:00:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Chelsea rampage past managerless Ipswich",
+              "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+              "published": "2026-12-30T22:15:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+              "url": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+              "published": "2026-12-30T21:30:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Newcastle booed off after surrendering two-goal lead in Forest draw",
+              "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
+              "published": "2026-12-30T21:30:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Man Utd beat Sunderland to ease relegation fears",
+              "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
+              "published": "2026-12-30T21:30:00+00:00"
+            },
+            {
+              "name": "Yahoo Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Ipswich Town 0-4 Chelsea, Premier League: Post-match reaction, ratings",
+              "url": "https://sports.yahoo.com/soccer/articles/ipswich-town-0-4-chelsea-220713136.html",
+              "published": "2026-12-30T22:07:13+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Premier League live scores: Latest reaction as Liverpool, Chelsea run riot after Man Utd, Arsenal wins",
+              "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/",
+              "published": "2026-12-30T22:17:21+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Ipswich 0 Chelsea 4 - How good were Rogers and Caicedo goals? Who is teenage striker Ezenwata?",
+              "url": "https://www.nytimes.com/athletic/7896088/2026/12/30/chelsea-ipswich-premier-league-result-analysis/",
+              "published": "2026-12-30T22:07:09+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Newcastle 2 Nottingham Forest 2 - Barnes for England? When will St James' clean sheet come?",
+              "url": "https://www.nytimes.com/athletic/7895990/2026/12/30/newcastle-2-nottingham-forest-2-briefing/",
+              "published": "2026-12-30T21:34:50+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Man Utd 2 Sunderland 0 - Rashford and back four shine as Pochettino starts to build momentum",
+              "url": "https://www.nytimes.com/athletic/7895988/2026/12/30/man-utd-sunderland-premier-league-recap-analysis/",
+              "published": "2026-12-30T21:25:28+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Arsenal go six clear: How good was Raya's 50-yard 'pre-assist'? Clean-sheet issues? Why no Lewis-Skelly?",
+              "url": "https://www.nytimes.com/athletic/7895828/2026/12/30/arsenal-hincapie-raya-lewis-skelly/",
+              "published": "2026-12-30T21:21:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-4",
+          "headline": "Rams quarterback Stetson Bennett suspended two games for performance-enhancing substances violation",
+          "summary": "The NFL has suspended Los Angeles Rams backup quarterback Stetson Bennett without pay for two games for violating its performance-enhancing substances policy, the league announced Wednesday. The suspension covers the last two regular-season games. Rookie Ty Simpson, a first-round pick, becomes Matthew Stafford's primary backup. Coach Sean McVay described an honest mistake, according to the New York Post.",
+          "key_facts": [
+            "The suspension is two games without pay.",
+            "It covers the final two weeks of the regular season.",
+            "Ty Simpson moves up to primary backup to Matthew Stafford."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The violation was an honest mistake.",
+              "held_by": "Rams coach Sean McVay, as reported by the New York Post"
+            }
+          ],
+          "framing_note": "The Athletic and CBS Sports focus on the roster effect, while the New York Post includes the coach's explanation.",
+          "unknowns": [
+            "Which substance was involved and the details of the mistake."
+          ],
+          "why_it_matters": "It changes the Rams' quarterback depth heading into the playoffs.",
+          "narration": "The NFL has suspended Los Angeles Rams backup quarterback Stetson Bennett for two games without pay. The league says he violated its performance-enhancing substances policy. The ban covers the final two weeks of the regular season. Rookie Ty Simpson now becomes Matthew Stafford's main backup. Coach Sean McVay described the violation as an honest mistake, according to the New York Post. Details of the substance have not been given. The change affects the Rams' depth at quarterback ahead of the playoffs.",
+          "key_figure": "2",
+          "key_figure_label": "games suspended",
+          "location": "Los Angeles",
+          "photo_query": "American football stadium night",
+          "images": [
+            {
+              "url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/3b492c72-41aa-4683-9139-2074f906ba87/thumbnail/1200x675/26027a048ef09655d53e2452b5bb8f01/stetson.jpg",
+              "credit": "CBS Sports",
+              "article_url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30163925/GettyImages-2311555280-scaled.jpg",
+              "credit": "The Athletic",
+              "article_url": "https://www.nytimes.com/athletic/7899236/2026/12/30/stetson-bennett-suspended-rams-nfl/",
+              "kind": "news"
+            },
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-kk7qoeywy-1798665204530.jpg?quality=75&strip=all&1798647242&w=1200",
+              "credit": "New York Post Sports",
+              "article_url": "https://nypost.com/2026/12/30/sports/rams-qb-stetson-bennett-suspended-two-games-for-ped-violation/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/3b492c72-41aa-4683-9139-2074f906ba87/thumbnail/1200x675/26027a048ef09655d53e2452b5bb8f01/stetson.jpg",
+            "credit": "CBS Sports",
+            "article_url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "CBS Sports",
+              "lean": "center",
+              "region": "US",
+              "title": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
+              "url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+              "published": "2026-12-30T21:27:17+00:00"
+            },
+            {
+              "name": "The Athletic",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Rams QB Stetson Bennett suspended 2 games for PED violation; Ty Simpson now backup",
+              "url": "https://www.nytimes.com/athletic/7899236/2026/12/30/stetson-bennett-suspended-rams-nfl/",
+              "published": "2026-12-30T21:53:56+00:00"
+            },
+            {
+              "name": "New York Post Sports",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Sean McVay explains ‘honest mistake’ behind Rams quarterback’s suspension",
+              "url": "https://nypost.com/2026/12/30/sports/rams-qb-stetson-bennett-suspended-two-games-for-ped-violation/",
+              "published": "2026-12-30T21:19:36+00:00"
+            }
+          ]
+        },
+        {
+          "id": "sport-5",
+          "headline": "Humphries and Anderson reach World Darts Championship quarter-finals",
+          "summary": "Luke Humphries beat Jermaine Wattimena to reach the quarter-finals of the PDC World Darts Championship on Wednesday. Gary Anderson beat Daryl Gurney 4-0 to reach his 11th world championship quarter-final. Sky Sports also reported Joyce leading Chisnall in another last-16 match.",
+          "key_facts": [
+            "Humphries beat Wattimena to reach the last eight.",
+            "Anderson beat Gurney 4-0.",
+            "It is Anderson's 11th world championship quarter-final."
+          ],
+          "perspectives": [],
+          "framing_note": "BBC Sport and Sky Sports cover the results in a consistent, factual way.",
+          "unknowns": [
+            "The result of Joyce against Chisnall was not confirmed in the supplied articles."
+          ],
+          "why_it_matters": "The results set up the final stages of the sport's biggest tournament.",
+          "narration": "At the PDC World Darts Championship, Luke Humphries has reached the quarter-finals with a victory over Jermaine Wattimena. He is bidding for a second world title. Gary Anderson beat Daryl Gurney four-nil to reach his eleventh world championship quarter-final. Sky Sports also reported Joyce leading Chisnall in another last-sixteen match. That result was not confirmed in the reports available. The last eight now takes shape at the sport's biggest tournament.",
+          "key_figure": "4-0",
+          "key_figure_label": "Anderson beat Gurney",
+          "location": "London",
+          "photo_query": "dartboard close up",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c2dd/live/71907440-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+              "credit": "BBC Sport",
+              "article_url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://e0.365dm.com/26/12/1600x900/skysports-darts-pdc-world-championship_7443898.jpg?20261229202906&outputformat=webp",
+              "credit": "Sky Sports",
+              "article_url": "https://www.skysports.com/darts/live-blog/12040/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c2dd/live/71907440-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+            "credit": "BBC Sport",
+            "article_url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "lean": "center",
+              "region": "UK",
+              "title": "Superb Humphries powers into quarter-finals",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T22:00:20+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "World Darts Championship: Joyce leads Chisnall after Humphries wins LIVE!",
+              "url": "https://www.skysports.com/darts/live-blog/12040/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
+              "published": "2026-12-30T18:40:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Anderson produces another vintage performance to reach last eight at Worlds",
+              "url": "https://www.skysports.com/darts/news/12040/13628595/world-darts-championship-gary-anderson-sweeps-to-victory-against-daryl-gurney-as-andrew-gilding-and-alan-soutar-win-thrillers",
+              "published": "2026-12-30T16:45:00+00:00"
+            },
+            {
+              "name": "Sky Sports",
+              "lean": "center",
+              "region": "UK",
+              "title": "Anderson thrashes Gurney to reach quarter-finals",
+              "url": "https://www.skysports.com/watch/video/13628664/world-darts-championship-gary-anderson-vs-daryl-gurney-highlights",
+              "published": "2026-12-30T16:42:00+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/c023f95e-a4c1-4b76-afe0-27798ac29a33/thumbnail/1200x675/748420b1cecf6aa01f67ce8fbfe791bf/gettyimages-2311330451-2.jpg",
+        "credit": "CBS Sports",
+        "article_url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "short_title": "Markets",
+      "overview": "Federal Reserve minutes showing policymakers weighed larger rate increases for 2027 pushed U.S. stocks lower and Treasury yields toward 5%. Other business news included Bitcoin's steep annual loss, a large chip-equipment order and a Snap settlement with states.",
+      "intro_narration": "Today in markets: Fed minutes point to more rate hikes and stocks slide, Bitcoin ends a rough year, SK Hynix orders chip equipment, Snap settles with states, and Oracle's chip financing.",
+      "stories": [
+        {
+          "id": "markets-1",
+          "headline": "Fed minutes show officials open to half-point rate rise as inflation progress 'stalled'",
+          "summary": "Minutes of the Federal Reserve's December meeting, released Dec. 30, showed officials judged progress on inflation had stalled. Some policymakers supported a half-point rate increase to move inflation toward the 2 percent target. U.S. stocks fell after the release, with markets already expecting more increases in 2027.",
+          "key_facts": [
+            "Minutes from the Fed's December meeting were released on Dec. 30.",
+            "Some officials backed a half-point rate increase.",
+            "The Fed's inflation target is 2 percent.",
+            "U.S. stocks fell after the release."
+          ],
+          "perspectives": [],
+          "framing_note": "NYT and MarketWatch focus on the policy debate and the word 'stalled'; WSJ frames it through the market reaction and fading hopes of a year-end rally.",
+          "unknowns": [
+            "How large and how frequent the 2027 rate increases will be.",
+            "Whether the minutes reflect the views of a majority of officials."
+          ],
+          "why_it_matters": "Higher interest rates raise borrowing costs for households and businesses and affect stock and bond prices.",
+          "narration": "The Federal Reserve's minutes from its December meeting were released on Wednesday. They show officials believed progress on inflation had stalled. Some policymakers supported a half-point rate increase, as they try to bring inflation back toward two percent. Markets had already expected more rate rises in 2027. U.S. stocks fell after the release, and the Wall Street Journal said hopes of a year-end rally faded. The outcome matters for anyone with a mortgage, a loan or investments, because higher rates make borrowing more expensive.",
+          "key_figure": "0.5 point",
+          "key_figure_label": "rate rise some backed",
+          "location": "Washington",
+          "photo_query": "stock market trading floor",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-925351?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.mktw.net/im-92840448?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-925351?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Stock Market Today: Stocks Continue Slide as Investors Digest Fed Minutes",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+              "published": "2026-12-30T10:08:56+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+              "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+              "published": "2026-12-30T22:01:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+              "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+              "published": "2026-12-30T19:42:00+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+              "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+              "published": "2026-12-30T19:49:34+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "The Fed, A.I. and Other Big Questions for 2027",
+              "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+              "published": "2026-12-30T12:16:46+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-2",
+          "headline": "10-year Treasury yield on track to end year above 5% for first time since 2001",
+          "summary": "MarketWatch reported that the 10-year Treasury yield is on track to finish 2026 above 5 percent, the first time since 2001. Ten-year and 30-year yields have risen for an unusually long stretch this month. MarketWatch also reported the VIX volatility index is at its lowest since October, which it said signals complacency ahead of a flood of economic data.",
+          "key_facts": [
+            "The 10-year yield is on track to finish above 5% for the first time since 2001.",
+            "Yields on 10- and 30-year Treasurys have risen for an unusually long stretch in December.",
+            "The VIX is at its lowest level since October."
+          ],
+          "perspectives": [],
+          "framing_note": "Coverage comes mainly from MarketWatch, which draws historical comparisons; WSJ links higher yields to stock declines in light trading.",
+          "unknowns": [
+            "Whether yields will hold above 5% in the new year."
+          ],
+          "why_it_matters": "Treasury yields influence mortgage rates, corporate borrowing costs and stock valuations.",
+          "narration": "The ten-year Treasury yield is on track to end the year above five percent. That would be the first time since two thousand one, according to MarketWatch. Yields on ten-year and thirty-year bonds have risen for an unusually long stretch this month. The Wall Street Journal reported that higher yields weighed on stocks in thin holiday trading. MarketWatch also noted that the VIX, known as the fear index, is at its lowest since October, which it said suggests complacency. Treasury yields shape mortgage rates and company borrowing costs.",
+          "key_figure": "5%",
+          "key_figure_label": "10-year Treasury yield",
+          "location": "United States",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.mktw.net/im-12363987?width=1280",
+              "credit": "MarketWatch",
+              "article_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-61436485?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.mktw.net/im-12363987?width=1280",
+            "credit": "MarketWatch",
+            "article_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 4,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+              "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+              "published": "2026-12-30T19:41:00+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "lean": "center",
+              "region": "US",
+              "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+              "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+              "published": "2026-12-30T19:01:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+              "published": "2026-12-29T21:35:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "U.S. Stocks Slip as Treasury Yields Climb",
+              "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+              "published": "2026-12-29T19:21:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-3",
+          "headline": "Bitcoin down about half in 2026 as it nears its 18th anniversary",
+          "summary": "The Wall Street Journal reported that Bitcoin has lost about half its value this year. The newspaper described the largest and oldest cryptocurrency as being in crisis mode as it approaches its 18th birthday.",
+          "key_facts": [
+            "Bitcoin has lost about half its value in 2026.",
+            "Bitcoin is about to turn 18."
+          ],
+          "perspectives": [],
+          "framing_note": "The story comes from a single outlet, the Wall Street Journal, whose wording is strongly negative ('crisis mode', 'lost its mojo').",
+          "unknowns": [
+            "The causes of the decline are not detailed in the excerpt.",
+            "Whether the decline will continue."
+          ],
+          "why_it_matters": "The fall affects holders of the cryptocurrency and firms exposed to digital-asset prices.",
+          "narration": "Bitcoin is ending the year sharply lower. The Wall Street Journal reports the cryptocurrency has lost about half its value in 2026. The paper describes it as in crisis mode as the world's biggest and oldest digital coin approaches its eighteenth birthday. The excerpt does not set out the reasons for the fall. Only one outlet in this batch covered the story. The decline matters to investors who hold Bitcoin and to companies whose business depends on crypto prices.",
+          "key_figure": "-50%",
+          "key_figure_label": "Bitcoin's 2026 change",
+          "location": "Global",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-04523343?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-04523343?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Bitcoin Is in Crisis Mode After Losing Half Its Value This Year",
+              "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+              "published": "2026-12-30T10:30:00+00:00"
+            },
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "Financial Services Roundup: Market Talk",
+              "url": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
+              "published": "2026-12-30T21:59:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-4",
+          "headline": "SK Hynix to buy about $7 billion of equipment from ASML",
+          "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding. The equipment is to support the South Korean company's memory-chip production.",
+          "key_facts": [
+            "The purchase is worth nearly $7 billion.",
+            "The equipment is for memory-chip production.",
+            "The supplier is ASML Holding."
+          ],
+          "perspectives": [],
+          "framing_note": "Reported by the Wall Street Journal only in this batch; the excerpt gives no analysis.",
+          "unknowns": [
+            "Delivery timing and the specific equipment.",
+            "Details of production plans."
+          ],
+          "why_it_matters": "Large equipment orders signal investment in chip capacity amid heavy demand tied to artificial intelligence.",
+          "narration": "SK Hynix plans to buy nearly seven billion dollars of equipment from ASML Holding. The Wall Street Journal reports the purchase will support the company's memory-chip production. SK Hynix is a South Korean chipmaker, and ASML supplies machines used to make semiconductors. The excerpt does not give delivery dates or the specific tools involved. Such a large order shows how much money is going into chip capacity, which matters to technology companies and to investors following the artificial intelligence boom.",
+          "key_figure": "$7bn",
+          "key_figure_label": "ASML equipment purchase",
+          "location": "South Korea",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-19047979?width=1280",
+              "credit": "WSJ Markets",
+              "article_url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-19047979?width=1280",
+            "credit": "WSJ Markets",
+            "article_url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "WSJ Markets",
+              "lean": "center",
+              "region": "US",
+              "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+              "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+              "published": "2026-12-30T09:31:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "markets-5",
+          "headline": "Snap to pay states up to $500 million and add teen safety features",
+          "summary": "Snap, owner of Snapchat, agreed to pay states over claims that its app harms teens, and to add safety tools such as time limits and parental controls. The New York Times put the payment at $350 million, while the New York Post said up to $500 million. The company said it hopes to fend off further lawsuits.",
+          "key_facts": [
+            "Snap will add teen time limits and parental controls.",
+            "The settlement is with states over social media addiction and mental-health claims.",
+            "Reported amounts differ: $350 million and up to $500 million."
+          ],
+          "perspectives": [],
+          "framing_note": "NYT stresses the $350 million figure and Snap's aim of avoiding more lawsuits; the New York Post reports up to $500 million.",
+          "unknowns": [
+            "The exact payment total, as reports differ.",
+            "Whether other lawsuits will continue."
+          ],
+          "why_it_matters": "The deal may shape how social media companies handle teen users and legal exposure.",
+          "narration": "Snap, the owner of Snapchat, has agreed to a settlement with states over claims that its app harms teenagers. The company will add safety tools, including time limits and parental controls. Reports differ on the size of the payment. The New York Times says three hundred fifty million dollars. The New York Post says up to five hundred million. Snap said it wants to fend off more lawsuits. The outcome could influence how social media firms treat young users.",
+          "key_figure": "$350m",
+          "key_figure_label": "payment per NYT",
+          "location": "United States",
+          "photo_query": "smartphone on desk",
+          "images": [
+            {
+              "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42955385.jpg?quality=75&strip=all&w=1200",
+              "credit": "New York Post Business",
+              "article_url": "https://nypost.com/2026/12/30/business/snapchat-owner-to-pay-states-up-to-500-million-add-safety-features/",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+              "credit": "NYT Business",
+              "article_url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42955385.jpg?quality=75&strip=all&w=1200",
+            "credit": "New York Post Business",
+            "article_url": "https://nypost.com/2026/12/30/business/snapchat-owner-to-pay-states-up-to-500-million-add-safety-features/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "New York Post Business",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Snapchat owner to pay states up to $500 million, add safety features to stem teen addiction, mental harm",
+              "url": "https://nypost.com/2026/12/30/business/snapchat-owner-to-pay-states-up-to-500-million-add-safety-features/",
+              "published": "2026-12-30T18:23:25+00:00"
+            },
+            {
+              "name": "NYT Business",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+              "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+              "published": "2026-12-30T19:02:34+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://images.wsj.net/im-925351?width=1280",
+        "credit": "WSJ Markets",
+        "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "short_title": "World",
+      "overview": "The aftermath of the US strike on a Havana facility continued to dominate world news, with new reporting on the intelligence behind it and pressure on Washington from several governments. Elsewhere, Russia and Ukraine swapped prisoners while exchanging fire before a planned New Year truce, and Mozambique and Somalia drew attention.",
+      "intro_narration": "Today's World briefing covers the new details and diplomacy after the US strike on Cuba, the Russia-Ukraine prisoner swap, killings in Mozambique, and a threatened US remittance ban on Somalia.",
+      "stories": [
+        {
+          "id": "world-1",
+          "headline": "Reports cite Israeli intelligence behind US Cuba strike as Trump defends action and Pope urges talks",
+          "summary": "Two days after the US struck a Havana facility, Reuters-sourced reporting said Trump had received Israeli intelligence in 2025 suggesting Iran had supplied drones to Cuba. Trump defended the strike at a dinner with Latin American leaders and said talks with Cuba were going well. Experts have questioned his claims about Cuba's drone program, and Pope Leo XIV called for urgent talks and respect for Cuban sovereignty.",
+          "key_facts": [
+            "The US struck a Havana facility on Monday, December 28; Washington described it as an attack drone site, while other outlets describe it as a naval shipyard.",
+            "Commercial flights over and to Cuba resumed after the FAA lifted airspace restrictions.",
+            "Trump hosted leaders from 14 Latin American and Caribbean nations at Mar-a-Lago on Tuesday.",
+            "Pope Leo XIV called for talks between the two countries."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The strike was justified to remove a drone threat and to press for an end to communist rule in the region; some say Cubans would welcome change.",
+              "held_by": "Trump administration and supporters such as Rep. Mario Díaz-Balart"
+            },
+            {
+              "viewpoint": "The strike raises questions under international law and US war powers, and claims about Cuba's weapons are unproven.",
+              "held_by": "Democratic lawmakers, UN critics, and outside experts cited by NPR and France 24"
+            },
+            {
+              "viewpoint": "Talks should begin urgently, with Cuban sovereignty respected and the good of Cubans central.",
+              "held_by": "Pope Leo XIV"
+            }
+          ],
+          "framing_note": "Fox News and the New York Post stress the drone and spy-base threat and the prospect of regime change, while NPR and France 24 stress expert doubts and international condemnation. The BBC and WSJ focus on conditions on the ground and the effect on negotiations.",
+          "unknowns": [
+            "Whether the facility produced the weapons Trump described.",
+            "Who supplied any drone components, which UN ambassador Mike Waltz declined to specify.",
+            "Whether the reported Cuba-US talks are substantive."
+          ],
+          "why_it_matters": "The dispute affects US relations across the Americas, air travel in the Caribbean and Cuba's already strained economy.",
+          "narration": "Two days after a US strike on a facility in Havana, new details are emerging. Sources told Reuters that Israeli intelligence last year suggested Iran had given drones to Cuba. President Trump defended the strike and said talks with Cuba were going well. Experts have questioned his claims about the site's weapons, and critics in Congress question his authority. Pope Leo called for urgent talks and respect for Cuban sovereignty. Flights over Cuba have resumed. The dispute could shape US ties across the region.",
+          "key_figure": "14",
+          "key_figure_label": "leaders at Mar-a-Lago dinner",
+          "location": "Cuba",
+          "photo_query": "US-Cuba tensions rise as Trump weighs military action",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://images.wsj.net/im-06769762?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b357a5dd1f815.04861533.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/pope-leo-xiv-cuba-us-negotiations/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 4,
+            "center": 12,
+            "right": 2
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Watch: On the ground in Cuba after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T19:59:03+00:00"
+            },
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T06:10:02+00:00"
+            },
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+              "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+              "published": "2026-12-30T02:00:00+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+              "url": "https://thehill.com/policy/international/pope-leo-xiv-cuba-us-negotiations/",
+              "published": "2026-12-30T21:37:48+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Commercial flights to and from Cuba resume",
+              "url": "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/",
+              "published": "2026-12-30T18:00:26+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Cuba strikes spark debate over Trump’s war power authority",
+              "url": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/",
+              "published": "2026-12-30T16:25:28+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Florida Republican: 'I don't think we should be so shy about advocating for regime change'",
+              "url": "https://thehill.com/homenews/house/6307891-mario-diaz-balart-florida-cuba-regime-change-us-strikes-trump-administration/",
+              "published": "2026-12-30T15:47:03+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Waltz says US knows who supplied Cuba with attack drones, declines to elaborate",
+              "url": "https://thehill.com/homenews/administration/6307498-mike-waltz-cuba-drones-military-strikes-justification/",
+              "published": "2026-12-30T14:11:00+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+              "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+              "published": "2026-12-30T11:46:40+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+              "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+              "published": "2026-12-30T11:38:11+00:00"
+            },
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+              "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+              "published": "2026-12-30T11:35:36+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+              "published": "2026-12-30T12:02:58+00:00"
+            },
+            {
+              "name": "NPR World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "UN Condemns U.S. Strikes while Miami cheers",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+              "published": "2026-12-29T22:11:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+              "published": "2026-12-30T03:55:37+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+              "published": "2026-12-30T19:08:05+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+              "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+              "published": "2026-12-30T01:32:20+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
+              "published": "2026-12-30T20:31:34+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Cuba weighs ‘military strike’ against US as Iran urges Havana to retaliate for Trump bombing drone facility",
+              "url": "https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/",
+              "published": "2026-12-30T00:35:50+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "headline": "Russia and Ukraine swap 350 prisoners each as Kremlin says new peace talks possible",
+          "summary": "Russia and Ukraine exchanged 350 prisoners of war each in Belarus on Wednesday, with US and UAE help, hours after a large Russian barrage. Zelensky said Russia fired more than 50 missiles and around 350 drones, cutting power in at least nine regions. The Kremlin said new peace talks were possible in January after Putin called Trump.",
+          "key_facts": [
+            "350 prisoners of war were exchanged on each side.",
+            "Power was cut in at least nine Ukrainian regions and at least one person was killed in Kyiv.",
+            "A New Year truce was due to begin after the attacks.",
+            "Trump said he believes Putin wants to end the war."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Putin wants a comprehensive settlement, not just a pause.",
+              "held_by": "The Kremlin"
+            },
+            {
+              "viewpoint": "Russia is attacking cities and energy supply just before a truce.",
+              "held_by": "Ukrainian President Zelensky"
+            }
+          ],
+          "framing_note": "The New York Times and France 24 emphasize damage to Ukrainian energy and cities, while Al Jazeera and The Hill focus on the diplomatic signals from Trump and the Kremlin.",
+          "unknowns": [
+            "Whether the New Year truce will hold.",
+            "Whether January talks will take place."
+          ],
+          "why_it_matters": "Power cuts in winter affect heating for millions, while talks could shape the war's course.",
+          "narration": "Russia and Ukraine swapped 350 prisoners each on Wednesday in an exchange mediated with help from the United States and the United Arab Emirates. It came hours after a Russian attack that Ukraine says involved more than fifty missiles and about three hundred fifty drones, cutting power in at least nine regions. President Trump said he believes Putin wants to end the war, and the Kremlin said new talks are possible in January. A New Year truce was due to begin.",
+          "key_figure": "350",
+          "key_figure_label": "prisoners freed per side",
+          "location": "Ukraine",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://s.france24.com/media/display/fa720d2c-0443-11f2-83ed-595a5dbdf734/w:1280/p:16x9/EN-20261230-110757-110945-CS.jpg",
+              "credit": "France 24",
+              "article_url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/30/d5430ae0-1fa6-44c6-a06f-25fd02b43569_797cac12.jpg?itok=w5XcDn9r&v=1798646007",
+              "credit": "South China Morning Post",
+              "article_url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+              "kind": "news"
+            },
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/12/6940fe06c3cec4.73838240-e1798647167702.jpeg?w=1280",
+              "credit": "The Hill International",
+              "article_url": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://s.france24.com/media/display/fa720d2c-0443-11f2-83ed-595a5dbdf734/w:1280/p:16x9/EN-20261230-110757-110945-CS.jpg",
+            "credit": "France 24",
+            "article_url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 3,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "France 24",
+              "lean": "center",
+              "region": "EU",
+              "title": "Russian barrage hits Ukraine hours before New Year truce",
+              "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+              "published": "2026-12-30T11:37:23+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+              "published": "2026-12-30T21:07:09+00:00"
+            },
+            {
+              "name": "New York Post World",
+              "lean": "lean_right",
+              "region": "US",
+              "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
+              "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
+              "published": "2026-12-30T10:52:02+00:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "lean": "center",
+              "region": "Asia",
+              "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+              "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+              "published": "2026-12-30T15:53:31+00:00"
+            },
+            {
+              "name": "The Hill International",
+              "lean": "center",
+              "region": "US",
+              "title": "Trump says he has 'strong feeling' Putin wants to end Ukraine war",
+              "url": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/",
+              "published": "2026-12-30T16:12:59+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "New Ukraine peace talks possible in January, Kremlin says",
+              "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+              "published": "2026-12-30T20:26:15+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "headline": "Bishop says more than 30 Christians beheaded in northern Mozambique",
+          "summary": "A bishop said more than 30 Christians were beheaded in Mozambique, with church leaders putting the number at least 34. Fox News reports they were abducted from a pre-Christmas service in Manlia. The attacks drew condemnation from countries around the world.",
+          "key_facts": [
+            "The bishop said more than 30 Christians were killed.",
+            "Church leaders cite at least 34 men.",
+            "The attacks followed a raid on a pre-Christmas church service, per Fox News.",
+            "Governments have condemned the attacks."
+          ],
+          "perspectives": [],
+          "framing_note": "Only the BBC and Fox News carried the story among these sources; Fox attributes it to jihadists, while the BBC gives the bishop's account.",
+          "unknowns": [
+            "Who carried out the attacks is not confirmed in the BBC excerpt.",
+            "The exact death toll."
+          ],
+          "why_it_matters": "The violence heightens security concerns for civilians and local communities in the region.",
+          "narration": "A bishop in Mozambique says more than thirty Christians have been beheaded. Church leaders cited by Fox News put the number at least thirty-four, saying the men were abducted during a pre-Christmas church service in Manlia. Fox attributes the attack to jihadists. The BBC reports that the attacks have been condemned by countries around the world. Security operations are continuing. The exact toll and the full circumstances remain to be confirmed.",
+          "key_figure": "34",
+          "key_figure_label": "men reported beheaded",
+          "location": "Mozambique",
+          "photo_query": "candle light church interior",
+          "images": [
+            {
+              "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+              "credit": "BBC World",
+              "article_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mozambique-church.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+            "credit": "BBC World",
+            "article_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": "None of the left-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "lean": "center",
+              "region": "UK",
+              "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+              "published": "2026-12-30T15:35:16+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+              "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+              "published": "2026-12-30T01:15:20+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "headline": "Trump announces plan to ban US remittances to Somalia",
+          "summary": "President Trump announced plans to ban US remittances to Somalia, arguing that the money benefits terrorists. The New York Times says he gave no evidence. Somalia received $3.13 billion in remittances in 2025, according to Al Jazeera.",
+          "key_facts": [
+            "Trump announced the planned ban on Wednesday.",
+            "Somalia received $3.13 billion in remittances in 2025.",
+            "Remittances support millions of families."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Remittance money reaches terrorists and must be cut off.",
+              "held_by": "President Trump"
+            },
+            {
+              "viewpoint": "The ban would remove a vital lifeline for families.",
+              "held_by": "Critics cited by Al Jazeera and the New York Times"
+            }
+          ],
+          "framing_note": "The New York Times says the claim was made without evidence, and Al Jazeera stresses the economic dependence of Somali families.",
+          "unknowns": [
+            "How and when any ban would be implemented.",
+            "What evidence supports the claim."
+          ],
+          "why_it_matters": "Millions of Somali households rely on money from relatives abroad for basic needs.",
+          "narration": "President Trump says he plans to ban American remittances to Somalia. He argues the money benefits terrorists. The New York Times reports he offered no evidence. Critics say the money is a lifeline for families. Somalia received three point one three billion dollars in remittances in 2025, according to Al Jazeera. It is not yet clear how or when a ban would take effect. For millions of Somali households, the stakes are basic living costs.",
+          "key_figure": "$3.13bn",
+          "key_figure_label": "Somalia remittances in 2025",
+          "location": "Somalia",
+          "photo_query": "money transfer office storefront",
+          "images": [
+            {
+              "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798658456.jpg?resize=1440%2C1080&quality=80",
+              "credit": "Al Jazeera",
+              "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
+            "credit": "NYT World",
+            "article_url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
+              "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+              "published": "2026-12-30T21:42:08+00:00"
+            },
+            {
+              "name": "Al Jazeera",
+              "lean": "lean_left",
+              "region": "Middle East",
+              "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+              "published": "2026-12-30T19:21:54+00:00"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "headline": "North Korea's Kim vows more long-range missiles, citing US strike on Cuba",
+          "summary": "Kim Jong-un criticized the US strike on Cuba and said it gave North Korea added reason to keep a nuclear arsenal. He vowed to deploy more long-range missiles. The Wall Street Journal reports he praised Trump and left open a meeting, though with a high bar.",
+          "key_facts": [
+            "Kim condemned the US strike on Cuba.",
+            "He pledged to deploy more long-range missiles.",
+            "He left the door open to meeting Trump."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Only nuclear-armed states can deter Washington.",
+              "held_by": "Kim Jong-un"
+            }
+          ],
+          "framing_note": "The New York Times and Fox News emphasize the missile and nuclear pledge, while the WSJ also highlights Kim's praise of Trump.",
+          "unknowns": [
+            "Conditions for any Kim-Trump meeting.",
+            "Timing of new missile deployments."
+          ],
+          "why_it_matters": "It signals that the Cuba strike may harden North Korea's stance on arms and diplomacy.",
+          "narration": "North Korean leader Kim Jong-un has criticized the US strike on Cuba and vowed to deploy more long-range missiles. He said the attack gave his country fresh reason to defend itself with nuclear weapons. The Wall Street Journal reports he also praised President Trump and left the door open to a meeting, though he set the bar high. It is not clear when any new missiles would be deployed.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "North Korea",
+          "photo_query": "military airbase runway",
+          "images": [
+            {
+              "url": "https://images.wsj.net/im-38869103?width=1280",
+              "credit": "WSJ World",
+              "article_url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
+              "credit": "NYT World",
+              "article_url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+              "kind": "news"
+            },
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/kim-jong-un-sinuiju-greenhouse-farm.jpg",
+              "credit": "Fox News World",
+              "article_url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://images.wsj.net/im-38869103?width=1280",
+            "credit": "WSJ World",
+            "article_url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 1
+          },
+          "blindspot": null,
+          "sources": [
+            {
+              "name": "WSJ World",
+              "lean": "center",
+              "region": "US",
+              "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+              "url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+              "published": "2026-12-30T08:46:00+00:00"
+            },
+            {
+              "name": "NYT World",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+              "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+              "published": "2026-12-30T21:25:28+00:00"
+            },
+            {
+              "name": "Fox News World",
+              "lean": "right",
+              "region": "US",
+              "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+              "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+              "published": "2026-12-30T16:04:25+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC World",
+        "article_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+        "kind": "news"
+      }
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "short_title": "Tech",
+      "overview": "Google's confirmation that code from two Gemini 4 models was stolen drew a response from the FBI and from lawmakers, and Snap agreed to a $350 million settlement with states over youth safety. Congress and the White House also moved on AI oversight and prediction markets.",
+      "intro_narration": "In Tech: the Gemini code theft draws an FBI probe and calls for AI rules, Snap settles with states, prediction markets face new limits, and Meta's AI chief's remarks cause a stir.",
+      "stories": [
+        {
+          "id": "tech-1",
+          "headline": "FBI reportedly investigating theft of Gemini 4 code from Google",
+          "summary": "Google said on Tuesday that copies of code from two Gemini 4 AI models were stolen in a cyber intrusion over Christmas. A hacker used an employee credential to reach a testing environment on Dec. 24 and 25, according to Google. The Financial Times, cited by The Verge, reports the FBI is investigating, and Sen. Chuck Schumer has called for AI legislation in response.",
+          "key_facts": [
+            "Code from two Gemini 4 models was stolen on Dec. 24 and 25.",
+            "The attacker used an employee credential to reach a testing environment.",
+            "The New York Times described it as the first time a major AI developer confirmed an outsider stole its proprietary code.",
+            "Schumer called on Congress to pass stronger AI guardrails."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "The breach shows the need for legislation strengthening guardrails on artificial intelligence.",
+              "held_by": "Sen. Chuck Schumer (D-N.Y.)"
+            },
+            {
+              "viewpoint": "The incident is a cyber intrusion that Google is working with federal investigators to resolve.",
+              "held_by": "Google"
+            }
+          ],
+          "framing_note": "The Hill leads with Schumer's call for legislation, while The Verge focuses on the FBI inquiry, and the NYT stresses that it is a first for a major AI developer.",
+          "unknowns": [
+            "The extent of what was stolen from the Gemini 4 models.",
+            "Who carried out the intrusion.",
+            "The FBI's involvement rests on an anonymous source cited by the Financial Times."
+          ],
+          "why_it_matters": "The theft raises questions about how securely leading AI developers protect their models, and it may shape congressional debate over AI rules.",
+          "narration": "There are new developments in the theft of Google's AI code. Google said a hacker used an employee credential to get into a testing environment on December twenty-fourth and twenty-fifth, and copied code from two Gemini 4 models. The Financial Times reports the FBI is now investigating. Senator Chuck Schumer says the breach shows Congress should pass stronger guardrails on artificial intelligence. Google says it is working to resolve the incident. It is unclear how much was taken. The case may influence the debate over how AI developers secure their systems.",
+          "key_figure": "2",
+          "key_figure_label": "Gemini 4 models affected",
+          "location": "United States",
+          "photo_query": "laptop screen code closeup",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/schumerchuck_120126gn06_w.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/schumerchuck_120126gn06_w.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 2,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Schumer calls for AI guardrails after Google data breach",
+              "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+              "published": "2026-12-30T22:21:41+00:00"
+            },
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+              "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/",
+              "published": "2026-12-30T15:57:23+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "published": "2026-12-30T14:28:47+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+              "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+              "published": "2026-12-29T19:17:00+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-2",
+          "headline": "Snap agrees to $350 million settlement with 39 states over youth safety claims",
+          "summary": "Snap announced on Wednesday a $350 million settlement with 39 attorneys general in the US. The states had claimed Snapchat was designed to be addictive for young users and that the company misled the public. Snap will also add a 90-minute daily time limit for teens, nighttime restrictions and new controls over its algorithmic feed.",
+          "key_facts": [
+            "The settlement is worth $350 million.",
+            "It involves 39 states and territories.",
+            "Snap will add a 90-minute daily limit for teens.",
+            "Nighttime restrictions and algorithm controls are included."
+          ],
+          "perspectives": [],
+          "framing_note": "The Hill leads with the monetary amount and the states' claims; The Verge emphasizes the product changes for teens.",
+          "unknowns": [
+            "When the new teen controls will take effect.",
+            "Whether Snap admitted wrongdoing."
+          ],
+          "why_it_matters": "The changes may affect how millions of teenagers use Snapchat and could set a template for other platforms facing similar claims.",
+          "narration": "Snap has agreed to pay three hundred fifty million dollars to settle claims from thirty-nine states and territories. Attorneys general had said Snapchat was designed to be addictive for young users and that the company misled the public. As part of the deal, Snapchat will add a ninety-minute daily time limit for teens, restrictions at night, and new controls over its algorithmic feed. The announcement came on Wednesday. The terms could influence how other social media platforms handle young users.",
+          "key_figure": "$350M",
+          "key_figure_label": "settlement with states",
+          "location": "United States",
+          "photo_query": "smartphone on desk",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24249692987297-e1759585540460.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24249692987297-e1759585540460.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 1,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Snap reaches $350M settlement with dozens of states over social media addiction claims",
+              "url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
+              "published": "2026-12-30T15:58:06+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+              "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+              "published": "2026-12-30T15:23:46+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-3",
+          "headline": "Trump signs law widening bans on prediction market contracts",
+          "summary": "The White House said President Trump signed legislation widening limits on contracts that CFTC-registered prediction markets such as Kalshi and Polymarket can offer. The Verge reports the ban covers wagers involving war and death. Separately, Ars Technica reports courts have repeatedly rejected the industry's argument that sports event contracts are not gambling.",
+          "key_facts": [
+            "The White House announced the signing on Tuesday night.",
+            "The law widens bans on contracts at CFTC-registered markets.",
+            "Kalshi and Polymarket are examples of affected platforms.",
+            "Ars Technica says courts have rejected the claim that sports contracts are not gambling."
+          ],
+          "perspectives": [
+            {
+              "viewpoint": "Prediction markets do not offer gambling.",
+              "held_by": "Prediction market operators, as described by Ars Technica"
+            },
+            {
+              "viewpoint": "Sports event contracts are gambling.",
+              "held_by": "Courts, as reported by Ars Technica"
+            }
+          ],
+          "framing_note": "Only The Verge and Ars Technica, both lean-left outlets, covered this in the supplied articles.",
+          "unknowns": [
+            "The full list of contract types now barred.",
+            "When the restrictions take effect."
+          ],
+          "why_it_matters": "The law narrows what bets can be placed on a fast-growing type of financial platform.",
+          "narration": "President Trump has signed legislation that widens the bans on contracts that regulated prediction markets can offer. The White House announced the signing on Tuesday night. According to The Verge, the new limits cover wagers involving war and death. Platforms such as Kalshi and Polymarket are registered with the Commodity Futures Trading Commission. Ars Technica reports that courts have repeatedly rejected the industry's claim that sports event contracts are not gambling. Details of when the limits begin were not given in the reports.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Washington",
+          "photo_query": "stock exchange trading screen",
+          "images": [
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+              "kind": "news"
+            },
+            {
+              "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+              "credit": "Ars Technica",
+              "article_url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "credit": "The Verge",
+            "article_url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 0,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Trump signs ban on prediction market gambling involving war and death",
+              "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+              "published": "2026-12-30T18:25:25+00:00"
+            },
+            {
+              "name": "Ars Technica",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+              "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+              "published": "2026-12-30T12:00:04+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-4",
+          "headline": "Meta AI chief's private remarks on AI replacing workers reported",
+          "summary": "The New York Times reported, based on a recording, that Meta's chief AI officer Alexandr Wang, 29, told startup founders at a private retreat that AI would outperform humans and replace them in the workforce. The Times and The Verge noted he used offensive language about humans. The Hill reports he said AI will be better at making money than people.",
+          "key_facts": [
+            "Wang spoke at a private retreat for startup founders.",
+            "The New York Times obtained a recording.",
+            "He said AI would surpass human capabilities.",
+            "He used language the outlets described as offensive."
+          ],
+          "perspectives": [],
+          "framing_note": "The NYT and The Verge highlight his offensive wording in their headlines, while The Hill focuses on the prediction of AI hollowing out society and work.",
+          "unknowns": [
+            "Whether Meta has responded.",
+            "When exactly the remarks were made beyond 'this summer'."
+          ],
+          "why_it_matters": "The remarks add to public debate over how quickly AI could change employment.",
+          "narration": "The New York Times has reported on a recording of Meta's chief AI officer, Alexandr Wang, speaking at a private retreat for startup founders. Wang, who is twenty-nine, said AI would obviously outrun human abilities and replace people in the workforce. The Times and The Verge said he used offensive language about humans. The Hill reported he predicted AI would be better at making money than people. The remarks come as lawmakers prepare hearings on AI safety.",
+          "key_figure": "29",
+          "key_figure_label": "age of Meta AI chief",
+          "location": "United States",
+          "photo_query": "computer chip close up",
+          "images": [
+            {
+              "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26361049030827-e1798593093123.jpg?w=1440",
+              "credit": "The Hill Technology",
+              "article_url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+              "kind": "news"
+            },
+            {
+              "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+              "credit": "The Verge",
+              "article_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+              "kind": "news"
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+              "credit": "NYT Technology",
+              "article_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26361049030827-e1798593093123.jpg?w=1440",
+            "credit": "The Hill Technology",
+            "article_url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 2,
+            "center": 1,
+            "right": 0
+          },
+          "blindspot": "None of the right-leaning outlets in our feeds covered this.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "lean": "center",
+              "region": "US",
+              "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
+              "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+              "published": "2026-12-30T01:15:37+00:00"
+            },
+            {
+              "name": "The Verge",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+              "published": "2026-12-29T22:44:41+00:00"
+            },
+            {
+              "name": "NYT Technology",
+              "lean": "lean_left",
+              "region": "US",
+              "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+              "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+              "published": "2026-12-29T22:24:29+00:00"
+            }
+          ]
+        },
+        {
+          "id": "tech-5",
+          "headline": "Meta urges iPhone users to update over DarkSword malware",
+          "summary": "Fox News reports that Meta is logging Facebook and Instagram users out until they update iPhones against DarkSword malware. The malware can reportedly infect a device through a loaded webpage.",
+          "key_facts": [
+            "Meta is logging users out of Facebook and Instagram.",
+            "Users must update their iPhones to log back in.",
+            "The malware, DarkSword, can infect via a webpage."
+          ],
+          "perspectives": [],
+          "framing_note": "Only Fox News Tech covered this in the supplied articles.",
+          "unknowns": [
+            "How many devices are affected.",
+            "Who is behind DarkSword."
+          ],
+          "why_it_matters": "iPhone owners may need to update their software to keep using Meta's apps and protect their devices.",
+          "narration": "Meta is urging iPhone owners to update their devices. According to Fox News, the company is logging Facebook and Instagram users out until they install an update that protects against malware called DarkSword. The malware can reportedly infect a device simply by loading a webpage. Only one outlet in this roundup covered the story, so details such as how many phones are affected remain unclear. Users are advised by the report to update their software.",
+          "key_figure": null,
+          "key_figure_label": null,
+          "location": "Global",
+          "photo_query": "smartphone on desk",
+          "images": [
+            {
+              "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Meta-Photo-3.jpg",
+              "credit": "Fox News Tech",
+              "article_url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware",
+              "kind": "news"
+            }
+          ],
+          "image": {
+            "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Meta-Photo-3.jpg",
+            "credit": "Fox News Tech",
+            "article_url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware",
+            "kind": "news"
+          },
+          "coverage": {
+            "left": 0,
+            "center": 0,
+            "right": 1
+          },
+          "blindspot": "Reported by a single outlet in our feeds so far.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "lean": "right",
+              "region": "US",
+              "title": "Meta urges iPhone owners to update over dangerous malware",
+              "url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware",
+              "published": "2026-12-30T13:41:02+00:00"
+            }
+          ]
+        }
+      ],
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/schumerchuck_120126gn06_w.jpg?w=1440",
+        "credit": "The Hill Technology",
+        "article_url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+        "kind": "news"
+      }
+    }
+  ],
+  "diagnostics": {
+    "articles_considered": 539,
+    "failed_sources": {
+      "France 24 Sport": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/sport/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "skipped_topics": {}
+  }
+}
